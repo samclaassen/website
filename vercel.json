@@ -1,0 +1,7 @@
+{
+  "git": {
+    "deploymentEnabled": {
+      "review/front-door-hardware-by-period": false
+    }
+  }
+}

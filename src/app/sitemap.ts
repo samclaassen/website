@@ -3,11 +3,14 @@ import { SITE_URL } from "@/lib/constants";
 import { PIECES } from "@/lib/pieces";
 import { PRICE_CHECKED } from "@/data/pieces";
 import { CARE_GUIDES } from "@/data/guides";
+import { FRONT_DOOR_HARDWARE } from "@/data/front-door-hardware";
 import { BIFL_LISTS, BIFL_PATH, GIFTS_PATH, GIFT_GUIDES, listPath } from "@/lib/lists";
 
 const PIECES_UPDATED = new Date(PRICE_CHECKED);
-const GUIDES_UPDATED = new Date(CARE_GUIDES.map((g) => g.updated).sort().at(-1) ?? PRICE_CHECKED);
 const latest = (dates: string[]) => new Date(dates.sort().at(-1) ?? PRICE_CHECKED);
+const GUIDES_UPDATED = latest(CARE_GUIDES.map((g) => g.updated));
+const FRONT_DOOR_HARDWARE_UPDATED = new Date(FRONT_DOOR_HARDWARE.checkedAt);
+const CARE_UPDATED = new Date(Math.max(GUIDES_UPDATED.getTime(), FRONT_DOOR_HARDWARE_UPDATED.getTime()));
 const BIFL_UPDATED = latest(BIFL_LISTS.map((l) => l.updated));
 const GIFTS_UPDATED = latest(GIFT_GUIDES.map((l) => l.updated));
 const SITE_UPDATED = new Date(
@@ -30,7 +33,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     page("", 1, "weekly", SITE_UPDATED),
     page("/pieces", 0.9, "weekly"),
     page("/standard", 0.9),
-    page("/care", 0.9, "weekly", GUIDES_UPDATED),
+    page("/care", 0.9, "weekly", CARE_UPDATED),
+    page(FRONT_DOOR_HARDWARE.path, 0.8, "monthly", FRONT_DOOR_HARDWARE_UPDATED),
     ...CARE_GUIDES.map((g) => page(`/care/${g.slug}`, 0.8, "monthly", new Date(g.updated))),
     page(BIFL_PATH, 0.9, "weekly", BIFL_UPDATED),
     ...BIFL_LISTS.map((l) => page(listPath(l), 0.8, "monthly", new Date(l.updated))),
