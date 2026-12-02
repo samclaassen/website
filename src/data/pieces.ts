@@ -13,6 +13,9 @@
  * - No maker photos until image rights are cleared (see src/lib/images.ts).
  */
 
+import directoryRecords from "./directory/pieces.json";
+import legacyTagsJson from "./directory/legacy-tags.json";
+import type { DirectoryPieceRecord } from "./directory/types";
 import type {
   AffiliateStatus,
   Category,
@@ -1196,7 +1199,7 @@ function buildChecks(r: Raw): StandardChecks {
   return { ...base, ...r.checks };
 }
 
-export const PIECES: Piece[] = RAW.map((r) => {
+const WAVE1_PIECES: Piece[] = RAW.map((r) => {
   const piece: Piece = {
     id: r.id,
     slug: pieceSlug(r.maker.replace(/\s*\(.*\)/, ""), r.name),
@@ -1224,6 +1227,113 @@ export const PIECES: Piece[] = RAW.map((r) => {
     imageRights: r.imageRights,
     photo: undefined,
     isNew: r.isNew,
+    objectType: legacyTag(r.id)?.objectType,
+    rooms: legacyTag(r.id)?.rooms,
   };
   return piece;
 });
+
+// ───────────────────────────── Directory pieces ─────────────────────────────
+//
+// Pieces added by the daily directory workflow live in src/data/directory/pieces.json, one
+// record per piece, each with its own sources and check date. The contract is
+// docs/directory.md; `npm run check:directory` validates every record before a build.
+
+/** Object type and rooms for a Wave 1 piece (a function so it's usable above, during RAW.map). */
+function legacyTag(id: string): { objectType: string; rooms: string[] } | undefined {
+  const v = (legacyTagsJson as unknown as Record<string, unknown>)[id];
+  return v && typeof v === "object" ? (v as { objectType: string; rooms: string[] }) : undefined;
+}
+
+export const DIRECTORY_RECORDS = directoryRecords as unknown as DirectoryPieceRecord[];
+
+function tierFor(price: string): Tier {
+  const n = Number((price.match(/[\d,]+(?:\.\d+)?/) ?? ["0"])[0].replace(/,/g, ""));
+  if (n >= 1500) return "premium";
+  if (n >= 300) return "mid";
+  return "accessible";
+}
+
+function directoryPiece(d: DirectoryPieceRecord): Piece {
+  const kind = d.kind as Kind;
+  const raw = { family: d.materialFamily, kind, tinned: d.tinned } as Raw;
+  const facts: MakerFacts = d.warrantyStatus
+    ? {
+        madeIn: d.madeIn,
+        warranty: d.warranty,
+        w: d.warrantyStatus,
+        reason:
+          d.warrantyReason ??
+          (d.warrantyStatus === "partial" ? `A ${d.warranty?.toLowerCase()}: real, but short for a piece meant to last generations.` : undefined),
+        badge: d.warrantyBadge,
+      }
+    : { madeIn: d.madeIn, warranty: d.warranty, reason: d.warranty ? `${d.warranty}; length or terms not yet verified.` : undefined };
+  const solid: StandardCheck =
+    d.solidStatus === "unverified"
+      ? { status: "unverified", reason: d.solidReason ?? "Material not yet verified." }
+      : d.materialFamily === "other" && !d.solidReason
+        ? { status: "unverified", reason: "Material not yet verified." }
+        : { status: "pass", reason: d.solidReason ?? SOLID_REASON[d.materialFamily], badge: d.materialBadge };
+  const checks: StandardChecks = {
+    solid,
+    repair: defaultRepair(raw),
+    ages: defaultAges(raw),
+    design: { status: "pass", reason: d.form, badge: d.periods?.length ? "Period pattern" : "Traditional form" },
+    maker: makerCheck(facts),
+  };
+  if (d.materialFamily === "other") {
+    checks.repair = { status: "unverified", reason: "Repair and parts support not yet verified." };
+    checks.ages = { status: "unverified", reason: "Not yet verified." };
+  }
+  return {
+    id: d.id,
+    slug: d.slug ?? pieceSlug(d.maker.replace(/\s*\(.*\)/, ""), d.name),
+    name: d.name,
+    maker: d.maker,
+    makerBase: d.makerBase,
+    category: d.category,
+    kind,
+    tier: tierFor(d.price),
+    price: d.price,
+    priceNote: d.priceNote,
+    material: d.material,
+    materialFamily: d.materialFamily,
+    status: d.flag ? "verify" : "ready",
+    flag: d.flag ?? (d.availability === "discontinued" ? "Discontinued" : undefined),
+    worthKnowing: d.worthKnowing ?? (d.availability === "limited" || d.availability === "discontinued" ? d.availabilityNote : undefined),
+    retailer: d.retailer,
+    productUrl: d.productUrl,
+    affiliate: { status: d.affiliate ?? "none", joined: false },
+    line: d.line,
+    whyHeirloom: d.why,
+    checks,
+    madeIn: d.madeIn,
+    warranty: d.warranty,
+    photo: d.photo ?? undefined,
+    isNew: true,
+    objectType: d.objectType,
+    rooms: d.rooms,
+    periods: d.periods,
+    dimensions: d.dimensions,
+    availability: d.availability,
+    availabilityNote: d.availabilityNote,
+    facts: d.facts,
+    sources: d.sources,
+    checkedAt: d.checkedAt,
+  };
+}
+
+const DIRECTORY_PIECES = DIRECTORY_RECORDS.map(directoryPiece);
+
+export const PIECES: Piece[] = [...WAVE1_PIECES, ...DIRECTORY_PIECES];
+
+// A duplicate slug or id would silently shadow a page; fail the build instead.
+{
+  const seen = new Set<string>();
+  for (const p of PIECES) {
+    for (const key of [`id:${p.id}`, `slug:${p.slug}`]) {
+      if (seen.has(key)) throw new Error(`Duplicate piece ${key} (src/data/pieces.ts or src/data/directory/pieces.json).`);
+      seen.add(key);
+    }
+  }
+}

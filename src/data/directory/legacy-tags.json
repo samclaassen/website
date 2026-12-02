@@ -1,0 +1,454 @@
+{
+  "_note": "Object type and rooms for the Wave 1 pieces in src/data/pieces.ts. Periods are only added here with a sourced basis (none yet).",
+  "H1": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H2": {
+    "objectType": "fire-tools",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H3": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H5": {
+    "objectType": "kettles",
+    "rooms": [
+      "kitchen",
+      "fireside"
+    ]
+  },
+  "H6": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "kitchen",
+      "fireside"
+    ]
+  },
+  "H7": {
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H8": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H9": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H10": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen",
+      "fireside"
+    ]
+  },
+  "H11": {
+    "objectType": "fire-tools",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H12": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H13": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H14": {
+    "objectType": "fire-tools",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H15": {
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H16": {
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H17": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H18": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H19": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H20": {
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H21": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside",
+      "kitchen"
+    ]
+  },
+  "H22": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H23": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H24": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "H25": {
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ]
+  },
+  "K1": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K2": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K3": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K4": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K5": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K6": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K7": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K8": {
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K9": {
+    "objectType": "kitchen-tools",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K10": {
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K11": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K12": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K13": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K14": {
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K15": {
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K16": {
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K17": {
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K18": {
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K19": {
+    "objectType": "kitchen-tools",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K20": {
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K21": {
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K22": {
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K23": {
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K24": {
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "K25": {
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "W1": {
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors",
+      "entry"
+    ]
+  },
+  "W2": {
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W3": {
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W4": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W5": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W6": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W7": {
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ]
+  },
+  "W8": {
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W9": {
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W10": {
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ]
+  },
+  "W11": {
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ]
+  },
+  "W12": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W13": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W14": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W15": {
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W16": {
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W17": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W18": {
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W19": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W20": {
+    "objectType": "hooks",
+    "rooms": [
+      "kitchen"
+    ]
+  },
+  "W21": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W22": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W23": {
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ]
+  },
+  "W24": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  },
+  "W25": {
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ]
+  }
+}

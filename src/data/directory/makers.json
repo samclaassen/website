@@ -1,0 +1,21 @@
+[
+  {
+    "name": "Horton Brasses",
+    "base": "Connecticut, USA",
+    "about": "Horton Brasses has made furniture and cabinet hardware since 1936. It hand-finishes hardware in its Connecticut factory and still stamps some patterns with the dies and punches its founder, Frank Horton, made by hand in the 1920s and 1930s.",
+    "facts": [
+      "In business since 1936.",
+      "Hand-finishes hardware in its own Connecticut factory.",
+      "Some covers are still stamped with dies and punches Frank Horton made by hand in the 1920s and 1930s.",
+      "Sells an iron line, Horton's Forge, and a cast-to-order line of period reproductions, Londonderry Brasses."
+    ],
+    "sources": [
+      { "url": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/3-brass-gun-hook/", "label": "Horton Brasses, 3-inch Brass Gun Hook page", "checkedAt": "2026-12-02" },
+      { "url": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-3-8-bed-bolt-cover/", "label": "Horton Brasses, 2-3/8-inch Bed Bolt Cover page", "checkedAt": "2026-12-02" },
+      { "url": "https://www.horton-brasses.com/product-category/hortons-forge/", "label": "Horton Brasses, Horton's Forge category", "checkedAt": "2026-12-02" },
+      { "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-hp-9-3-1-8-hepplewhite-pull/", "label": "Horton Brasses, Londonderry LD-HP-9 page", "checkedAt": "2026-12-02" }
+    ],
+    "checkedAt": "2026-12-02",
+    "addedAt": "2026-12-02"
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "minMembers": {
+    "maker": 2,
+    "material": 3,
+    "room": 3,
+    "type": 3,
+    "period": 3,
+    "periodType": 3
+  },
+  "periods": [
+    {
+      "slug": "colonial",
+      "label": "Colonial and 18th-century",
+      "range": "1700s",
+      "title": "Colonial and 18th-century hardware still made today",
+      "intro": "Reproductions of hardware from the 1700s, in the shapes used on Colonial and early American houses and furniture."
+    },
+    {
+      "slug": "federal",
+      "label": "Federal",
+      "range": "about 1780–1830",
+      "title": "Federal-period hardware still made today",
+      "intro": "Reproductions of the neoclassical hardware of the early republic, including Hepplewhite and Sheraton furniture brasses."
+    },
+    {
+      "slug": "victorian",
+      "label": "Victorian",
+      "range": "about 1840–1910",
+      "title": "Victorian door and cabinet hardware still made today",
+      "intro": "Reproductions of Victorian door sets, pulls and handles. Several copy a named maker's catalogue pattern; each says which pattern or style it follows."
+    },
+    {
+      "slug": "arts-and-crafts",
+      "label": "Arts and Crafts and Craftsman",
+      "range": "about 1900–1930",
+      "title": "Arts and Crafts and Craftsman hardware still made today",
+      "intro": "Hardware for bungalows, Prairie houses and Craftsman interiors: plain plates, square lines and dark finishes."
+    },
+    {
+      "slug": "colonial-revival",
+      "label": "Colonial Revival",
+      "range": "about 1880–1950",
+      "title": "Colonial Revival hardware still made today",
+      "intro": "Hardware for Colonial Revival houses: round knobs, small plates and symmetrical pulls."
+    },
+    {
+      "slug": "art-deco",
+      "label": "Art Deco and Streamline Modern",
+      "range": "about 1925–1945",
+      "title": "Art Deco and Streamline Modern hardware still made today",
+      "intro": "Hardware with the stepped and streamlined lines of the 1920s to 1940s."
+    }
+  ],
+  "rooms": [
+    { "slug": "entry", "label": "Front door and entry", "title": "Heirloom pieces for the front door and entry", "intro": "Entry sets, knockers and hooks for the front door and the hall." },
+    { "slug": "interior-doors", "label": "Interior doors", "title": "Heirloom door sets for interior doors", "intro": "Knobs, levers, plates and locks for the doors inside the house." },
+    { "slug": "kitchen", "label": "Kitchen", "title": "Heirloom pieces for the kitchen", "intro": "Cookware, boards, knives and cabinet hardware for the kitchen." },
+    { "slug": "fireside", "label": "Fireside", "title": "Heirloom pieces for the fireplace and wood stove", "intro": "Stoves, andirons, tools and accessories for the hearth." },
+    { "slug": "furniture", "label": "Furniture and cabinets", "title": "Heirloom hardware for furniture and cabinets", "intro": "Pulls, hinges, plates and covers for chests, tables, beds and cupboards." },
+    { "slug": "bath", "label": "Bath", "title": "Heirloom hardware for the bath", "intro": "Towel bars and hooks for the bathroom." }
+  ],
+  "types": [
+    { "slug": "interior-door-sets", "label": "Interior door sets", "plural": "interior door sets", "title": "Interior door sets built to last", "intro": "Knob and lever sets for passage, privacy and closet doors." },
+    { "slug": "entry-door-sets", "label": "Entry door sets", "plural": "entry door sets", "title": "Front-door entry sets built to last", "intro": "Handlesets, mortise locks and entry sets for the front door." },
+    { "slug": "cabinet-and-drawer-pulls", "label": "Cabinet and drawer pulls", "plural": "cabinet and drawer pulls", "title": "Cabinet and drawer pulls built to last", "intro": "Bail pulls, cup pulls, sash pulls and handles for drawers and cabinets." },
+    { "slug": "hooks", "label": "Hooks", "plural": "hooks", "title": "Solid hooks built to last", "intro": "Wall hooks and rails for coats, towels and pans." },
+    { "slug": "hinges", "label": "Hinges", "plural": "hinges", "title": "Hinges built to last", "intro": "Strap, butt and table hinges for doors, chests and furniture." },
+    { "slug": "latches-and-bolts", "label": "Latches and bolts", "plural": "latches and bolts", "title": "Latches and bolts built to last", "intro": "Thumb latches, rim latches, cupboard latches and bolts." },
+    { "slug": "plates-and-escutcheons", "label": "Plates, covers and escutcheons", "plural": "plates and covers", "title": "Door plates, covers and escutcheons built to last", "intro": "Back plates, keyhole covers and bolt covers." },
+    { "slug": "door-knockers", "label": "Door knockers", "plural": "door knockers", "title": "Door knockers built to last", "intro": "Knockers for the front door." },
+    { "slug": "towel-bars", "label": "Towel bars", "plural": "towel bars", "title": "Towel bars built to last", "intro": "Wall-mounted towel bars." },
+    { "slug": "skillets", "label": "Skillets and frying pans", "plural": "skillets", "title": "Skillets and frying pans built to last", "intro": "Cast-iron, carbon-steel and spun-iron skillets and frying pans." },
+    { "slug": "dutch-ovens-and-braisers", "label": "Dutch ovens and braisers", "plural": "Dutch ovens and braisers", "title": "Dutch ovens and braisers built to last", "intro": "Bare and enameled cast-iron Dutch ovens, casseroles and braisers." },
+    { "slug": "saucepans-and-saute-pans", "label": "Saucepans and sauté pans", "plural": "saucepans and sauté pans", "title": "Saucepans and sauté pans built to last", "intro": "Copper and cast-iron saucepans, sauté pans and pots." },
+    { "slug": "cutting-boards", "label": "Cutting boards", "plural": "cutting boards", "title": "Cutting boards built to last", "intro": "Hardwood edge-grain and end-grain boards and blocks." },
+    { "slug": "knives", "label": "Knives", "plural": "knives", "title": "Kitchen knives built to last", "intro": "Forged kitchen knives that can be sharpened for decades." },
+    { "slug": "kitchen-tools", "label": "Kitchen tools", "plural": "kitchen tools", "title": "Kitchen tools built to last", "intro": "Spoons, mills and other hand tools for the kitchen." },
+    { "slug": "kettles", "label": "Kettles", "plural": "kettles", "title": "Kettles built to last", "intro": "Cast-iron kettles." },
+    { "slug": "stoves-and-ranges", "label": "Stoves and ranges", "plural": "stoves and ranges", "title": "Wood stoves and range cookers built to last", "intro": "Wood, multi-fuel and soapstone stoves and cast-iron range cookers." },
+    { "slug": "andirons", "label": "Andirons", "plural": "andirons", "title": "Andirons built to last", "intro": "Forged and cast andirons for an open fire." },
+    { "slug": "fire-tools", "label": "Fire tools", "plural": "fire tools", "title": "Fireplace tools built to last", "intro": "Pokers and standing fireplace tool sets." },
+    { "slug": "hearth-accessories", "label": "Hearth accessories", "plural": "hearth accessories", "title": "Hearth accessories built to last", "intro": "Grates, screens, fenders, log racks, carriers, bellows, trivets and steamers." }
+  ]
+}

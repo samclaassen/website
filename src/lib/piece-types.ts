@@ -98,6 +98,49 @@ export interface Piece {
    */
   photo?: CreditedPhoto;
   isNew?: boolean;
+
+  // ── Directory fields (src/data/directory). Set on directory pieces; optional on Wave 1. ──
+  /** Object type slug from src/data/directory/taxonomy.json, e.g. "interior-door-sets". */
+  objectType?: string;
+  /** Room slugs from taxonomy.json, e.g. ["kitchen"]. */
+  rooms?: string[];
+  /** Architectural periods the piece fits, each with the sourced basis for saying so. */
+  periods?: PeriodFit[];
+  /** Dimensions as the maker publishes them. */
+  dimensions?: string;
+  availability?: Availability;
+  availabilityNote?: string;
+  /** Distinct, sourced facts shown on the piece page. */
+  facts?: string[];
+  /** Where each fact came from, with the date we checked it. */
+  sources?: Source[];
+  /** ISO date the price, availability and link were last checked. Falls back to PRICE_CHECKED. */
+  checkedAt?: string;
+}
+
+/** in-production = listed for sale now; made-to-order = made when ordered; limited = sold for a stated window. */
+export type Availability = "in-production" | "made-to-order" | "limited" | "discontinued";
+
+export const AVAILABILITY_LABEL: Record<Availability, string> = {
+  "in-production": "In production",
+  "made-to-order": "Made to order",
+  limited: "Limited edition",
+  discontinued: "Discontinued",
+};
+
+export interface PeriodFit {
+  /** Period slug from taxonomy.json. */
+  period: string;
+  /** One sentence: why it fits, as the source states it. */
+  basis: string;
+  sourceUrl: string;
+}
+
+export interface Source {
+  url: string;
+  label: string;
+  /** ISO date. */
+  checkedAt: string;
 }
 
 export const CATEGORY_LABEL: Record<Category, string> = {

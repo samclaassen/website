@@ -3,8 +3,10 @@
  * Submit every URL in the sitemap to IndexNow, which feeds Bing, Yandex, Naver, Seznam
  * and others (and, through Bing, Copilot and ChatGPT search). Google does not use IndexNow.
  *
- *   node scripts/indexnow.mjs                 # all sitemap URLs
- *   node scripts/indexnow.mjs https://... ... # specific URLs in addition to the sitemap
+ *   node scripts/indexnow.mjs                        # all sitemap URLs
+ *   node scripts/indexnow.mjs https://... ...        # specific URLs in addition to the sitemap
+ *   node scripts/indexnow.mjs --only https://... ... # only these URLs (each must be in the sitemap)
+ *   node scripts/indexnow.mjs --only --file urls.txt # only the URLs listed one per line in a file
  *
  * The key must match the file at public/<key>.txt. Override with INDEXNOW_KEY / SITE_URL.
  * Runs automatically after each production deployment via .github/workflows/indexnow.yml.
@@ -21,7 +23,23 @@ if (!sitemapRes.ok) {
 }
 const sitemap = await sitemapRes.text();
 const fromSitemap = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].trim());
-const urlList = [...new Set([...fromSitemap, ...process.argv.slice(2)])].filter((u) => u.startsWith(SITE));
+
+const argv = process.argv.slice(2);
+const only = argv.includes("--only");
+const fileIdx = argv.indexOf("--file");
+const { readFileSync } = await import("node:fs");
+const fromFile = fileIdx >= 0 ? readFileSync(argv[fileIdx + 1], "utf8").split(/\s+/).filter(Boolean) : [];
+const given = [...argv.filter((a, i) => a.startsWith("http") && !(fileIdx >= 0 && i === fileIdx + 1)), ...fromFile].filter((a) =>
+  a.startsWith("http"),
+);
+if (only) {
+  const missing = given.filter((u) => !fromSitemap.includes(u));
+  if (missing.length) {
+    console.error(`Not in the live sitemap yet (deploy first, or check the URL):\n${missing.join("\n")}`);
+    process.exit(1);
+  }
+}
+const urlList = [...new Set(only ? given : [...fromSitemap, ...given])].filter((u) => u.startsWith(SITE));
 if (urlList.length === 0) {
   console.error("No URLs found in the sitemap.");
   process.exit(1);
