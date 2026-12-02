@@ -21,6 +21,7 @@ export const SITE_IMAGES = {
     kitchen: "cat-kitchen-copper-saucepan",
   } satisfies Record<Category, string>,
   homeStandard: "detail-brass-knob-sunlight",
+  frontDoorHardware: "yale-towne-colonial-door-pulls-1897",
   standard: { lead: "detail-brass-pulls", second: "detail-dovetail" },
   about: { lead: "about-copper-shelf", pair: ["about-wooden-spoons", "about-cutting-board-counter"] },
 } as const;

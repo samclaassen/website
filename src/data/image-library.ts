@@ -52,7 +52,7 @@ export interface LibraryImage {
   creator: string;
   /** Credit line shown with the image. */
   credit: string;
-  source: "Wikimedia Commons" | "Unsplash" | "Pexels";
+  source: "Wikimedia Commons" | "Unsplash" | "Pexels" | "Yale & Towne catalog";
   /** The image's own page, where the license was checked. */
   sourceUrl: string;
   license: string;
@@ -68,6 +68,23 @@ export interface LibraryImage {
 }
 
 export const IMAGE_LIBRARY: LibraryImage[] = [
+  {
+    id: "yale-towne-colonial-door-pulls-1897",
+    file: "/images/library/yale-towne-colonial-door-pulls-1897.webp",
+    alt: "1897 catalog illustration of the Hingham pull on a straight plate and the Plymouth pull on a scroll-topped plate",
+    title: "Art Metal Work, p. 160, Hingham and Plymouth",
+    creator: "Yale & Towne Manufacturing Company",
+    credit: "Illustration: Yale & Towne Manufacturing Company, 1897 catalog, p. 160",
+    source: "Yale & Towne catalog",
+    sourceUrl: "https://s3.amazonaws.com/s3-absupply-net/pdf/yale-product-catalog-1897.pdf#page=177",
+    license: "Public domain in the U.S.",
+    licenseUrl: "https://www.copyright.gov/what-is-copyright/index.html",
+    rightsBasis: "public-domain",
+    checkedAt: "2026-12-02",
+    width: 1000,
+    height: 1600,
+    roles: ["historic"],
+  },
   {
     id: "hero-cabin-stove",
     file: "/images/library/hero-cabin-stove.webp",

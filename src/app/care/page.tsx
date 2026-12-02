@@ -5,6 +5,7 @@ import { PageHeader } from "@/components/ui/PageHeader";
 import { GuideCard } from "@/components/guides/GuideCard";
 import { SubscribeSection } from "@/components/ui/Subscribe";
 import { CARE_GUIDES } from "@/lib/guides";
+import { FRONT_DOOR_HARDWARE } from "@/data/front-door-hardware";
 
 const DESCRIPTION =
   "Plain guides to keeping cast iron, enameled iron, copper, brass and bronze, forged iron, hardwood and wood stoves in use for generations. The short answer first, then the method.";
@@ -32,6 +33,10 @@ export default function CarePage() {
           A piece that passes the <Link href="/standard" className="link-underline">Heirloom Standard</Link> can be
           handed down, but only if it is looked after. These are the guides to the materials behind every piece we
           feature. Each one starts with the short answer, then gives the full method, then what not to do.
+        </p>
+        <p className="mt-4">
+          For a period home, see our{" "}
+          <Link href={FRONT_DOOR_HARDWARE.path} className="link-underline">front-door hardware guide by house style</Link>.
         </p>
       </PageHeader>
 
