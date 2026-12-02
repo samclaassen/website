@@ -2,6 +2,7 @@ import { SITE_DESCRIPTION, SITE_DISAMBIGUATION, SITE_NAME, SITE_TAGLINE, SITE_UR
 import { CATEGORIES, PIECES, fullName, piecesIn, verifiedSummary } from "@/lib/pieces";
 import { CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER } from "@/lib/piece-types";
 import { PRICE_CHECKED } from "@/data/pieces";
+import { allHubs } from "@/lib/directory";
 import { CARE_GUIDES, stripLinks } from "@/lib/guides";
 import { DISQUALIFIERS } from "@/components/pieces/StandardList";
 import { BIFL_LISTS, BIFL_PATH, GIFTS_PATH, GIFT_GUIDES, listPath, picksFor, topPick } from "@/lib/lists";
@@ -65,13 +66,19 @@ export function GET() {
     "",
     ...CARE_GUIDES.map((g) => `- [${g.title}](${SITE_URL}/care/${g.slug}): ${g.question} ${stripLinks(g.answer)}`),
     "",
-    `## Pieces (prices as listed on ${PRICE_CHECKED}; check the retailer for current prices)`,
+    "## Directory hubs",
+    "",
+    "Lists built from the piece data: by maker, material, room, object type and architectural period. A hub is published once it has at least three members (two for makers).",
+    "",
+    ...allHubs().map((h) => `- [${h.title}](${SITE_URL}${h.path}): ${h.members.length} pieces`),
+    "",
+    `## Pieces (Wave 1 prices as listed on ${PRICE_CHECKED}; newer pieces show their own check date; check the retailer for current prices)`,
   ];
   for (const c of CATEGORIES) {
     lines.push("", `### ${CATEGORY_LABEL[c]}`, "");
     for (const p of piecesIn(c)) {
       lines.push(
-        `- [${fullName(p)}](${SITE_URL}/pieces/${p.slug}): ${p.material}; ${p.price}; ${verifiedSummary(p, "Standard tests verified")}. ${p.line}`,
+        `- [${fullName(p)}](${SITE_URL}/pieces/${p.slug}): ${p.material}; ${p.price}${p.checkedAt ? ` (checked ${p.checkedAt})` : ""}; ${verifiedSummary(p, "Standard tests verified")}. ${p.line}`,
       );
     }
   }

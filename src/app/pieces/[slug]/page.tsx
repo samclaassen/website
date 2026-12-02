@@ -11,7 +11,8 @@ import { SubscribeSection } from "@/components/ui/Subscribe";
 import { PIECES, badgesFor, fullName, getPiece, parsePrice, related, verifiedSummary } from "@/lib/pieces";
 import { guidesFor } from "@/lib/guides";
 import { listPath, listsFor } from "@/lib/lists";
-import { CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER, MATERIAL_LABEL, TIER_LABEL, TIER_RANGE } from "@/lib/piece-types";
+import { AVAILABILITY_LABEL, CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER, MATERIAL_LABEL, TIER_LABEL, TIER_RANGE } from "@/lib/piece-types";
+import { hubsForPiece, termLabel } from "@/lib/directory";
 import { PRICE_CHECKED } from "@/data/pieces";
 
 interface Params {
@@ -53,7 +54,14 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
     ["Made in", p.madeIn ?? "Not yet verified"],
     ["Warranty", p.warranty ?? "Not yet verified"],
     ["Price band", `${TIER_LABEL[p.tier]} (${TIER_RANGE[p.tier]})`],
+    ...(p.dimensions ? ([["Dimensions", p.dimensions]] as [string, string][]) : []),
+    ...(p.availability
+      ? ([["Availability", `${AVAILABILITY_LABEL[p.availability]}${p.availabilityNote ? `. ${p.availabilityNote}` : ""}`]] as [string, string][])
+      : []),
   ];
+  const hubs = hubsForPiece(p);
+  const fmtDate = (iso: string) =>
+    new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
 
   // The Standard checks, as the pros and cons the page shows (see StandardPanel).
   const positives = CHECK_ORDER.filter((k) => p.checks[k].status === "pass").map(
@@ -79,7 +87,7 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
           productUrl: p.productUrl,
           retailer: p.retailer,
           price: parsePrice(p.price),
-          priceChecked: PRICE_CHECKED,
+          priceChecked: p.checkedAt ?? PRICE_CHECKED,
           image: productPhoto(p)?.src,
           review: { positives, negatives },
         })}
@@ -145,6 +153,33 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
               <p className="text-[19px] leading-[1.65]">{p.whyHeirloom}</p>
             </div>
 
+            {p.facts && p.facts.length > 0 && (
+              <div className="mt-10">
+                <h2 className="lab mb-3">Facts from the maker</h2>
+                <ul className="list-disc pl-5 space-y-2 text-[17px] leading-[1.6]">
+                  {p.facts.map((f) => (
+                    <li key={f}>{f}</li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {p.periods && p.periods.length > 0 && (
+              <div className="mt-10">
+                <h2 className="lab mb-3">Period fit</h2>
+                <ul className="space-y-2 text-[17px] leading-[1.6]">
+                  {p.periods.map((x) => (
+                    <li key={x.period}>
+                      <Link href={`/periods/${x.period}`} className="link-underline font-semibold">{termLabel("period", x.period)}</Link>
+                      {": "}
+                      {x.basis}{" "}
+                      <a href={x.sourceUrl} className="text-caption text-[14px] link-underline" rel="noopener">Source</a>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             <dl className="mt-10 border-t border-line">
               {specs.map(([k, v]) => (
                 <div key={k} className="grid grid-cols-[140px_1fr] gap-4 py-3 border-b border-line text-[16px]">
@@ -192,6 +227,35 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
         <div className="max-w-[1116px] mx-auto px-0 sm:px-8 mb-24">
           <StandardPanel piece={p} />
         </div>
+
+        {(p.sources?.length || hubs.length > 0) && (
+          <section className="wrap max-w-[860px] -mt-10 mb-24 text-[15px] font-label text-caption leading-relaxed" aria-labelledby="sources-heading">
+            {p.sources && p.sources.length > 0 && (
+              <>
+                <h2 id="sources-heading" className="lab mb-2">Sources</h2>
+                <ul className="space-y-1">
+                  {p.sources.map((s) => (
+                    <li key={s.url}>
+                      <a href={s.url} className="link-underline text-umber" rel="noopener">{s.label}</a>, checked{" "}
+                      <time dateTime={s.checkedAt}>{fmtDate(s.checkedAt)}</time>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+            {hubs.length > 0 && (
+              <p className="mt-4">
+                Find similar:{" "}
+                {hubs.map((h, i) => (
+                  <span key={h.path}>
+                    {i > 0 && " · "}
+                    <Link href={h.path} className="link-underline text-umber">{h.label}</Link>
+                  </span>
+                ))}
+              </p>
+            )}
+          </section>
+        )}
       </article>
 
       {more.length > 0 && (
