@@ -103,9 +103,13 @@ for (const m of wave1Src.matchAll(/id: "([HKW]\d+)", name: "((?:[^"\\]|\\.)*)", 
   const name = m[2].replace(/\\"/g, '"');
   wave1.push({ id: m[1], name, maker: m[3], url: m[4], slug: pieceSlug(m[3].replace(/\s*\(.*\)/, ""), name) });
 }
-if (wave1.length < 70) warn("wave1", `only parsed ${wave1.length} Wave 1 pieces from src/data/pieces.ts; collision checks may be incomplete`);
+const wave1Ids = new Set(wave1.map(({ id }) => id));
+for (const id of wave1Ids) {
+  if (!Object.hasOwn(legacyTags, id)) err(`wave1 ${id}`, "missing legacy tags");
+}
 for (const [id, t] of Object.entries(legacyTags)) {
   if (id.startsWith("_")) continue;
+  if (!wave1Ids.has(id)) err(`legacy-tags ${id}`, "no matching Wave 1 piece found");
   if (!TYPES.has(t.objectType)) err(`legacy-tags ${id}`, `unknown objectType "${t.objectType}"`);
   for (const r of t.rooms ?? []) if (!ROOMS.has(r)) err(`legacy-tags ${id}`, `unknown room "${r}"`);
 }

@@ -67,66 +67,6 @@ interface Raw {
 const RAW: Raw[] = [
   // ───────────────────────────── Hearth & Heat ─────────────────────────────
   {
-    id: "H1", name: "Hand-Forged Fireplace Grate", maker: "Ponderosa Forge", makerBase: "Oregon, USA",
-    retailer: "Ponderosa Forge", tier: "A", price: "$300", material: "Solid 1\" forged bar",
-    family: "forged", kind: "tool", matBadge: "Solid forged bar",
-    flag: "Warranty not yet confirmed", worth: "We haven't confirmed the warranty yet.",
-    aff: ["none"], url: "https://ponderosaforge.com/hand-forged-fireplace-grate/",
-    line: "Solid 1-inch bar, forged by hand in Oregon.",
-    why: "Ponderosa Forge, a forge in Oregon, makes this grate from solid 1-inch bar, forged by hand rather than stamped. It's the simplest kind of hearth piece: heavy iron and nothing else.",
-    form: "The open bar grate, a long-standing hearth form.",
-  },
-  {
-    id: "H2", name: "Square Loop Fire Poker", maker: "Urban Forge", makerBase: "USA",
-    retailer: "Urban Forge", tier: "A", price: "$99", material: "Hand-forged iron",
-    family: "forged", kind: "tool", matBadge: "Hand-forged iron",
-    aff: ["none"], url: "https://urbanforge.com/products/square-loop-hand-forged-fire-poker",
-    line: "A hand-forged poker with a square loop handle.",
-    why: "A fire poker hand-forged from iron by Urban Forge, a US blacksmith shop, finished with a square loop handle. One piece of iron doing one simple job.",
-    form: "A loop-handled poker, the blacksmith's standard design.",
-  },
-  {
-    id: "H3", name: "Log Carrier", maker: "Duluth Pack", makerBase: "Minnesota, USA",
-    retailer: "Duluth Pack", tier: "A", price: "$149.95", material: "Canvas + riveted leather",
-    family: "other", kind: "tool", matBadge: "Canvas & riveted leather",
-    flag: "Warranty not yet confirmed", worth: "We haven't confirmed the warranty yet.",
-    aff: ["confirmed", "Awin"], url: "https://duluthpack.com/products/carrier-log",
-    line: "Canvas and riveted leather from a Minnesota maker.",
-    why: "Duluth Pack, a Minnesota company, makes this log carrier from canvas with riveted leather. Both materials soften with use and can be mended rather than thrown away.",
-    form: "A simple sling carrier, a long-standing hearth tool.",
-    checks: {
-      solid: { status: "pass", reason: "Canvas body with riveted leather; no plastic parts listed.", badge: "Canvas & riveted leather" },
-      repair: { status: "pass", reason: "Canvas and leather can be patched, re-stitched or re-riveted.", badge: "Mendable" },
-      ages: { status: "pass", reason: "Canvas and leather soften and darken with use.", badge: "Softens with use" },
-    },
-  },
-  {
-    id: "H5", name: "Nambu Tetsubin Kettle", maker: "Iwachu", makerBase: "Japan",
-    retailer: "Akazuki", tier: "A", price: "$142.95", material: "Bare cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Bare cast iron",
-    flag: "Warranty not yet confirmed", worth: "We haven't confirmed the warranty yet.",
-    aff: ["amazon"], url: "https://www.akazuki.com/products/nanbu-kettle-yakitsuke",
-    line: "A Nambu cast-iron kettle from Iwachu in Japan.",
-    why: "Iwachu makes this kettle in bare cast iron in the Nambu ironware tradition of northern Japan, a craft that goes back centuries. A tetsubin is meant for daily use, for years.",
-    form: "The tetsubin, the traditional Japanese iron kettle.",
-    checks: {
-      repair: { status: "pass", reason: "Bare iron: surface rust can be cleaned off and the kettle kept in use.", badge: "Restorable" },
-      ages: { status: "pass", reason: "Bare iron darkens with use.", badge: "Darkens with use" },
-    },
-  },
-  {
-    id: "H6", name: "Cast Iron Trivet", maker: "Iwachu", makerBase: "Japan",
-    retailer: "Akazuki", tier: "A", price: "$32.95", material: "Cast iron",
-    family: "cast-iron", kind: "tool", matBadge: "Solid cast iron",
-    aff: ["amazon"], url: "https://www.akazuki.com/products/cast-iron-trivet",
-    line: "A small, solid piece of Japanese cast iron.",
-    why: "A cast-iron trivet by Iwachu, the Japanese ironworks that also makes our Nambu kettle. Solid cast iron with nothing to break, at an everyday price.",
-    form: "The cast-iron trivet, a kitchen and hearth staple for generations.",
-    checks: {
-      repair: { status: "pass", reason: "Nothing to break; any rust scrubs off.", badge: "Nothing to break" },
-    },
-  },
-  {
     id: "H7", name: "Blacksmith Andirons", maker: "Pilgrim",
     retailer: "Timeless Wrought Iron", tier: "A", price: "$239", material: "Iron, painted",
     family: "other", kind: "tool", matBadge: "Solid iron",
@@ -921,11 +861,6 @@ const FINISH_ONLY = "Lifetime cover on the finish only; no mechanical warranty r
 
 const FACTS: Record<string, MakerFacts> = {
   // Hearth
-  H1: PONDEROSA,
-  H2: URBAN_FORGE,
-  H3: { madeIn: "Minnesota, USA (per the maker's site)" },
-  H5: { madeIn: "Morioka, Japan" },
-  H6: { madeIn: "Morioka, Japan" },
   H7: { warranty: "Limited Lifetime Guarantee", w: "pass", reason: "Limited Lifetime Guarantee.", badge: "Limited lifetime guarantee" },
   H8: { warranty: "90-day guarantee", w: "partial", reason: "A 90-day guarantee only." },
   H9: {},

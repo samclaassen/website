@@ -780,7 +780,7 @@ const fireplaceTools: PieceListPage = {
           chooseIf: "you use the fireplace all winter and want the whole set done once",
         },
         {
-          id: "H2",
+          id: "D047",
           label: "The poker",
           verdict:
             "One piece of hand-forged iron with a square loop handle, from the same shop and with the same forever guarantee on the iron, at $99. If the fireplace already has tools, this is the one to upgrade first.",
@@ -811,7 +811,7 @@ const fireplaceTools: PieceListPage = {
           chooseIf: "the fireplace is the centre of the room",
         },
         {
-          id: "H1",
+          id: "D046",
           label: "The grate",
           verdict:
             "Solid 1-inch bar, forged by hand in Oregon rather than stamped: the simplest hearth piece there is, heavy iron and nothing else.",
@@ -847,7 +847,7 @@ const fireplaceTools: PieceListPage = {
             "A half-round log rack of forged bar joined with rivets, the blacksmith's traditional joint, from Ponderosa Forge in Oregon. We haven't verified the warranty yet.",
         },
         {
-          id: "H3",
+          id: "D048",
           label: "To carry the wood in",
           verdict:
             "Canvas and riveted leather from Duluth Pack in Minnesota. Both materials soften with use and can be mended rather than thrown away.",
