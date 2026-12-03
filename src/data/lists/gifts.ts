@@ -60,7 +60,7 @@ const underHundred: PieceListPage = {
             "One piece of American cast iron that passes all five tests. Nonstick wears out in a few years; this gets better every time it's used.",
         },
         {
-          id: "H6",
+          id: "D050",
           label: "For the table",
           verdict:
             "Solid cast iron with nothing to break, from Iwachu in Morioka, Japan, the ironworks behind our Nambu kettle. It pairs well with the skillet.",
@@ -96,7 +96,7 @@ const underHundred: PieceListPage = {
             "Solid hard maple, 1½ inches thick, that can be sanded and re-oiled for decades.",
         },
         {
-          id: "H2",
+          id: "D047",
           label: "For anyone with a fireplace",
           verdict:
             "Hand-forged iron with a square loop handle, from a US blacksmith shop that guarantees its iron forever.",
@@ -164,13 +164,13 @@ const underTwoFifty: PieceListPage = {
             "Enameled cast iron with a limited lifetime warranty that includes provisions for enamel chipping.",
         },
         {
-          id: "H5",
+          id: "D049",
           label: "For the tea drinker",
           verdict:
             "A bare cast-iron Nambu kettle from Iwachu in Morioka, Japan, made in a tradition that goes back centuries and meant for daily use, for years.",
         },
         {
-          id: "H3",
+          id: "D048",
           label: "For a home with a fireplace",
           verdict:
             "Canvas and riveted leather from Duluth Pack in Minnesota. Both soften with use and can be mended rather than thrown away.",
@@ -456,12 +456,12 @@ const newHome: PieceListPage = {
             "Urban Forge's Meadow set: five pieces of forged iron, guaranteed forever, with the broom covered for a year.",
         },
         {
-          id: "H3",
+          id: "D048",
           label: "For carrying the wood in",
           verdict: "Canvas and riveted leather from Duluth Pack in Minnesota; it softens with use and can be mended.",
         },
         {
-          id: "H2",
+          id: "D047",
           label: "The poker",
           verdict: "Hand-forged iron with a square loop handle, guaranteed forever.",
         },

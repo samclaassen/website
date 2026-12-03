@@ -59,7 +59,7 @@ export function HubPage({ hub, related = [] }: { hub: Hub; related?: { label: st
             {hub.intro} {answer}
           </p>
           <p className="mt-4 text-[15px] text-caption font-label">
-            Prices and availability come from each maker&apos;s own page
+            Prices and availability come from the maker or seller listed for each piece
             {latest ? (
               <>
                 ; the newest check was <time dateTime={latest}>{new Date(`${latest}T12:00:00Z`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time>

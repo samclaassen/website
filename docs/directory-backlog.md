@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 385 | 30 | 348 | 7 |
-| hub | 74 | 59 | 15 | 0 |
+| piece | 390 | 50 | 315 | 25 |
+| hub | 75 | 61 | 14 | 0 |
 | period-guide | 48 | 0 | 48 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **617** | **90** | **520** | **7** |
+| **all** | **623** | **112** | **486** | **25** |
 
 ## Entries
 
@@ -121,39 +121,39 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 88 | - | hub | /periods/victorian/interior-door-sets | live |
 | 89 | - | hub | /periods/victorian/cabinet-and-drawer-pulls | live |
 | 90 | - | maker | Horton Brasses: who they are, where they make, what we've checked | live |
-| 91 | - | piece | House of Antique Hardware — Scroll Rosette Mortise Lock Set with White Porcelain Knobs [victorian interior door set] | planned |
-| 92 | - | piece | House of Antique Hardware — Iron Rosette Mortise Lock Set with Bennington Style Porcelain Knobs [victorian interior door set] | planned |
-| 93 | - | piece | House of Antique Hardware — Iron Rosette Mortise Lock Set with Jet Black Porcelain Knobs [victorian interior door set] | planned |
-| 94 | - | piece | House of Antique Hardware — Lancaster Door Set with Fluted Crystal Glass Knobs [victorian interior door set] | planned |
-| 95 | - | piece | House of Antique Hardware — Lancaster Door Set with Turino Lever Handles [victorian interior door set] | planned |
-| 96 | - | piece | House of Antique Hardware — Rope Rosette Door Set with Largo Oval Knobs [colonial revival interior door set] | planned |
-| 97 | - | piece | House of Antique Hardware — Classic Rosette Set with Black Porcelain Door Knobs [victorian interior door set] | planned |
-| 98 | - | piece | House of Antique Hardware — Classic Rosette Set with Diamond Crystal Glass Knobs [interior door set] | planned |
-| 99 | - | piece | House of Antique Hardware — Traditional Rosette Set with Round Glass Door Knobs [interior door set] | planned |
-| 100 | - | piece | House of Antique Hardware — Solid Brass Rosette Mortise-Lock Set with Round Brass Knobs [colonial interior door set] | planned |
-| 101 | - | piece | House of Antique Hardware — Solid Brass Rosette Mortise-Lock Set with Octagonal Glass Knobs [interior door set] | planned |
-| 102 | - | piece | House of Antique Hardware — Craftsman Style Lever Door Set with Rectangular Rosettes [arts and crafts interior door set] | planned |
-| 103 | - | piece | House of Antique Hardware — Prairie Door Set with Octagonal Crystal Glass Knobs [arts and crafts interior door set] | planned |
-| 104 | - | piece | House of Antique Hardware — Ovolo door set (c. 1900 egg-and-dart) [victorian interior door set] | planned |
-| 105 | - | piece | House of Antique Hardware — Bee Design Eastlake pocket-door set (c. 1880s) [victorian pocket-door set] | planned |
-| 106 | - | piece | House of Antique Hardware — Broken Leaf Eastlake pocket-door set [victorian pocket-door set] | planned |
-| 107 | - | piece | House of Antique Hardware — Eastlake-Style Brass Bail Pull (confirm stock: page shows a Sold Out label) [victorian drawer pull] | planned |
-| 108 | - | piece | House of Antique Hardware — Victorian-Style Crown Brass Bail Pull [victorian drawer pull] | planned |
-| 109 | - | piece | House of Antique Hardware — Victorian Style Cast-Brass Bail Pull [victorian drawer pull] | planned |
-| 110 | - | piece | House of Antique Hardware — Largo Cup Pull [victorian drawer pull] | planned |
-| 111 | - | piece | House of Antique Hardware — Vintage 1900 Cup Pull (confirm stock) [victorian drawer pull] | planned |
-| 112 | - | piece | House of Antique Hardware — Classical Revival Drawer Pull (confirm stock) [drawer pull] | planned |
-| 113 | - | piece | House of Antique Hardware — Campaign 5-inch Drop Pull [drawer pull] | planned |
-| 114 | - | piece | House of Antique Hardware — Fleur-de-Lis Drawer Pull [drawer pull] | planned |
-| 115 | - | piece | House of Antique Hardware — Clear Octagonal Glass Bridge Handle [cabinet pull] | planned |
-| 116 | - | piece | House of Antique Hardware — Tapered Brass Bin Pull [cabinet pull] | planned |
-| 117 | - | piece | House of Antique Hardware — 1 7/8-inch Cast Brass Colonial Rosette [colonial door trim] | planned |
-| 118 | - | piece | Horton Brasses — 2-5/8-inch Small Brass Hook [hook] | planned |
-| 119 | - | piece | Horton Brasses — Conestoga Double Hook (confirm material) [hook] | planned |
-| 120 | - | piece | Horton Brasses — 1-5/8-inch Round Ring Pull [box and trunk pull] | planned |
-| 121 | - | piece | Horton Brasses — 3/4-inch Cast Brass Inset Keyhole Escutcheon [furniture escutcheon] | planned |
-| 122 | - | piece | Horton Brasses — 3-inch Solid Brass Box Corner [box hardware] | planned |
-| 123 | - | piece | Horton Brasses — 4-inch Solid Brass Corner Bracket [box hardware] | planned |
+| 91 | D031 | piece | House of Antique Hardware — Scroll Rosette Mortise Lock Set with White Porcelain Door Knobs | live |
+| 92 | - | piece | House of Antique Hardware — Iron Rosette Mortise Lock Set with Bennington Style Porcelain Knobs [victorian interior door set] | skipped: near-duplicate of D002; same iron trim and lock with a different porcelain glaze |
+| 93 | - | piece | House of Antique Hardware — Iron Rosette Mortise Lock Set with Jet Black Porcelain Knobs [victorian interior door set] | skipped: near-duplicate of D002; same iron trim and lock with a different porcelain color |
+| 94 | - | piece | House of Antique Hardware — Lancaster Door Set with Fluted Crystal Glass Knobs [victorian interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 95 | - | piece | House of Antique Hardware — Lancaster Door Set with Turino Lever Handles [victorian interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 96 | - | piece | House of Antique Hardware — Rope Rosette Door Set with Largo Oval Knobs [colonial revival interior door set] | skipped: near-duplicate of D003; identical Largo knobs and fitting dimensions with rope trim |
+| 97 | - | piece | House of Antique Hardware — Classic Rosette Set with Black Porcelain Door Knobs [victorian interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 98 | - | piece | House of Antique Hardware — Classic Rosette Set with Diamond Crystal Glass Knobs [interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 99 | D032 | piece | House of Antique Hardware — Traditional Rosette Set with Round Glass Door Knobs | live |
+| 100 | - | piece | House of Antique Hardware — Solid Brass Rosette Mortise-Lock Set with Round Brass Knobs [colonial interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 101 | - | piece | House of Antique Hardware — Solid Brass Rosette Mortise-Lock Set with Octagonal Glass Knobs [interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 102 | - | piece | House of Antique Hardware — Craftsman Style Lever Door Set with Rectangular Rosettes [arts and crafts interior door set] | skipped: maker product page shows sold out and structured stock disagrees |
+| 103 | - | piece | House of Antique Hardware — Prairie Door Set with Octagonal Crystal Glass Knobs [arts and crafts interior door set] | skipped: near-duplicate of D007; same Prairie plate footprint and door fit with a different knob |
+| 104 | D033 | piece | House of Antique Hardware — Ovolo Door Set with Matching Knobs | live |
+| 105 | - | piece | House of Antique Hardware — Bee Design Eastlake pocket-door set (c. 1880s) [victorian pocket-door set] | skipped: maker lists both Bee pocket pulls as sold out and no complete set was verified |
+| 106 | - | piece | House of Antique Hardware — Broken Leaf Eastlake pocket-door set [victorian pocket-door set] | skipped: maker pages show the complete Broken Leaf sets sold out and structured stock disagrees |
+| 107 | D034 | piece | House of Antique Hardware — Eastlake-Style Brass Bail Pull, 2 1/2-Inch Centers | live |
+| 108 | D035 | piece | House of Antique Hardware — Victorian-Style Crown Brass Bail Pull | live |
+| 109 | D036 | piece | House of Antique Hardware — Late Victorian Scroll Bail Pull, 3-Inch Centers | live |
+| 110 | - | piece | House of Antique Hardware — Largo Cup Pull [victorian drawer pull] | skipped: maker product page shows sold out and structured stock disagrees |
+| 111 | - | piece | House of Antique Hardware — Vintage 1900 Cup Pull (confirm stock) [victorian drawer pull] | skipped: maker product page shows sold out and structured stock disagrees |
+| 112 | - | piece | House of Antique Hardware — Classical Revival Drawer Pull (confirm stock) [drawer pull] | skipped: maker's structured product offer reports out of stock |
+| 113 | - | piece | House of Antique Hardware — Campaign 5-inch Drop Pull [drawer pull] | skipped: maker lists plated finish names without naming the base metal |
+| 114 | D037 | piece | Notting Hill Decorative Hardware — Fleur-de-Lis Drawer Pull | live |
+| 115 | D038 | piece | House of Antique Hardware — Clear Octagonal Glass Bridge Handle with Brass Base | live |
+| 116 | D039 | piece | House of Antique Hardware — 3 3/16-Inch Tapered Brass Bin Pull | live |
+| 117 | D040 | piece | House of Antique Hardware — 1 7/8-Inch Cast Brass Colonial Rosette in Antique-by-Hand | live |
+| 118 | D041 | piece | Horton Brasses — 2 5/8-Inch Small Brass Hook | live |
+| 119 | - | piece | Horton Brasses — Conestoga Double Hook (confirm material) [hook] | skipped: maker does not identify the underlying metal |
+| 120 | D042 | piece | Horton Brasses — 1 5/8-Inch Round Ring Pull | live |
+| 121 | D043 | piece | Horton Brasses — 3/4-Inch Cast Brass Inset Keyhole Escutcheon | live |
+| 122 | D044 | piece | Horton Brasses — 3-Inch Solid Brass Box Corner | live |
+| 123 | D045 | piece | Horton Brasses — 4-Inch Solid Brass Corner Bracket | live |
 | 124 | - | piece | Horton Brasses — 2-1/8-inch Bed Bolt Cover [federal bed hardware] | planned |
 | 125 | - | piece | Horton Brasses — 6-inch 4-Legged Table Spider [table hardware] | planned |
 | 126 | - | piece | Horton Brasses — H-505 Steel Drop Leaf Table Hinge [table hinge] | planned |
@@ -636,7 +636,7 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 603 | - | hub | /periods/federal (opens at the minimum member count) | planned |
 | 604 | - | hub | /periods/art-deco (opens at the minimum member count) | planned |
 | 605 | - | hub | /periods/colonial-revival (opens at the minimum member count) | planned |
-| 606 | - | hub | /rooms/bath (opens at the minimum member count) | planned |
+| 606 | - | hub | /rooms/bath | live |
 | 607 | - | hub | /types/door-knockers (opens at the minimum member count) | planned |
 | 608 | - | hub | /types/towel-bars (opens at the minimum member count) | planned |
 | 609 | - | hub | /types/kettles (opens at the minimum member count) | planned |
@@ -648,3 +648,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 615 | - | hub | /periods/victorian/entry-door-sets (opens at the minimum member count) | planned |
 | 616 | - | hub | /periods/victorian/hinges (opens at the minimum member count) | planned |
 | 617 | - | hub | /materials/other (opens at the minimum member count) | planned |
+| 618 | D046 | piece | Ponderosa Forge — Hand-Forged Fireplace Grate | live |
+| 619 | D047 | piece | Urban Forge — Square Loop Fire Poker | live |
+| 620 | D048 | piece | Duluth Pack — Log Carrier | live |
+| 621 | D049 | piece | Iwachu — Nambu Tetsubin Kettle | live |
+| 622 | D050 | piece | Iwachu — Cast Iron Trivet | live |
+| 623 | - | hub | /types/plates-and-escutcheons | live |
