@@ -66,7 +66,7 @@ const underHundred: PieceListPage = {
             "Solid cast iron with nothing to break, from Iwachu in Morioka, Japan, the ironworks behind our Nambu kettle. It pairs well with the skillet.",
         },
         {
-          id: "H10",
+          id: "D069",
           label: "For campers, and anyone with a fire pit",
           verdict:
             "Plain cast iron made to cook over coals, the way Dutch ovens were used long before kitchens had ovens, with Lodge's \"Made Right\" limited lifetime warranty.",
@@ -84,7 +84,7 @@ const underHundred: PieceListPage = {
             "A solid brass hat and coat hook from Armac Martin in Birmingham, England: one of the most affordable ways into solid brass on our list.",
         },
         {
-          id: "H9",
+          id: "D068",
           label: "For a wood-stove home",
           verdict:
             "14.5 lb of enameled cast iron for the stove top. Filled with water, it puts moisture back into dry winter air.",
@@ -206,10 +206,10 @@ const underTwoFifty: PieceListPage = {
             "A single-prong hook sand-cast in solid bronze in Idaho, each one poured into its own sand mould, with a lifetime mechanical warranty.",
         },
         {
-          id: "H7",
+          id: "D066",
           label: "For a fireplace without andirons",
           verdict:
-            "Blacksmith-style iron andirons, finished in paint, with a limited lifetime guarantee.",
+            "Blacksmith-style iron andirons in a vintage iron finish, with a limited lifetime warranty from Pilgrim.",
         },
       ],
     },

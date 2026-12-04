@@ -2196,5 +2196,902 @@
     ],
     "checkedAt": "2026-12-03",
     "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D051",
+    "name": "2-1/8-Inch Bullseye Bed Bolt Cover (H-33)",
+    "maker": "Horton Brasses",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Horton identifies the bullseye design as an exact reproduction of a mid-1700s American original.",
+        "sourceUrl": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-1-8-bed-bolt-cover/"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "2 1/8 in. high × 1 1/2 in. diameter; 3/8 in. projection",
+    "price": "$10.16–$22.93",
+    "availability": "in-production",
+    "availabilityNote": "At least one finish is in stock. Price varies by finish.",
+    "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-1-8-bed-bolt-cover/",
+    "line": "An early American bullseye cover for a bed post.",
+    "why": "Horton Brasses machines the H-33 bed bolt cover from thick brass stock and copies a mid-1700s American bullseye pattern.",
+    "facts": [
+      "The 1 1/2-inch round face projects 3/8 inch from the post.",
+      "The H-33 reproduces a mid-1700s American original in a concentric bullseye pattern."
+    ],
+    "form": "A decorative swing-arm cover for the bolt hole on a bed post.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-1-8-bed-bolt-cover/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=2-1-8-bed-bolt-cover",
+        "label": "Horton Brasses store data for price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D052",
+    "name": "6-Inch Four-Legged Table Spider (TS-11)",
+    "maker": "Horton Brasses",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "table-base-hardware",
+    "rooms": [
+      "furniture"
+    ],
+    "material": "Iron with a raw finish",
+    "materialFamily": "other",
+    "materialBadge": "Raw iron",
+    "solidReason": "The maker specifies a raw iron finish and supplies mounting screws.",
+    "dimensions": "8.75 × 8.75 × 0.06 in. overall",
+    "price": "$66.00 each",
+    "availability": "in-production",
+    "availabilityNote": "Listed as a stock item with online ordering.",
+    "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/6-4-legged-table-spider/",
+    "line": "A four-arm iron brace for a pedestal table.",
+    "why": "The TS-11 braces a four-legged pedestal table from underneath to help keep its legs from splaying as the joints loosen.",
+    "facts": [
+      "The arms can be shaped to follow the inside contour of the legs.",
+      "The brace comes with screws and can be shortened beyond the first screw hole."
+    ],
+    "form": "An iron spider that ties the legs together under a pedestal.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/6-4-legged-table-spider/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D053",
+    "name": "H-505 Steel Drop Leaf Table Hinge",
+    "maker": "Horton Brasses",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture"
+    ],
+    "material": "Plain steel hinge with brass screws",
+    "materialFamily": "other",
+    "materialBadge": "Plain steel",
+    "solidReason": "The hinge is plain steel, with separate brass mounting screws.",
+    "dimensions": "2.88 × 1.25 × 0.04 in.; for stock up to 3/4 in. thick",
+    "price": "$13.11 per pair",
+    "availability": "in-production",
+    "availabilityNote": "Listed as a stock item with online ordering.",
+    "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/h-505-steel-drop-leaf-table-hinge/",
+    "line": "A plain-steel rule-joint hinge for a drop-leaf table.",
+    "why": "Horton's H-505 is a plain-steel hinge that mounts underneath a drop-leaf table and spans the cove with its longer leaf.",
+    "facts": [
+      "Horton lists its plain-steel hinge at 0.04 inch thick.",
+      "The H-505 is supplied in pairs with darkened brass screws."
+    ],
+    "form": "An offset-leaf hinge that sits out of sight below the tabletop.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/h-505-steel-drop-leaf-table-hinge/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D054",
+    "name": "BC-275 Ball Catch",
+    "maker": "Horton Brasses",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "material": "Solid brass casing, stainless steel ball and copper spring",
+    "materialFamily": "other",
+    "materialBadge": "Brass, stainless steel and copper",
+    "solidReason": "Horton specifies a solid brass casing, stainless steel ball and copper spring.",
+    "dimensions": "7/16 in. diameter; 19/32 in. and 13/32 in. long components",
+    "price": "$7.27",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists it as a stock item and the storefront reports stock.",
+    "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/bc-275-ball-catches/",
+    "line": "A recessed ball catch for inset cabinet doors.",
+    "why": "The BC-275 recesses a spring-loaded stainless steel ball and its mating piece into an inset cabinet door and frame.",
+    "facts": [
+      "The grooves around the cylinder hold glue during a press-fit installation.",
+      "The two 7/16-inch-diameter components measure 19/32 and 13/32 inch long."
+    ],
+    "form": "A two-part catch recessed into the door and frame.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/bc-275-ball-catches/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=bc-275-ball-catches",
+        "label": "Horton Brasses store data for price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D055",
+    "name": "LD-HP-73 Small Hepplewhite Ring Pull",
+    "maker": "Horton Brasses (Londonderry)",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "Horton dates the Hepplewhite original to the late 18th century and describes the surviving tooling as Federal, Empire and Regency.",
+        "sourceUrl": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-mto-hp-73-hepplewhite-pull/"
+      }
+    ],
+    "material": "Cast brass mounting post; ring alloy unspecified",
+    "materialFamily": "other",
+    "materialBadge": "Cast brass post",
+    "solidReason": "Horton identifies the post as cast brass and leaves the alloy of the ring unspecified.",
+    "solidStatus": "unverified",
+    "dimensions": "1 1/16 in. diameter; 0.46 oz",
+    "price": "$47.93 each",
+    "availability": "made-to-order",
+    "availabilityNote": "Made to order. The specification lists a four- to six-week lead time.",
+    "productUrl": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-mto-hp-73-hepplewhite-pull/",
+    "line": "A small Hepplewhite ring pull copied from a late-1700s original.",
+    "why": "Londonderry's LD-HP-73 is a 1 1/16-inch lost-wax cast ring pull with a brass mounting post, copied from a late-18th-century original.",
+    "facts": [
+      "The cast brass post fastens through the drawer front with a nut.",
+      "The pattern preserves engraved tool marks from the late-18th-century ring pull."
+    ],
+    "form": "A small ring pull that mounts through a single post.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-mto-hp-73-hepplewhite-pull/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D056",
+    "name": "Blacklock Lightweight Cast Iron Skillet Set",
+    "maker": "Lodge",
+    "retailer": "Lodge",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "10.25 in. and 12 in. skillets; 10.85 lb combined",
+    "price": "$99.95",
+    "priceNote": "Maker's listed sale price. Regular price $130.00.",
+    "availability": "in-production",
+    "availabilityNote": "Both pans are sold together under one orderable SKU.",
+    "madeIn": "USA",
+    "productUrl": "https://www.lodgecastiron.com/products/blacklock-skillet-set",
+    "line": "Two Blacklock skillets with raised handles.",
+    "why": "Lodge packages its 10.25- and 12-inch Blacklock cast iron skillets together under one SKU, with a listed combined weight of 10.85 pounds.",
+    "facts": [
+      "Bundle SKU BL2SETA includes both the 10.25-inch and 12-inch sizes.",
+      "The skillet pair is listed at 10.85 pounds."
+    ],
+    "form": "Two shallow, handled pans with pouring spouts.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/blacklock-skillet-set",
+        "label": "Lodge product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/blacklock-skillet-set.js",
+        "label": "Lodge variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D057",
+    "name": "Blacklock 5.5 Quart Lightweight Cast Iron Dutch Oven",
+    "maker": "Lodge",
+    "retailer": "Lodge",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with an aluminum lid knob",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "12.63 in. long × 10.38 in. wide × 7.15 in. high; 11.29 lb",
+    "price": "$150.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists it for online purchase. Its sole variant is available.",
+    "madeIn": "USA",
+    "productUrl": "https://www.lodgecastiron.com/products/blacklock-dutch-oven",
+    "line": "A 5.5-quart Dutch oven with a raised aluminum lid knob.",
+    "why": "Lodge's 5.5-quart Blacklock Dutch oven weighs 11.29 pounds and has raised carrying handles and a high-heat aluminum knob on the lid.",
+    "facts": [
+      "The outer measurements are 12.63 inches long and 10.38 inches wide.",
+      "A raised, high-heat aluminum knob gives a grip on the lid."
+    ],
+    "form": "A covered cast iron pot with handles on both sides.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/blacklock-dutch-oven",
+        "label": "Lodge product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/blacklock-dutch-oven.js",
+        "label": "Lodge variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D058",
+    "name": "Luxe 6 Quart Enameled Cast Iron Dutch Oven",
+    "maker": "Lodge",
+    "retailer": "Lodge",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Porcelain-enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "14.18 in. long × 10.75 in. wide × 7.5 in. high; 15.43 lb",
+    "price": "$159.95",
+    "availability": "in-production",
+    "availabilityNote": "Marine and Smoke were orderable. Pesto was sold out.",
+    "madeIn": "China",
+    "productUrl": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven",
+    "line": "A six-quart enameled Dutch oven for stovetop and oven cooking.",
+    "why": "The six-quart Lodge Luxe Dutch oven is a 7.5-inch-high porcelain-enameled cast iron pot with a matching lid and gold-colored knob.",
+    "facts": [
+      "The Marine Dutch oven is 14.18 inches long and weighs 15.43 pounds.",
+      "Lodge lists a 10.75-inch width for this six-quart model."
+    ],
+    "form": "A deep lidded pot with side handles for lifting.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven",
+        "label": "Lodge product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven.js",
+        "label": "Lodge variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D059",
+    "name": "Luxe 3.6 Quart Enameled Cast Iron Braiser",
+    "maker": "Lodge",
+    "retailer": "Lodge",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Porcelain-enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "15.43 in. long × 11.68 in. wide × 5.25 in. high; 14.4 lb",
+    "price": "$159.95",
+    "availability": "in-production",
+    "availabilityNote": "Marine and Smoke were orderable. Pesto was sold out.",
+    "madeIn": "China",
+    "productUrl": "https://www.lodgecastiron.com/products/luxe-enamel-braiser",
+    "line": "A shallow 3.6-quart braiser with a matching lid.",
+    "why": "The 3.6-quart Lodge Luxe braiser is a low porcelain-enameled cast iron pan that measures 5.25 inches high and 11.68 inches wide.",
+    "facts": [
+      "It measures 15.43 inches long and weighs 14.4 pounds.",
+      "This braiser holds 3.6 quarts and stands 5.25 inches high."
+    ],
+    "form": "A broad covered pan for braising and roasting.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/luxe-enamel-braiser",
+        "label": "Lodge product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/luxe-enamel-braiser.js",
+        "label": "Lodge variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D060",
+    "name": "No. 6 Dual Handle Skillet",
+    "maker": "Smithey",
+    "retailer": "Smithey",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with a polished cooking surface",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "6 in. top diameter; 4.8 in. cooking surface; 1.3 in. deep; 11.25 in. handle to handle",
+    "price": "$85",
+    "availability": "in-production",
+    "availabilityNote": "The product is available to order from Smithey.",
+    "madeIn": "USA",
+    "warranty": "Lifetime guarantee",
+    "warrantyStatus": "pass",
+    "productUrl": "https://smithey.com/products/no-6-dual-handle-skillet",
+    "line": "A six-inch serving skillet with two handles.",
+    "why": "Smithey's No. 6 Dual Handle Skillet has a 4.8-inch cooking surface and two handles for carrying a small hot dish to the table.",
+    "facts": [
+      "The pan spans 11.25 inches from handle to handle.",
+      "Its 6-inch top diameter tapers to a 4.8-inch cooking surface."
+    ],
+    "form": "A small shallow skillet with two carrying handles.",
+    "sources": [
+      {
+        "url": "https://smithey.com/products/no-6-dual-handle-skillet",
+        "label": "Smithey product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://smithey.com/products/no-6-dual-handle-skillet.js",
+        "label": "Smithey variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D061",
+    "name": "Carbon Steel Lid",
+    "maker": "Smithey",
+    "retailer": "Smithey",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "cookware-lids",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned carbon steel with a cast stainless steel knob",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "12 in. diameter",
+    "price": "$95",
+    "availability": "in-production",
+    "availabilityNote": "The product is available to order from Smithey.",
+    "madeIn": "USA",
+    "productUrl": "https://smithey.com/products/the-carbon-steel-lid",
+    "line": "A 12-inch lid for two Smithey carbon steel pans.",
+    "why": "Smithey makes this 12-inch carbon steel lid for its Deep Farmhouse Skillet and Round Roaster, with slight differences in fit possible on individual hand-forged pans.",
+    "facts": [
+      "The lid carries a gold-colored cast stainless steel knob.",
+      "Smithey rates this carbon steel lid for oven use up to 400°F."
+    ],
+    "form": "A fitted metal lid for holding steam above a shallow pan.",
+    "sources": [
+      {
+        "url": "https://smithey.com/products/the-carbon-steel-lid",
+        "label": "Smithey product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://smithey.com/products/the-carbon-steel-lid.js",
+        "label": "Smithey variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D062",
+    "name": "12-Inch Cast Iron Lid",
+    "maker": "Stargazer Cast Iron",
+    "retailer": "Stargazer Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "cookware-lids",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with an aluminum knob",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "12.0 in. diameter × 2.3 in. high; 4.9 lb",
+    "price": "$105.00",
+    "availability": "in-production",
+    "availabilityNote": "Available to order. Stargazer lists a three- to five-day shipping window.",
+    "productUrl": "https://stargazercastiron.com/products/12-inch-cast-iron-lid",
+    "line": "A cast iron lid that nests upside down in its skillet.",
+    "why": "Stargazer's 12-inch cast iron lid fits its matching skillet and nests knob-down in the pan for storage.",
+    "facts": [
+      "The 4.9-pound lid has an aluminum knob and a smooth underside.",
+      "Stargazer rates the lid for oven use to 500°F."
+    ],
+    "form": "A fitted, low-profile lid for a cast iron skillet.",
+    "sources": [
+      {
+        "url": "https://stargazercastiron.com/products/12-inch-cast-iron-lid",
+        "label": "Stargazer Cast Iron product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://stargazercastiron.com/products/12-inch-cast-iron-lid.js",
+        "label": "Stargazer Cast Iron variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D063",
+    "name": "No. 8 Cast Iron Skillet",
+    "maker": "Field Company",
+    "retailer": "Field Company",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with a polished cooking surface",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "10 1/4 in. top diameter; 8 3/4 in. cooking surface; 4.3 lb",
+    "price": "$165",
+    "availability": "in-production",
+    "availabilityNote": "The standalone skillet is available to order.",
+    "madeIn": "USA",
+    "warranty": "Lifetime guarantee",
+    "warrantyStatus": "pass",
+    "productUrl": "https://fieldcompany.com/products/field-cast-iron-skillet",
+    "line": "Field's 10 1/4-inch skillet with an 8 3/4-inch cooking surface.",
+    "why": "Field Company's No. 8 is a 4.3-pound cast iron skillet with an 8 3/4-inch cooking surface.",
+    "facts": [
+      "The No. 8 measures 10 1/4 inches across its rim.",
+      "Field sizes this model for two to four servings."
+    ],
+    "form": "A polished cast iron skillet with a long handle.",
+    "sources": [
+      {
+        "url": "https://fieldcompany.com/products/field-cast-iron-skillet",
+        "label": "Field Company product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://fieldcompany.com/products/field-cast-iron-skillet.js",
+        "label": "Field Company variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D064",
+    "name": "No. 6 Cast Iron Skillet",
+    "maker": "Field Company",
+    "retailer": "Field Company",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with a polished cooking surface",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "8 3/8 in. top diameter; 7 in. cooking surface; 3 lb",
+    "price": "$135",
+    "availability": "in-production",
+    "availabilityNote": "The standalone skillet is available to order.",
+    "madeIn": "USA",
+    "warranty": "Lifetime guarantee",
+    "warrantyStatus": "pass",
+    "productUrl": "https://fieldcompany.com/products/no-6-cast-iron-skillet",
+    "line": "A three-pound Field skillet for one or two servings.",
+    "why": "Field Company's No. 6 is a three-pound cast iron pan with a seven-inch cooking surface for small meals.",
+    "facts": [
+      "The No. 6 has an 8 3/8-inch rim diameter and a seven-inch cooking surface.",
+      "Field's size guide recommends this three-pound pan for one or two servings."
+    ],
+    "form": "A small cast iron skillet that handles a single grilled sandwich.",
+    "sources": [
+      {
+        "url": "https://fieldcompany.com/products/no-6-cast-iron-skillet",
+        "label": "Field Company product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://fieldcompany.com/products/no-6-cast-iron-skillet.js",
+        "label": "Field Company variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D065",
+    "name": "No. 8 Cast Iron Skillet",
+    "maker": "Lancaster Cast Iron",
+    "retailer": "Lancaster Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron with a polished cooking surface",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "10 1/2 in. top diameter; 9 1/4 in. cooking surface; 2 in. deep; 15 7/8 in. handle to handle",
+    "price": "$175.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront accepts orders for the standalone skillet.",
+    "madeIn": "Lancaster, Pennsylvania",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet",
+    "line": "A four-pound skillet made in Lancaster, Pennsylvania.",
+    "why": "Lancaster's No. 8 is a four-pound cast iron skillet with a 9 1/4-inch cooking surface, two pour spouts and a helper handle.",
+    "facts": [
+      "The No. 8 spans 15 7/8 inches from its main handle to its helper handle.",
+      "The 10 1/2-inch rim surrounds a cooking surface measuring 9 1/4 inches across."
+    ],
+    "form": "A shallow cast iron skillet with a main handle and a helper grip.",
+    "sources": [
+      {
+        "url": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet",
+        "label": "Lancaster Cast Iron product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet.js",
+        "label": "Lancaster Cast Iron variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-12-04"
+  },
+  {
+    "id": "D066",
+    "category": "hearth",
+    "kind": "tool",
+    "rooms": [
+      "fireside"
+    ],
+    "retailer": "Timeless Wrought Iron",
+    "name": "Blacksmith Andirons",
+    "maker": "Pilgrim",
+    "objectType": "andirons",
+    "material": "Iron with a vintage iron finish",
+    "materialFamily": "other",
+    "materialBadge": "Iron",
+    "solidReason": "The seller specifies iron. The maker does not state how it is formed.",
+    "dimensions": "11 in. wide × 18 in. high × 14 in. deep",
+    "price": "$239.00",
+    "availabilityNote": "Timeless Wrought Iron lists the pair for sale. Pilgrim identifies it as stock code 18615.",
+    "affiliate": "amazon",
+    "line": "Pilgrim 18615 andirons, made to sit beneath a separate grate.",
+    "why": "Pilgrim's Blacksmith Andirons are an 18-inch-high iron pair whose rear supports sit beneath a separate burn grate.",
+    "facts": [
+      "Pilgrim gives stock code 18615 and a vintage iron finish.",
+      "The seller says the pair requires some assembly and includes instructions."
+    ],
+    "form": "Two freestanding iron andirons for use with a separate fire grate.",
+    "availability": "in-production",
+    "productUrl": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons",
+    "sources": [
+      {
+        "url": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons",
+        "label": "Timeless Wrought Iron product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.pilgrimhearth.com/product/blacksmith-andiron-2/",
+        "label": "Pilgrim product specifications",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons.js",
+        "label": "Timeless Wrought Iron variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.pilgrimhearth.com/warranty/",
+        "label": "Pilgrim limited lifetime warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-10-18",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "warrantyReason": "Pilgrim covers material and workmanship defects for the life of the product for the original purchaser."
+  },
+  {
+    "id": "D067",
+    "category": "hearth",
+    "kind": "tool",
+    "rooms": [
+      "fireside"
+    ],
+    "retailer": "Garrett Wade",
+    "name": "Handmade Fireplace Bellows",
+    "maker": "Garrett Wade",
+    "objectType": "hearth-accessories",
+    "material": "Beechwood, leather and brass",
+    "materialFamily": "other",
+    "materialBadge": "Beechwood, leather and brass",
+    "solidReason": "Garrett Wade lists beechwood boards, leather and brass fittings.",
+    "dimensions": "21 × 9 × 2.8 in.",
+    "price": "$69.00",
+    "priceNote": "Maker's listed sale price. Regular price $79.00.",
+    "availabilityNote": "Garrett Wade lists the bellows for online purchase.",
+    "warranty": "90-day guarantee",
+    "warrantyStatus": "partial",
+    "line": "Beechwood hand bellows with a brass nozzle.",
+    "why": "Garrett Wade's 21-inch hand bellows use beechwood boards, leather and a brass nozzle to direct air into a fire.",
+    "facts": [
+      "A strap doubles as a loop for hanging the bellows.",
+      "The nose and rivets are brass, while the air chamber uses leather."
+    ],
+    "form": "A hand-operated bellows with two rigid sides and a flexible air chamber.",
+    "availability": "in-production",
+    "productUrl": "https://garrettwade.com/products/garrett-wade-handmade-fireplace-bellows",
+    "sources": [
+      {
+        "url": "https://garrettwade.com/products/garrett-wade-handmade-fireplace-bellows",
+        "label": "Garrett Wade product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://garrettwade.com/products/garrett-wade-handmade-fireplace-bellows.js",
+        "label": "Garrett Wade variant price and stock",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D068",
+    "category": "hearth",
+    "kind": "tool",
+    "rooms": [
+      "fireside"
+    ],
+    "retailer": "John Wright Co.",
+    "name": "Black Matte Lattice Steamer",
+    "maker": "John Wright Co.",
+    "objectType": "hearth-accessories",
+    "material": "Porcelain-enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Porcelain-enameled cast iron",
+    "dimensions": "13 × 8 × 6 in.; 14.5 lb",
+    "price": "$90.00",
+    "availabilityNote": "The maker lists the steamer in stock.",
+    "line": "A three-quart lattice steamer for a wood or coal stove.",
+    "why": "John Wright's matte black stovetop steamer holds about three quarts of water in a cast iron body coated with porcelain inside and out.",
+    "facts": [
+      "John Wright lists the steamer at 13 × 8 × 6 inches and 14.5 pounds.",
+      "John Wright recommends matching trivet 33-347 for this steamer."
+    ],
+    "form": "A lidded cast iron reservoir with a lattice top that releases steam.",
+    "availability": "in-production",
+    "productUrl": "https://jwright.com/product/black-matte-lattice-steamer/",
+    "sources": [
+      {
+        "url": "https://jwright.com/product/black-matte-lattice-steamer/",
+        "label": "John Wright Co. product page",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D069",
+    "category": "hearth",
+    "kind": "cookware",
+    "rooms": [
+      "kitchen",
+      "fireside"
+    ],
+    "retailer": "Lodge Cast Iron",
+    "name": "Camp Dutch Oven",
+    "maker": "Lodge",
+    "objectType": "dutch-ovens-and-braisers",
+    "material": "Seasoned cast iron with a steel bail handle",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "2 to 10 qt by version. The 2-qt model is 9.75 × 8.43 × 5.75 in.",
+    "price": "$69.95–$124.95",
+    "availabilityNote": "Lodge had all six sizes available to order.",
+    "madeIn": "USA",
+    "affiliate": "confirmed",
+    "line": "A footed cast iron Dutch oven with a steel bail.",
+    "why": "Lodge's Camp Dutch Oven combines a cast iron lid, feet for outdoor cooking and a steel bail handle. It comes in six capacities ranging from two to ten quarts.",
+    "facts": [
+      "The 2-quart L8CO3 measures 8.43 inches wide and 5.75 inches high.",
+      "Lodge lists 2-, 4-, 5-, 6-, 8- and 10-quart options for this outdoor model."
+    ],
+    "form": "A lidded pot on feet with a carrying bail for use over a fire.",
+    "availability": "in-production",
+    "productUrl": "https://www.lodgecastiron.com/products/camp-dutch-oven",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/camp-dutch-oven",
+        "label": "Lodge Cast Iron product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/camp-dutch-oven.js",
+        "label": "Lodge Cast Iron variant price and stock",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D070",
+    "category": "hearth",
+    "kind": "tool",
+    "rooms": [
+      "fireside"
+    ],
+    "retailer": "Ponderosa Forge",
+    "name": "Lodge Fireplace Tool Set",
+    "maker": "Ponderosa Forge",
+    "makerBase": "Oregon, USA",
+    "objectType": "fire-tools",
+    "material": "Forged wrought iron with a wax finish",
+    "materialFamily": "forged",
+    "materialBadge": "Forged wrought iron",
+    "dimensions": "Poker 33 in.; shovel 31 in.; broom 29 in.",
+    "price": "$825.00",
+    "availabilityNote": "The forge accepts orders with a choice of handle patterns. Shipping time depends on stock.",
+    "line": "Three forged tools with selectable handle patterns.",
+    "why": "Ponderosa Forge shapes the Lodge fireplace tools under a trip hammer and finishes them by hand at the anvil. The stand is sold separately.",
+    "facts": [
+      "The poker measures 33 inches and the broom measures 29 inches.",
+      "The tools begin as 3/4-inch square stock and carry a natural wrought iron patina with wax."
+    ],
+    "form": "Long-handled tools for tending and cleaning an open hearth.",
+    "availability": "in-production",
+    "productUrl": "https://ponderosaforge.com/lodge-fireplace-tool-set/",
+    "sources": [
+      {
+        "url": "https://ponderosaforge.com/lodge-fireplace-tool-set/",
+        "label": "Ponderosa Forge product page",
+        "checkedAt": "2026-12-04"
+      },
+      {
+        "url": "https://ponderosaforge.com/terms-conditions/",
+        "label": "Ponderosa Forge shipping terms",
+        "checkedAt": "2026-12-04"
+      }
+    ],
+    "checkedAt": "2026-12-04",
+    "addedAt": "2026-10-18"
   }
 ]
