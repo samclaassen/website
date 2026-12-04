@@ -764,7 +764,7 @@ const fireplaceTools: PieceListPage = {
     "Hand-forged fireplace tool sets, pokers, andirons, grates and screens from Urban Forge, Ponderosa Forge, Rumford and Pilgrim, ranked on five tests.",
   question: "What fireplace tools last a lifetime?",
   answer:
-    "Solid forged iron or steel, made by a blacksmith. Urban Forge's Meadow five-piece set ranks first: forged iron that the maker guarantees forever (the broom is covered for a year), and it passes all five of our tests. For andirons, Pilgrim's blacksmith-style pair passes all five at $239, and Ponderosa Forge's hand-forged ring andirons are our pick to hand down. Avoid plated and hollow-tube sets.",
+    "Solid forged iron or steel, made by a blacksmith. Urban Forge's Meadow five-piece set ranks first: forged iron that the maker guarantees forever (the broom is covered for a year), and it passes all five of our tests. For andirons, Pilgrim's blacksmith-style pair is $239 and carries a limited lifetime warranty, and Ponderosa Forge's hand-forged ring andirons are our pick to hand down. Avoid plated and hollow-tube sets.",
   method:
     "Small forges often don't publish a warranty, so the fifth test is still open for several pieces here. Among pieces that verify the same tests, a published guarantee ranks higher, then a confirmed place of making, and the rest is our judgement, explained in each entry.",
   sections: [
@@ -786,7 +786,7 @@ const fireplaceTools: PieceListPage = {
             "One piece of hand-forged iron with a square loop handle, from the same shop and with the same forever guarantee on the iron, at $99. If the fireplace already has tools, this is the one to upgrade first.",
         },
         {
-          id: "H11",
+          id: "D070",
           label: "Trip-hammer forged",
           verdict:
             "A full fireplace tool set from Ponderosa Forge in Sisters, Oregon, shaped under a trip hammer, the power hammer blacksmiths have relied on for generations. We haven't verified the warranty yet.",
@@ -798,10 +798,10 @@ const fireplaceTools: PieceListPage = {
       heading: "Andirons and grates",
       picks: [
         {
-          id: "H7",
+          id: "D066",
           label: "Best value",
           verdict:
-            "A pair of blacksmith-style iron andirons, finished in paint, with a limited lifetime guarantee: at $239, the only andirons here that verify all five tests.",
+            "Two iron andirons in a vintage iron finish, with Pilgrim's limited lifetime warranty. Pilgrim specifies that the rear supports sit beneath a separate burn grate.",
         },
         {
           id: "H20",

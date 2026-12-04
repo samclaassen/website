@@ -67,64 +67,6 @@ interface Raw {
 const RAW: Raw[] = [
   // ───────────────────────────── Hearth & Heat ─────────────────────────────
   {
-    id: "H7", name: "Blacksmith Andirons", maker: "Pilgrim",
-    retailer: "Timeless Wrought Iron", tier: "A", price: "$239", material: "Iron, painted",
-    family: "other", kind: "tool", matBadge: "Solid iron",
-    flag: "Forged or cast?", worth: "We haven't confirmed whether these are forged or cast.",
-    aff: ["amazon"], url: "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons",
-    line: "Blacksmith-style andirons in painted iron.",
-    why: "A pair of blacksmith-style iron andirons from Pilgrim, finished in paint. They're an accessible way into solid iron at the hearth.",
-    form: "The andiron pair, a hearth form for centuries.",
-    checks: {
-      solid: { status: "pass", reason: "Iron, with a painted finish.", badge: "Solid iron" },
-      repair: { status: "pass", reason: "Solid iron; the paint can be touched up or redone.", badge: "Refinishable" },
-      ages: { status: "pass", reason: "Painted iron can be refinished as it wears.", badge: "Refinishable" },
-    },
-  },
-  {
-    id: "H8", name: "Handmade Fireplace Bellows", maker: "Garrett Wade",
-    retailer: "Garrett Wade", tier: "A", price: "$79", material: "Beechwood, leather, brass",
-    family: "hardwood", kind: "tool", matBadge: "Beech, leather & brass",
-    flag: "Workshop and origin unnamed", worth: "Garrett Wade doesn't name the workshop that makes them or the country of origin.",
-    aff: ["none"], url: "https://garrettwade.com/products/garrett-wade-handmade-fireplace-bellows", isNew: true,
-    line: "Beechwood, leather and brass, made by hand.",
-    why: "Handmade bellows sold by Garrett Wade, built from beechwood boards, leather and brass. Every material in it is natural and traditional.",
-    form: "Hand bellows, a hearth tool for centuries.",
-    checks: {
-      solid: { status: "pass", reason: "Beechwood, leather and brass; no plastic listed.", badge: "Beech, leather & brass" },
-      repair: { status: "unverified", reason: "The workshop is unnamed, so we can't yet say who repairs them." },
-      ages: { status: "pass", reason: "Wood and leather darken and soften with use.", badge: "Darkens with use" },
-    },
-  },
-  {
-    id: "H9", name: "Black Matte Lattice Steamer", maker: "John Wright Co.",
-    retailer: "John Wright Co.", tier: "A", price: "$90", material: "Enameled cast iron, 14.5 lb",
-    family: "enameled-cast-iron", kind: "tool", matBadge: "Enameled cast iron",
-    flag: "Country of origin conflicting", worth: "Sources disagree on the country of origin; we're checking.",
-    aff: ["none"], url: "https://jwright.com/product/black-matte-lattice-steamer/", isNew: true,
-    line: "14.5 lb of enameled cast iron for the stove top.",
-    why: "A wood-stove steamer from John Wright Co. in enameled cast iron, weighing 14.5 lb. Filled with water, it puts moisture back into dry winter air.",
-    form: "The lattice stove steamer, a traditional wood-stove companion.",
-  },
-  {
-    id: "H10", name: "Camp Dutch Oven", maker: "Lodge", makerBase: "USA",
-    retailer: "Lodge Cast Iron", tier: "A", price: "$69.95+", material: "Cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
-    aff: ["confirmed", "Impact"], url: "https://www.lodgecastiron.com/products/camp-dutch-oven",
-    line: "Lodge's camp Dutch oven, made to cook over coals.",
-    why: "Lodge, the American cast-iron foundry, makes this camp Dutch oven in plain cast iron. It's made for cooking over coals, the way Dutch ovens were used long before kitchens had ovens.",
-    form: "The camp Dutch oven, a centuries-old way to cook over a fire.",
-  },
-  {
-    id: "H11", name: "Lodge Fireplace Tool Set", maker: "Ponderosa Forge", makerBase: "Oregon, USA",
-    retailer: "Ponderosa Forge", tier: "M", price: "$825", material: "Trip-hammer forged",
-    family: "forged", kind: "tool", matBadge: "Trip-hammer forged",
-    aff: ["none"], url: "https://ponderosaforge.com/lodge-fireplace-tool-set/",
-    line: "Trip-hammer forged in Oregon.",
-    why: "A full fireplace tool set from Ponderosa Forge in Oregon, shaped under a trip hammer, the power hammer blacksmiths have relied on for generations.",
-    form: "A standing hearth tool set, the traditional companion to an open fire.",
-  },
-  {
     id: "H12", name: "Half Round Log Rack", maker: "Ponderosa Forge", makerBase: "Oregon, USA",
     retailer: "Ponderosa Forge", tier: "M", price: "$1,125", material: "Riveted forged bar",
     family: "forged", kind: "tool", matBadge: "Riveted forged bar",
@@ -861,11 +803,6 @@ const FINISH_ONLY = "Lifetime cover on the finish only; no mechanical warranty r
 
 const FACTS: Record<string, MakerFacts> = {
   // Hearth
-  H7: { warranty: "Limited Lifetime Guarantee", w: "pass", reason: "Limited Lifetime Guarantee.", badge: "Limited lifetime guarantee" },
-  H8: { warranty: "90-day guarantee", w: "partial", reason: "A 90-day guarantee only." },
-  H9: {},
-  H10: LODGE,
-  H11: PONDEROSA,
   H12: PONDEROSA,
   H13: URBAN_FORGE,
   H14: {

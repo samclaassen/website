@@ -80,6 +80,8 @@
     { "slug": "andirons", "label": "Andirons", "plural": "andirons", "title": "Andirons built to last", "intro": "Forged and cast andirons for an open fire." },
     { "slug": "fire-tools", "label": "Fire tools", "plural": "fire tools", "title": "Fireplace tools built to last", "intro": "Pokers and standing fireplace tool sets." },
     { "slug": "box-and-trunk-hardware", "label": "Box and trunk hardware", "plural": "box and trunk fittings", "title": "Box and trunk hardware", "intro": "Corner guards, brackets and other fittings for boxes and trunks." },
+    { "slug": "table-base-hardware", "label": "Table base hardware", "plural": "table base fittings", "title": "Table base hardware built to last", "intro": "Braces and fittings for pedestal table bases." },
+    { "slug": "cookware-lids", "label": "Cookware lids", "plural": "cookware lids", "title": "Cookware lids built to last", "intro": "Fitted lids for skillets, roasters and other cookware." },
     { "slug": "hearth-accessories", "label": "Hearth accessories", "plural": "hearth accessories", "title": "Hearth accessories built to last", "intro": "Grates, screens, fenders, log racks, carriers, bellows, trivets and steamers." }
   ]
 }

@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 390 | 50 | 315 | 25 |
-| hub | 75 | 61 | 14 | 0 |
+| piece | 395 | 70 | 295 | 30 |
+| hub | 76 | 63 | 13 | 0 |
 | period-guide | 48 | 0 | 48 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **623** | **112** | **486** | **25** |
+| **all** | **629** | **134** | **465** | **30** |
 
 ## Entries
 
@@ -154,26 +154,26 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 121 | D043 | piece | Horton Brasses — 3/4-Inch Cast Brass Inset Keyhole Escutcheon | live |
 | 122 | D044 | piece | Horton Brasses — 3-Inch Solid Brass Box Corner | live |
 | 123 | D045 | piece | Horton Brasses — 4-Inch Solid Brass Corner Bracket | live |
-| 124 | - | piece | Horton Brasses — 2-1/8-inch Bed Bolt Cover [federal bed hardware] | planned |
-| 125 | - | piece | Horton Brasses — 6-inch 4-Legged Table Spider [table hardware] | planned |
-| 126 | - | piece | Horton Brasses — H-505 Steel Drop Leaf Table Hinge [table hinge] | planned |
-| 127 | - | piece | Horton Brasses — BC-275 Ball Catches [cabinet catch] | planned |
-| 128 | - | piece | Horton Brasses (Londonderry) — LD-HP-26 Hepplewhite Pull (confirm metal) [federal drawer pull] | planned |
-| 129 | - | piece | Horton Brasses (Londonderry) — LD-HP-73 Small Hepplewhite Ring Pull (confirm metal) [federal drawer pull] | planned |
-| 130 | - | piece | Horton Brasses (Londonderry) — LD-QA-70 Queen Anne Escutcheon (confirm metal) [colonial escutcheon] | planned |
-| 131 | - | piece | Horton Brasses (Londonderry) — LD-CH-87 Chippendale Escutcheon (confirm metal) [colonial escutcheon] | planned |
-| 132 | - | piece | Lodge — Blacklock Skillet Set (10.25 and 12 in.) [skillet] | planned |
-| 133 | - | piece | Lodge — Blacklock 5.5 Quart Dutch Oven (confirm price: page shows two) [dutch oven] | planned |
-| 134 | - | piece | Lodge — Luxe 6 Quart Enameled Cast Iron Dutch Oven [dutch oven] | planned |
-| 135 | - | piece | Lodge — Luxe 3.6 Quart Enameled Cast Iron Braiser [braiser] | planned |
-| 136 | - | piece | Lodge — Luxe 11 Inch Enameled Cast Iron Skillet [skillet] | planned |
-| 137 | - | piece | Smithey — No. 6 Dual Handle Skillet [skillet] | planned |
-| 138 | - | piece | Smithey — Carbon Steel Lid [cookware lid] | planned |
-| 139 | - | piece | Stargazer Cast Iron — 12-Inch Cast Iron Lid [cookware lid] | planned |
-| 140 | - | piece | Field Company — No. 8 Cast Iron Skillet [skillet] | planned |
-| 141 | - | piece | Field Company — No. 6 Cast Iron Skillet [skillet] | planned |
-| 142 | - | piece | FINEX — 12-inch cast iron skillet [skillet] | planned |
-| 143 | - | piece | Lancaster Cast Iron — No. 8 skillet [skillet] | planned |
+| 124 | D051 | piece | Horton Brasses — 2-1/8-Inch Bullseye Bed Bolt Cover (H-33) | live |
+| 125 | D052 | piece | Horton Brasses — 6-Inch Four-Legged Table Spider (TS-11) | live |
+| 126 | D053 | piece | Horton Brasses — H-505 Steel Drop Leaf Table Hinge | live |
+| 127 | D054 | piece | Horton Brasses — BC-275 Ball Catch | live |
+| 128 | - | piece | Horton Brasses (Londonderry) — LD-HP-26 Hepplewhite Pull (confirm metal) [federal drawer pull] | skipped: maker names no alloy for this pull |
+| 129 | D055 | piece | Horton Brasses (Londonderry) — LD-HP-73 Small Hepplewhite Ring Pull | live |
+| 130 | - | piece | Horton Brasses (Londonderry) — LD-QA-70 Queen Anne Escutcheon (confirm metal) [colonial escutcheon] | skipped: maker names no metal for this escutcheon |
+| 131 | - | piece | Horton Brasses (Londonderry) — LD-CH-87 Chippendale Escutcheon (confirm metal) [colonial escutcheon] | skipped: maker's 3 1/2-inch title conflicts with the listed backplate measurements, and the metal is unnamed |
+| 132 | D056 | piece | Lodge — Blacklock Lightweight Cast Iron Skillet Set | live |
+| 133 | D057 | piece | Lodge — Blacklock 5.5 Quart Lightweight Cast Iron Dutch Oven | live |
+| 134 | D058 | piece | Lodge — Luxe 6 Quart Enameled Cast Iron Dutch Oven | live |
+| 135 | D059 | piece | Lodge — Luxe 3.6 Quart Enameled Cast Iron Braiser | live |
+| 136 | - | piece | Lodge — Luxe 11 Inch Enameled Cast Iron Skillet [skillet] | skipped: all three finishes are sold out with no restock date listed |
+| 137 | D060 | piece | Smithey — No. 6 Dual Handle Skillet | live |
+| 138 | D061 | piece | Smithey — Carbon Steel Lid | live |
+| 139 | D062 | piece | Stargazer Cast Iron — 12-Inch Cast Iron Lid | live |
+| 140 | D063 | piece | Field Company — No. 8 Cast Iron Skillet | live |
+| 141 | D064 | piece | Field Company — No. 6 Cast Iron Skillet | live |
+| 142 | - | piece | FINEX — 12-inch cast iron skillet [skillet] | skipped: another size of the FINEX skillet already covered as K5, on the same maker listing |
+| 143 | D065 | piece | Lancaster Cast Iron — No. 8 Cast Iron Skillet | live |
 | 144 | - | piece | Lancaster Cast Iron — No. 10 skillet [skillet] | planned |
 | 145 | - | piece | Urban Forge — Knot Iron Toilet Paper Holder [bath hardware] | planned |
 | 146 | - | piece | Urban Forge — Black River Iron Double Hook [hook] | planned |
@@ -633,7 +633,7 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 600 | - | best-of | Best door hardware with a lifetime mechanical warranty | planned |
 | 601 | - | best-of | Best heirloom gifts under $50 | planned |
 | 602 | - | best-of | Best hardware for a Colonial cupboard | planned |
-| 603 | - | hub | /periods/federal (opens at the minimum member count) | planned |
+| 603 | - | hub | /periods/federal | live |
 | 604 | - | hub | /periods/art-deco (opens at the minimum member count) | planned |
 | 605 | - | hub | /periods/colonial-revival (opens at the minimum member count) | planned |
 | 606 | - | hub | /rooms/bath | live |
@@ -654,3 +654,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 621 | D049 | piece | Iwachu — Nambu Tetsubin Kettle | live |
 | 622 | D050 | piece | Iwachu — Cast Iron Trivet | live |
 | 623 | - | hub | /types/plates-and-escutcheons | live |
+| 624 | D066 | piece | Pilgrim — Blacksmith Andirons | live |
+| 625 | D067 | piece | Garrett Wade — Handmade Fireplace Bellows | live |
+| 626 | D068 | piece | John Wright Co. — Black Matte Lattice Steamer | live |
+| 627 | D069 | piece | Lodge — Camp Dutch Oven | live |
+| 628 | D070 | piece | Ponderosa Forge — Lodge Fireplace Tool Set | live |
+| 629 | - | hub | /makers/field-company | live |

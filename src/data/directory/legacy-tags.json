@@ -1,36 +1,5 @@
 {
   "_note": "Object type and rooms for the Wave 1 pieces in src/data/pieces.ts. Periods are only added here with a sourced basis (none yet).",
-  "H7": {
-    "objectType": "andirons",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H8": {
-    "objectType": "hearth-accessories",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H9": {
-    "objectType": "hearth-accessories",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H10": {
-    "objectType": "dutch-ovens-and-braisers",
-    "rooms": [
-      "kitchen",
-      "fireside"
-    ]
-  },
-  "H11": {
-    "objectType": "fire-tools",
-    "rooms": [
-      "fireside"
-    ]
-  },
   "H12": {
     "objectType": "hearth-accessories",
     "rooms": [
