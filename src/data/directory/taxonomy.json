@@ -57,7 +57,7 @@
     { "slug": "kitchen", "label": "Kitchen", "title": "Heirloom pieces for the kitchen", "intro": "Cookware, boards, knives and cabinet hardware for the kitchen." },
     { "slug": "fireside", "label": "Fireside", "title": "Heirloom pieces for the fireplace and wood stove", "intro": "Stoves, andirons, tools and accessories for the hearth." },
     { "slug": "furniture", "label": "Furniture and cabinets", "title": "Heirloom hardware for furniture and cabinets", "intro": "Pulls, hinges, plates and covers for chests, tables, beds and cupboards." },
-    { "slug": "bath", "label": "Bath", "title": "Heirloom hardware for the bath", "intro": "Towel bars and hooks for the bathroom." }
+    { "slug": "bath", "label": "Bath", "title": "Heirloom hardware for the bath", "intro": "Towel bars, holders and hooks for the bathroom." }
   ],
   "types": [
     { "slug": "interior-door-sets", "label": "Interior door sets", "plural": "interior door sets", "title": "Interior door sets built to last", "intro": "Knob and lever sets for passage, privacy and closet doors." },
@@ -68,6 +68,7 @@
     { "slug": "latches-and-bolts", "label": "Latches and bolts", "plural": "latches and bolts", "title": "Latches and bolts built to last", "intro": "Thumb latches, rim latches, cupboard latches and bolts." },
     { "slug": "plates-and-escutcheons", "label": "Plates, covers and escutcheons", "plural": "plates and covers", "title": "Door plates, covers and escutcheons built to last", "intro": "Back plates, keyhole covers and bolt covers." },
     { "slug": "door-knockers", "label": "Door knockers", "plural": "door knockers", "title": "Door knockers built to last", "intro": "Knockers for the front door." },
+    { "slug": "toilet-paper-holders", "label": "Toilet paper holders", "plural": "toilet paper holders", "title": "Toilet paper holders built to last", "intro": "Wall-mounted holders for toilet paper rolls." },
     { "slug": "towel-bars", "label": "Towel bars", "plural": "towel bars", "title": "Towel bars built to last", "intro": "Wall-mounted towel bars." },
     { "slug": "skillets", "label": "Skillets and frying pans", "plural": "skillets", "title": "Skillets and frying pans built to last", "intro": "Cast-iron, carbon-steel and spun-iron skillets and frying pans." },
     { "slug": "dutch-ovens-and-braisers", "label": "Dutch ovens and braisers", "plural": "Dutch ovens and braisers", "title": "Dutch ovens and braisers built to last", "intro": "Bare and enameled cast-iron Dutch ovens, casseroles and braisers." },

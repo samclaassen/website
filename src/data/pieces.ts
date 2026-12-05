@@ -67,37 +67,6 @@ interface Raw {
 const RAW: Raw[] = [
   // ───────────────────────────── Hearth & Heat ─────────────────────────────
   {
-    id: "H12", name: "Half Round Log Rack", maker: "Ponderosa Forge", makerBase: "Oregon, USA",
-    retailer: "Ponderosa Forge", tier: "M", price: "$1,125", material: "Riveted forged bar",
-    family: "forged", kind: "tool", matBadge: "Riveted forged bar",
-    aff: ["none"], url: "https://ponderosaforge.com/half-round-log-rack/",
-    line: "Forged bar, joined with rivets.",
-    why: "A half-round log rack from Ponderosa Forge, made from forged bar and joined with rivets, the blacksmith's traditional joint.",
-    form: "A half-round log rack in the blacksmith tradition.",
-  },
-  {
-    id: "H13", name: "Custom Iron Fire Screen", maker: "Urban Forge", makerBase: "USA",
-    retailer: "Urban Forge", tier: "M", price: "$878.90", material: "Hand-forged iron",
-    family: "forged", kind: "tool", matBadge: "Hand-forged iron frame",
-    flag: "Mesh material", worth: "We haven't yet confirmed what the mesh is made of.",
-    aff: ["none"], url: "https://urbanforge.com/products/custom-size-iron-fire-screen-full-faced-single-panel-with-feet",
-    line: "Hand-forged iron, made to the size of your opening.",
-    why: "A single-panel fire screen with feet, hand-forged in iron by Urban Forge and made to the size of your fireplace opening.",
-    form: "A full-faced single-panel screen, a classic fireplace form.",
-    checks: {
-      solid: { status: "unverified", reason: "Forged iron frame; the mesh material isn't confirmed yet." },
-    },
-  },
-  {
-    id: "H14", name: "Meadow Tool Set, 5 pc", maker: "Urban Forge", makerBase: "USA",
-    retailer: "Urban Forge", tier: "M", price: "$752", material: "Forged iron",
-    family: "forged", kind: "tool", matBadge: "Forged iron",
-    aff: ["none"], url: "https://urbanforge.com/products/meadow-fireplace-tool-set-5-piece-set",
-    line: "A five-piece fireplace set in forged iron.",
-    why: "Urban Forge's Meadow fireplace tool set: five pieces, forged in iron by a US blacksmith shop.",
-    form: "A five-piece standing tool set.",
-  },
-  {
     id: "H15", name: "Colonial Andirons", maker: "Rumford",
     retailer: "Rumford", tier: "M", price: "$550", material: "Hand-forged steel",
     family: "forged", kind: "tool", matBadge: "Hand-forged steel",
@@ -116,28 +85,6 @@ const RAW: Raw[] = [
     line: "Hand-forged steel with spade-shaped tops.",
     why: "Hand-forged steel andirons from Rumford, topped with spade-shaped finials.",
     form: "Spade-topped andirons, a traditional forged design.",
-  },
-  {
-    id: "H17", name: "Country 4 Wood Stove", maker: "Charnwood", makerBase: "UK",
-    retailer: "Stoves Online (UK)", tier: "M", price: "~£1,049", priceNote: "Approximate UK price. We're finding the US model and price.",
-    material: "Steel + cast iron", family: "cast-iron", kind: "stove", matBadge: "Steel & cast iron",
-    flag: "Needs a US model (charnwood.us)", worth: "This is the UK model at a UK price; we're finding the US version (charnwood.us) before recommending it to US readers.",
-    aff: ["none"], url: "https://www.stovesonline.co.uk/charnwood-country-4-blu",
-    line: "A compact British wood stove in steel and cast iron.",
-    why: "Charnwood, a British stove maker, builds the Country 4 from steel and cast iron. It's a small wood stove in a traditional box form.",
-    form: "A traditional box wood stove.",
-    checks: {
-      solid: { status: "pass", reason: "Steel and cast iron.", badge: "Steel & cast iron" },
-    },
-  },
-  {
-    id: "H18", name: "Fireview Soapstone Stove", maker: "Woodstock Soapstone", makerBase: "New Hampshire, USA",
-    retailer: "Woodstock Soapstone", tier: "P", price: "$4,250", material: "Soapstone + cast iron",
-    family: "soapstone", kind: "stove", matBadge: "Soapstone & cast iron",
-    aff: ["none"], url: "https://www.woodstove.com/fireview-soapstone-wood-stove",
-    line: "Soapstone and cast iron from a New Hampshire stove maker.",
-    why: "Woodstock Soapstone, a New Hampshire stove maker, builds the Fireview from soapstone and cast iron. Soapstone soaks up a fire's heat and gives it back slowly, which is why it has been used for stoves and hearths for generations.",
-    form: "The soapstone wood stove, an old New England form.",
   },
   {
     id: "H19", name: "Heritage TruHybrid Stove", maker: "HearthStone", makerBase: "Vermont, USA",
@@ -733,13 +680,6 @@ interface MakerFacts {
 }
 
 const PONDEROSA: MakerFacts = { madeIn: "Sisters, Oregon, USA" };
-const URBAN_FORGE: MakerFacts = {
-  madeIn: "USA",
-  warranty: "Iron \"Guaranteed Forever\"",
-  w: "pass",
-  reason: "Urban Forge guarantees its iron forever.",
-  badge: "Iron guaranteed forever",
-};
 const LODGE: MakerFacts = {
   madeIn: "USA",
   warranty: "Lodge \"Made Right\" limited lifetime warranty",
@@ -803,21 +743,8 @@ const FINISH_ONLY = "Lifetime cover on the finish only; no mechanical warranty r
 
 const FACTS: Record<string, MakerFacts> = {
   // Hearth
-  H12: PONDEROSA,
-  H13: URBAN_FORGE,
-  H14: {
-    ...URBAN_FORGE,
-    warranty: "Iron \"Guaranteed Forever\"; broom covered 1 year",
-    reason: "Urban Forge guarantees the iron forever; the broom is covered for 1 year.",
-  },
   H15: {},
   H16: {},
-  H17: { madeIn: "Isle of Wight, UK (per the retailer)" },
-  H18: {
-    madeIn: "New Hampshire, USA",
-    warranty: "Warranty offered; length not yet verified",
-    reason: "Woodstock offers a warranty; we haven't verified its length yet.",
-  },
   H19: {
     madeIn: "Vermont, USA (castings from HearthStone's own foundry in Spain)",
     warranty: "Written warranty; length not yet verified",

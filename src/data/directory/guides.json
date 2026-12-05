@@ -1,1 +1,587 @@
-[]
+[
+  {
+    "slug": "victorian-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit a Victorian house?",
+    "answer": "For a late-Victorian door missing its knobs, start with the decoration and proportions of an intact door on the same floor. A patterned knob and plate can suit formal rooms, while matching an existing plain or porcelain knob keeps a secondary room consistent.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "A dated ornamental set",
+            "text": "The Met dates Louis Sullivan’s iron doorknob and plate from the Chicago Stock Exchange to about 1893–94. The assembly measures 9½ by 3½ inches and shows how large an ornamental plate could be.",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/3376",
+            "sourceLabel": "The Metropolitan Museum of Art"
+          },
+          {
+            "label": "A present-day option",
+            "text": "Nostalgic Warehouse pairs a shaped knob with a long plate edged in curved ornament in its Victorian collection. The maker offers passage, privacy and dummy functions on its interior sets.",
+            "sourceUrl": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+            "sourceLabel": "Nostalgic Warehouse’s guide to door hardware by era"
+          }
+        ]
+      },
+      {
+        "heading": "Match the trim to the door",
+        "steps": [
+          "Compare knobs and plate outlines on the same floor and on doors of similar function.",
+          "Measure the width of the flat part of the stile so a long plate clears panel moldings.",
+          "If retaining the existing latch, match the replacement knob’s spindle and its fastening method."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/3376",
+        "label": "The Metropolitan Museum of Art",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+        "label": "Nostalgic Warehouse’s guide to door hardware by era",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "pieces": [
+      "D002",
+      "D074"
+    ]
+  },
+  {
+    "slug": "craftsman-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit a Craftsman house?",
+    "answer": "Choose interior knobs room by room in a Craftsman house. At Seattle’s Burwell House, a decorative Sargent Clermont knob and long plate suit the stair hall, while the smaller Portsmouth design serves much of the upper floor.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Stair hall",
+            "text": "The city survey records decorative elongated escutcheons on the entry and stair hall knobs. The Clermont design appears in Seattle Hardware’s 1906 catalog.",
+            "sourceUrl": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf#page=2",
+            "sourceLabel": "Seattle’s Burwell House survey, p. 2"
+          },
+          {
+            "label": "Upper-floor bath",
+            "text": "The same survey identifies a nickel-finish Portsmouth plate paired with a crystal knob on a second-floor bathroom door.",
+            "sourceUrl": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf#page=11",
+            "sourceLabel": "Seattle’s Burwell House survey, p. 11"
+          }
+        ]
+      },
+      {
+        "heading": "Use the layout of the house",
+        "steps": [
+          "Inventory the stair hall and bedrooms separately. Record the surviving pairs and the plate outline in each room.",
+          "Look for an intact door with the same function before filling a gap.",
+          "Confirm whether the door needs passage or privacy function before choosing new trim."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf",
+        "label": "Seattle’s Burwell House survey",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "pieces": [
+      "D007"
+    ]
+  },
+  {
+    "slug": "colonial-revival-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit a Colonial Revival house?",
+    "answer": "A round knob with a circular rosette is a good starting point for a Colonial Revival door that has lost its hardware. Where the old screw marks or neighboring doors show a rope border, match that detail on both pieces of trim.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Rope-border reproduction",
+            "text": "House of Antique Hardware identifies its rope-pattern knob and rosette as Colonial Revival. Its reproduction pairs the matching raised borders with a modern tubular latch.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/decorative-door-knob-colonial-revival-set",
+            "sourceLabel": "House of Antique Hardware’s rope-design set"
+          },
+          {
+            "label": "Why the style varies",
+            "text": "The National Park Service traces the style to renewed interest in Georgian and Federal buildings, whose details Revival architects adapted for later houses.",
+            "sourceUrl": "https://www.nps.gov/articles/colonial-revival-architecture.htm",
+            "sourceLabel": "National Park Service’s Colonial Revival history"
+          }
+        ]
+      },
+      {
+        "heading": "Fit the rosette to the existing preparation",
+        "steps": [
+          "Compare the plates on nearby doors and measure the old outline on the stile.",
+          "Check the edge of the door for a rectangular lock face or a smaller tubular-latch face.",
+          "If the existing hardware works, weigh a trim-only replacement against changing the whole latch."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/decorative-door-knob-colonial-revival-set",
+        "label": "House of Antique Hardware’s rope-design set",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.nps.gov/articles/colonial-revival-architecture.htm",
+        "label": "National Park Service’s Colonial Revival history",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "colonial-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit a Colonial house?",
+    "answer": "Let the surviving latch determine the knob on an eighteenth-century Colonial door. The Brush–Everard House inventory records both brass knobs paired with rim locks and wood knobs paired with wood buttons, so copy the arrangement on a comparable door.",
+    "periods": [
+      "colonial"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Brass on a rim lock",
+            "text": "The Brush–Everard inventory records an old 7-by-12-inch brass rim lock with brass knobs and a separate keyhole escutcheon.",
+            "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1578.xml#p74",
+            "sourceLabel": "Colonial Williamsburg’s Brush–Everard House report, p. 74"
+          },
+          {
+            "label": "Wooden hardware",
+            "text": "The interior schedule also records wood knobs with wooden buttons. The report explains that restorers supplied missing knobs and keepers from old stock or used reproductions.",
+            "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1578.xml#p77",
+            "sourceLabel": "Colonial Williamsburg’s Brush–Everard House report, p. 77"
+          }
+        ]
+      },
+      {
+        "heading": "Read the room-side face of the door",
+        "steps": [
+          "Look for the outline and screw holes of a surface-mounted case or wooden latch.",
+          "Check whether the knob operates a spindle or serves as a pull for the existing fastening.",
+          "Keep the old keeper and loose trim until the replacement has been matched."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1578.xml",
+        "label": "Colonial Williamsburg’s Brush–Everard House report",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "federal-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit a Federal house?",
+    "answer": "On a Federal-era interior door, let surviving hardware and its screw marks guide the choice of knob. A simple turned brass knob is a candidate for a door with evidence of brass hardware, and an early door with intact iron fittings deserves a match to those fittings.",
+    "periods": [
+      "federal"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "A Federal farmhouse",
+            "text": "At the 1814 Steward’s House in Cornwall, Connecticut, the landmark nomination identifies original hardware on the first and second floors and records iron strapping and hinges on heavy, cross-paneled doors.",
+            "sourceUrl": "https://irma.nps.gov/DataStore/DownloadFile/726291",
+            "sourceLabel": "National Park Service nomination for the Steward’s House"
+          },
+          {
+            "label": "Early turned brass",
+            "text": "The Antique Homes history distinguishes earlier English lathe-turned brass knobs from the heavy American cast-brass mushroom knobs it dates to the 1830s.",
+            "sourceUrl": "https://www.antiquehomesmagazine.com/reading-room/the-american-doorknob/",
+            "sourceLabel": "Antique Homes’ American doorknob history"
+          }
+        ]
+      },
+      {
+        "heading": "Use evidence from the same construction phase",
+        "steps": [
+          "Find an intact door with the same panel layout and compare the age and shape of its fittings.",
+          "Photograph the knob, latch, and hinges together so a supplier can match the assembly.",
+          "Keep later but intact trim in place while dating the underlying door."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://irma.nps.gov/DataStore/DownloadFile/726291",
+        "label": "National Park Service nomination for the Steward’s House",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.antiquehomesmagazine.com/reading-room/the-american-doorknob/",
+        "label": "Antique Homes’ American doorknob history",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "art-deco-interior-door-knobs",
+    "kind": "period-guide",
+    "question": "Which interior door knobs suit an Art Deco house?",
+    "answer": "Choose an Art Deco knob and plate with a recurring geometric detail, such as a diamond or stepped edge, based on what survives in the room. A plated finish can suit documented bright metalwork, and bronze or brass may fit a room with warmer originals.",
+    "periods": [
+      "art-deco"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Newark, 1930",
+            "text": "Olde Good Things documents a salvaged Lefcourt Newark Building knob from the Art Deco building that opened at 1180 Raymond Boulevard in 1930. The pictured knob places the letters N and A inside a diamond border.",
+            "sourceUrl": "https://ogtstore.com/blog/top-10-antique-door-knobs-from-historical-buildings/",
+            "sourceLabel": "Olde Good Things’ salvaged hardware examples"
+          },
+          {
+            "label": "Bright chrome reproduction",
+            "text": "Nostalgic Warehouse lists a bright-chrome Deco set with a 7-inch plate and a 2.125-inch knob, and gives polished brass as another finish in the line.",
+            "sourceUrl": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+            "sourceLabel": "Nostalgic Warehouse’s Art Deco examples"
+          }
+        ]
+      },
+      {
+        "heading": "Choose the plate and knob together",
+        "steps": [
+          "Compare the outline with a surviving plate or paint shadow.",
+          "Use nearby original metalwork to decide between a bright and a warmer finish.",
+          "Measure the door’s flat stile before choosing a long plate."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ogtstore.com/blog/top-10-antique-door-knobs-from-historical-buildings/",
+        "label": "Olde Good Things’ salvaged hardware examples",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+        "label": "Nostalgic Warehouse’s Art Deco examples",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "victorian-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit a Victorian house?",
+    "answer": "For a Victorian door with a mortise pocket, use a lock whose backset, spindle-to-keyhole distance and case size match the door. Confirm those dimensions before choosing a decorative plate, since nineteenth-century lock sizes varied.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "A surviving lock",
+            "text": "Historic Houseparts documents a circa-1890 interior lock with a steel faceplate. Its fitting guide measures the backset to the knob hub and takes keyhole spacing from the hub to the round part of the keyhole.",
+            "sourceUrl": "https://www.historichouseparts.com/antique-steel-interior-mortise-door-lock-circa-1890-2",
+            "sourceLabel": "Historic Houseparts’ circa-1890 lock and sizing notes"
+          },
+          {
+            "label": "Catalog comparison",
+            "text": "The parts reference indexes Gilbert mortise-lock drawings from 1881 and 1890. A maker’s stamp can narrow the catalog search when two faceplates look alike.",
+            "sourceUrl": "https://www.historichouseparts.com/antique-mortise-lock-resources.html",
+            "sourceLabel": "Historic Houseparts’ period mortise-lock references"
+          }
+        ]
+      },
+      {
+        "heading": "Measure the lock and the trim independently",
+        "steps": [
+          "Record the case and faceplate height, width and depth from the door or old lock.",
+          "Measure from the edge to the spindle center and from the spindle center to the keyhole center.",
+          "Check strike alignment with both the latch and the bolt before promising a direct fit."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.historichouseparts.com/antique-steel-interior-mortise-door-lock-circa-1890-2",
+        "label": "Historic Houseparts’ circa-1890 lock and sizing notes",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.historichouseparts.com/antique-mortise-lock-resources.html",
+        "label": "Historic Houseparts’ period mortise-lock references",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "pieces": [
+      "D031"
+    ]
+  },
+  {
+    "slug": "craftsman-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit a Craftsman house?",
+    "answer": "When a Craftsman-era door still has a mortise lock, identify the lock from its bolt and faceplate before ordering trim. An intact lock lets you select a knob and plate to fit its spindle and latch position.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "An identifying detail",
+            "text": "The Burwell House survey identifies Sargent’s Easy Spring line by the engraving on the end of the mortise bolt.",
+            "sourceUrl": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf#page=16",
+            "sourceLabel": "Seattle’s Burwell House survey, p. 16"
+          },
+          {
+            "label": "A period cross-check",
+            "text": "An 1899 advertisement reproduced by the survey enlarges the bolt end so the pattern can be compared with surviving hardware.",
+            "sourceUrl": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf#page=17",
+            "sourceLabel": "Seattle’s Burwell House survey, p. 17"
+          }
+        ]
+      },
+      {
+        "heading": "Inspect the working assembly",
+        "steps": [
+          "Photograph the faceplate and bolt with the door open so the hardware marks are legible.",
+          "Document the strike and the swing of the door alongside the edge dimensions.",
+          "Compare an intact lock on a similar interior door if the case in the damaged opening is missing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.seattle.gov/documents/Departments/Neighborhoods/HistoricPreservation/Landmarks/2025/LPB041625BurwellHouseSUPPINFO.pdf",
+        "label": "Seattle’s Burwell House survey",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "colonial-revival-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit a Colonial Revival house?",
+    "answer": "A round cast-brass knob and a separate rosette can suit a Colonial Revival mortise lock where the spindle and fastening points match. For a restoration, choose the rosette to suit the existing holes and size the lock to the door pocket.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Matched catalog parts",
+            "text": "Yale & Towne listed the XD133 cast-brass knob and XH319 rosette in its “Colonial” family. The Benda House registration records that exact pairing with mortise latches and locks and identifies the 1938 catalog page.",
+            "sourceUrl": "https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Riverside-%20Benda%20House.pdf#page=7",
+            "sourceLabel": "Benda House National Register registration, p. 7 of the description"
+          },
+          {
+            "label": "Repair evidence",
+            "text": "The registration records that restorers disassembled, cleaned, repaired and reassembled the original hardware. The matching cabinet trim survives in the bedrooms.",
+            "sourceUrl": "https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Riverside-%20Benda%20House.pdf#page=7",
+            "sourceLabel": "Benda House National Register registration, p. 7 of the description"
+          }
+        ]
+      },
+      {
+        "heading": "Keep the rosette and lock aligned",
+        "steps": [
+          "Record the screw positions on the door face before shopping for a replacement rosette.",
+          "Confirm clearance between rosette fasteners and the mortise case.",
+          "Compare working sets on adjacent rooms and note which need a lock and which need a latch only."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dnrhistoric.illinois.gov/content/dam/soi/en/web/dnrhistoric/documents/Riverside-%20Benda%20House.pdf",
+        "label": "Benda House National Register registration",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "colonial-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit a Colonial house?",
+    "answer": "Use a mortise lock on a Colonial door when the door already has a lock pocket you can match. A rectangular outline on the room side can instead point to a surface-mounted rim lock, which you can restore without cutting a deeper pocket.",
+    "periods": [
+      "colonial"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "Second-floor doors",
+            "text": "The Orrell House architectural report records reproduction iron rim locks and brass knobs on second-floor doors, modeled on Colonial hardware.",
+            "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1033.xml",
+            "sourceLabel": "Colonial Williamsburg’s Orrell House architectural report"
+          },
+          {
+            "label": "Closet fastening",
+            "text": "The same survey records a reproduction iron hand latch and antique butterfly hinges at closet door 17. A small door may have used a different fastening from a room with a locking door.",
+            "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1033.xml",
+            "sourceLabel": "Colonial Williamsburg’s Orrell House architectural report"
+          }
+        ]
+      },
+      {
+        "heading": "Identify the preparation before changing it",
+        "steps": [
+          "Check whether the inside surface has fastener holes around a case-shaped outline.",
+          "Inspect the door edge for a true case pocket and compare the jamb keeper with the surviving witness marks.",
+          "Match the original fastening where enough evidence survives to identify it."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1033.xml",
+        "label": "Colonial Williamsburg’s Orrell House architectural report",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "federal-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit a Federal house?",
+    "answer": "Fit replacement mortise hardware to a Federal house only after identifying the preparation on that door. If a later lock occupies a sound pocket, measure and work with the existing opening before enlarging surviving wood.",
+    "periods": [
+      "federal"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "A lock added after construction",
+            "text": "The Ash Grove report dates the main house to 1790 and the patent for its Carpenter locks to about 1830. Earlier keyholes and the outlines of removed fittings also show that the locks were added later.",
+            "sourceUrl": "https://www.fairfaxcounty.gov/parks/sites/parks/files/assets/documents/naturalcultural/rcp/ash-grove-historic-structure-report-treatment-plan.pdf",
+            "sourceLabel": "Fairfax County’s Ash Grove historic structure report"
+          },
+          {
+            "label": "Working from a vacant pocket",
+            "text": "Historic Houseparts recommends measuring the lock pocket when a matching lock cannot be identified. Its worksheet separates the pocket, edge plate and spindle positions.",
+            "sourceUrl": "https://www.historichouseparts.com/antique-steel-interior-mortise-door-lock-circa-1890-2",
+            "sourceLabel": "Historic Houseparts’ mortise-lock replacement guide"
+          }
+        ]
+      },
+      {
+        "heading": "Document layers before ordering",
+        "steps": [
+          "Compare the edge, faces and jamb with an unchanged door in the same part of the house.",
+          "Trace the pocket and existing faceplate recess on paper and record their depth separately.",
+          "Ask a repairer to assess any surviving lock before altering an old stile."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fairfaxcounty.gov/parks/sites/parks/files/assets/documents/naturalcultural/rcp/ash-grove-historic-structure-report-treatment-plan.pdf",
+        "label": "Fairfax County’s Ash Grove historic structure report",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.historichouseparts.com/antique-steel-interior-mortise-door-lock-circa-1890-2",
+        "label": "Historic Houseparts’ mortise-lock replacement guide",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "art-deco-mortise-lock-and-trim",
+    "kind": "period-guide",
+    "question": "Which mortise lock and trim suit an Art Deco house?",
+    "answer": "For an Art Deco door with a mortise lock, measure the case and spindle location before picking stepped or geometric trim. An entry set needs room for its cylinder, while interior passage trim can follow the outline of the surviving plate.",
+    "periods": [
+      "art-deco"
+    ],
+    "sections": [
+      {
+        "heading": "Documented examples",
+        "rows": [
+          {
+            "label": "A period reference",
+            "text": "Historic Houseparts indexes three Earle drawings under 1933, useful references for comparing the arrangement of a marked interwar case with its original maker’s parts.",
+            "sourceUrl": "https://www.historichouseparts.com/antique-mortise-lock-resources.html",
+            "sourceLabel": "Historic Houseparts’ Earle mortise-lock reference"
+          },
+          {
+            "label": "An entry reproduction",
+            "text": "Vintage Hardware’s Art Deco entry set uses a 2½-inch backset measured with the faceplate included. Its listing asks buyers to choose the cylinder length and door handing separately.",
+            "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L51SET",
+            "sourceLabel": "Vintage Hardware Art Deco entry mortise set"
+          }
+        ]
+      },
+      {
+        "heading": "Measure for the door’s function",
+        "steps": [
+          "Separate exterior sets with cylinders from interior passage plates when comparing hardware.",
+          "On an entry door, check whether the advertised backset includes the faceplate.",
+          "Mark the old cylinder opening and mounting screw positions on a drawing of the plate."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.historichouseparts.com/antique-mortise-lock-resources.html",
+        "label": "Historic Houseparts’ Earle mortise-lock reference",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=L51SET",
+        "label": "Vintage Hardware Art Deco entry mortise set",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05"
+  }
+]

@@ -450,7 +450,7 @@ const newHome: PieceListPage = {
       heading: "For the fireplace",
       picks: [
         {
-          id: "H14",
+          id: "D077",
           label: "For a house with a fireplace",
           verdict:
             "Urban Forge's Meadow set: five pieces of forged iron, guaranteed forever, with the broom covered for a year.",
@@ -544,7 +544,7 @@ const splurge: PieceListPage = {
           verdict: "Silicon bronze, made in Hailey, Idaho, with a lifetime residential guarantee.",
         },
         {
-          id: "H14",
+          id: "D077",
           label: "For the fireplace",
           verdict:
             "Five pieces of forged iron from a US blacksmith shop, guaranteed forever, with the broom covered for a year.",

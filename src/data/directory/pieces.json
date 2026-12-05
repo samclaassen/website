@@ -3093,5 +3093,392 @@
     ],
     "checkedAt": "2026-12-04",
     "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D072",
+    "name": "Knot Iron Toilet Paper Holder",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "toilet-paper-holders",
+    "rooms": [
+      "bath"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "8 in. long × 6 in. high × 3.5 in. deep",
+    "price": "$57.96",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with a 1–5 day shipping window in Coal Black.",
+    "productUrl": "https://urbanforge.com/products/shop-producthome-accentsknot-iron-tissue-holder",
+    "line": "An 8-inch iron holder with a forged knot.",
+    "why": "Urban Forge’s Knot toilet paper holder is a wall-mounted iron holder with a hand-forged knot. It projects 3.5 inches from the wall and includes two black mounting screws.",
+    "facts": [
+      "The holder spans 8 inches along the wall and measures 6 inches high.",
+      "The supplied mounting hardware is a pair of black 1 1/2-inch Phillips screws."
+    ],
+    "form": "A fixed wall fitting shaped from iron with a roll holder and visible forged knot.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/shop-producthome-accentsknot-iron-tissue-holder",
+        "label": "Urban Forge product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/shipping-returns",
+        "label": "Urban Forge guarantee and returns policy",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "priceNote": "Coal Black finish.",
+    "madeIn": "Arkansas, USA",
+    "warranty": "Lifetime guarantee on iron components",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D073",
+    "name": "Black River Iron Hook Double",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "6.5 in. long × 4 in. wide × 2 in. deep",
+    "price": "$52.92",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with a 1–5 day shipping window in Coal Black.",
+    "productUrl": "https://urbanforge.com/products/black-river-iron-hook-double",
+    "line": "Two hanging points in a 4-inch-wide fitting.",
+    "why": "Urban Forge’s Black River Double is a hand-forged iron wall hook with two hanging points and a 2-inch projection. The forge shapes the two branches by hand in Arkansas.",
+    "facts": [
+      "The double hook is 4 inches wide and 6.5 inches long.",
+      "The listed depth is 2 inches on a two-prong, branch-shaped fitting."
+    ],
+    "form": "Two projecting hooks share a single wall fitting.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/black-river-iron-hook-double",
+        "label": "Urban Forge product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/shipping-returns",
+        "label": "Urban Forge guarantee and returns policy",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "priceNote": "Coal Black finish.",
+    "madeIn": "Arkansas, USA",
+    "warranty": "Lifetime guarantee on iron components",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D074",
+    "name": "Victorian Long Plate with Victorian Knob in Polished Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid forged brass plates and solid brass knobs",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass trim",
+    "dimensions": "Plate 8.25 in. tall, knob 2.75 in. high × 1.625 in. wide, projection 2.924 in.",
+    "price": "$232.50",
+    "availability": "in-production",
+    "availabilityNote": "The 2 3/8-inch backset passage set is available and the maker lists shipping in 1–3 days.",
+    "productUrl": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344",
+    "line": "Shaped brass knob on an 8.25-inch Victorian plate.",
+    "why": "This Nostalgic Warehouse passage set pairs a narrow, shaped brass knob with an 8.25-inch brass backplate. The polished-brass 2 3/8-inch backset set includes the trim for both sides of one door.",
+    "facts": [
+      "The knob measures 2.75 inches high by 1.625 inches wide and projects 2.924 inches.",
+      "SKU 701266 is the universal passage set with a 2 3/8-inch backset."
+    ],
+    "form": "A curved knob face paired with a tall plate edged in Victorian ornament.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass",
+        "label": "Nostalgic Warehouse specifications and dimensions",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass.js",
+        "label": "Nostalgic Warehouse product data for SKU 701266",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Nostalgic Warehouse identifies the plate and matching knob as its curvilinear Victorian pattern.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344"
+      }
+    ],
+    "priceNote": "Polished Brass passage set, 2 3/8-inch backset."
+  },
+  {
+    "id": "D075",
+    "name": "Half Round Log Rack",
+    "maker": "Ponderosa Forge",
+    "retailer": "Ponderosa Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hammered wrought-iron flat bar",
+    "materialFamily": "forged",
+    "materialBadge": "Riveted forged bar",
+    "dimensions": "Small 26 1/2 in. high × 38 in. wide × 16 in. deep, large 28 in. high × 47 in. wide × 16 in. deep",
+    "price": "$1,125.00",
+    "availability": "in-production",
+    "availabilityNote": "The forge offers two sizes and accepts orders on the product page.",
+    "productUrl": "https://ponderosaforge.com/half-round-log-rack/",
+    "line": "Hammered iron joined with lap joints and rivets.",
+    "why": "Ponderosa Forge makes this half-round log rack from hammered flat bar joined with lap joints and rivets. Both sizes are 16 inches deep.",
+    "facts": [
+      "The frame uses 3/8-by-1 1/2-inch hammered flat bar.",
+      "The rack has a natural wrought-iron patina under a wax finish.",
+      "The scroll ends are tapered and shaped by hand."
+    ],
+    "form": "A low, open rack built around a broad half-round frame.",
+    "sources": [
+      {
+        "url": "https://ponderosaforge.com/half-round-log-rack/",
+        "label": "Ponderosa Forge product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://ponderosaforge.com/terms-conditions/",
+        "label": "Ponderosa Forge shipping terms",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "priceNote": "Displayed product price before size selection.",
+    "makerBase": "Oregon, USA"
+  },
+  {
+    "id": "D076",
+    "name": "Custom Iron Fire Screen",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged solid iron frame with woven mesh of unspecified metal",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron frame",
+    "dimensions": "Standard 38 in. wide × 30 in. high. Priced Coal Black configuration 36 in. wide × 24 in. high.",
+    "price": "$922.85",
+    "availability": "made-to-order",
+    "availabilityNote": "Urban Forge shows this configuration as available to order and quotes 13 weeks to ship.",
+    "productUrl": "https://urbanforge.com/products/custom-size-iron-fire-screen-full-faced-single-panel-with-feet?variant=43524825481267",
+    "line": "A made-to-order freestanding iron screen.",
+    "why": "Urban Forge makes this single-panel fire screen to order with a hand-forged iron frame and freestanding feet. The quoted price is for the 36-by-24-inch Coal Black version.",
+    "facts": [
+      "The screen is full-faced and stands on feet, with woven mesh tensioned by hand.",
+      "The maker lists 38 by 30 inches as the standard size and offers selectable widths and heights."
+    ],
+    "form": "A full-faced fireplace screen supported by its own feet.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/custom-size-iron-fire-screen-full-faced-single-panel-with-feet",
+        "label": "Urban Forge screen specifications",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/products/custom-size-iron-fire-screen-full-faced-single-panel-with-feet?variant=43524825481267",
+        "label": "Urban Forge product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/products/custom-size-iron-fire-screen-full-faced-single-panel-with-feet.js",
+        "label": "Urban Forge screen variant data",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/shipping-returns",
+        "label": "Urban Forge guarantee and returns policy",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "priceNote": "Coal Black, 36 inches wide × 24 inches high.",
+    "solidStatus": "unverified",
+    "solidReason": "The frame is solid hand-forged iron. The maker does not specify the mesh metal.",
+    "makerBase": "USA",
+    "madeIn": "Mountain View, Arkansas",
+    "warranty": "Lifetime guarantee on iron components",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D077",
+    "name": "Meadow Tool Set, 5 pc",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "fire-tools",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron tools and stand with a hand-tied broom",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "34 in. high × 10.25 in. diameter. Approximate weight 15 lb.",
+    "price": "$710.64",
+    "availability": "made-to-order",
+    "availabilityNote": "The Coal Black set can be ordered and the maker quotes 13 weeks to ship.",
+    "productUrl": "https://urbanforge.com/products/meadow-fireplace-tool-set-5-piece-set",
+    "line": "Five pieces on a stand, with tongs, poker, shovel and broom.",
+    "why": "Urban Forge’s Meadow set combines a stand, poker, tongs, shovel and broom in a 34-inch-tall group. The poker has a side hook for repositioning logs.",
+    "facts": [
+      "The set measures 34 inches high and 10.25 inches in diameter.",
+      "Urban Forge pairs a hand-riveted shovel with a hand-tied broom.",
+      "The poker is shaped with a side hook and the tongs have a gripping fork."
+    ],
+    "form": "A standing hearth set with four separate tools on a matching rack.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/meadow-fireplace-tool-set-5-piece-set",
+        "label": "Urban Forge product page",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/products/meadow-fireplace-tool-set-5-piece-set.js",
+        "label": "Urban Forge Meadow product data",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://urbanforge.com/shipping-returns",
+        "label": "Urban Forge guarantee and returns policy",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "priceNote": "Coal Black finish.",
+    "makerBase": "USA",
+    "madeIn": "Mountain View, Arkansas",
+    "warranty": "Lifetime guarantee on iron components",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D078",
+    "name": "Country 4 Wood Stove",
+    "maker": "Charnwood",
+    "retailer": "Stoves Online (UK)",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Plate steel, cast iron and ceramic glass",
+    "materialFamily": "other",
+    "materialBadge": "Plate steel and cast iron",
+    "dimensions": "545 mm high × 416 mm wide × 242 mm deep, with a 125 mm flue",
+    "price": "£1,049",
+    "availability": "in-production",
+    "availabilityNote": "Charnwood lists the model and Stoves Online accepts orders for the UK Country 4 Blu.",
+    "productUrl": "https://www.stovesonline.co.uk/charnwood-country-4-blu",
+    "line": "A compact UK wood stove with a single glazed door.",
+    "why": "Charnwood’s Country 4 Blu is a compact wood stove with a single glazed door and space for logs up to 332 mm long. This listing is for the UK model at its UK price.",
+    "facts": [
+      "Charnwood lists a 332 mm (13 in.) maximum log length.",
+      "The UK retailer specifies a 125 mm flue and a choice of rear or top outlet.",
+      "Charnwood specifies a turned wooden door handle and a spinning primary air control."
+    ],
+    "form": "A compact wood stove built around a single glazed door.",
+    "sources": [
+      {
+        "url": "https://www.stovesonline.co.uk/charnwood-country-4-blu",
+        "label": "Stoves Online Country 4 Blu product listing",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.charnwood.com/product/country-4/",
+        "label": "Charnwood Country 4 maker specifications",
+        "checkedAt": "2026-12-05"
+      },
+      {
+        "url": "https://www.charnwood.com/files/documents/specifications/co4blu.pdf",
+        "label": "Charnwood Country 4 Blu model specifications",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "solidReason": "Charnwood specifies plate steel, cast iron and ceramic glass.",
+    "priceNote": "UK price including VAT. Delivery terms depend on location.",
+    "makerBase": "UK",
+    "flag": "UK model",
+    "worthKnowing": "This is the UK Country 4 Blu listing. US availability and pricing are unverified."
+  },
+  {
+    "id": "D079",
+    "name": "Fireview Soapstone Stove",
+    "maker": "Woodstock Soapstone",
+    "retailer": "Woodstock Soapstone",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Soapstone and ornamental cast iron",
+    "materialFamily": "soapstone",
+    "materialBadge": "Soapstone and cast iron",
+    "dimensions": "28 in. high × 26 in. wide × 20 in. deep, 6 in. rear flue",
+    "price": "$4,250.00",
+    "availability": "in-production",
+    "availabilityNote": "Woodstock lists the Fireview in stock and offers a $250.00 deposit for a production slot.",
+    "productUrl": "https://www.woodstove.com/fireview-soapstone-wood-stove",
+    "line": "Soapstone body with a rear-only flue.",
+    "why": "Woodstock’s Fireview is a soapstone wood stove with an ornamental cast-iron exterior and a rear-only flue. The flue center sits 22.75 inches above the floor.",
+    "facts": [
+      "The 6-inch flue exits through the rear, with its center at 22.75 inches.",
+      "Woodstock offers the iron castings in matte black, charcoal, and metallic gray, blue or brown."
+    ],
+    "form": "A rectangular soapstone stove with ornate castings and a single viewing window.",
+    "sources": [
+      {
+        "url": "https://www.woodstove.com/fireview-soapstone-wood-stove",
+        "label": "Woodstock Soapstone product page",
+        "checkedAt": "2026-12-05"
+      }
+    ],
+    "checkedAt": "2026-12-05",
+    "addedAt": "2026-12-05",
+    "makerBase": "New Hampshire, USA"
   }
 ]
