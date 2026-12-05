@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation";
 import { HubPage } from "@/components/directory/HubPage";
-import { getHub, hubsByKind, periodTypeHubs } from "@/lib/directory";
+import { GUIDES, GUIDES_PATH, getHub, hubsByKind, periodTypeHubs } from "@/lib/directory";
 import { generatePageMetadata } from "@/lib/seo";
 
 export const dynamicParams = false;
@@ -26,10 +26,12 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
   const siblings = hubsByKind("period")
     .filter((h) => h.slug !== slug)
     .map((h) => ({ label: h.title, path: h.path }));
+  const guides = GUIDES.filter((guide) => guide.periods?.includes(slug))
+    .map((guide) => ({ label: guide.question, path: `${GUIDES_PATH}/${guide.slug}` }));
   return (
     <HubPage
       hub={hub}
-      related={[...children, ...siblings, { label: "Which front-door hardware suits a Victorian, Craftsman, or Colonial Revival house?", path: "/care/front-door-hardware-by-period" }]}
+      related={[...guides, ...children, ...siblings, { label: "Which front-door hardware suits a Victorian, Craftsman, or Colonial Revival house?", path: "/care/front-door-hardware-by-period" }]}
     />
   );
 }

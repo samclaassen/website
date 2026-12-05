@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 395 | 70 | 295 | 30 |
+| piece | 400 | 78 | 288 | 34 |
 | hub | 76 | 63 | 13 | 0 |
-| period-guide | 48 | 0 | 48 | 0 |
+| period-guide | 48 | 12 | 36 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **629** | **134** | **465** | **30** |
+| **all** | **634** | **154** | **446** | **34** |
 
 ## Entries
 
@@ -174,13 +174,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 141 | D064 | piece | Field Company — No. 6 Cast Iron Skillet | live |
 | 142 | - | piece | FINEX — 12-inch cast iron skillet [skillet] | skipped: another size of the FINEX skillet already covered as K5, on the same maker listing |
 | 143 | D065 | piece | Lancaster Cast Iron — No. 8 Cast Iron Skillet | live |
-| 144 | - | piece | Lancaster Cast Iron — No. 10 skillet [skillet] | planned |
-| 145 | - | piece | Urban Forge — Knot Iron Toilet Paper Holder [bath hardware] | planned |
-| 146 | - | piece | Urban Forge — Black River Iron Double Hook [hook] | planned |
-| 147 | - | piece | Rejuvenation — Coleman 2-1/4-inch Mortise Interior Door Set [arts and crafts interior door set] | planned |
-| 148 | - | piece | Rejuvenation — Coleman Knob Exterior Door Set [entry door set] | planned |
-| 149 | - | piece | Vintage Hardware & Lighting — Entry Door Mortise Lock (knob to knob) [victorian entry lock] | planned |
-| 150 | - | piece | Nostalgic Warehouse — Victorian Plate with Victorian Knob [victorian interior door set] | planned |
+| 144 | - | piece | Lancaster Cast Iron — No. 10 skillet [skillet] | skipped: same shallow cast-iron form, helper grip and pour spouts as D065, at a larger size |
+| 145 | D072 | piece | Urban Forge — Knot Iron Toilet Paper Holder | live |
+| 146 | D073 | piece | Urban Forge — Black River Iron Hook Double | live |
+| 147 | - | piece | Rejuvenation — Coleman 2-1/4-inch Mortise Interior Door Set [arts and crafts interior door set] | skipped: no current maker listing for the named Coleman interior mortise set |
+| 148 | - | piece | Rejuvenation — Coleman Knob Exterior Door Set [entry door set] | skipped: no current maker listing for the Coleman knob exterior set |
+| 149 | - | piece | Vintage Hardware & Lighting — Entry Door Mortise Lock (knob to knob) [victorian entry lock] | skipped: maker category lists $314.95 and the linked L-9SP listing shows $495.00 |
+| 150 | D074 | piece | Nostalgic Warehouse — Victorian Long Plate with Victorian Knob in Polished Brass | live |
 | 151 | - | piece | Horton Brasses — FP-2 3-inch Recessed Campaign Pull | skipped: discontinued by the maker (Dec 2, 2026) |
 | 152 | - | piece | Urban Forge — Breckenridge Standing Iron Coat Rack | skipped: two different prices on the maker's page; recheck |
 | 153 | - | piece | Ball and Ball — Entry Function Brass Horizontal Rim Lock X90-002 | skipped: quote only, no listed price |
@@ -188,18 +188,18 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 155 | - | piece | Ball and Ball — 3-piece fire tool set | skipped: quote only, no listed price |
 | 156 | - | piece | Butter Pat Industries skillets | skipped: brand now sold as YETI; maker and origin need re-establishing |
 | 157 | - | piece | Horton Brasses — 1-inch Shaker Style Knob Pull | skipped: wood species not stated on the page |
-| 158 | - | period-guide | Which interior door knobs suit a Victorian house? | planned |
-| 159 | - | period-guide | Which interior door knobs suit a Craftsman house? | planned |
-| 160 | - | period-guide | Which interior door knobs suit a Colonial Revival house? | planned |
-| 161 | - | period-guide | Which interior door knobs suit a Colonial house? | planned |
-| 162 | - | period-guide | Which interior door knobs suit a Federal house? | planned |
-| 163 | - | period-guide | Which interior door knobs suit a Art Deco house? | planned |
-| 164 | - | period-guide | Which mortise lock and trim suit a Victorian house? | planned |
-| 165 | - | period-guide | Which mortise lock and trim suit a Craftsman house? | planned |
-| 166 | - | period-guide | Which mortise lock and trim suit a Colonial Revival house? | planned |
-| 167 | - | period-guide | Which mortise lock and trim suit a Colonial house? | planned |
-| 168 | - | period-guide | Which mortise lock and trim suit a Federal house? | planned |
-| 169 | - | period-guide | Which mortise lock and trim suit a Art Deco house? | planned |
+| 158 | - | period-guide | Which interior door knobs suit a Victorian house? | live |
+| 159 | - | period-guide | Which interior door knobs suit a Craftsman house? | live |
+| 160 | - | period-guide | Which interior door knobs suit a Colonial Revival house? | live |
+| 161 | - | period-guide | Which interior door knobs suit a Colonial house? | live |
+| 162 | - | period-guide | Which interior door knobs suit a Federal house? | live |
+| 163 | - | period-guide | Which interior door knobs suit an Art Deco house? | live |
+| 164 | - | period-guide | Which mortise lock and trim suit a Victorian house? | live |
+| 165 | - | period-guide | Which mortise lock and trim suit a Craftsman house? | live |
+| 166 | - | period-guide | Which mortise lock and trim suit a Colonial Revival house? | live |
+| 167 | - | period-guide | Which mortise lock and trim suit a Colonial house? | live |
+| 168 | - | period-guide | Which mortise lock and trim suit a Federal house? | live |
+| 169 | - | period-guide | Which mortise lock and trim suit an Art Deco house? | live |
 | 170 | - | period-guide | Which cabinet and drawer pulls suit a Victorian kitchen? | planned |
 | 171 | - | period-guide | Which cabinet and drawer pulls suit a Craftsman kitchen? | planned |
 | 172 | - | period-guide | Which cabinet and drawer pulls suit a Colonial Revival kitchen? | planned |
@@ -660,3 +660,8 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 627 | D069 | piece | Lodge — Camp Dutch Oven | live |
 | 628 | D070 | piece | Ponderosa Forge — Lodge Fireplace Tool Set | live |
 | 629 | - | hub | /makers/field-company | live |
+| 630 | D075 | piece | Ponderosa Forge — Half Round Log Rack | live |
+| 631 | D076 | piece | Urban Forge — Custom Iron Fire Screen | live |
+| 632 | D077 | piece | Urban Forge — Meadow Tool Set, 5 pc | live |
+| 633 | D078 | piece | Charnwood — Country 4 Wood Stove | live |
+| 634 | D079 | piece | Woodstock Soapstone — Fireview Soapstone Stove | live |

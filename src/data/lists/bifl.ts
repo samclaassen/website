@@ -447,7 +447,7 @@ const woodStoves: PieceListPage = {
             "Norwegian cast iron in a compact box stove, a long-running Jøtul design, in a version certified to the EPA's 2020 standard. We haven't verified Jøtul's warranty yet, which keeps it below the Morsø.",
         },
         {
-          id: "H18",
+          id: "D079",
           label: "Soapstone, from New Hampshire",
           verdict:
             "Soapstone and cast iron, built by Woodstock Soapstone in New Hampshire and sold direct. Soapstone soaks up a fire's heat and gives it back slowly for hours after the flames die down. Woodstock offers a warranty, but we haven't verified its length.",
@@ -481,7 +481,7 @@ const woodStoves: PieceListPage = {
           chooseIf: "you want to cook on the fire that heats the room",
         },
         {
-          id: "H17",
+          id: "D078",
           label: "Small and simple",
           verdict:
             "A compact box stove in steel and cast iron from a British maker, made on the Isle of Wight per the retailer. We haven't verified the warranty yet.",
@@ -494,7 +494,7 @@ const woodStoves: PieceListPage = {
     id: "at-a-glance",
     heading: "All seven, side by side",
     intro: "What we've verified for each stove so far.",
-    ids: ["H23", "H24", "H18", "H19", "H22", "H21", "H17"],
+    ids: ["H23", "H24", "D079", "H19", "H22", "H21", "D078"],
     fields: ["material", "madeIn", "warranty", "price", "standard"],
   },
   guide: [
@@ -773,7 +773,7 @@ const fireplaceTools: PieceListPage = {
       heading: "Tool sets and pokers",
       picks: [
         {
-          id: "H14",
+          id: "D077",
           label: "The set to buy once",
           verdict:
             "Five pieces forged in iron by a US blacksmith shop that guarantees its iron forever; the broom, the one part that wears out, is covered for a year. It verifies all five tests.",
@@ -835,13 +835,13 @@ const fireplaceTools: PieceListPage = {
       heading: "Screens, fenders and log holders",
       picks: [
         {
-          id: "H13",
+          id: "D076",
           label: "Made to measure",
           verdict:
             "A single-panel screen with feet, hand-forged in iron and made to the size of your opening, with Urban Forge's forever guarantee on the iron.",
         },
         {
-          id: "H12",
+          id: "D075",
           label: "For the woodpile",
           verdict:
             "A half-round log rack of forged bar joined with rivets, the blacksmith's traditional joint, from Ponderosa Forge in Oregon. We haven't verified the warranty yet.",

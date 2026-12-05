@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PieceCard } from "@/components/pieces/PieceCard";
-import { GUIDES, GUIDES_PATH, getGuide, termLabel } from "@/lib/directory";
+import { GUIDES, GUIDES_PATH, getGuide, getHub, termLabel } from "@/lib/directory";
 import { PIECES } from "@/lib/pieces";
 import { breadcrumbJsonLd, generatePageMetadata, webPageJsonLd } from "@/lib/seo";
 
@@ -55,12 +55,16 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             {g.periods?.length ? (
               <>
                 {" · "}
-                {g.periods.map((p, i) => (
-                  <span key={p}>
-                    {i > 0 && ", "}
-                    <Link href={`/periods/${p}`} className="link-underline">{termLabel("period", p)}</Link>
-                  </span>
-                ))}
+                {g.periods.map((period, index) => {
+                  const hub = getHub("period", period);
+                  const label = termLabel("period", period);
+                  return (
+                    <span key={period}>
+                      {index > 0 && ", "}
+                      {hub ? <Link href={hub.path} className="link-underline">{label}</Link> : label}
+                    </span>
+                  );
+                })}
               </>
             ) : null}
           </p>
