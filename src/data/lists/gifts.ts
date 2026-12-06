@@ -550,7 +550,7 @@ const splurge: PieceListPage = {
             "Five pieces of forged iron from a US blacksmith shop, guaranteed forever, with the broom covered for a year.",
         },
         {
-          id: "H20",
+          id: "D080",
           label: "To hand down",
           verdict:
             "Hand-forged iron andirons with ring tops, the top of Ponderosa Forge's range on our list, made in Sisters, Oregon.",

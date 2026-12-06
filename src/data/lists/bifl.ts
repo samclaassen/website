@@ -423,9 +423,9 @@ const woodStoves: PieceListPage = {
     "Cast-iron and soapstone wood stoves from Morsø, Jøtul, Woodstock Soapstone, HearthStone and Dovre, ranked on what we've verified, plus what makes one last.",
   question: "Which wood stoves last the longest?",
   answer:
-    "Cast-iron and soapstone stoves from makers that keep supplying parts. Of the stoves we've checked, the Morsø 1410 ranks first for US homes: cast iron from the Danish foundry, EPA-approved, with 10 years on the castings and parts for 10 years after a model is discontinued. Jøtul's F 602, Woodstock Soapstone's Fireview and HearthStone's Heritage follow. Whatever the stove, dry wood, a yearly sweep and new gaskets matter as much as the make.",
+    "Cast-iron and soapstone stoves from makers that keep supplying parts. Of the stoves we've checked, the Morsø 1410 ranks first for US homes: cast iron from the Danish foundry, EPA-approved, with 10 years on the castings and parts for up to 10 years after a model is discontinued. Jøtul's F 602, Woodstock Soapstone's Fireview and HearthStone's Heritage follow. Whatever the stove, dry wood, a yearly sweep and new gaskets matter as much as the make.",
   method:
-    "No stove we've checked yet verifies all five tests: for every one, we're still confirming parts and service availability (test 2). They're ranked on what is verified so far, then by the warranty. Stoves sold at US prices come first, because we haven't yet confirmed US versions or EPA certification for the UK ones.",
+    "Morsø publishes a model-specific parts diagram and a parts policy. We rank the stoves on the materials, support and warranties we could verify. Stoves sold at US prices come first, because we haven't yet confirmed US versions or EPA certification for the UK ones.",
   sections: [
     {
       id: "us",
@@ -434,14 +434,14 @@ const woodStoves: PieceListPage = {
         "Sold in the US at US prices. Every new wood stove sold in the US must be certified by the EPA; confirm the certification for the exact model with your dealer before you buy.",
       picks: [
         {
-          id: "H23",
+          id: "D083",
           label: "The best supported",
           verdict:
-            "Cast iron from the Danish foundry, with squirrels cast into the side panels, and EPA-approved for US homes. Morsø's 10-year warranty on the castings and its promise of parts for 10 years after a model is discontinued are the strongest support we've verified for any stove.",
+            "Cast iron from the Danish foundry, with squirrels cast into the side panels, and EPA-approved for US homes. Morsø's 10-year warranty on the castings and its promise of parts for up to 10 years after a model is discontinued are the strongest support we've verified for any stove.",
           chooseIf: "you want a small stove with the maker's support in writing",
         },
         {
-          id: "H24",
+          id: "D084",
           label: "The long-running classic",
           verdict:
             "Norwegian cast iron in a compact box stove, a long-running Jøtul design, in a version certified to the EPA's 2020 standard. We haven't verified Jøtul's warranty yet, which keeps it below the Morsø.",
@@ -468,13 +468,13 @@ const woodStoves: PieceListPage = {
         "Listed at UK prices. We haven't yet confirmed US versions or EPA certification for these, so for now they're for UK homes.",
       picks: [
         {
-          id: "H22",
+          id: "D082",
           label: "Ten years, with servicing",
           verdict:
-            "A cast-iron stove for wood or other solid fuels, with a 10-year warranty as long as it's serviced every year. Made in Norway, per the retailer; we're confirming.",
+            "A cast-iron stove for wood or other solid fuels. Dovre’s 10-year UK extension requires an authorized retailer, registration, qualifying installation and annual servicing.",
         },
         {
-          id: "H21",
+          id: "D081",
           label: "Cooks as well as heats",
           verdict:
             "A British cast-iron cook stove, made in Barnoldswick, that heats the room and cooks from the same fire. Its shorter warranty puts it below the Dovre.",
@@ -494,7 +494,7 @@ const woodStoves: PieceListPage = {
     id: "at-a-glance",
     heading: "All seven, side by side",
     intro: "What we've verified for each stove so far.",
-    ids: ["H23", "H24", "D079", "H19", "H22", "H21", "D078"],
+    ids: ["D083", "D084", "D079", "H19", "D082", "D081", "D078"],
     fields: ["material", "madeIn", "warranty", "price", "standard"],
   },
   guide: [
@@ -543,7 +543,7 @@ const woodStoves: PieceListPage = {
     {
       question: "Morsø or Jøtul?",
       answer:
-        "Both are Scandinavian cast iron with long histories. On what we've verified, Morsø ranks higher: it publishes 10 years on the castings and parts for 10 years after a model is discontinued, and we haven't verified Jøtul's warranty yet. As listed, the Morsø 1410 is $1,900 and the Jøtul F 602 V3, certified to the EPA's 2020 standard, is $2,045.",
+        "Both are Scandinavian cast iron with long histories. On what we've verified, Morsø ranks higher: it publishes 10 years on the castings and parts for up to 10 years after a model is discontinued, and we haven't verified Jøtul's warranty yet. As listed, the Morsø 1410 is $1,900 and the Jøtul F 602 V3, certified to the EPA's 2020 standard, is $2,045.",
     },
     {
       question: "Does a new wood stove need to be EPA-certified?",
@@ -555,7 +555,7 @@ const woodStoves: PieceListPage = {
   image: "cat-hearth-modern-stove",
   motif: "soapstone",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-06",
 };
 
 const kitchen: PieceListPage = {
@@ -804,7 +804,7 @@ const fireplaceTools: PieceListPage = {
             "Two iron andirons in a vintage iron finish, with Pilgrim's limited lifetime warranty. Pilgrim specifies that the rear supports sit beneath a separate burn grate.",
         },
         {
-          id: "H20",
+          id: "D080",
           label: "To hand down",
           verdict:
             "Hand-forged iron with ring tops, the top of Ponderosa Forge's range on our list, made in Sisters, Oregon. We haven't verified the warranty yet.",
@@ -943,7 +943,7 @@ const fireplaceTools: PieceListPage = {
   care: ["forged-iron"],
   motif: "forged",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-06",
 };
 
 export const BIFL_LISTS: PieceListPage[] = [castIronSkillets, doorHardware, woodStoves, kitchen, fireplaceTools];

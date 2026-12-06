@@ -3480,5 +3480,262 @@
     "checkedAt": "2026-12-05",
     "addedAt": "2026-12-05",
     "makerBase": "New Hampshire, USA"
+  },
+  {
+    "id": "D080",
+    "name": "Ring Andirons",
+    "maker": "Ponderosa Forge",
+    "retailer": "Ponderosa Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "19 in. high × 11½ in. wide × 20 in. deep",
+    "price": "$1,575.00",
+    "availability": "in-production",
+    "availabilityNote": "The forge lists the andirons for sale with an Add to Cart button.",
+    "productUrl": "https://ponderosaforge.com/ring-andirons/",
+    "line": "Forged ring andirons, 20 inches deep.",
+    "why": "Ponderosa Forge’s Ring Andirons combine ring tops, twisted sections and scrolled details. They can be paired with the forge’s separately sold andiron grate.",
+    "facts": [
+      "The uprights and supports combine forged twists, tapers and scrolls.",
+      "The forge lists the set at 19 inches high, 11½ inches wide and 20 inches deep.",
+      "The optional Andiron Grate has its own listing and is sold separately."
+    ],
+    "form": "Ring-topped andirons with visible forged scrollwork.",
+    "sources": [
+      {
+        "url": "https://ponderosaforge.com/ring-andirons/",
+        "label": "Ponderosa Forge product page",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://ponderosaforge.com/terms-conditions/",
+        "label": "Ponderosa Forge ordering and shipping terms",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "makerBase": "Oregon, USA"
+  },
+  {
+    "id": "D081",
+    "name": "Bakeheart Cook Stove",
+    "maker": "ESSE",
+    "retailer": "Stoves Online (UK)",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside",
+      "kitchen"
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "900 mm high × 500 mm wide × 600 mm deep",
+    "price": "£3,455.00",
+    "availability": "in-production",
+    "availabilityNote": "Stoves Online lists the Bakeheart in stock and accepts orders.",
+    "productUrl": "https://www.stovesonline.co.uk/wood_burning_stoves/Esse-Bakeheart-Stoves.html",
+    "line": "A cast-iron heater with a graduated hob and 32-litre oven.",
+    "why": "The ESSE Bakeheart combines a room heater, a graduated hob and a baking oven in one wood-fired cast-iron body. The oven holds 32 litres.",
+    "facts": [
+      "The graduated hob spans 190°C to 300°C according to ESSE.",
+      "The 32-litre oven measures 350 mm wide, 200 mm high and 450 mm deep inside.",
+      "ESSE lists a 192 kg unit weight and a 5 kW heat output."
+    ],
+    "form": "A wood-fired cooker with a separate oven compartment and a hob above the firebox.",
+    "sources": [
+      {
+        "url": "https://www.stovesonline.co.uk/wood_burning_stoves/Esse-Bakeheart-Stoves.html",
+        "label": "Stoves Online Bakeheart listing",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.esse.com/wood-fired-cook-stoves/bakeheart/",
+        "label": "ESSE Bakeheart specifications",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.esse.com/wp-content/themes/esse/downloads/guides-and-manuals/cookers/bakeheart-warmheart.pdf",
+        "label": "ESSE Bakeheart and Warmheart manual",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.esse.com/united-states/",
+        "label": "ESSE company location",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "makerBase": "UK",
+    "madeIn": "Barnoldswick, UK",
+    "priceNote": "UK retailer price including VAT.",
+    "warranty": "2-year manufacturing-defect guarantee",
+    "warrantyStatus": "partial",
+    "worthKnowing": "This is a UK listing. US EPA certification and a US selling price are unverified.",
+    "warrantyReason": "The two-year guarantee covers manufacturing defects when supplied by an ESSE Specialist. ESSE requires registration within one month of installation."
+  },
+  {
+    "id": "D082",
+    "name": "250 Multi-fuel Stove",
+    "maker": "Dovre",
+    "retailer": "Woodburner Warehouse (UK)",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "455 mm wide × 560 mm high × 405 mm deep",
+    "price": "£1,789.00",
+    "availability": "in-production",
+    "availabilityNote": "Woodburner Warehouse lists the DV-250 for sale with an Add to Cart button.",
+    "productUrl": "https://www.woodburnerwarehouse.co.uk/dovre-250-mfr-multi-fuel-stove.html",
+    "line": "A cast-iron stove with a riddling grate and a choice of flue exit.",
+    "why": "Dovre’s cast-iron 250 Multi-fuel Stove has a riddling grate and accepts wood or other solid fuels specified by the maker. The DV-250 can vent from the top or the rear.",
+    "facts": [
+      "Dovre identifies the matt-black multi-fuel model as DV-250.",
+      "The collar accepts a 125 mm flue and can exit through the top or rear.",
+      "Dovre lists 33 cm as the maximum log length for this model."
+    ],
+    "form": "A compact cast-iron stove with a glazed front and cast side panels.",
+    "sources": [
+      {
+        "url": "https://www.woodburnerwarehouse.co.uk/dovre-250-mfr-multi-fuel-stove.html",
+        "label": "Woodburner Warehouse DV-250 listing",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://dovre.co.uk/appliance/250-multi-fuel-wood-burning-stove/",
+        "label": "Dovre model and specifications",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://dovre.co.uk/solid-fuel-extended-warranty/",
+        "label": "Dovre UK solid-fuel warranty",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "priceNote": "UK retailer sale price for the stove without the optional smoke control kit.",
+    "warranty": "10-year extended UK warranty with conditions",
+    "warrantyStatus": "pass",
+    "warrantyReason": "Dovre requires purchase from an authorized retailer, registration, qualifying installation and annual servicing. Coverage from years two to ten is parts only.",
+    "warrantyBadge": "10-year extended UK warranty",
+    "worthKnowing": "This is a UK listing. US EPA certification and a US selling price are unverified."
+  },
+  {
+    "id": "D083",
+    "name": "Morsø 1410 (squirrel sides)",
+    "maker": "Morsø",
+    "retailer": "Moscow & Pullman Building Supply",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "27¾ in. high × 15⅜ in. wide × 14½ in. deep",
+    "price": "$1,900.00",
+    "availability": "in-production",
+    "availabilityNote": "Moscow & Pullman Building Supply lists the 1410 B in stock, with local pickup or delivery.",
+    "productUrl": "https://mbspbs.com/p/morso-1410-b-wood-stove-1000-sq-ft/M1410",
+    "line": "A compact cast-iron radiant stove with squirrel reliefs.",
+    "why": "The Morsø 1410 B is a small radiant cast-iron stove with squirrel reliefs on its sides. It has a riddling grate and a separate ash tray.",
+    "facts": [
+      "The maker lists a gross weight of 215 pounds for the US 1410 B.",
+      "Morsø lists a spare-parts drawing specific to the North American 1410 B.",
+      "The castings guarantee covers manufacturing and material defects for ten years."
+    ],
+    "form": "A compact radiant stove with decorative cast side panels.",
+    "sources": [
+      {
+        "url": "https://mbspbs.com/p/morso-1410-b-wood-stove-1000-sq-ft/M1410",
+        "label": "Moscow & Pullman Building Supply listing",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://morsoe.com/us/product/indoor/wood-burning-stove/p1410_us",
+        "label": "Morsø US 1410 B model and specifications",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://morsoe.com/us/customer-service/indoor/warrantystoves",
+        "label": "Morsø United States and Canada warranty",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "makerBase": "Denmark",
+    "warranty": "10-year castings guarantee",
+    "warrantyStatus": "pass",
+    "warrantyReason": "Morsø covers casting material and manufacturing defects for ten years and lists spare-parts support for up to ten years after model discontinuation.",
+    "warrantyBadge": "10-year castings guarantee"
+  },
+  {
+    "id": "D084",
+    "name": "Jøtul F 602 V3",
+    "maker": "Jøtul",
+    "retailer": "Casual Furniture World",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "25¼ in. high × 12⅝ in. wide × 21¼ in. deep",
+    "price": "$2,045.00",
+    "availability": "in-production",
+    "availabilityNote": "Casual Furniture World’s matte-black variant was available to order on its product page and in its Shopify data.",
+    "productUrl": "https://casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove",
+    "line": "A 12⅝-inch-wide cast-iron stove.",
+    "why": "The Jøtul F 602 V3 is a compact cast-iron stove only 12⅝ inches wide. This version uses Jøtul’s Fusion combustion system.",
+    "facts": [
+      "Jøtul lists the stove at 160 pounds and 25¼ inches high.",
+      "The retailer identifies the matte-black stove as part 351810.",
+      "The front-loading firebox takes logs up to 16 inches long, according to the retailer."
+    ],
+    "form": "A narrow, front-loading cast-iron box stove.",
+    "sources": [
+      {
+        "url": "https://casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove",
+        "label": "Casual Furniture World product page",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove.js",
+        "label": "Casual Furniture World variant and price data",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.jotul.com/us/products/wood-stoves/jotul-f-602-v3",
+        "label": "Jøtul US model and specifications",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "makerBase": "Norway",
+    "madeIn": "Norway"
   }
 ]

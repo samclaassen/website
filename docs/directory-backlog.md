@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 400 | 78 | 288 | 34 |
+| piece | 405 | 83 | 288 | 34 |
 | hub | 76 | 63 | 13 | 0 |
-| period-guide | 48 | 12 | 36 | 0 |
+| period-guide | 48 | 27 | 21 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **634** | **154** | **446** | **34** |
+| **all** | **639** | **174** | **431** | **34** |
 
 ## Entries
 
@@ -200,21 +200,21 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 167 | - | period-guide | Which mortise lock and trim suit a Colonial house? | live |
 | 168 | - | period-guide | Which mortise lock and trim suit a Federal house? | live |
 | 169 | - | period-guide | Which mortise lock and trim suit an Art Deco house? | live |
-| 170 | - | period-guide | Which cabinet and drawer pulls suit a Victorian kitchen? | planned |
-| 171 | - | period-guide | Which cabinet and drawer pulls suit a Craftsman kitchen? | planned |
-| 172 | - | period-guide | Which cabinet and drawer pulls suit a Colonial Revival kitchen? | planned |
-| 173 | - | period-guide | Which cabinet and drawer pulls suit a Colonial kitchen? | planned |
-| 174 | - | period-guide | Which cabinet and drawer pulls suit a Federal kitchen? | planned |
-| 175 | - | period-guide | Which cabinet and drawer pulls suit a Art Deco kitchen? | planned |
-| 176 | - | period-guide | Which hinges suit a Victorian house? | planned |
-| 177 | - | period-guide | Which hinges suit a Craftsman house? | planned |
-| 178 | - | period-guide | Which hinges suit a Colonial Revival house? | planned |
-| 179 | - | period-guide | Which hinges suit a Colonial house? | planned |
-| 180 | - | period-guide | Which hinges suit a Federal house? | planned |
-| 181 | - | period-guide | Which hinges suit a Art Deco house? | planned |
-| 182 | - | period-guide | Which knockers and mail slots suit a Victorian front door? | planned |
-| 183 | - | period-guide | Which knockers and mail slots suit a Craftsman front door? | planned |
-| 184 | - | period-guide | Which knockers and mail slots suit a Colonial Revival front door? | planned |
+| 170 | - | period-guide | Which cabinet and drawer pulls suit a Victorian kitchen? | live |
+| 171 | - | period-guide | Which cabinet and drawer pulls suit a Craftsman kitchen? | live |
+| 172 | - | period-guide | Which cabinet and drawer pulls suit a Colonial Revival kitchen? | live |
+| 173 | - | period-guide | Which cabinet and drawer pulls suit a Colonial kitchen? | live |
+| 174 | - | period-guide | Which cabinet and drawer pulls suit a Federal kitchen? | live |
+| 175 | - | period-guide | Which cabinet and drawer pulls suit an Art Deco kitchen? | live |
+| 176 | - | period-guide | Which hinges suit a Victorian house? | live |
+| 177 | - | period-guide | Which hinges suit a Craftsman house? | live |
+| 178 | - | period-guide | Which hinges suit a Colonial Revival house? | live |
+| 179 | - | period-guide | Which hinges suit a Colonial house? | live |
+| 180 | - | period-guide | Which hinges suit a Federal house? | live |
+| 181 | - | period-guide | Which hinges suit an Art Deco house? | live |
+| 182 | - | period-guide | Which knockers and mail slots suit a Victorian front door? | live |
+| 183 | - | period-guide | Which knockers and mail slots suit a Craftsman front door? | live |
+| 184 | - | period-guide | Which knockers and mail slots suit a Colonial Revival front door? | live |
 | 185 | - | period-guide | Which knockers and mail slots suit a Colonial front door? | planned |
 | 186 | - | period-guide | Which knockers and mail slots suit a Federal front door? | planned |
 | 187 | - | period-guide | Which knockers and mail slots suit a Art Deco front door? | planned |
@@ -665,3 +665,8 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 632 | D077 | piece | Urban Forge — Meadow Tool Set, 5 pc | live |
 | 633 | D078 | piece | Charnwood — Country 4 Wood Stove | live |
 | 634 | D079 | piece | Woodstock Soapstone — Fireview Soapstone Stove | live |
+| 635 | D080 | piece | Ponderosa Forge — Ring Andirons | live |
+| 636 | D081 | piece | ESSE — Bakeheart Cook Stove | live |
+| 637 | D082 | piece | Dovre — 250 Multi-fuel Stove | live |
+| 638 | D083 | piece | Morsø — Morsø 1410 (squirrel sides) | live |
+| 639 | D084 | piece | Jøtul — Jøtul F 602 V3 | live |

@@ -18,37 +18,6 @@
       "fireside"
     ]
   },
-  "H20": {
-    "objectType": "andirons",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H21": {
-    "objectType": "stoves-and-ranges",
-    "rooms": [
-      "fireside",
-      "kitchen"
-    ]
-  },
-  "H22": {
-    "objectType": "stoves-and-ranges",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H23": {
-    "objectType": "stoves-and-ranges",
-    "rooms": [
-      "fireside"
-    ]
-  },
-  "H24": {
-    "objectType": "stoves-and-ranges",
-    "rooms": [
-      "fireside"
-    ]
-  },
   "H25": {
     "objectType": "hearth-accessories",
     "rooms": [
