@@ -96,60 +96,6 @@ const RAW: Raw[] = [
     form: "A soapstone-and-iron wood stove in a traditional shape.",
   },
   {
-    id: "H20", name: "Ring Andirons", maker: "Ponderosa Forge", makerBase: "Oregon, USA",
-    retailer: "Ponderosa Forge", tier: "P", price: "$1,575", material: "Hand-forged iron",
-    family: "forged", kind: "tool", matBadge: "Hand-forged iron",
-    aff: ["none"], url: "https://ponderosaforge.com/ring-andirons/",
-    line: "Hand-forged iron andirons with ring tops.",
-    why: "Ponderosa Forge's ring andirons are hand-forged iron, the top of the Oregon forge's range on our list.",
-    form: "Ring-topped andirons, a classic forged design.",
-  },
-  {
-    id: "H21", name: "Bakeheart Cook Stove", maker: "ESSE", makerBase: "UK",
-    retailer: "Stoves Online (UK)", tier: "P", price: "~£3,045", priceNote: "Approximate UK price.",
-    material: "Cast iron", family: "cast-iron", kind: "stove", matBadge: "Cast iron",
-    flag: "2-year warranty; US EPA status",
-    worth: "The warranty is 2 years, and we haven't confirmed US EPA certification or a US price.",
-    aff: ["none"], url: "https://www.stovesonline.co.uk/wood_burning_stoves/Esse-Bakeheart-Stoves.html",
-    line: "A British cast-iron cook stove.",
-    why: "ESSE, a British stove maker, makes the Bakeheart, a cast-iron cook stove that heats the room and cooks from the same fire.",
-    form: "The wood-fired cook stove, the old heart of the kitchen.",
-  },
-  {
-    id: "H22", name: "250 Multi-fuel Stove", maker: "Dovre",
-    retailer: "Stoves Online (UK)", tier: "P", price: "~£1,675", priceNote: "Approximate UK price.",
-    material: "Cast iron", family: "cast-iron", kind: "stove", matBadge: "Cast iron",
-    flag: "US EPA status and US price", worth: "We haven't confirmed US EPA certification or a US price.",
-    aff: ["none"], url: "https://www.stovesonline.co.uk/wood_burning_stoves/Dovre-250-stoves.html",
-    line: "A cast-iron stove for wood or other solid fuels.",
-    why: "Dovre's 250 is a cast-iron stove that burns wood or other solid fuels. It's listed at its UK price while we confirm a US version.",
-    form: "A traditional cast-iron box stove.",
-  },
-  {
-    id: "H23", name: "Morsø 1410 (squirrel sides)", maker: "Morsø", makerBase: "Denmark",
-    retailer: "The Firebird", tier: "P", price: "$1,900", material: "Cast iron, EPA-approved",
-    family: "cast-iron", kind: "stove", matBadge: "Cast iron",
-    aff: ["none"], url: "https://thefirebird.com/products/morso-1410-radiant-wood-stove",
-    line: "Danish cast iron, with squirrels cast into the sides.",
-    why: "Morsø, the Danish foundry, casts the 1410 with squirrel side panels, and it's EPA-approved for US homes. It carries a 10-year warranty on the castings, and Morsø keeps parts for 10 years after a model is discontinued.",
-    form: "A small cast-iron stove with decorative cast side panels.",
-    checks: {
-      solid: { status: "pass", reason: "Cast iron, EPA-approved.", badge: "Cast iron" },
-    },
-  },
-  {
-    id: "H24", name: "Jøtul F 602 V3", maker: "Jøtul", makerBase: "Norway",
-    retailer: "Casual Furniture World", tier: "P", price: "$2,045", material: "Cast iron, EPA 2020",
-    family: "cast-iron", kind: "stove", matBadge: "Cast iron",
-    aff: ["none"], url: "https://casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove", isNew: true,
-    line: "Norwegian cast iron, certified to EPA 2020.",
-    why: "Jøtul, the Norwegian foundry, makes the F 602 in cast iron, and this version meets the EPA's 2020 standard. The F 602 is a long-running Jøtul design.",
-    form: "A compact cast-iron box stove.",
-    checks: {
-      solid: { status: "pass", reason: "Cast iron, EPA 2020 certified.", badge: "Cast iron" },
-    },
-  },
-  {
     id: "H25", name: "RF70 Solid Brass Double Rail Fender", maker: "Fireplace Treatments", makerBase: "USA",
     retailer: "Fireplace Treatments", tier: "P", price: "from $1,800", priceNote: "Made to order; final price by custom quote.",
     material: "100% solid brass, handmade", family: "brass", kind: "hardware", matBadge: "100% solid brass",
@@ -679,7 +625,6 @@ interface MakerFacts {
   badge?: string;
 }
 
-const PONDEROSA: MakerFacts = { madeIn: "Sisters, Oregon, USA" };
 const LODGE: MakerFacts = {
   madeIn: "USA",
   warranty: "Lodge \"Made Right\" limited lifetime warranty",
@@ -750,27 +695,6 @@ const FACTS: Record<string, MakerFacts> = {
     warranty: "Written warranty; length not yet verified",
     reason: "HearthStone has a written warranty; we haven't verified its length yet.",
   },
-  H20: PONDEROSA,
-  H21: {
-    madeIn: "Barnoldswick, UK",
-    warranty: "2 years",
-    w: "partial",
-    reason: "A 2-year warranty, shorter than we'd like. US EPA status not yet confirmed.",
-  },
-  H22: {
-    madeIn: "Norway, per the retailer (not yet confirmed)",
-    warranty: "10 years on solid-fuel stoves (requires annual servicing)",
-    w: "pass",
-    reason: "10-year warranty on solid-fuel stoves, as long as the stove is serviced every year.",
-    badge: "10-year warranty",
-  },
-  H23: {
-    warranty: "10 years on the castings; parts for 10 years after discontinuation",
-    w: "pass",
-    reason: "10 years on the castings, and parts for 10 years after a model is discontinued.",
-    badge: "10-year castings warranty",
-  },
-  H24: { madeIn: "Norway" },
   H25: { madeIn: "Hand crafted in USA" },
 
   // Kitchen

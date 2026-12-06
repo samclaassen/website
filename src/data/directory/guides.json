@@ -583,5 +583,754 @@
     ],
     "checkedAt": "2026-12-05",
     "addedAt": "2026-12-05"
+  },
+  {
+    "slug": "victorian-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit a Victorian kitchen?",
+    "answer": "For a late-Victorian kitchen, use a patterned bin pull on drawers where the surviving hardware supports it. If the cupboards have working turn latches, keep them and let the drawer pulls carry the ornament.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Late-Victorian motifs",
+            "text": "The Preservation Artisans Guild records Aesthetic Movement drawer and latch designs with stylized plants and birds. It also distinguishes the rectangular turns of Victorian cabinet latches from the more oblong turns seen in the 1920s.",
+            "sourceUrl": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+            "sourceLabel": "Preservation Artisans Guild"
+          },
+          {
+            "label": "Shallow bin pull",
+            "text": "House of Antique Hardware’s floral reproduction projects 5/8 inch from the drawer face. Test a sample on the heaviest drawer, where finger clearance matters most.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/floral-victorian-bin-pull",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Check the drawers and cupboard doors separately",
+        "steps": [
+          "Look for outlines left by bin pulls on the drawers and keeper marks on the cupboard frames.",
+          "If a drawer still has a pull, try it under load before copying its profile across the room.",
+          "On a molded drawer front, check the entire outline of the new cup against the flat wood."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+        "label": "Preservation Artisans Guild",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/floral-victorian-bin-pull",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "pieces": [
+      "D010"
+    ]
+  },
+  {
+    "slug": "craftsman-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit a Craftsman kitchen?",
+    "answer": "For a Craftsman kitchen with square-edged cabinets, start with a straight Mission bar pull with flared feet. Set one against the stile first, since the feet can extend well beyond the screw holes.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "A Mission bar from an antique original",
+            "text": "House of Antique Hardware’s cast-brass bar has pyramid feet. Its 3-inch screw spacing sits inside a 3¾-inch overall length, and the handle projects 1 1/16 inches.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/handles-brass-mission-3",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "Dating the kitchen",
+            "text": "The Preservation Artisans Guild describes plainer hardware around the turn of the century and cautions that the kitchen can date from a different period than the house.",
+            "sourceUrl": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+            "sourceLabel": "Preservation Artisans Guild"
+          }
+        ]
+      },
+      {
+        "heading": "Check the width of the stile",
+        "steps": [
+          "Lay a 3¾-inch paper template on the frame of a cupboard door and trace the full width of the feet.",
+          "Try opening adjoining doors to check that a projecting bar clears the next handle.",
+          "Compare the template with an intact pull before choosing the finish."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/handles-brass-mission-3",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+        "label": "Preservation Artisans Guild",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "pieces": [
+      "D012"
+    ]
+  },
+  {
+    "slug": "colonial-revival-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit a Colonial Revival kitchen?",
+    "answer": "For a Colonial Revival kitchen, use a single-post oval pull where a drawer already has one centered hole and enough room for the plate. A surviving matching latch or knob is a better guide for the cupboard doors.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Single-post oval plate",
+            "text": "House of Antique Hardware’s Colonial Revival pull sets a center rosette in a stamped-brass oval and uses a separate cast handle. The plate is 3 inches wide and 1½ inches high.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "A clue in older cabinetry",
+            "text": "The Preservation Artisans Guild notes that the 1920s saw more glass bridge handles and knobs, with clear glass most common. Surviving glass pulls can help date a set of cabinets.",
+            "sourceUrl": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+            "sourceLabel": "Preservation Artisans Guild"
+          }
+        ]
+      },
+      {
+        "heading": "See what the single mounting hole can support",
+        "steps": [
+          "Look behind the drawer front for one centered screw or a second filled hole.",
+          "Trace the oval plate on paper and make sure it sits within the drawer’s flat panel.",
+          "Check whether the new post seats securely in the existing hole before using any larger screw."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+        "label": "Preservation Artisans Guild",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "colonial-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit a Colonial kitchen?",
+    "answer": "Choose simple iron pulls for working cupboards in an early Colonial-style kitchen. On a late-18th-century chest or hutch adapted for kitchen storage, a Chippendale bail can suit a drawer wide enough for its shaped backplate.",
+    "periods": [
+      "colonial"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Iron for working cupboards",
+            "text": "House of Antique Hardware’s early New England collection groups iron pulls with strap hinges and simple latches. The maker also describes decorative heart and bean tips on early forged hardware.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "A broad dress-furniture backplate",
+            "text": "The maker’s late-18th-century Chippendale reproduction is cut from brass sheet. Its backplate measures 4½ inches wide by 3⅜ inches high around posts on 3-inch centers.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/victorian-hardware-chippendale-3",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Distinguish cupboard joinery from furniture",
+        "steps": [
+          "Look for the fastener marks that go with the iron hinges and keepers already on the working cupboards.",
+          "On a furniture drawer, check that a shaped plate will sit flat between the drawer’s upper and lower edges.",
+          "Try lifting the bail through its full travel to check that it clears the drawer above."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/victorian-hardware-chippendale-3",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "pieces": [
+      "D009"
+    ]
+  },
+  {
+    "slug": "federal-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit a Federal kitchen?",
+    "answer": "For a kitchen designed to read like Federal furniture, try a two-post Hepplewhite bail on a sideboard-style drawer. Make room for the whole stamped plate, especially on short drawers with a raised edge.",
+    "periods": [
+      "federal"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Sunburst and beading",
+            "text": "The Federal-style pull from House of Antique Hardware has a stamped sunburst plate with a beaded border and cast-brass posts. Its plate is 2¾ inches high even though the posts sit 3 inches apart horizontally.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/federal-drawer-pulls-medium-hepplewhite-double-post",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Size the full plate before ordering",
+        "steps": [
+          "Draw a 3¾-by-2¾-inch rectangle around the proposed pull and place it on the drawer front.",
+          "Check that neither the plate nor the moving bail touches a raised edge.",
+          "Repeat the layout on the shortest drawer before committing to one plate size."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/federal-drawer-pulls-medium-hepplewhite-double-post",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "pieces": [
+      "D030"
+    ]
+  },
+  {
+    "slug": "art-deco-kitchen-cabinet-pulls",
+    "kind": "period-guide",
+    "question": "Which cabinet and drawer pulls suit an Art Deco kitchen?",
+    "answer": "For a 1930s Art Deco kitchen, choose a stepped or longitudinally grooved bridge pull. A curved reproduction can run horizontally on a drawer and vertically on a cupboard, provided it clears the neighboring doors.",
+    "periods": [
+      "art-deco"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Stepped brass reproduction",
+            "text": "House of Antique Hardware recasts a vintage curved pull in solid brass. It measures 4½ inches overall across 4-inch screw centers and projects 7/8 inch.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/vintage-drawer-pulls-and-knobs-art-deco-4",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "Other 1930s materials",
+            "text": "The Preservation Artisans Guild describes lengthwise grooves in chrome pulls and records Bakelite as another material that allowed new handle forms and colors in the 1930s.",
+            "sourceUrl": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+            "sourceLabel": "Preservation Artisans Guild"
+          }
+        ]
+      },
+      {
+        "heading": "Test a bridge pull in both positions",
+        "steps": [
+          "Look for two original screw holes and measure between their centers.",
+          "Rotate a template to the vertical position on a cupboard stile and check the stepped ends clear the molding.",
+          "Open the cupboard toward its neighbor to check the projection at the point where the pulls pass each other."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/vintage-drawer-pulls-and-knobs-art-deco-4",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.preservationartisans.org/2013/08/19/appropriate-cabinet-hardware-for-your-period-home/",
+        "label": "Preservation Artisans Guild",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "victorian-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit a Victorian house?",
+    "answer": "On a late-Victorian door with decorative hinges, match a surviving leaf and finial before choosing a replacement. A steeple-tip hinge can extend several inches beyond the mortise, so check the full height.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "An Aesthetic pattern from the 1870s",
+            "text": "House of Antique Hardware dates the abstract pattern on its cast-brass hinge to the 1870s. The square leaves are 3½ inches high and 5/32 inch thick, while the finials bring the assembly to 6⅜ inches.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/3-5-Premium-Aesthetic-Movement-Hinge",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Measure the leaf and finials independently",
+        "steps": [
+          "Trace the parts of the old leaves that fit into the door edge and jamb.",
+          "Check the leaf thickness against the depth of both mortises so the faces can sit flush.",
+          "On a partly open door, hold a full-height template beside the barrel to check clearance for both tips."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/3-5-Premium-Aesthetic-Movement-Hinge",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "craftsman-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit a Craftsman house?",
+    "answer": "For a Craftsman door with visible ball tips, match the existing barrel first and choose a restrained hammered leaf if that finish fits the room. Use the open width and leaf thickness to match the old recess.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Hammered leaf with round tips",
+            "text": "House of Antique Hardware’s Craftsman hinge uses a cast-brass leaf with a hammered surface and oiled-bronze finish. The leaf is 2 inches wide and ⅛ inch thick, and the knuckle is 7/16 inch across.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/4-1-2-inch-arts-and-crafts-ball-tipped-door-hinge",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "Straps at the entry",
+            "text": "Arts & Crafts Homes distinguishes functional entry straps from decorative straps and illustrates the latter as a separate choice from the hardware that carries the door.",
+            "sourceUrl": "https://artsandcraftshomes.com/exteriors/hardware-at-the-entry",
+            "sourceLabel": "Arts & Crafts Homes"
+          }
+        ]
+      },
+      {
+        "heading": "Identify the hardware that carries the door",
+        "steps": [
+          "Open the door and check whether its load rests on butt hinges at the jamb or on exposed straps.",
+          "Compare the barrel diameter and position with a neighboring intact hinge.",
+          "Order by the leaf measurements and fastener pattern, then check the tips against the trim."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/4-1-2-inch-arts-and-crafts-ball-tipped-door-hinge",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://artsandcraftshomes.com/exteriors/hardware-at-the-entry",
+        "label": "Arts & Crafts Homes",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "colonial-revival-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit a Colonial Revival house?",
+    "answer": "For a Colonial Revival house, match the hinge mounting already on the door. A visible heart-tip strap suits an early New England revival treatment with a rim latch, while a door with recessed hinge outlines calls for a matching butt hinge.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "The revival of early ironwork",
+            "text": "House of Antique Hardware traces renewed interest in forged early American fittings to the Colonial Revival of the 1920s and 1930s. The collection pairs a heart-tip interior strap hinge with an early-style rim latch.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "A reversible iron strap",
+            "text": "The maker offers the forged heart-tip strap in four lengths with a loose pin and a reversible pad for full- or half-surface fitting.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+            "sourceLabel": "House of Antique Hardware heart-tip strap hinge"
+          },
+          {
+            "label": "A recessed alternative",
+            "text": "The same maker dates its loose-pin ball-tip pattern to the late 19th century. The 3½-inch reproduction has ⅛-inch extruded-brass leaves and an attached finial on the removable pin.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/category-1/Door-Hardware/finish/Copper,Iron",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Read the jamb before copying a revival pattern",
+        "steps": [
+          "Look for a broad surface outline and fastener marks across the door face, or narrow recesses at the edge.",
+          "Check whether the lock on the door is a surface-mounted rim latch before pairing it with a strap.",
+          "When replacing a recessed hinge, compare the barrel position at the jamb with the original."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+        "label": "House of Antique Hardware heart-tip strap hinge",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/category-1/Door-Hardware/finish/Copper,Iron",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "colonial-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit a Colonial house?",
+    "answer": "On a Colonial house, match a surviving wrought-iron H-L or strap hinge to the opening it serves. Colonial Williamsburg records both forms in one house, with H-L hinges on interior doors and T straps at a rear entry.",
+    "periods": [
+      "colonial"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Wrought-iron hardware at the Brush-Everard House",
+            "text": "Colonial Williamsburg’s hardware schedule records original 14-inch H-L hinges on door 102 between the hall and southwest room. Door 106 from the rear hall to the court retains old wrought-iron T straps.",
+            "sourceUrl": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1578.xml",
+            "sourceLabel": "Colonial Williamsburg architectural report"
+          },
+          {
+            "label": "A cupboard-sized H-L reproduction",
+            "text": "The surface-mounted House of Antique Hardware pair is only 3 inches high by 3 5/16 inches wide, so it gives the form at cupboard scale.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/surface-mounted-hinges-forged-iron",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Use the old fastener marks",
+        "steps": [
+          "Photograph exposed hinge outlines before scraping paint or filling screw holes.",
+          "Measure the full wing across the face of the door and the available width on the frame.",
+          "Check how the hinge is inset or offset with the door closed, especially on a cupboard with face-mounted hardware."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1578.xml",
+        "label": "Colonial Williamsburg architectural report",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/surface-mounted-hinges-forged-iron",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06",
+    "pieces": [
+      "D029"
+    ]
+  },
+  {
+    "slug": "federal-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit a Federal house?",
+    "answer": "A mortised butt hinge is a documented option for an interior Federal-style stair door. In a house with several building phases, use the door and frame as evidence, since an earlier door may have been rehung in a later opening.",
+    "periods": [
+      "federal"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "A Federal-style stair door in Alexandria",
+            "text": "The Murray-Dick-Fawcett House report records the Federal-style stair door hung on butt hinges and distinguishes it from every other door in the house. Investigators think the earlier stair door was moved to the Southeast Chamber entrance into the same passage.",
+            "sourceUrl": "https://media.alexandriava.gov/content/oha/20240419MDFFinalHSR.pdf#page=196",
+            "sourceLabel": "City of Alexandria historic structure report, p. 196"
+          },
+          {
+            "label": "Dating the stair work",
+            "text": "Investigators found machine-made nails with hand-finished heads on the lower steps, consistent with a date from about 1790 through the 1830s. The report links the stair alteration to the addition of the east passage.",
+            "sourceUrl": "https://media.alexandriava.gov/content/oha/20240419MDFFinalHSR.pdf#page=196",
+            "sourceLabel": "City of Alexandria historic structure report, p. 196"
+          }
+        ]
+      },
+      {
+        "heading": "Compare the two sides of the opening",
+        "steps": [
+          "Trace the top and bottom hinge recesses on both the door and the jamb.",
+          "Look for filled recesses or empty fastener holes that may show the door has been rehung.",
+          "Fit the replacement to the legible mortise and check that the hinge barrel clears the casing."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://media.alexandriava.gov/content/oha/20240419MDFFinalHSR.pdf",
+        "label": "City of Alexandria historic structure report, p. 196",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "art-deco-hinges",
+    "kind": "period-guide",
+    "question": "Which hinges suit an Art Deco house?",
+    "answer": "For Art Deco cabinetry with flush-fitting doors, use a small exposed geometric hinge sized to the original footprint. On a room door, look for a hinge with a faceted barrel if the surviving trim uses the same geometry.",
+    "periods": [
+      "art-deco"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "A flush cabinet hinge",
+            "text": "HardwareSource ties its surface-mounted brass pattern to 1930s cabinets and furniture. Model 1580 measures 1½ inches high and 2¼ inches across when open.",
+            "sourceUrl": "https://www.hardwaresource.com/products/art-deco-hinge",
+            "sourceLabel": "HardwareSource"
+          },
+          {
+            "label": "Facets at room-door scale",
+            "text": "H. Theophile illustrates a faceted Art Deco lever and thumbturn with an octagonal hinge. The example carries the same geometry across separate pieces of hardware.",
+            "sourceUrl": "https://www.htheophile.com/knowledge-base/art-deco-hardware",
+            "sourceLabel": "H. Theophile"
+          }
+        ]
+      },
+      {
+        "heading": "Distinguish flush cabinet fit from room-door fit",
+        "steps": [
+          "Hold a straightedge across the cabinet opening to see where the closed door sits in relation to its frame.",
+          "On a cabinet, test the open hinge footprint on both wood faces and match the screw marks.",
+          "On a room door, measure the mortise and check how far the visible barrel projects beside the trim."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hardwaresource.com/products/art-deco-hinge",
+        "label": "HardwareSource",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.htheophile.com/knowledge-base/art-deco-hardware",
+        "label": "H. Theophile",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "victorian-front-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "question": "Which knockers and mail slots suit a Victorian front door?",
+    "answer": "For an ornate late-Victorian front door, a rope-bordered brass knocker or a cast letter plate with floral relief can complement surviving trim. Match the slot’s original cutout and choose a knocker that can strike a flat field.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Rope-bordered knocker",
+            "text": "House of Antique Hardware’s Victorian-style solid-brass rope knocker is 7⅝ inches high by 3⅞ inches wide. Its full footprint matters when the center panel is bounded by raised molding.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "A letter slot based on a circa-1900 original",
+            "text": "House of Antique Hardware reproduces a neoclassical letter plate with garlands and floral accents in lacquered cast iron. The opening is sized for standard letters, so larger items need folding.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/Cast-Iron-Neo-Classical-Letter-Slot",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Check the flat space and the letter opening",
+        "steps": [
+          "Trace the knocker outline and check the striker sits on flat wood when the ring is released.",
+          "Unscrew a surviving slot plate to measure the opening in the wood as well as the visible opening.",
+          "Pass a typical envelope through a cardboard mock-up of the replacement opening."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/Cast-Iron-Neo-Classical-Letter-Slot",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "craftsman-front-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "question": "Which knockers and mail slots suit a Craftsman front door?",
+    "answer": "For a Craftsman front door, a solid iron or brass knocker and a hammered bungalow mail plate are suitable starting points. If a slot survives, size the insert to its opening before choosing the faceplate.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "Hammered letter plate",
+            "text": "The standard bungalow slot from House of Antique Hardware puts a 7¾-by-1 1/16-inch opening behind a 10 5/16-inch-wide plate. The rear flap is spring-loaded, with the mounting screws concealed.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/letter-slot-for-doors-bungalow-standard",
+            "sourceLabel": "House of Antique Hardware"
+          },
+          {
+            "label": "Reachable knocker",
+            "text": "Arts & Crafts Homes illustrates a Rejuvenation Art Nouveau knocker on Craftsman and revival entries and suggests placing a knocker 4 to 5 feet up on an 80-inch door.",
+            "sourceUrl": "https://artsandcraftshomes.com/exteriors/hardware-at-the-entry",
+            "sourceLabel": "Arts & Crafts Homes"
+          }
+        ]
+      },
+      {
+        "heading": "Measure the mail slot from both faces",
+        "steps": [
+          "Measure the old cutout and the thickness of the door where the screws pass through.",
+          "Trace the plate and check whether the interior flap can swing past the molding.",
+          "Try the knocker position at a comfortable reach where the striker can land flat."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/letter-slot-for-doors-bungalow-standard",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://artsandcraftshomes.com/exteriors/hardware-at-the-entry",
+        "label": "Arts & Crafts Homes",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "colonial-revival-front-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "question": "Which knockers and mail slots suit a Colonial Revival front door?",
+    "answer": "Use a compact cast-brass knocker on the flat center of a Colonial Revival entry door. If the door already has a mail opening, fit a plain brass plate over that opening and check that the interior flap clears the trim.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "Examples to compare",
+        "rows": [
+          {
+            "label": "A narrow cast-brass knocker",
+            "text": "Liz’s Antique Hardware lists a Colonial Revival example 6¾ inches high and 2¾ inches wide. That narrow footprint is useful when the entry has a small flat field.",
+            "sourceUrl": "https://lahardware.com/product/colonial-revival-door-knocker/",
+            "sourceLabel": "Liz’s Antique Hardware"
+          },
+          {
+            "label": "An interior flap for a hall entry",
+            "text": "House of Antique Hardware’s magazine-size solid-brass mail slot has a flap on both sides. The maker describes the inner flap as a way to screen the opening from a living room or hall.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/Solid-Brass-Magazine-Size-Mail-Slot-with-Interior-Flap",
+            "sourceLabel": "House of Antique Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Check the center field and the existing cutout",
+        "steps": [
+          "Measure the flat field between the door’s raised profiles and check room for the moving knocker.",
+          "On a door with a mail slot, compare the visible opening with the rough cutout behind it.",
+          "Open the rear flap by hand and check it clears the inside molding."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lahardware.com/product/colonial-revival-door-knocker/",
+        "label": "Liz’s Antique Hardware",
+        "checkedAt": "2026-12-06"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/Solid-Brass-Magazine-Size-Mail-Slot-with-Interior-Flap",
+        "label": "House of Antique Hardware",
+        "checkedAt": "2026-12-06"
+      }
+    ],
+    "checkedAt": "2026-12-06",
+    "addedAt": "2026-12-06"
   }
 ]
