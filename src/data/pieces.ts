@@ -108,15 +108,6 @@ const RAW: Raw[] = [
 
   // ───────────────────────────── Kitchen ─────────────────────────────
   {
-    id: "K1", name: "12\" Classic Skillet", maker: "Lodge", makerBase: "USA",
-    retailer: "Lodge Cast Iron", tier: "A", price: "$29.90", material: "Cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
-    aff: ["confirmed", "Impact"], url: "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet",
-    line: "The everyday American cast-iron skillet.",
-    why: "Lodge has cast iron in the USA for more than a century, and its 12-inch skillet is the plainest form of it: one piece of cast iron. It costs less than most nonstick pans and, looked after, will outlast them.",
-    form: "The classic round skillet.",
-  },
-  {
     id: "K2", name: "USA Enamel Dutch Oven", maker: "Lodge", makerBase: "USA",
     retailer: "Lodge Cast Iron", tier: "A", price: "$124.95", material: "Enameled cast iron",
     family: "enameled-cast-iron", kind: "cookware", matBadge: "Enameled cast iron",
@@ -127,24 +118,6 @@ const RAW: Raw[] = [
     form: "The round lidded Dutch oven.",
   },
   {
-    id: "K3", name: "No. 10 Skillet", maker: "Smithey", makerBase: "USA",
-    retailer: "Smithey", tier: "A", price: "$180", material: "Polished cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
-    aff: ["likely", "FlexOffers"], url: "https://smithey.com/products/no-10-cast-iron-skillet",
-    line: "Polished smooth, the way skillets used to be.",
-    why: "Smithey polishes the cooking surface of its No. 10 smooth, the way American skillets were finished before the 1950s. It's one piece of cast iron with nothing to wear out.",
-    form: "The classic No. 10 skillet with a polished cooking surface.",
-  },
-  {
-    id: "K4", name: "No. 10 Skillet", maker: "Field Company", makerBase: "USA",
-    retailer: "Field Company", tier: "A", price: "$215", material: "Light cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
-    aff: ["confirmed", "Awin"], url: "https://fieldcompany.com/products/no-10-cast-iron-skillet",
-    line: "Cast iron, made lighter for everyday lifting.",
-    why: "Field Company makes its No. 10 in a lighter cast iron than most modern skillets, so it's easier to lift every day. It's still one piece of solid iron.",
-    form: "The classic No. 10 skillet.",
-  },
-  {
     id: "K5", name: "10\" Skillet", maker: "FINEX", makerBase: "USA",
     retailer: "FINEX", tier: "A", price: "$200", material: "Machined cast iron",
     family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
@@ -152,26 +125,6 @@ const RAW: Raw[] = [
     line: "Machined-smooth cast iron from the USA.",
     why: "FINEX, a US maker, machines the cooking surface of its 10-inch skillet smooth. Underneath, it's plain cast iron, seasoned rather than coated.",
     form: "A cast-iron skillet with a machined cooking surface.",
-  },
-  {
-    id: "K6", name: "Mineral B Fry Pan", maker: "de Buyer", makerBase: "France",
-    retailer: "de Buyer USA", tier: "A", price: "$105", material: "Carbon steel",
-    family: "carbon-steel", kind: "cookware", matBadge: "Carbon steel",
-    aff: ["confirmed", "UpPromote", "10% commission"], url: "https://www.debuyer-usa.com/products/mineral-b-fry-pan",
-    line: "French carbon steel, a professional kitchen staple.",
-    why: "de Buyer, in France, makes the Mineral B from carbon steel. It seasons like cast iron but is lighter, which is why carbon-steel pans are a fixture in professional kitchens.",
-    form: "The French carbon-steel fry pan.",
-  },
-  {
-    id: "K7", name: "26cm Iron Frypan", maker: "Solidteknics", makerBase: "Australia",
-    retailer: "Solidteknics", tier: "A", price: "$161", material: "One-piece wrought iron",
-    family: "carbon-steel", kind: "cookware", matBadge: "One-piece wrought iron",
-    aff: ["confirmed", undefined, "8% commission; product images included for affiliates"],
-    imageRights: "Affiliate program includes product images (program not yet joined).",
-    url: "https://solidteknics.com/en-us/products/26cm-iron-frypan",
-    line: "One piece of wrought iron, handle and all.",
-    why: "Solidteknics, an Australian maker, forms this frying pan from a single piece of wrought iron, so there are no rivets or joints to loosen. Season it like cast iron.",
-    form: "A plain frying pan, made in a single piece.",
   },
   {
     id: "K8", name: "Maple Board R-Series", maker: "John Boos", makerBase: "USA",
@@ -625,13 +578,6 @@ interface MakerFacts {
   badge?: string;
 }
 
-const LODGE: MakerFacts = {
-  madeIn: "USA",
-  warranty: "Lodge \"Made Right\" limited lifetime warranty",
-  w: "pass",
-  reason: "Lodge's \"Made Right\" limited lifetime warranty.",
-  badge: "Limited lifetime warranty",
-};
 const SMITHEY: MakerFacts = { madeIn: "USA", warranty: "Lifetime guarantee", w: "pass", badge: "Lifetime guarantee" };
 const BOOS: MakerFacts = {
   madeIn: "USA (domestic and imported materials)",
@@ -698,37 +644,7 @@ const FACTS: Record<string, MakerFacts> = {
   H25: { madeIn: "Hand crafted in USA" },
 
   // Kitchen
-  K1: { ...LODGE, warranty: "\"Made Right\" limited lifetime" },
-  K2: {
-    warranty: "Limited lifetime, including enamel chipping provisions",
-    w: "pass",
-    reason: "Limited lifetime warranty, with provisions for enamel chipping.",
-    badge: "Limited lifetime warranty",
-  },
-  K3: SMITHEY,
   K13: SMITHEY,
-  K4: { madeIn: "USA", warranty: "Lifetime warranty", w: "pass", badge: "Lifetime warranty" },
-  K5: {
-    madeIn: "USA",
-    warranty: "\"Guaranteed Good Forever\" (repair or replace)",
-    w: "pass",
-    reason: "FINEX's \"Guaranteed Good Forever\": they repair or replace it.",
-    badge: "Guaranteed good forever",
-  },
-  K6: {
-    madeIn: "France",
-    warranty: "Lifetime warranty (per product data)",
-    w: "pass",
-    reason: "Lifetime warranty, per the product data.",
-    badge: "Lifetime warranty",
-  },
-  K7: {
-    madeIn: "Sydney, Australia",
-    warranty: "\"Multi-century warranty\"",
-    w: "pass",
-    reason: "Solidteknics offers a \"multi-century warranty\".",
-    badge: "Multi-century warranty",
-  },
   K8: BOOS,
   K20: BOOS,
   K23: BOOS,

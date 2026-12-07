@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 405 | 83 | 288 | 34 |
+| piece | 410 | 88 | 288 | 34 |
 | hub | 76 | 63 | 13 | 0 |
-| period-guide | 48 | 27 | 21 | 0 |
+| period-guide | 48 | 42 | 6 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **639** | **174** | **431** | **34** |
+| **all** | **644** | **194** | **416** | **34** |
 
 ## Entries
 
@@ -215,21 +215,21 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 182 | - | period-guide | Which knockers and mail slots suit a Victorian front door? | live |
 | 183 | - | period-guide | Which knockers and mail slots suit a Craftsman front door? | live |
 | 184 | - | period-guide | Which knockers and mail slots suit a Colonial Revival front door? | live |
-| 185 | - | period-guide | Which knockers and mail slots suit a Colonial front door? | planned |
-| 186 | - | period-guide | Which knockers and mail slots suit a Federal front door? | planned |
-| 187 | - | period-guide | Which knockers and mail slots suit a Art Deco front door? | planned |
-| 188 | - | period-guide | Which sash locks and lifts suit Victorian windows? | planned |
-| 189 | - | period-guide | Which sash locks and lifts suit Craftsman windows? | planned |
-| 190 | - | period-guide | Which sash locks and lifts suit Colonial Revival windows? | planned |
-| 191 | - | period-guide | Which sash locks and lifts suit Colonial windows? | planned |
-| 192 | - | period-guide | Which sash locks and lifts suit Federal windows? | planned |
-| 193 | - | period-guide | Which sash locks and lifts suit Art Deco windows? | planned |
-| 194 | - | period-guide | Which towel bars and hooks suit a Victorian bathroom? | planned |
-| 195 | - | period-guide | Which towel bars and hooks suit a Craftsman bathroom? | planned |
-| 196 | - | period-guide | Which towel bars and hooks suit a Colonial Revival bathroom? | planned |
-| 197 | - | period-guide | Which towel bars and hooks suit a Colonial bathroom? | planned |
-| 198 | - | period-guide | Which towel bars and hooks suit a Federal bathroom? | planned |
-| 199 | - | period-guide | Which towel bars and hooks suit a Art Deco bathroom? | planned |
+| 185 | - | period-guide | Which knockers and mail slots suit a Colonial front door? | live |
+| 186 | - | period-guide | Which knockers and mail slots suit a Federal front door? | live |
+| 187 | - | period-guide | Which knockers and mail slots suit an Art Deco front door? | live |
+| 188 | - | period-guide | Which sash locks and lifts suit Victorian windows? | live |
+| 189 | - | period-guide | Which sash locks and lifts suit Craftsman windows? | live |
+| 190 | - | period-guide | Which sash locks and lifts suit Colonial Revival windows? | live |
+| 191 | - | period-guide | Which sash locks and lifts suit Colonial windows? | live |
+| 192 | - | period-guide | Which sash locks and lifts suit Federal windows? | live |
+| 193 | - | period-guide | Which sash locks and lifts suit Art Deco windows? | live |
+| 194 | - | period-guide | Which towel bars and hooks suit a Victorian bathroom? | live |
+| 195 | - | period-guide | Which towel bars and hooks suit a Craftsman bathroom? | live |
+| 196 | - | period-guide | Which towel bars and hooks suit a Colonial Revival bathroom? | live |
+| 197 | - | period-guide | Which towel bars and hooks suit a Colonial bathroom? | live |
+| 198 | - | period-guide | Which towel bars and hooks suit a Federal bathroom? | live |
+| 199 | - | period-guide | Which towel bars and hooks suit an Art Deco bathroom? | live |
 | 200 | - | period-guide | Which andirons and fire tools suit a Victorian fireplace? | planned |
 | 201 | - | period-guide | Which andirons and fire tools suit a Craftsman fireplace? | planned |
 | 202 | - | period-guide | Which andirons and fire tools suit a Colonial Revival fireplace? | planned |
@@ -670,3 +670,8 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 637 | D082 | piece | Dovre — 250 Multi-fuel Stove | live |
 | 638 | D083 | piece | Morsø — Morsø 1410 (squirrel sides) | live |
 | 639 | D084 | piece | Jøtul — Jøtul F 602 V3 | live |
+| 640 | D085 | piece | Lodge — 12" Classic Skillet | live |
+| 641 | D086 | piece | Smithey — No. 10 Skillet | live |
+| 642 | D087 | piece | Field Company — No. 10 Skillet | live |
+| 643 | D088 | piece | de Buyer — Mineral B Fry Pan | live |
+| 644 | D089 | piece | Solidteknics — 26cm Iron Frypan | live |
