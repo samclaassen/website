@@ -54,7 +54,7 @@ const underHundred: PieceListPage = {
       heading: "The gifts",
       picks: [
         {
-          id: "K1",
+          id: "D085",
           label: "For anyone who cooks",
           verdict:
             "One piece of American cast iron that passes all five tests. Nonstick wears out in a few years; this gets better every time it's used.",
@@ -123,7 +123,7 @@ const underHundred: PieceListPage = {
   motif: "cast-iron",
   budget: { max: 100 },
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const underTwoFifty: PieceListPage = {
@@ -146,7 +146,7 @@ const underTwoFifty: PieceListPage = {
       heading: "The gifts",
       picks: [
         {
-          id: "K6",
+          id: "D088",
           label: "For the cook who wants what restaurants use",
           verdict:
             "French carbon steel, a fixture in professional kitchens: it seasons like cast iron and is lighter to handle. Lifetime warranty, per the product data.",
@@ -176,13 +176,13 @@ const underTwoFifty: PieceListPage = {
             "Canvas and riveted leather from Duluth Pack in Minnesota. Both soften with use and can be mended rather than thrown away.",
         },
         {
-          id: "K7",
+          id: "D089",
           label: "For the cook who has everything",
           verdict:
             "A frying pan formed from a single piece of wrought iron, handle and all, with what Solidteknics calls a \"multi-century warranty\".",
         },
         {
-          id: "K3",
+          id: "D086",
           label: "For a cast-iron lover",
           verdict:
             "Polished smooth, the way American skillets were finished before the 1950s. Made in the USA, with a lifetime guarantee.",
@@ -194,7 +194,7 @@ const underTwoFifty: PieceListPage = {
             "Machined smooth in the USA and backed by FINEX's \"Guaranteed Good Forever\": it will repair or replace the pan.",
         },
         {
-          id: "K4",
+          id: "D087",
           label: "For someone who finds cast iron heavy",
           verdict:
             "Cast in a lighter iron than most modern skillets, so it's easier to lift every day. Made in the USA, with a lifetime warranty.",
@@ -233,7 +233,7 @@ const underTwoFifty: PieceListPage = {
   motif: "carbon-steel",
   budget: { min: 100, max: 250 },
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const forTheCook: PieceListPage = {
@@ -256,7 +256,7 @@ const forTheCook: PieceListPage = {
       heading: "Under $100",
       picks: [
         {
-          id: "K1",
+          id: "D085",
           label: "The skillet",
           verdict:
             "One piece of American cast iron that passes all five tests. It costs less than most nonstick pans and, looked after, outlasts them all.",
@@ -274,7 +274,7 @@ const forTheCook: PieceListPage = {
       heading: "$100 to $300",
       picks: [
         {
-          id: "K6",
+          id: "D088",
           label: "The professional's pan",
           verdict: "French carbon steel: it seasons like cast iron, is lighter to handle, and is a fixture in professional kitchens.",
         },
@@ -284,13 +284,13 @@ const forTheCook: PieceListPage = {
           verdict: "Wild cherry from a Pennsylvania workshop. Cherry darkens with age.",
         },
         {
-          id: "K3",
+          id: "D086",
           label: "The polished skillet",
           verdict:
             "Smoothed the way American skillets were finished before the 1950s. Made in the USA, with a lifetime guarantee.",
         },
         {
-          id: "K4",
+          id: "D087",
           label: "The lighter skillet",
           verdict: "Lighter cast iron than most modern skillets. Made in the USA, with a lifetime warranty.",
         },
@@ -368,7 +368,7 @@ const forTheCook: PieceListPage = {
   motif: "copper",
   allowGbp: true,
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const newHome: PieceListPage = {
@@ -439,7 +439,7 @@ const newHome: PieceListPage = {
           verdict: "A solid hard maple board, 1½ inches thick, from John Boos.",
         },
         {
-          id: "K1",
+          id: "D085",
           label: "For the first dinner",
           verdict: "The Lodge 12-inch cast-iron skillet: all five tests, and a pan the house will keep.",
         },
@@ -504,7 +504,7 @@ const newHome: PieceListPage = {
   image: "hero-brass-knob",
   motif: "bronze",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const splurge: PieceListPage = {

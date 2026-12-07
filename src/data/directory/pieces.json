@@ -3737,5 +3737,232 @@
     "addedAt": "2026-12-06",
     "makerBase": "Norway",
     "madeIn": "Norway"
+  },
+  {
+    "id": "D085",
+    "name": "12\" Classic Skillet",
+    "maker": "Lodge",
+    "retailer": "Lodge Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "18 in. long × 12.56 in. wide × 2.25 in. high",
+    "price": "$29.90",
+    "availability": "in-production",
+    "availabilityNote": "The 12-inch L10SK3 was available to order on the maker’s US store.",
+    "productUrl": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+    "line": "The L10SK3, Lodge’s 12-inch seasoned skillet.",
+    "why": "Lodge’s 12-inch Classic Skillet weighs 7.69 pounds and comes seasoned with vegetable oil. The 18-inch overall length includes the handle.",
+    "facts": [
+      "The 12-inch L10SK3 weighs 7.69 pounds.",
+      "Lodge lists the overall height as 2.25 inches and the overall width as 12.56 inches."
+    ],
+    "form": "A round seasoned-iron skillet with an integral handle.",
+    "makerBase": "USA",
+    "madeIn": "USA",
+    "priceNote": "Sale price for L10SK3. Lodge lists the regular price as $36.95.",
+    "affiliate": "confirmed",
+    "warranty": "Lodge Made Right limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+        "label": "Lodge product listing",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet.js",
+        "label": "Lodge product data and availability",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "D086",
+    "name": "No. 10 Skillet",
+    "maker": "Smithey",
+    "retailer": "Smithey",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Polished cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Polished cast iron",
+    "dimensions": "10 in. at top, 9 in. cooking surface, 2 in. deep",
+    "price": "$180",
+    "availability": "in-production",
+    "availabilityNote": "The standard skillet was available to order directly from Smithey.",
+    "productUrl": "https://smithey.com/products/no-10-cast-iron-skillet",
+    "line": "A 10-inch skillet with a 9-inch polished cooking surface.",
+    "why": "Smithey’s No. 10 Skillet has a 9-inch cooking surface and a 2-inch depth. It ships pre-seasoned with grapeseed oil.",
+    "facts": [
+      "The No. 10 measures 16.5 inches from handle to handle.",
+      "Smithey lists the pan at approximately 6.7 pounds."
+    ],
+    "form": "A round polished cast-iron skillet with a helper handle.",
+    "makerBase": "USA",
+    "madeIn": "USA",
+    "affiliate": "likely",
+    "warranty": "Lifetime guarantee",
+    "warrantyStatus": "pass",
+    "sources": [
+      {
+        "url": "https://smithey.com/products/no-10-cast-iron-skillet",
+        "label": "Smithey product listing",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "D087",
+    "name": "No. 10 Skillet",
+    "maker": "Field Company",
+    "retailer": "Field Company",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Seasoned cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Machined cast iron",
+    "dimensions": "11 5/8 in. top diameter, 9 3/4 in. cooking surface",
+    "price": "$215",
+    "availability": "in-production",
+    "availabilityNote": "The single No. 10 skillet was available to order directly from Field Company.",
+    "productUrl": "https://fieldcompany.com/products/no-10-cast-iron-skillet",
+    "line": "A six-pound No. 10 with an 11 5/8-inch rim.",
+    "why": "Field Company’s No. 10 skillet weighs 6 pounds and measures 11 5/8 inches across the rim. Its cooking surface is 9 3/4 inches across.",
+    "facts": [
+      "The No. 10 is 11 5/8 inches wide at the rim and 9 3/4 inches across the cooking surface.",
+      "Field casts the skillet from recycled iron in green-sand molds."
+    ],
+    "form": "A vintage-numbered cast-iron skillet with a continuous pouring rim.",
+    "makerBase": "USA",
+    "madeIn": "USA",
+    "affiliate": "confirmed",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "sources": [
+      {
+        "url": "https://fieldcompany.com/products/no-10-cast-iron-skillet",
+        "label": "Field Company product listing",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "D088",
+    "name": "Mineral B Fry Pan",
+    "maker": "de Buyer",
+    "retailer": "de Buyer USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Carbon steel",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "10.25 in. nominal diameter for the checked variant",
+    "price": "$105.00",
+    "availability": "in-production",
+    "availabilityNote": "The 10.25-inch size was available to order on de Buyer’s US store.",
+    "productUrl": "https://www.debuyer-usa.com/products/mineral-b-fry-pan?variant=44550751977730",
+    "line": "The 10.25-inch size of de Buyer’s bare-steel fry pan.",
+    "why": "De Buyer’s 10.25-inch MINERAL B skillet combines a bare carbon-steel cooking surface with a beeswax finish for shipment. The cooking surface develops seasoning during use.",
+    "facts": [
+      "The checked 10.25-inch pan is maker reference 5610.26.",
+      "De Buyer specifies a steel composition of 99 percent iron and 1 percent carbon for this pan."
+    ],
+    "form": "A round, bare carbon-steel frying pan in the French style.",
+    "makerBase": "France",
+    "madeIn": "France",
+    "affiliate": "confirmed",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "warrantyReason": "The maker lists a lifetime warranty for this product in its product data.",
+    "sources": [
+      {
+        "url": "https://www.debuyer-usa.com/products/mineral-b-fry-pan?variant=44550751977730",
+        "label": "de Buyer product listing",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.debuyer-usa.com/products/mineral-b-fry-pan.js",
+        "label": "de Buyer product data and availability",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07"
+  },
+  {
+    "id": "D089",
+    "name": "26cm Iron Frypan",
+    "maker": "Solidteknics",
+    "retailer": "Solidteknics",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "One-piece wrought iron",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Wrought iron",
+    "dimensions": "26 cm inner rim, 21 cm stove contact surface, 52.2 cm overall",
+    "price": "$227.23",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s US storefront and variant data listed the 26 cm pan as available to order.",
+    "productUrl": "https://solidteknics.com/en-us/products/26cm-iron-frypan",
+    "line": "A seamless 26 cm wrought-iron pan from Sydney.",
+    "why": "Solidteknics forms the 26 cm AUS-ION frypan from one 3 mm sheet of wrought iron. The pan has a 21 cm stove contact area and weighs 1.6 kg.",
+    "facts": [
+      "The bowl is 4 cm high and holds 1.75 litres.",
+      "The 26 cm measurement is taken at the inner top rim. The pan spans 52.2 cm including its handle."
+    ],
+    "form": "A round frying pan formed with its handle from one sheet of iron.",
+    "makerBase": "Australia",
+    "madeIn": "Sydney, Australia",
+    "affiliate": "confirmed",
+    "warranty": "Multi-century warranty",
+    "warrantyStatus": "pass",
+    "sources": [
+      {
+        "url": "https://solidteknics.com/en-us/products/26cm-iron-frypan",
+        "label": "Solidteknics product listing",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://solidteknics.com/en-us/products/26cm-iron-frypan.js",
+        "label": "Solidteknics US product data and availability",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07"
   }
 ]

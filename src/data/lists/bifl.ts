@@ -25,14 +25,14 @@ const castIronSkillets: PieceListPage = {
       heading: "Cast-iron skillets",
       picks: [
         {
-          id: "K1",
+          id: "D085",
           label: "The one to buy first",
           verdict:
             "One piece of American cast iron, covered by Lodge's \"Made Right\" limited lifetime warranty, for $29.90. Lodge leaves the cooking surface as cast, lightly textured rather than polished, and the seasoning fills it in with use. The other cast-iron skillets here cost six to seven times as much and won't last any longer.",
           chooseIf: "you want one skillet for life and would rather spend the difference on a Dutch oven",
         },
         {
-          id: "K3",
+          id: "D086",
           label: "Polished smooth",
           verdict:
             "Smithey polishes the cooking surface of its No. 10 smooth, the way American skillets were finished before the 1950s: the closest thing here to a good vintage pan, new. Made in the USA, with a lifetime guarantee. The $180 buys the finish, not a longer life.",
@@ -46,7 +46,7 @@ const castIronSkillets: PieceListPage = {
           chooseIf: "you like a machined finish and a guarantee that names the remedy",
         },
         {
-          id: "K4",
+          id: "D087",
           label: "Lighter to lift",
           verdict:
             "Field Company casts its No. 10 in a lighter cast iron than most modern skillets, which matters when the pan comes off the stove every day. Made in the USA, with a lifetime warranty. At $215 it's the most expensive skillet here.",
@@ -61,14 +61,14 @@ const castIronSkillets: PieceListPage = {
         "Not cast iron, but the same idea: bare iron with no coating, seasoned with oil and used for life. These pans are thinner and lighter than cast iron and heat up faster.",
       picks: [
         {
-          id: "K6",
+          id: "D088",
           label: "The professional's pan",
           verdict:
             "French carbon steel, the fixture of professional kitchens: it seasons like cast iron but is lighter and quicker to heat. Lifetime warranty, per the product data. At $105, the least expensive pan here after the Lodge.",
           chooseIf: "you fry and sear a lot and want a lighter pan",
         },
         {
-          id: "K7",
+          id: "D089",
           label: "One piece, no rivets",
           verdict:
             "Formed from a single piece of wrought iron, handle and all, so there are no rivets or joints to loosen, and backed by what Solidteknics calls a \"multi-century warranty\". Made in Sydney, Australia.",
@@ -89,7 +89,7 @@ const castIronSkillets: PieceListPage = {
     heading: "Smithey vs. Lodge vs. Field Company",
     intro:
       "The three American skillets people most often weigh against each other. All three are one piece of cast iron made in the USA, all three verify all five of our tests, and all three can be scrubbed back and re-seasoned if they ever rust. The differences are the surface, the weight and the price.",
-    ids: ["K1", "K3", "K4"],
+    ids: ["D085", "D086", "D087"],
     fields: ["price", "madeIn", "warranty", "standard"],
     rows: [
       {
@@ -180,7 +180,7 @@ const castIronSkillets: PieceListPage = {
   image: "hero-cast-iron-skillet",
   motif: "cast-iron",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const doorHardware: PieceListPage = {
@@ -580,7 +580,7 @@ const kitchen: PieceListPage = {
         "The first piece to buy. We rank seven iron pans in [the best cast-iron skillets to buy for life](/buy-it-for-life/cast-iron-skillets); this is the one to start with.",
       picks: [
         {
-          id: "K1",
+          id: "D085",
           label: "Start here",
           verdict:
             "One piece of American cast iron that passes all five tests, with Lodge's \"Made Right\" limited lifetime warranty, for $29.90. Nothing else in the kitchen does as much, for as long, for as little.",
@@ -750,7 +750,7 @@ const kitchen: PieceListPage = {
   image: "cat-kitchen-copper-saucepan",
   motif: "copper",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-07",
 };
 
 const fireplaceTools: PieceListPage = {

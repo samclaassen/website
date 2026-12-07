@@ -24,43 +24,13 @@
       "fireside"
     ]
   },
-  "K1": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
   "K2": {
     "objectType": "dutch-ovens-and-braisers",
     "rooms": [
       "kitchen"
     ]
   },
-  "K3": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K4": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
   "K5": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K6": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K7": {
     "objectType": "skillets",
     "rooms": [
       "kitchen"

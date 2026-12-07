@@ -1332,5 +1332,787 @@
     ],
     "checkedAt": "2026-12-06",
     "addedAt": "2026-12-06"
+  },
+  {
+    "slug": "colonial-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "periods": [
+      "colonial"
+    ],
+    "answer": "A plain iron ring or bow suits a restrained Colonial front door. Keep a sound door intact if it has no mail opening, and use a separate mailbox where your delivery arrangement permits.",
+    "sections": [
+      {
+        "heading": "Iron knockers and letter-size openings",
+        "rows": [
+          {
+            "label": "Forged bow knocker",
+            "text": "Old World Hardware’s Colonial Iron Door Knocker has a thick wrought-iron bow and a backplate with pointed ends. Use the plate outline to check whether the piece will clear the door’s molding.",
+            "sourceUrl": "https://www.oldworldhardware.com/product/colonial-iron-door-knocker/",
+            "sourceLabel": "Old World Hardware’s Colonial Iron Door Knocker"
+          },
+          {
+            "label": "Check postal dimensions first",
+            "text": "For US delivery through the door, USPS requires an opening at least 1½ by 7 inches and the bottom of the slot at least 30 inches above the floor.",
+            "sourceUrl": "https://www.usps.com/manage/mailboxes.htm",
+            "sourceLabel": "USPS door-slot installation guidance"
+          }
+        ]
+      },
+      {
+        "heading": "Read the door before drilling",
+        "steps": [
+          "Look for filled holes or a shadow left by the old knocker and photograph the marks with a ruler.",
+          "Check that the bow can strike its plate without contacting a raised panel or its molding.",
+          "If the old door has no slot, ask the local post office whether a wall box can serve the address."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oldworldhardware.com/product/colonial-iron-door-knocker/",
+        "label": "Old World Hardware’s Colonial Iron Door Knocker",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.usps.com/manage/mailboxes.htm",
+        "label": "USPS door-slot installation guidance",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which knockers and mail slots suit a Colonial front door?"
+  },
+  {
+    "slug": "federal-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "periods": [
+      "federal"
+    ],
+    "answer": "An eagle-form brass knocker can suit a Federal front door when the stile has enough flat space for the wings. If the door already takes mail, look for a plate that fits the existing opening and let the knocker carry the ornament.",
+    "sections": [
+      {
+        "heading": "An eagle knocker and a later neoclassical slot",
+        "rows": [
+          {
+            "label": "Documented eagle form",
+            "text": "Eldred’s catalogued a first-half-of-the-19th-century brass eagle knocker measuring 6¼ inches in both directions. It retained cut-off original hand-turned posts alongside replacement mounting posts.",
+            "sourceUrl": "https://www.eldreds.com/auction-lot/federal-period-brass-eagle-form-door-knocker-moun_4ae4a26b8d",
+            "sourceLabel": "Eldred’s lot record"
+          },
+          {
+            "label": "Check a later reproduction against the opening",
+            "text": "House of Antique Hardware’s garlanded neoclassical mail slot reproduces a circa-1900 original. Its 9¾-inch face surrounds a 5⅜-by-1-inch opening, which is smaller than USPS’s door-slot minimum.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/Cast-Iron-Neo-Classical-Letter-Slot",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "US delivery requirement",
+            "text": "USPS specifies a minimum clear opening of 7 inches wide by 1½ inches high.",
+            "sourceUrl": "https://www.usps.com/manage/mailboxes.htm",
+            "sourceLabel": "USPS door-slot installation guidance"
+          }
+        ]
+      },
+      {
+        "heading": "Mock up the wings and the plate",
+        "steps": [
+          "Cut a paper outline at the listed width and hold it against the flat face of the door.",
+          "Trace the existing opening across both faces before comparing cover plates. Measure the opening separately from the plate."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eldreds.com/auction-lot/federal-period-brass-eagle-form-door-knocker-moun_4ae4a26b8d",
+        "label": "Eldred’s lot record",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/Cast-Iron-Neo-Classical-Letter-Slot",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.usps.com/manage/mailboxes.htm",
+        "label": "USPS door-slot installation guidance",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which knockers and mail slots suit a Federal front door?"
+  },
+  {
+    "slug": "art-deco-door-knockers-mail-slots",
+    "kind": "period-guide",
+    "periods": [
+      "art-deco"
+    ],
+    "answer": "Choose a narrow geometric knocker or a letter plate with a stepped outline for an Art Deco front door. On a door with fluted trim or narrow glazing bars, draw the full hardware outline before ordering.",
+    "sections": [
+      {
+        "heading": "A narrow knocker and a broad letter plate",
+        "rows": [
+          {
+            "label": "Aston’s vertical format",
+            "text": "Broughtons lists a 145-by-40 mm Aston Art Deco knocker in polished unlacquered brass. The 40 mm width is a starting point for fitting it beside glass.",
+            "sourceUrl": "https://www.broughtons.com/store/product/63174/aston-door-knocker-art-deco-polished-brass-unlacquered/",
+            "sourceLabel": "Broughtons’ Aston knocker listing"
+          },
+          {
+            "label": "Domino’s front-and-back plate",
+            "text": "Restoration Online lists Domino Brass’s Art Deco MAIL assembly at 240 by 160 mm. The quoted size is for the assembly. Check the separate opening dimensions before using it for mail delivery.",
+            "sourceUrl": "https://www.restorationonline.com.au/domino-art-deco-mail-slotted-front-back-letter-box-plate-opening-240-x-160mm-antique-bronze",
+            "sourceLabel": "Restoration Online’s Domino Brass specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Keep geometric details aligned",
+        "steps": [
+          "Check where the knocker sits relative to narrow bands of glazing or panel trim.",
+          "Measure the existing cutout and the thickness of the stile from both faces.",
+          "Use the letter plate’s drawing to distinguish the visible panel from the usable mail opening."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.broughtons.com/store/product/63174/aston-door-knocker-art-deco-polished-brass-unlacquered/",
+        "label": "Broughtons’ Aston knocker listing",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.restorationonline.com.au/domino-art-deco-mail-slotted-front-back-letter-box-plate-opening-240-x-160mm-antique-bronze",
+        "label": "Restoration Online’s Domino Brass specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which knockers and mail slots suit an Art Deco front door?"
+  },
+  {
+    "slug": "victorian-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "victorian"
+    ],
+    "answer": "Use an Eastlake fastener or a patterned brass finger lift when surviving Victorian window hardware points to that design. Match the existing lock and keeper as a pair so their profiles meet when both sashes are fully closed.",
+    "sections": [
+      {
+        "heading": "Dated patterns and the dimensions that matter",
+        "rows": [
+          {
+            "label": "1870s hook lock",
+            "text": "House of Antique Hardware dates its Eastlake hook lock design to the 1870s. The brass latch sits on a 2-by-1¼-inch base, while its catch is only ⅝ inch wide.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-locks-cast-brass-eastlake-sash",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Late-Victorian fleur-de-lis lift",
+            "text": "The same maker’s cast-brass fleur-de-lis lift has 1-inch screw centers and projects ⅞ inch. Compare both figures when replacing an old finger pull.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/fleur-de-lis-solid-brass-sash-lift",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Save the working half of the assembly",
+        "steps": [
+          "Photograph the lock open and latched before taking it off.",
+          "Take the center-to-center screw spacing from each half and check the height at which the hook meets the keeper.",
+          "Confirm that the lift clears the stool and lower trim when the window is shut."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/window-locks-cast-brass-eastlake-sash",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/fleur-de-lis-solid-brass-sash-lift",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Victorian windows?"
+  },
+  {
+    "slug": "craftsman-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "answer": "A low-profile lift suits a Craftsman window behind an interior shutter or blind. If the meeting rail already carried a combination lock and lift, look for a replacement that uses the same mounting space and leaves enough room for fingers.",
+    "sections": [
+      {
+        "heading": "Two different ways to gain a grip",
+        "rows": [
+          {
+            "label": "Recessed pull behind shutters",
+            "text": "The maker describes this stamped-brass beveled lift as suitable for Craftsman interiors. The visible rim projects just ⅛ inch, while the inset needs a 7⁄16-inch-deep pocket.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-sash-hardware-recessed-lift",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Spring-loaded combination hardware",
+            "text": "The maker’s spring-loaded fitting combines the lift and latch. Its 1½-by-1⅞-inch base sits on the meeting rail, and the lift projects 1⅜ inches.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/forged-bronze-sash-lock-and-lift",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Check both faces of the lower sash",
+        "steps": [
+          "Swing any interior shutters through their full travel and note where they cross the pull.",
+          "Check the existing recess before choosing an inset lift. Keep sound wood and reuse a compatible pocket.",
+          "At the meeting rails, check that the strike and latch reach each other before fastening either part."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/window-sash-hardware-recessed-lift",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/forged-bronze-sash-lock-and-lift",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Craftsman windows?"
+  },
+  {
+    "slug": "colonial-revival-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "colonial-revival"
+    ],
+    "answer": "Start with a traditional brass fastener and a simple surface-mounted finger lift on a Colonial Revival double-hung window. A separate catch and lift let you replace one missing fitting while preserving the other.",
+    "sections": [
+      {
+        "heading": "Simple brass fittings for a double-hung sash",
+        "rows": [
+          {
+            "label": "A traditional lock",
+            "text": "House of Antique Hardware says the design of its Traditional Solid Brass Sash Lock goes back more than a century. The lock is surface mounted and comes in six finishes.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/antique-window-sash-locks-brass",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "A face-mounted finger lift",
+            "text": "The maker’s heavy-duty cast-brass lift is 1 11⁄16 inches wide and projects 1 1⁄16 inches. It can cover a small existing mounting area without cutting a recess.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-lift-heavy-duty-brass",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Match working windows on the same elevation",
+        "steps": [
+          "Look for an intact sash fastener on another window of the same size and compare the base outlines.",
+          "Check the height of the two meeting rails together so the lever can engage its catch.",
+          "Trace the lift’s outline against the bottom rail with the sash shut."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-window-sash-locks-brass",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/window-lift-heavy-duty-brass",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Colonial Revival windows?"
+  },
+  {
+    "slug": "colonial-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "colonial"
+    ],
+    "answer": "Use the surviving fastener or sash hardware scars as a guide on a Colonial window. A plain iron lock and finger lift can suit a Colonial-style replacement sash when the rail is wide enough for them.",
+    "sections": [
+      {
+        "heading": "Plain iron on a sash that can take it",
+        "rows": [
+          {
+            "label": "Check the keeper’s narrow face",
+            "text": "House of Antique Hardware lists a plain cast-iron sash lock in its Colonial styles. Its catch is 9⁄16 inch wide, while the latch needs a 1-inch-wide base.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-latches-iron-sash-lock",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Check the grip at the sill",
+            "text": "The same maker’s antiqued cast-iron finger lift projects 1⅛ inches. Its cast body measures 1 11⁄16 inches wide by 1 5⁄16 inches tall.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-pulls-heavy-duty-iron",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Keep repairable sash",
+            "text": "The National Park Service’s wood-window brief describes restoring existing sash and putting them back into service as part of routine maintenance and stabilization.",
+            "sourceUrl": "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf",
+            "sourceLabel": "National Park Service Preservation Brief 9"
+          }
+        ]
+      },
+      {
+        "heading": "Distinguish the window from its later fittings",
+        "steps": [
+          "Check whether the present sash slides or is hinged before buying fittings.",
+          "Record the screw holes, old paint outlines and any existing lift pocket.",
+          "If the catch sits too close to glass or putty, have the sash examined before drilling."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/window-latches-iron-sash-lock",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/window-pulls-heavy-duty-iron",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.nps.gov/orgs/1739/upload/preservation-brief-09-wood-windows.pdf",
+        "label": "National Park Service Preservation Brief 9",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Colonial windows?"
+  },
+  {
+    "slug": "federal-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "federal"
+    ],
+    "answer": "Repair the original fastener on a Federal-period window wherever it survives. If a later double-hung sash needs hardware, a compact brass fitting with a plain oval or curved outline keeps the addition visually quiet.",
+    "sections": [
+      {
+        "heading": "A practical later fitting for an early house",
+        "rows": [
+          {
+            "label": "An oval lift that sits into the rail",
+            "text": "House of Antique Hardware’s flush cast-brass lift has a ½-inch-deep cup. The visible face measures 3½ inches across. Compare those dimensions with any existing pocket.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/sash-lift",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Documented use of traditional hardware",
+            "text": "Walter Phelps describes supplying traditional solid-brass window hardware to custom wood-window makers. His account distinguishes simple wood-sash fittings from the more ornate mechanisms of the late nineteenth century.",
+            "sourceUrl": "https://www.antiquehomesmagazine.com/reading-room/historic-window-hardware/",
+            "sourceLabel": "Antique Homes, Historic Window Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Record the evidence before choosing a fitting",
+        "steps": [
+          "Check protected faces of the rails for holes or paint outlines that give the original footprint.",
+          "Compare another window with original woodwork before deciding where to fit a new keeper.",
+          "Choose hardware that reuses the old holes or pocket when the dimensions allow."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/sash-lift",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.antiquehomesmagazine.com/reading-room/historic-window-hardware/",
+        "label": "Antique Homes, Historic Window Hardware",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Federal windows?"
+  },
+  {
+    "slug": "art-deco-sash-locks-lifts",
+    "kind": "period-guide",
+    "periods": [
+      "art-deco"
+    ],
+    "answer": "A clean curved latch and a compact brass hook can work on an Art Deco timber sash. Confirm the window type first. A steel casement needs a fastener for a hinged window.",
+    "sections": [
+      {
+        "heading": "A crescent latch on a sliding sash",
+        "rows": [
+          {
+            "label": "Solid-brass crescent catch",
+            "text": "House of Antique Hardware lists its crescent lock among Art Deco-suitable fittings. Its catch is ½ inch deep and 1⅛ inches high, so check both the rail and the clearance above it.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/solid-brass-crescent-sash-lock",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Stamped hook lift",
+            "text": "The maker offers a stamped-brass hook lift for lightweight sashes, based on a beveled design dating to the Victorian era. It screws onto the face of the rail.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/window-sash-hardware-hook-brass",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Different hardware for casements",
+            "text": "The wood-window hardware survey distinguishes sash locks and lifts from the hardware a supplier makes for hinged casements and storm windows.",
+            "sourceUrl": "https://www.antiquehomesmagazine.com/reading-room/historic-window-hardware/",
+            "sourceLabel": "Antique Homes, Historic Window Hardware"
+          }
+        ]
+      },
+      {
+        "heading": "Identify how the window moves",
+        "steps": [
+          "Open the window just enough to see whether it swings or slides.",
+          "Mark the height of the crescent catch on a card and close the sash with the card held at the rail to check clearance.",
+          "If you have a steel casement, use its existing latch and handle arrangement as the pattern for replacement."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/solid-brass-crescent-sash-lock",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/window-sash-hardware-hook-brass",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.antiquehomesmagazine.com/reading-room/historic-window-hardware/",
+        "label": "Antique Homes, Historic Window Hardware",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which sash locks and lifts suit Art Deco windows?"
+  },
+  {
+    "slug": "victorian-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "victorian"
+    ],
+    "answer": "Use a towel bar and hook with matching patterned rosettes in a Victorian-style bathroom when the door trim already carries similar detail. Put the bar where a towel can spread and use the hook for a robe or a towel you need within reach.",
+    "sections": [
+      {
+        "heading": "Lancaster rosettes in two formats",
+        "rows": [
+          {
+            "label": "Forged Lancaster towel bar",
+            "text": "House of Antique Hardware offers the Lancaster rosette bar in nominal lengths of 12, 18, 24 and 30 inches. It includes concealed mounting spindles and metal screw anchors.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-brass-towel-bar-with-lancaster-rosettes",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "A matching post-style hook",
+            "text": "The Lancaster single hook’s base is 2¾ inches across and projects 3⅜ inches from the wall. The maker’s listing showed it sold out when checked. Use its footprint to compare other matching hooks.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-single-hook-lancaster-rosette",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Position the rosettes before drilling",
+        "steps": [
+          "Mark the nominal bar length and then add the distance the rosettes extend beyond the screw centers.",
+          "Stand in front of the basin and test where a hanging towel lands relative to the vanity edge.",
+          "Use the maker’s installation sheet to confirm how the concealed fasteners attach to the wall."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-brass-towel-bar-with-lancaster-rosettes",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-single-hook-lancaster-rosette",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit a Victorian bathroom?"
+  },
+  {
+    "slug": "craftsman-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "answer": "Use an understated forged-iron rail and a simple cast-iron hook in a Craftsman-style bathroom. Put the rail where a full bath towel can hang flat and reserve a small hook for lighter items.",
+    "sections": [
+      {
+        "heading": "Hand-forged and cast examples",
+        "rows": [
+          {
+            "label": "A knotted iron rail",
+            "text": "Urban Forge works the ends of its Knot Iron Towel Bar into a knot and offers nominal lengths of 16, 24 and 32 inches. This is current bath hardware with handworked detail.",
+            "sourceUrl": "https://urbanforge.com/products/rose-bud-artisan-iron-towel-bar",
+            "sourceLabel": "Urban Forge’s Knot Iron Towel Bar"
+          },
+          {
+            "label": "Light-duty cast hook",
+            "text": "House of Antique Hardware describes its small Arts & Crafts cast-iron hook as light duty and suggests it can be mounted alone or in a group.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/small-arts-and-crafts-cast-iron-hook",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Use wall space where you need it",
+        "steps": [
+          "Test the wall length with an unfolded towel so the towel clears trim and nearby cabinet doors.",
+          "Keep a small hook close to the basin for a hand towel and place the main rail outside the door swing.",
+          "Check the wall backing where the bar brackets land."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/rose-bud-artisan-iron-towel-bar",
+        "label": "Urban Forge’s Knot Iron Towel Bar",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/small-arts-and-crafts-cast-iron-hook",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit a Craftsman bathroom?"
+  },
+  {
+    "slug": "colonial-revival-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "colonial-revival"
+    ],
+    "answer": "A towel bar and robe hook on fluted round rosettes suit a Colonial Revival bathroom. In a narrow room, measure the depth of a double rail with towels on it before buying.",
+    "sections": [
+      {
+        "heading": "A fluted rosette in two profiles",
+        "rows": [
+          {
+            "label": "Hudson double rail",
+            "text": "House of Antique Hardware recommends the Hudson line for Colonial Revival interiors. The double rail projects 6⅛ inches, and the 18-inch center-to-center version is 20¼ inches wide overall.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/hudson-double-towel-bar",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "Hudson double hook",
+            "text": "The matching hook is 4¾ inches tall, projects 3½ inches and mounts on a 2¼-inch base. The maker lists four finishes and concealed mounting.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/hudson-double-bath-hook",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Test the depth in a narrow room",
+        "steps": [
+          "Tape a 6⅛-inch strip of card perpendicular to the wall where the double rail would go.",
+          "Swing the door fully and check how much of the passage the hardware and towels would occupy.",
+          "Keep the smaller hook away from the path of the door handle."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/hudson-double-towel-bar",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/hudson-double-bath-hook",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit a Colonial Revival bathroom?"
+  },
+  {
+    "slug": "colonial-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "colonial"
+    ],
+    "answer": "For a modern bathroom in a Colonial house, use a simple round-backed rail and a compact hook where they can be mounted without disturbing original trim. Treat towel fittings as part of the bathroom upgrade and match their finish to the room’s hardware.",
+    "sections": [
+      {
+        "heading": "Modern fittings with plain round bases",
+        "rows": [
+          {
+            "label": "A classic rosette rail",
+            "text": "House of Antique Hardware lists its Classic Rosette bar for Colonial interiors. It is forged from solid brass and uses concealed spindles with metal screw anchors.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/antique-hardware-towel-bar-classic-rosette",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "A compact double hook",
+            "text": "The Classic Rosette double hook is 3⅜ inches wide and projects 2¾ inches. Its circular backplate has a 2¾-inch diameter.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-double-hook-classic-rosette",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Leave the old woodwork clear",
+        "steps": [
+          "Lay out the circular bases on the plaster or tile and keep fasteners clear of old casing and paneling.",
+          "Pick a wall position where the fitted hook has room to hold a towel without pushing it against the door.",
+          "Plan new service hardware on a replaceable surface when you can."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-hardware-towel-bar-classic-rosette",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/reproduction-bathroom-accessories-double-hook-classic-rosette",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit a Colonial bathroom?"
+  },
+  {
+    "slug": "federal-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "federal"
+    ],
+    "answer": "In a modern bathroom in a Federal house, use restrained neoclassical detail, such as ribbon-and-reed rosettes on a towel bar, and keep the hooks simple. Take cues from the room’s surviving trim and furniture when choosing where to put the ornament.",
+    "sections": [
+      {
+        "heading": "A period washstand and a modern rail",
+        "rows": [
+          {
+            "label": "A washstand of the period",
+            "text": "The Met dates a pine Shaker wash stand made in New Lebanon, New York, to 1810–30. It measures 39¼ inches high and documents one way a wash space was furnished at the time.",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/9734",
+            "sourceLabel": "The Met’s Wash Stand collection record"
+          },
+          {
+            "label": "Ribbon and reed for modern use",
+            "text": "House of Antique Hardware classifies its ribbon-and-reed towel bar as Classical. The forged brass bar comes in four nominal lengths and conceals its mounting hardware.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/antique-hardware-brass-towel-bar-with-ribbon-and-reed-rosettes",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Let the existing room set the scale",
+        "steps": [
+          "Compare the size of the rosette with any surviving drawer escutcheons or knobs before adding another decorative detail.",
+          "Use a plain single hook near the door so the towel bar can carry the more detailed pattern.",
+          "If the wall is too narrow for a bar with wide bases, keep the rail and hooks on separate walls."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/9734",
+        "label": "The Met’s Wash Stand collection record",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-hardware-brass-towel-bar-with-ribbon-and-reed-rosettes",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit a Federal bathroom?"
+  },
+  {
+    "slug": "art-deco-bath-towel-bars-hooks",
+    "kind": "period-guide",
+    "periods": [
+      "art-deco"
+    ],
+    "answer": "Use faceted bases or a streamlined rail on an Art Deco bathroom’s towel fittings. For a tiled wall, compare the full width and height of the mounting plates with the tile grid before ordering.",
+    "sections": [
+      {
+        "heading": "Faceted and streamlined options",
+        "rows": [
+          {
+            "label": "Hexagonal end plates",
+            "text": "House of Antique Hardware lists its Edwardian bar among Art Deco fittings. The 18-inch center spacing becomes 20⅝ inches overall because of its hexagonal rosettes.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/edwardian-towel-bar",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          },
+          {
+            "label": "A streamlined double bar",
+            "text": "The Hopewell double bar has minimal rosettes and concealed fittings. Its 1½-inch bases are smaller than the Edwardian bar’s plates, though the double bar projects 5⅞ inches.",
+            "sourceUrl": "https://www.houseofantiquehardware.com/hopewell-double-towel-bar",
+            "sourceLabel": "House of Antique Hardware product specifications"
+          }
+        ]
+      },
+      {
+        "heading": "Lay out the visible plates on the tile grid",
+        "steps": [
+          "Use tape to mark the mounting centers and the outer edges of the bases before locating holes.",
+          "If you add a hook, match its base to the geometry or finish you chose for the bar.",
+          "Confirm the brackets sit flat across the tile and grout before drilling."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/edwardian-towel-bar",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/hopewell-double-towel-bar",
+        "label": "House of Antique Hardware product specifications",
+        "checkedAt": "2026-12-07"
+      }
+    ],
+    "checkedAt": "2026-12-07",
+    "addedAt": "2026-12-07",
+    "question": "Which towel bars and hooks suit an Art Deco bathroom?"
   }
 ]
