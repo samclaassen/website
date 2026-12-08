@@ -90,7 +90,7 @@ const underHundred: PieceListPage = {
             "14.5 lb of enameled cast iron for the stove top. Filled with water, it puts moisture back into dry winter air.",
         },
         {
-          id: "K8",
+          id: "D099",
           label: "For the kitchen counter",
           verdict:
             "Solid hard maple, 1½ inches thick, that can be sanded and re-oiled for decades.",
@@ -123,7 +123,7 @@ const underHundred: PieceListPage = {
   motif: "cast-iron",
   budget: { max: 100 },
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const underTwoFifty: PieceListPage = {
@@ -152,10 +152,10 @@ const underTwoFifty: PieceListPage = {
             "French carbon steel, a fixture in professional kitchens: it seasons like cast iron and is lighter to handle. Lifetime warranty, per the product data.",
         },
         {
-          id: "K9",
+          id: "D100",
           label: "For the everyday cook",
           verdict:
-            "Wild cherry spoons from a Pennsylvania workshop. Cherry darkens with age, and they need nothing more than an occasional oiling.",
+            "Cherry spoons from a Pennsylvania workshop. Cherry darkens with age, and they need nothing more than an occasional oiling.",
         },
         {
           id: "K2",
@@ -233,7 +233,7 @@ const underTwoFifty: PieceListPage = {
   motif: "carbon-steel",
   budget: { min: 100, max: 250 },
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const forTheCook: PieceListPage = {
@@ -262,7 +262,7 @@ const forTheCook: PieceListPage = {
             "One piece of American cast iron that passes all five tests. It costs less than most nonstick pans and, looked after, outlasts them all.",
         },
         {
-          id: "K8",
+          id: "D099",
           label: "The everyday board",
           verdict:
             "Solid hard maple, 1½ inches thick, that can be sanded and re-oiled for decades.",
@@ -279,9 +279,9 @@ const forTheCook: PieceListPage = {
           verdict: "French carbon steel: it seasons like cast iron, is lighter to handle, and is a fixture in professional kitchens.",
         },
         {
-          id: "K9",
+          id: "D100",
           label: "Wooden spoons",
-          verdict: "Wild cherry from a Pennsylvania workshop. Cherry darkens with age.",
+          verdict: "Cherry from a Pennsylvania workshop. Cherry darkens with age.",
         },
         {
           id: "D086",
@@ -307,12 +307,12 @@ const forTheCook: PieceListPage = {
       heading: "$300 and up",
       picks: [
         {
-          id: "K12",
+          id: "D103",
           label: "The French Dutch oven",
           verdict: "Staub's La Cocotte in enameled cast iron, made in France, with a lifetime warranty.",
         },
         {
-          id: "K11",
+          id: "D102",
           label: "The classic Dutch oven",
           verdict:
             "Le Creuset has cast enameled iron in France since 1925, and this is its signature piece. Limited lifetime warranty.",
@@ -368,7 +368,7 @@ const forTheCook: PieceListPage = {
   motif: "copper",
   allowGbp: true,
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const newHome: PieceListPage = {
@@ -419,12 +419,12 @@ const newHome: PieceListPage = {
           verdict: "Smithey's bare-iron Dutch oven, made in the USA, with nothing to chip and a lifetime guarantee.",
         },
         {
-          id: "K12",
+          id: "D103",
           label: "For the registry, in enamel",
-          verdict: "Staub's La Cocotte in French enameled cast iron, with a lifetime warranty.",
+          verdict: "Staub's La Cocotte in French enameled cast iron, with a limited lifetime warranty.",
         },
         {
-          id: "K11",
+          id: "D102",
           label: "The registry classic",
           verdict: "Le Creuset's round Dutch oven, cast in France, where Le Creuset has made enameled iron since 1925.",
         },
@@ -434,7 +434,7 @@ const newHome: PieceListPage = {
           verdict: "An end-grain black walnut block, 2¼ inches thick, that can be sanded and re-oiled for decades.",
         },
         {
-          id: "K8",
+          id: "D099",
           label: "For every day",
           verdict: "A solid hard maple board, 1½ inches thick, from John Boos.",
         },
@@ -504,7 +504,7 @@ const newHome: PieceListPage = {
   image: "hero-brass-knob",
   motif: "bronze",
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const splurge: PieceListPage = {

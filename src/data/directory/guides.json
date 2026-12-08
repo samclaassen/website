@@ -2114,5 +2114,341 @@
     "checkedAt": "2026-12-07",
     "addedAt": "2026-12-07",
     "question": "Which towel bars and hooks suit an Art Deco bathroom?"
+  },
+  {
+    "slug": "victorian-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit a Victorian fireplace?",
+    "answer": "For an Aesthetic Movement fireplace, look for andirons with stylized flowers or foliage and use a simple iron poker and shovel beside them. If the fire surround already has patterned tile, pick one motif from the room to repeat.",
+    "periods": [
+      "victorian"
+    ],
+    "sections": [
+      {
+        "heading": "A sunflower and a modern vine",
+        "rows": [
+          {
+            "label": "Thomas Jeckyll’s sunflower",
+            "text": "The V&A identifies a wrought-iron sunflower with four downward-pointing leaves as an ornament that slotted into an andiron Thomas Jeckyll designed around 1876. The museum once believed it came from the railings of the Japanese Pavilion.",
+            "sourceUrl": "https://collections.vam.ac.uk/item/O7753/andiron-andiron-jeckyll-thomas/",
+            "sourceLabel": "V&A collection record for Jeckyll’s andiron ornament"
+          },
+          {
+            "label": "A modern tool stand with foliage",
+            "text": "Ponderosa Forge coils round steel into tendrils at the hooks of its Vine set. Its rack is about 10 by 16 inches, while the hanging tools take up about 12 by 17 inches.",
+            "sourceUrl": "https://ponderosaforge.com/vine-fireplace-tool-set/",
+            "sourceLabel": "Ponderosa Forge Vine Fireplace Tool Set"
+          }
+        ]
+      },
+      {
+        "heading": "Let the surround set the scale",
+        "steps": [
+          "Look for a plant or flower in the original tiles or cast-iron surround before picking a motif.",
+          "Measure from the hearth to any projecting detail on the fireplace surround and compare that height with the andiron fronts.",
+          "Measure the space beside the fireplace with the tools hanging in place, allowing for the handles to extend beyond the stand."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://collections.vam.ac.uk/item/O7753/andiron-andiron-jeckyll-thomas/",
+        "label": "V&A collection record for Jeckyll’s andiron ornament",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/vine-fireplace-tool-set/",
+        "label": "Ponderosa Forge Vine Fireplace Tool Set",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "arts-and-crafts-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit a Craftsman fireplace?",
+    "answer": "Choose forged andirons with a taper or a restrained scroll for a Craftsman fireplace. A plain forged tool set beside them keeps the emphasis on the hammerwork.",
+    "periods": [
+      "arts-and-crafts"
+    ],
+    "sections": [
+      {
+        "heading": "Stickley’s long andiron and a modern forged set",
+        "rows": [
+          {
+            "label": "Craftsman Farms andirons",
+            "text": "The Stickley Museum dates the design of its early no. 100 andirons to about 1911. Its example has two descending feet on the rear bar, while the 1912 patent drawing shows one at the end. The museum records the early example at 33 inches deep.",
+            "sourceUrl": "https://www.stickleymuseum.org/collections/s/circa/item/2885",
+            "sourceLabel": "Stickley Museum at Craftsman Farms, model no. 100"
+          },
+          {
+            "label": "Square-stock hand tools",
+            "text": "Ponderosa Forge makes its Homestead tools from ⅝-inch solid square stock. In this set the poker is 30 inches long, the shovel 29 inches and the broom 28 inches.",
+            "sourceUrl": "https://ponderosaforge.com/homestead-fireplace-tool-set/",
+            "sourceLabel": "Ponderosa Forge Homestead Fireplace Tool Set"
+          }
+        ]
+      },
+      {
+        "heading": "Check the rear support",
+        "steps": [
+          "Measure from the back of the fireplace to the intended position of each upright, following the line of the rear bar.",
+          "Check clearance on both sides if the firebox narrows or the rear wall slopes.",
+          "Compare the tool handles with the bends or tapers on the andirons so the two groups read together."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stickleymuseum.org/collections/s/circa/item/2885",
+        "label": "Stickley Museum at Craftsman Farms, model no. 100",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/homestead-fireplace-tool-set/",
+        "label": "Ponderosa Forge Homestead Fireplace Tool Set",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "colonial-revival-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit a Colonial Revival fireplace?",
+    "answer": "Look for paired andirons with simple finials for a Colonial Revival fireplace. Hammered iron suits a broad stone hearth, while round tops can echo the symmetry of a more formal surround.",
+    "periods": [
+      "colonial-revival"
+    ],
+    "sections": [
+      {
+        "heading": "A revival-era hearth and a rounded silhouette",
+        "rows": [
+          {
+            "label": "Camp Stephens dining hall",
+            "text": "The National Register survey of A. H. Stephens Memorial State Park records hammered andirons at the dining hall’s stone fireplace and identifies the pair as original in its photo caption. The hall combines a massive stone chimney with temple-front porches.",
+            "sourceUrl": "https://npgallery.nps.gov/NRHP/GetAsset/b7f1b21e-8cc9-4383-b683-3923650a59f7/",
+            "sourceLabel": "National Register nomination, section 7 p. 6 and photo 39"
+          },
+          {
+            "label": "Round-topped modern pair",
+            "text": "Ponderosa Forge tops its Globe Top andirons with solid three-inch globes. The base and grate bar are joined with a mortise and tenon. The complete andiron is 20 inches deep.",
+            "sourceUrl": "https://ponderosaforge.com/globe-top-andirons/",
+            "sourceLabel": "Ponderosa Forge Globe Top Andirons"
+          }
+        ]
+      },
+      {
+        "heading": "Lay out the pair around the opening",
+        "steps": [
+          "Mark the center of the firebox opening and measure out to the two andiron fronts.",
+          "Use the vertical details on the surround to judge the height of the fronts.",
+          "Choose a tool stand that leaves both andiron fronts visible from the room."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://npgallery.nps.gov/NRHP/GetAsset/b7f1b21e-8cc9-4383-b683-3923650a59f7/",
+        "label": "National Register nomination, section 7 p. 6 and photo 39",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/globe-top-andirons/",
+        "label": "Ponderosa Forge Globe Top Andirons",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "colonial-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit a Colonial fireplace?",
+    "answer": "For a plain 18th-century hearth, start with iron andirons and individually hung tools. For a more formal room, brass fronts with iron bars also have an 18th-century precedent.",
+    "periods": [
+      "colonial"
+    ],
+    "sections": [
+      {
+        "heading": "Two 18th-century andirons and a modern tool set",
+        "rows": [
+          {
+            "label": "Iron fitting",
+            "text": "The Met’s iron andiron dated 1700–1800 measures 21 by 15¾ inches. Use the museum’s measurements as a reference when judging the scale of an original hearth fitting.",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/94",
+            "sourceLabel": "The Met, iron andiron dated 1700–1800"
+          },
+          {
+            "label": "Philadelphia brass and iron",
+            "text": "The Met records a Philadelphia example of brass and iron dated 1750–80. It is 21 inches high and 13½ inches deep.",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/72",
+            "sourceLabel": "The Met, 1750–80 Philadelphia andiron"
+          },
+          {
+            "label": "Tools with hanging loops",
+            "text": "Ponderosa Forge forms the hanging end of each Cabin tool into an open, three-quarter circle. The shovel is attached with rivets, while the broom is held on with wood screws.",
+            "sourceUrl": "https://ponderosaforge.com/cabin-fireplace-tool-set/",
+            "sourceLabel": "Ponderosa Forge Cabin Fireplace Tool Set"
+          }
+        ]
+      },
+      {
+        "heading": "Check how the tools will hang",
+        "steps": [
+          "Look for an original tool rest or wall hook and measure the space available beneath it.",
+          "Hold a paper outline of the handle against the hook to check that the opening fits over it.",
+          "Measure from the fireback to the front edge of the hearth and compare the space with the seller’s full andiron depth."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/94",
+        "label": "The Met, iron andiron dated 1700–1800",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/72",
+        "label": "The Met, 1750–80 Philadelphia andiron",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/cabin-fireplace-tool-set/",
+        "label": "Ponderosa Forge Cabin Fireplace Tool Set",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "federal-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit a Federal fireplace?",
+    "answer": "Choose slender brass andirons when the mantel has fine neoclassical detail. A separate poker and shovel beside the opening leave the uprights visible.",
+    "periods": [
+      "federal"
+    ],
+    "sections": [
+      {
+        "heading": "A Boston andiron and a pair of working tools",
+        "rows": [
+          {
+            "label": "Paul Revere Jr.’s Boston andiron",
+            "text": "The Met attributes this brass andiron to Paul Revere Jr. and dates it to about 1790. The museum records its height as 21⅛ inches.",
+            "sourceUrl": "https://www.metmuseum.org/art/collection/search/116",
+            "sourceLabel": "The Met, Paul Revere Jr. andiron"
+          },
+          {
+            "label": "Shovel and tongs near the andirons",
+            "text": "In an 1832 inventory used by the National Park Service as a reference for furnishing Mount Washington Tavern, a downstairs room at William Jackson’s inn held two pairs of andirons. The same room lists a shovel and tongs.",
+            "sourceUrl": "https://irma.nps.gov/DataStore/FileSource/Get/2195187?filename=Demer2005_HFRMtWashington.pdf",
+            "sourceLabel": "National Park Service, Mount Washington Tavern furnishings report, pp. 30–31"
+          },
+          {
+            "label": "A modern forged tool set",
+            "text": "Ponderosa Forge draws ¾-inch square stock under a trip hammer for its Lodge tools and finishes their shape at the anvil. The three tools can be bought with the stand sold separately.",
+            "sourceUrl": "https://ponderosaforge.com/lodge-fireplace-tool-set/",
+            "sourceLabel": "Ponderosa Forge Lodge Fireplace Tool Set"
+          }
+        ]
+      },
+      {
+        "heading": "Compare the uprights with the mantel legs",
+        "steps": [
+          "Measure the clear opening above the hearth floor.",
+          "Mock up the finial height with card and view the two outlines from across the room.",
+          "Leave room to lift the shovel from the stand without contacting the nearest upright."
+        ]
+      }
+    ],
+    "pieces": [
+      "D070"
+    ],
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/116",
+        "label": "The Met, Paul Revere Jr. andiron",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://irma.nps.gov/DataStore/FileSource/Get/2195187?filename=Demer2005_HFRMtWashington.pdf",
+        "label": "National Park Service, Mount Washington Tavern furnishings report, pp. 30–31",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/lodge-fireplace-tool-set/",
+        "label": "Ponderosa Forge Lodge Fireplace Tool Set",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
+  },
+  {
+    "slug": "art-deco-fireplace-andirons-tools",
+    "kind": "period-guide",
+    "question": "Which andirons and fire tools suit an Art Deco fireplace?",
+    "answer": "For an Art Deco fireplace with a stepped surround, choose compact andirons with clear geometric outlines and keep the tools in a similar finish. A sculptural pair can suit a plainer surround if it leaves the opening visible.",
+    "periods": [
+      "art-deco"
+    ],
+    "sections": [
+      {
+        "heading": "Polished steel, sculptural iron and a modern geometric design",
+        "rows": [
+          {
+            "label": "Circa 1930 steel andirons",
+            "text": "Christie’s catalogued a pair of polished-steel Art Deco andirons with iron billet bars. It records the pair at 12¼ inches high.",
+            "sourceUrl": "https://www.christies.com/en/lot/lot-5362076",
+            "sourceLabel": "Christie’s catalogue, circa 1930 Art Deco andirons"
+          },
+          {
+            "label": "Edgar Brandt’s Cobra set",
+            "text": "Sotheby’s documented the two Cobra andirons with a loose crossbar to adjust their spacing. The matching fire stand, shovel and brush formed a separate group.",
+            "sourceUrl": "https://www.sothebys.com/en/auctions/ecatalogue/2012/20th-century-design-n08920/lot.18.html",
+            "sourceLabel": "Sotheby’s catalogue, Brandt Cobra andirons and fire tools"
+          },
+          {
+            "label": "A geometric modern pair",
+            "text": "Ponderosa Forge traces the forge work of its Cube Top andirons to the 19th century. The modern small size has a three-inch cube and is 15 inches tall, a useful comparison if you want a geometric front.",
+            "sourceUrl": "https://ponderosaforge.com/cube-top-andirons/",
+            "sourceLabel": "Ponderosa Forge Cube Top Andirons"
+          }
+        ]
+      },
+      {
+        "heading": "Match the horizontal lines",
+        "steps": [
+          "Mark the lowest step or band above the opening and compare it with the proposed height.",
+          "Measure around any fixed screen before choosing the rear-bar depth.",
+          "Look at the fireplace head-on to check where the stand and handles sit against the surround."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.christies.com/en/lot/lot-5362076",
+        "label": "Christie’s catalogue, circa 1930 Art Deco andirons",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://www.sothebys.com/en/auctions/ecatalogue/2012/20th-century-design-n08920/lot.18.html",
+        "label": "Sotheby’s catalogue, Brandt Cobra andirons and fire tools",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://ponderosaforge.com/cube-top-andirons/",
+        "label": "Ponderosa Forge Cube Top Andirons",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08"
   }
 ]
