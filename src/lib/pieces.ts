@@ -14,7 +14,7 @@ export const TIERS: Tier[] = ["accessible", "mid", "premium"];
  * shortlist order is kept, except that a few pieces lead their category: the kitchen opens
  * with wood and copper for the table rather than a skillet.
  */
-const BROWSE_LEADS = ["K20", "K15", "K8"];
+const BROWSE_LEADS = ["K20", "K15", "D099"];
 export function browseOrder(pieces: Piece[] = PIECES): Piece[] {
   const lead = (p: Piece) => {
     const i = BROWSE_LEADS.indexOf(p.id);

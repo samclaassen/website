@@ -75,10 +75,10 @@ const castIronSkillets: PieceListPage = {
           chooseIf: "you want the simplest construction there is",
         },
         {
-          id: "K10",
+          id: "D101",
           label: "Deep, from an English foundry",
           verdict:
-            "A deep chef's pan spun from iron in Shropshire, seasoned like cast iron and lighter to handle. We haven't verified its warranty yet, which is why it ranks last.",
+            "A deep spun-iron chef's pan made in Britain and pre-seasoned with flax oil. Netherton lists a 2.7-litre capacity measured to the rim.",
         },
       ],
     },
@@ -180,7 +180,7 @@ const castIronSkillets: PieceListPage = {
   image: "hero-cast-iron-skillet",
   motif: "cast-iron",
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const doorHardware: PieceListPage = {
@@ -601,16 +601,16 @@ const kitchen: PieceListPage = {
           chooseIf: "you'd rather season a pot than worry about its enamel",
         },
         {
-          id: "K12",
+          id: "D103",
           label: "Enamel, with a lifetime warranty",
           verdict:
-            "Staub's La Cocotte in French enameled cast iron, in matte black: a heavy, lidded pot made for slow cooking, with a lifetime warranty. $429.99 for the 5.5-quart.",
+            "Staub's La Cocotte in French enameled cast iron, in matte black: a heavy, lidded pot made for slow cooking, with a limited lifetime warranty. The 5.5-quart Matte Black version was listed at $429.99.",
         },
         {
-          id: "K11",
+          id: "D102",
           label: "The classic",
           verdict:
-            "Le Creuset has cast enameled iron in France since 1925, and the round Dutch oven is its signature piece. It ranks just below the Staub on the wording of the warranty (limited lifetime), not on the pot. $455 for the 5.5-quart.",
+            "Le Creuset has cast enameled iron in France since 1925, and the round Dutch oven is its signature piece. The 5.5-quart Cerise version was listed at $455 with a limited lifetime warranty.",
         },
         {
           id: "K2",
@@ -674,16 +674,16 @@ const kitchen: PieceListPage = {
             "End-grain black walnut, 2¼ inches thick. End grain is the traditional butcher's surface: the knife edge slips between the wood fibres instead of cutting across them, so it's gentler on knives.",
         },
         {
-          id: "K8",
+          id: "D099",
           label: "The everyday board",
           verdict:
             "Solid hard maple, 1½ inches thick. Maple is the traditional board wood: hard, close-grained and easy to sand back.",
         },
         {
-          id: "K9",
+          id: "D100",
           label: "Wooden spoons",
           verdict:
-            "Wild cherry spoons from a Pennsylvania workshop. Cherry darkens with age, and a wooden spoon needs nothing more than an occasional oiling. $122 for the set.",
+            "Cherry spoons from a Pennsylvania workshop. Cherry darkens with age, and a wooden spoon needs nothing more than an occasional oiling. $122 for the set.",
         },
       ],
     },
@@ -733,7 +733,7 @@ const kitchen: PieceListPage = {
     {
       question: "Le Creuset or Staub?",
       answer:
-        "Both are French enameled cast iron and both pass all five of our tests. Staub lists a lifetime warranty and Le Creuset a limited lifetime warranty. As listed, the 5.5-quart Staub La Cocotte is $429.99 and the 5.5-quart Le Creuset Signature is $455. Choose by shape and finish; either will last.",
+        "Both are French enameled cast iron and both pass all five of our tests. Both makers list a limited lifetime warranty. As listed, the 5.5-quart Staub La Cocotte is $429.99 and the 5.5-quart Le Creuset Signature is $455. Choose by shape and finish; either will last.",
     },
     {
       question: "Is copper cookware worth it?",
@@ -750,7 +750,7 @@ const kitchen: PieceListPage = {
   image: "cat-kitchen-copper-saucepan",
   motif: "copper",
   published: "2026-10-25",
-  updated: "2026-12-07",
+  updated: "2026-12-08",
 };
 
 const fireplaceTools: PieceListPage = {

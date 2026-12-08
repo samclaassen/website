@@ -36,36 +36,6 @@
       "kitchen"
     ]
   },
-  "K8": {
-    "objectType": "cutting-boards",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K9": {
-    "objectType": "kitchen-tools",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K10": {
-    "objectType": "skillets",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K11": {
-    "objectType": "dutch-ovens-and-braisers",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K12": {
-    "objectType": "dutch-ovens-and-braisers",
-    "rooms": [
-      "kitchen"
-    ]
-  },
   "K13": {
     "objectType": "dutch-ovens-and-braisers",
     "rooms": [

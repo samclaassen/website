@@ -3964,5 +3964,641 @@
     ],
     "checkedAt": "2026-12-07",
     "addedAt": "2026-12-07"
+  },
+  {
+    "name": "Victorian Heraldic Door Plate with Pavia Roaring Lion Knob and Turnlatch Mortise",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies the cast-brass Heraldic plate as Victorian style and traces the Pavia lion knob to Corbin’s circa 1900 catalog.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2"
+      }
+    ],
+    "material": "Cast-brass backplates",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "Plates 3⅛ in. wide × 17 in. tall. Knobs 2 in. wide × 2⅞ in. tall, with a 2⅜ in. projection.",
+    "price": "$1,060.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock and available to order by finish, handing and backset.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2",
+    "line": "A long heraldic plate paired with Corbin’s Pavia lion knob.",
+    "why": "This Victorian interior set pairs a 17-inch cast-brass plate with a reproduction of Corbin’s Pavia lion knob and a mortise lock operated from one side by a privacy turnlatch.",
+    "facts": [
+      "The backplates are 17 inches tall and 3⅛ inches wide.",
+      "The Pavia knob measures 2 inches wide by 2⅞ inches tall.",
+      "The one-sided privacy turnlatch can be ordered with a 2¼- or 2⅝-inch backset."
+    ],
+    "form": "A long heraldic backplate with a relief-pattern knob and thumb-operated privacy latch.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2",
+        "label": "Vintage Hardware & Lighting product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D090"
+  },
+  {
+    "name": "Victorian Rococo Yale Pattern Entry Door Set",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Vintage Hardware & Lighting identifies this as a Yale pattern from the Victorian Rococo Revival.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1"
+      }
+    ],
+    "material": "Solid yellow brass, lost-wax cast",
+    "materialFamily": "brass",
+    "materialBadge": "Lost-wax cast brass",
+    "dimensions": "Door plates 3⅜ in. wide × 12½ in. long. Knobs 2¾ × 1¾ in., with a 2¼ in. projection. Backset 2½ in. including the faceplate.",
+    "price": "$784.50",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock and available to order by cylinder length and door handing.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1",
+    "line": "A Rococo Revival Yale pattern on a 12½-inch entry plate.",
+    "why": "This Yale-pattern entry set reproduces a Victorian Rococo Revival design in lost-wax cast yellow brass. It includes a separate cylinder lock and a turnlatch on the interior plate.",
+    "facts": [
+      "The oblong knobs measure 2¾ by 1¾ inches and project 2¼ inches.",
+      "The mortise lock has a 2½-inch backset measured with the faceplate in place.",
+      "The bolt throw hole and knob spindle hub are 2⅜ inches apart."
+    ],
+    "form": "A long cast-brass entry plate with a matching relief pattern on the knob.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1",
+        "label": "Vintage Hardware & Lighting product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D091"
+  },
+  {
+    "name": "Solid Brass Windsor Bin Pull with 3 3/8-Inch Centers",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker dates Reading Hardware’s introduction of the Windsor Aesthetic Movement pattern to around 1885.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull"
+      }
+    ],
+    "material": "Cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "3¾ in. wide × 1 in. high, ¾ in. projection, 3⅜ in. screw centers.",
+    "price": "$13.39",
+    "availability": "in-production",
+    "availabilityNote": "The antique-brass option is listed in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull",
+    "line": "Reading Hardware’s Windsor pattern on a shallow bin pull.",
+    "why": "This cast-brass Windsor bin pull reproduces a Reading Hardware Aesthetic Movement pattern introduced around 1885 and fits drawers with 3⅜-inch screw centers.",
+    "facts": [
+      "The 3¾-inch face projects ¾ inch from the drawer.",
+      "The confirmed antique-brass option is SKU R-08DE-325-AB."
+    ],
+    "form": "A shallow cup pull cast with the Windsor pattern.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D092"
+  },
+  {
+    "name": "4-Inch Premium Brass Aesthetic-Pattern Hinge with Decorative Steeple Tips",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker dates the abstract Aesthetic Movement pattern on this Victorian hinge to the 1870s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge"
+      }
+    ],
+    "material": "Precision-cast brass leaves",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "Leaves 4 × 4 in. overall and 5/32 in. thick. Total height 6⅞ in. with finials.",
+    "price": "$63.95–$67.95",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with finish selection.",
+    "productUrl": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge",
+    "line": "An abstract 1870s pattern with tall steeple tips.",
+    "why": "This Victorian Aesthetic-pattern hinge uses 5/32-inch-thick cast-brass leaves and measures 6⅞ inches high with its steeple finials.",
+    "facts": [
+      "The 4-inch leaves carry an abstract pattern dated by the maker to the 1870s.",
+      "The finials make the installed height 2⅞ inches taller than the leaf height."
+    ],
+    "form": "The 1870s pattern appears on the hinge leaves, with pointed finials above and below the barrel.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D093"
+  },
+  {
+    "name": "Filigree Brass Cremone Bolt, 6-Foot Length",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker describes the cast-in ornament on this cremone bolt as embossed Victorian patterns.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/filigree-brass-cremone-bolt-6"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Rods 36 in. long × ⅝ in. wide. Gearbox 4⅞ in. high × 1⅝ in. wide, with a 2¼ in. projection.",
+    "price": "$205.90",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock in the unlacquered-brass finish.",
+    "productUrl": "https://www.houseofantiquehardware.com/filigree-brass-cremone-bolt-6",
+    "line": "A paired-rod cabinet or casement bolt with Victorian filigree.",
+    "why": "This solid-brass cremone bolt uses two 36-inch rods to secure a casement, cabinet or armoire. Its gearbox carries the maker’s Victorian filigree pattern.",
+    "facts": [
+      "The listed rods are each 36 inches long and ⅝ inch wide.",
+      "The set includes both surface strikes and mortise strikes.",
+      "The gearbox projects 2¼ inches from the mounting surface."
+    ],
+    "form": "A visible knob and long rods retain the form of an ornamental cremone bolt.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/filigree-brass-cremone-bolt-6",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D094"
+  },
+  {
+    "name": "Cast Brass Victorian Cabinet Keyhole Cover",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies this floral cabinet keyhole cover as Victorian style.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/key-hole-plate-solid-brass"
+      }
+    ],
+    "material": "Cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "1⅛ in. high × 2¼ in. wide.",
+    "price": "$7.79–$9.29",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with two finish options.",
+    "productUrl": "https://www.houseofantiquehardware.com/key-hole-plate-solid-brass",
+    "line": "A wide floral cover for a cabinet keyhole.",
+    "why": "This solid cast-brass keyhole cover gives a Victorian cabinet a low floral escutcheon with a face 2¼ inches wide.",
+    "facts": [
+      "The cover’s width is twice its 1⅛-inch height.",
+      "The maker lists a choice of unlacquered and antique-brass finishes for this casting."
+    ],
+    "form": "A low, wide floral escutcheon for a furniture lock.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/key-hole-plate-solid-brass",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D095"
+  },
+  {
+    "name": "Victorian Style Decorative Coat Hook in Unlacquered Brass",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies this four-prong hall-tree hook as a High Victorian design from the 1890s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook"
+      }
+    ],
+    "material": "Solid brass, unlacquered",
+    "materialFamily": "brass",
+    "materialBadge": "Unlacquered solid brass",
+    "dimensions": "3⅝ in. high × 5¼ in. wide; 1⅜ in. projection; 1¼ in. mounting base diameter.",
+    "price": "$44.99",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock in unlacquered brass.",
+    "productUrl": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook",
+    "line": "A four-prong 1890s hall-tree hook with a rear mounting bolt.",
+    "why": "This 1890s-style hall-tree hook has four prongs across two levels and fastens with a bolt through the back of the post.",
+    "facts": [
+      "The rear-bolt attachment requires access to the back of the hall-tree post.",
+      "The 5¼-inch-wide hook has a round mounting base 1¼ inches across."
+    ],
+    "form": "The two-tier prongs preserve the shape of an ornamental Victorian hall-tree fitting.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D096"
+  },
+  {
+    "name": "Solid Brass Victorian Rope Door Knocker",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker describes this rope-patterned door knocker as Victorian style.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "7⅝ in. high × 3⅞ in. wide; 1¼ in. projection; 4⅞ in. bolt centers.",
+    "price": "$56.95–$64.95",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with finish selection.",
+    "productUrl": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+    "line": "A solid-brass rope knocker for 4⅞-inch mounting centers.",
+    "why": "This Victorian-style solid-brass knocker uses through-bolts on 4⅞-inch centers and projects 1¼ inches from the door.",
+    "facts": [
+      "The knocker measures 7⅝ inches tall by 3⅞ inches wide.",
+      "The listed fasteners are M6 through-bolts 3¼ inches long with finished acorn nuts."
+    ],
+    "form": "A rope pattern frames the face of a traditional door knocker.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D097"
+  },
+  {
+    "name": "Pasadena Door Set with Mission Knobs",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker calls this a classic Arts & Crafts reproduction for Craftsman houses and bungalows.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs"
+      }
+    ],
+    "material": "Forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "Knobs 2¼ in. diameter; plates 6¾ in. high × 3 in. wide; standard door thickness 1⅜ to 1¾ in.",
+    "price": "$164.90–$263.90",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock with function and finish selection; the displayed range covers those options.",
+    "productUrl": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs",
+    "line": "Mission knobs on hand-hammered Pasadena backplates.",
+    "why": "This Craftsman interior set places plain Mission knobs on hand-hammered Arts & Crafts backplates. The plates are three inches wide.",
+    "facts": [
+      "The Pasadena backplates measure 6¾ by 3 inches.",
+      "The ⅞-inch latch case uses a 2¼-by-1-inch faceplate.",
+      "The maker lists a standard door-thickness range of 1⅜ to 1¾ inches."
+    ],
+    "form": "A simple round Mission knob on a broad hand-hammered backplate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "id": "D098"
+  },
+  {
+    "category": "kitchen",
+    "rooms": [
+      "kitchen"
+    ],
+    "availability": "in-production",
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "name": "Maple Board R-Series",
+    "maker": "John Boos",
+    "retailer": "John Boos",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "material": "Northern hard rock maple",
+    "materialFamily": "hardwood",
+    "materialBadge": "Hard rock maple",
+    "dimensions": "18 × 12, 20 × 15, or 24 × 18 in. All sizes are 1½ in. thick.",
+    "price": "$94.95",
+    "priceNote": "Price checked for the 18 × 12-inch board.",
+    "availabilityNote": "The 18 × 12-inch option was selectable with an enabled add-to-cart button.",
+    "productUrl": "https://www.johnboos.com/products/maple-cutting-boards-1-1-2-thick-r-board-series",
+    "line": "Reversible 1½-inch maple with recessed grips.",
+    "why": "The John Boos R-Series is a reversible 1½-inch hard maple cutting board with recessed grips for lifting and turning it. The 18-by-12-inch version is the size priced here.",
+    "facts": [
+      "The three listed footprints are 18 by 12, 20 by 15 and 24 by 18 inches.",
+      "Each board has recessed finger grips on the sides and can be used on either face.",
+      "Boos specifies domestic and imported materials for this US-made series."
+    ],
+    "form": "A two-sided flat board with grips recessed into the edges.",
+    "madeIn": "USA, with domestic and imported materials",
+    "warranty": "One-year warranty against manufacturing defects",
+    "warrantyStatus": "partial",
+    "affiliate": "likely",
+    "sources": [
+      {
+        "url": "https://www.johnboos.com/products/maple-cutting-boards-1-1-2-thick-r-board-series",
+        "label": "John Boos R-Series product page",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://www.johnboos.com/warranty-policy",
+        "label": "John Boos warranty policy",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "id": "D099"
+  },
+  {
+    "category": "kitchen",
+    "rooms": [
+      "kitchen"
+    ],
+    "availability": "in-production",
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "name": "Essentials Spoon Set",
+    "maker": "Jonathan's Spoons",
+    "retailer": "Jonathan's Spoons",
+    "makerBase": "Pennsylvania, USA",
+    "kind": "board",
+    "objectType": "kitchen-tools",
+    "material": "Cherry hardwood",
+    "materialFamily": "hardwood",
+    "materialBadge": "Cherry hardwood",
+    "dimensions": "11 in. spatula and three 12 in. pieces. Serving spoon approx. 12 × 2½ × ½ in.",
+    "price": "$122.00",
+    "availabilityNote": "The maker lists the Essentials Set Small in stock and offers right- and left-handed selections.",
+    "productUrl": "https://woodspoon.com/product/essentials-set-small/",
+    "line": "Four cherry utensils with a handed option.",
+    "why": "Jonathan’s four-piece Essentials Set Small pairs a cherry spatula and stirring spoon with folding tongs and a serving spoon. The utensils are sold as a set and the storage box is priced separately.",
+    "facts": [
+      "The standard configuration combines an 11-inch spatula with three 12-inch utensils.",
+      "The flat stirring spoon has a paddle measuring roughly 2½ by 4 inches.",
+      "The forked tongs fold flat for storage."
+    ],
+    "form": "Four distinct hand-tool shapes in one wooden utensil set.",
+    "affiliate": "confirmed",
+    "sources": [
+      {
+        "url": "https://woodspoon.com/product/essentials-set-small/",
+        "label": "Jonathan’s Spoons set contents and price",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://woodspoon.com/wp-json/wc/store/v1/products?slug=essentials-set-small&_fields=name,prices,is_in_stock,dimensions",
+        "label": "Jonathan’s Spoons storefront price and inventory",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://woodspoon.com/jonathans-story/",
+        "label": "Maker’s account of working in cherry",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://woodspoon.com/product/stirring-spoon-12-inch/",
+        "label": "Stirring spoon dimensions",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://woodspoon.com/product/inside-out-tongs-w-a-fork-12-inch/",
+        "label": "Folding tongs product page",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://woodspoon.com/product/medium-serving-spoon-12-inch/",
+        "label": "Serving spoon dimensions",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "id": "D100"
+  },
+  {
+    "category": "kitchen",
+    "rooms": [
+      "kitchen"
+    ],
+    "availability": "in-production",
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "name": "11\" Spun Iron Chef's Pan",
+    "maker": "Netherton Foundry",
+    "retailer": "Netherton Foundry",
+    "makerBase": "UK",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "material": "Spun iron, pre-seasoned with flax oil",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Spun iron",
+    "dimensions": "11 in. rim, 8¼ in. base, 2¼ in. pan height and 9⅝ in. handle.",
+    "price": "£125.02",
+    "priceNote": "Listed on the maker’s US-delivery page in pounds sterling.",
+    "availabilityNote": "Listed in stock on the US-delivery product page.",
+    "productUrl": "https://www.netherton-foundry.co.uk/We-ship-to-USA/11-inch-chef-pan-USA",
+    "line": "A deep spun-iron pan with an 8¼-inch base.",
+    "why": "Netherton’s 11-inch spun-iron chef’s pan is 2¼ inches deep and comes seasoned with flax oil. Its 8¼-inch base leaves room for the sides to flare up to the 11-inch rim.",
+    "facts": [
+      "It holds 2.7 litres to the rim or 1.7 litres measured ¾ inch below the rim.",
+      "The maker lists a weight of 3 lb 4 oz and a handle length of 9⅝ inches.",
+      "An 11-inch black-iron lid with an oak knob is available as a replacement part."
+    ],
+    "form": "A flared chef’s pan with a lid available separately.",
+    "madeIn": "Britain",
+    "affiliate": "amazon",
+    "sources": [
+      {
+        "url": "https://www.netherton-foundry.co.uk/We-ship-to-USA/11-inch-chef-pan-USA",
+        "label": "Netherton Foundry US-delivery product page",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "id": "D101"
+  },
+  {
+    "category": "kitchen",
+    "rooms": [
+      "kitchen"
+    ],
+    "availability": "in-production",
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "name": "Signature Dutch Oven 5.5 qt",
+    "maker": "Le Creuset",
+    "retailer": "Le Creuset",
+    "makerBase": "France",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "material": "Enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "5.5 qt. Exterior 13.9 × 10.8 × 6.7 in. Interior height 4.4 in.",
+    "price": "$455.00",
+    "priceNote": "Price checked for Cerise in the 5.5 qt. size.",
+    "availabilityNote": "The 5.5 qt. Cerise variant is listed in stock.",
+    "productUrl": "https://www.lecreuset.com/round-dutch-oven/21177US.html?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.",
+    "line": "A 5.5-quart French oven with light interior enamel.",
+    "why": "Le Creuset’s 5.5-quart Cerise Dutch oven is enameled cast iron with a light-colored cooking surface. It measures 13.9 inches long across the handles.",
+    "facts": [
+      "The Cerise 5.5-quart model is SKU 21177026060511.",
+      "The exterior height is 6.7 inches and the listed interior height is 4.4 inches.",
+      "Le Creuset lists this Cerise variant for five to six servings."
+    ],
+    "form": "The round enameled Dutch oven with a fitted lid and two loop handles.",
+    "madeIn": "France",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "affiliate": "confirmed",
+    "sources": [
+      {
+        "url": "https://www.lecreuset.com/round-dutch-oven/21177US.html?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.",
+        "label": "Le Creuset 5.5 qt. Cerise product page",
+        "checkedAt": "2026-12-08"
+      },
+      {
+        "url": "https://www.lecreuset.com/on/demandware.store/Sites-LeCreuset-Site/en_US/Product-Variation?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.&pid=21177US&quantity=1",
+        "label": "Le Creuset variant specifications, price and stock",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "id": "D102"
+  },
+  {
+    "category": "kitchen",
+    "rooms": [
+      "kitchen"
+    ],
+    "availability": "in-production",
+    "checkedAt": "2026-12-08",
+    "addedAt": "2026-12-08",
+    "name": "La Cocotte 5.5 qt",
+    "maker": "Staub",
+    "retailer": "Staub",
+    "makerBase": "France",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "material": "Enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "5½ qt. Length 32.7 cm, width 26 cm, height 16.7 cm with lid and 11.8 cm without lid.",
+    "price": "$429.99",
+    "priceNote": "Price checked for Matte Black.",
+    "availabilityNote": "The maker lists the 5.5 qt. Matte Black model in stock.",
+    "productUrl": "https://www.staub.com/us/product/cast-iron-5.5-qt-round-dutch-oven-matte-black/40509-310-0.html",
+    "line": "Matte black enamel under a spiked self-basting lid.",
+    "why": "Staub’s 5.5-quart Matte Black La Cocotte has a dark enamel interior and a spiked lid designed to return condensed moisture to the pot. The model is made in France.",
+    "facts": [
+      "Staub dates the original La Cocotte design to 1974.",
+      "The 5.5-quart Matte Black model is SKU 40509-310-0.",
+      "The pot measures 26 cm across at the top and 21.7 cm across the base."
+    ],
+    "form": "A round French cocotte with a heavy, close-fitting spiked lid.",
+    "madeIn": "France",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "affiliate": "confirmed",
+    "sources": [
+      {
+        "url": "https://www.staub.com/us/product/cast-iron-5.5-qt-round-dutch-oven-matte-black/40509-310-0.html",
+        "label": "Staub Matte Black product page, stock and specifications",
+        "checkedAt": "2026-12-08"
+      }
+    ],
+    "id": "D103"
   }
 ]

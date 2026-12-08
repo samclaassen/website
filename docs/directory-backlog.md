@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 410 | 88 | 288 | 34 |
-| hub | 76 | 63 | 13 | 0 |
-| period-guide | 48 | 42 | 6 | 0 |
+| piece | 415 | 102 | 279 | 34 |
+| hub | 77 | 64 | 13 | 0 |
+| period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **644** | **194** | **416** | **34** |
+| **all** | **650** | **215** | **401** | **34** |
 
 ## Entries
 
@@ -230,21 +230,21 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 197 | - | period-guide | Which towel bars and hooks suit a Colonial bathroom? | live |
 | 198 | - | period-guide | Which towel bars and hooks suit a Federal bathroom? | live |
 | 199 | - | period-guide | Which towel bars and hooks suit an Art Deco bathroom? | live |
-| 200 | - | period-guide | Which andirons and fire tools suit a Victorian fireplace? | planned |
-| 201 | - | period-guide | Which andirons and fire tools suit a Craftsman fireplace? | planned |
-| 202 | - | period-guide | Which andirons and fire tools suit a Colonial Revival fireplace? | planned |
-| 203 | - | period-guide | Which andirons and fire tools suit a Colonial fireplace? | planned |
-| 204 | - | period-guide | Which andirons and fire tools suit a Federal fireplace? | planned |
-| 205 | - | period-guide | Which andirons and fire tools suit a Art Deco fireplace? | planned |
-| 206 | - | piece | Victorian interior door set, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 207 | - | piece | Victorian entry door set, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 208 | - | piece | Victorian cabinet or drawer pull, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 209 | - | piece | Victorian hinge, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 210 | - | piece | Victorian latch or bolt, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 211 | - | piece | Victorian plate or escutcheon, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 212 | - | piece | Victorian hook, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 213 | - | piece | Victorian door knocker, slot 1 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 214 | - | piece | Arts and Crafts interior door set, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 200 | - | period-guide | Which andirons and fire tools suit a Victorian fireplace? | live |
+| 201 | - | period-guide | Which andirons and fire tools suit a Craftsman fireplace? | live |
+| 202 | - | period-guide | Which andirons and fire tools suit a Colonial Revival fireplace? | live |
+| 203 | - | period-guide | Which andirons and fire tools suit a Colonial fireplace? | live |
+| 204 | - | period-guide | Which andirons and fire tools suit a Federal fireplace? | live |
+| 205 | - | period-guide | Which andirons and fire tools suit an Art Deco fireplace? | live |
+| 206 | D090 | piece | Vintage Hardware & Lighting — Victorian Heraldic Door Plate with Pavia Roaring Lion Knob and Turnlatch Mortise | live |
+| 207 | D091 | piece | Vintage Hardware & Lighting — Victorian Rococo Yale Pattern Entry Door Set | live |
+| 208 | D092 | piece | House of Antique Hardware — Solid Brass Windsor Bin Pull with 3 3/8-Inch Centers | live |
+| 209 | D093 | piece | House of Antique Hardware — 4-Inch Premium Brass Aesthetic-Pattern Hinge with Decorative Steeple Tips | live |
+| 210 | D094 | piece | House of Antique Hardware — Filigree Brass Cremone Bolt, 6-Foot Length | live |
+| 211 | D095 | piece | House of Antique Hardware — Cast Brass Victorian Cabinet Keyhole Cover | live |
+| 212 | D096 | piece | House of Antique Hardware — Victorian Style Decorative Coat Hook in Unlacquered Brass | live |
+| 213 | D097 | piece | House of Antique Hardware — Solid Brass Victorian Rope Door Knocker | live |
+| 214 | D098 | piece | House of Antique Hardware — Pasadena Door Set with Mission Knobs | live |
 | 215 | - | piece | Arts and Crafts entry door set, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
 | 216 | - | piece | Arts and Crafts cabinet or drawer pull, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
 | 217 | - | piece | Arts and Crafts hinge, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
@@ -675,3 +675,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 642 | D087 | piece | Field Company — No. 10 Skillet | live |
 | 643 | D088 | piece | de Buyer — Mineral B Fry Pan | live |
 | 644 | D089 | piece | Solidteknics — 26cm Iron Frypan | live |
+| 645 | D099 | piece | John Boos — Maple Board R-Series | live |
+| 646 | D100 | piece | Jonathan's Spoons — Essentials Spoon Set | live |
+| 647 | D101 | piece | Netherton Foundry — 11" Spun Iron Chef's Pan | live |
+| 648 | D102 | piece | Le Creuset — Signature Dutch Oven 5.5 qt | live |
+| 649 | D103 | piece | Staub — La Cocotte 5.5 qt | live |
+| 650 | - | hub | /makers/vintage-hardware-lighting | live |
