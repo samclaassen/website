@@ -127,15 +127,6 @@ const RAW: Raw[] = [
     form: "A cast-iron skillet with a machined cooking surface.",
   },
   {
-    id: "K13", name: "5.5 qt Dutch Oven", maker: "Smithey", makerBase: "USA",
-    retailer: "Smithey", tier: "M", price: "$300", material: "Bare cast iron",
-    family: "cast-iron", kind: "cookware", matBadge: "Bare cast iron",
-    aff: ["likely"], url: "https://smithey.com/products/5-5-qt-dutch-oven",
-    line: "Bare iron, so there's no enamel to chip.",
-    why: "Smithey's Dutch oven is bare cast iron, with no enamel to chip or craze. It seasons with use, like the brand's skillets.",
-    form: "The lidded Dutch oven.",
-  },
-  {
     id: "K14", name: "Casserole 5.5 L", maker: "Skeppshult", makerBase: "Sweden",
     retailer: "Skeppshult", tier: "M", price: "$359", material: "Cast iron",
     family: "cast-iron", kind: "cookware", matBadge: "Solid cast iron",
@@ -143,42 +134,6 @@ const RAW: Raw[] = [
     line: "Swedish cast iron, lid and all.",
     why: "Skeppshult, a Swedish foundry, makes this 5.5-litre casserole in cast iron with an iron lid.",
     form: "The lidded cast-iron casserole.",
-  },
-  {
-    id: "K15", name: "M'Heritage Sauce Pan", maker: "Mauviel 1830", makerBase: "France",
-    retailer: "Mauviel USA", tier: "M", price: "$449.95", material: "2.5 mm copper",
-    family: "copper", kind: "cookware", matBadge: "2.5 mm copper",
-    aff: ["confirmed", "Awin / Collabs"], url: "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle",
-    line: "2.5 mm copper with a brass handle.",
-    why: "Mauviel has made copper cookware in France since 1830. This lidded sauce pan is 2.5 mm copper with a brass handle.",
-    form: "The lidded copper sauce pan.",
-  },
-  {
-    id: "K16", name: "11.25\" Sauté", maker: "Duparquet", makerBase: "USA",
-    retailer: "Duparquet", tier: "M", price: "$650+", material: "3 mm tinned copper",
-    family: "copper", kind: "cookware", matBadge: "3 mm tinned copper", tinned: true,
-    aff: ["none"], url: "https://duparquet.com/products/1125-saut",
-    line: "3 mm copper, lined with tin.",
-    why: "Duparquet, an American maker, builds this sauté pan from 3 mm copper lined with tin, the traditional French way. When the tin wears thin, it's re-tinned and goes back to work.",
-    form: "The straight-sided copper sauté pan.",
-  },
-  {
-    id: "K17", name: "8.5\" Fait Tout", maker: "Duparquet", makerBase: "USA",
-    retailer: "Duparquet", tier: "M", price: "$570+", material: "3 mm tinned copper",
-    family: "copper", kind: "cookware", matBadge: "3 mm tinned copper", tinned: true,
-    aff: ["none"], url: "https://duparquet.com/products/85-fait-tout",
-    line: "A tin-lined copper fait tout.",
-    why: "A fait tout, the French \"do-everything\" pan, in 3 mm tinned copper from Duparquet. Like all tin-lined copper, it can be re-tinned when the lining wears.",
-    form: "The fait tout, a classic French pan.",
-  },
-  {
-    id: "K18", name: "Gyuto 230mm", maker: "Blenheim Forge", makerBase: "London, UK",
-    retailer: "Blenheim Forge", tier: "M", price: "£320–350", priceNote: "UK price.",
-    material: "Hand-forged steel", family: "forged", kind: "blade", matBadge: "Hand-forged steel",
-    aff: ["none"], url: "https://blenheimforge.co.uk/product/gyuto/",
-    line: "A chef's knife, hand-forged in London.",
-    why: "Blenheim Forge hand-forges this 230 mm gyuto, the Japanese chef's knife, in its London workshop. A good forged blade is sharpened, not replaced.",
-    form: "The gyuto, the Japanese chef's knife.",
   },
   {
     id: "K19", name: "Hand Grain Mill", maker: "Country Living", makerBase: "USA",
@@ -528,7 +483,6 @@ interface MakerFacts {
   badge?: string;
 }
 
-const SMITHEY: MakerFacts = { madeIn: "USA", warranty: "Lifetime guarantee", w: "pass", badge: "Lifetime guarantee" };
 const BOOS: MakerFacts = {
   madeIn: "USA (domestic and imported materials)",
   warranty: "1 year",
@@ -540,13 +494,6 @@ const MAUVIEL_HERITAGE: MakerFacts = {
   w: "pass",
   reason: "Mauviel's limited lifetime warranty.",
   badge: "Limited lifetime warranty",
-};
-const DUPARQUET: MakerFacts = {
-  madeIn: "USA (hand-made in Norwood, Massachusetts)",
-  warranty: "Lifetime warranty; retinning offered",
-  w: "pass",
-  reason: "Lifetime warranty, and Duparquet offers retinning.",
-  badge: "Lifetime warranty & retinning",
 };
 const BLENHEIM: MakerFacts = {
   madeIn: "London, UK",
@@ -594,15 +541,10 @@ const FACTS: Record<string, MakerFacts> = {
   H25: { madeIn: "Hand crafted in USA" },
 
   // Kitchen
-  K13: SMITHEY,
   K20: BOOS,
   K23: BOOS,
   K14: { madeIn: "Sweden", warranty: "25-year warranty on cast iron", w: "pass", reason: "25-year warranty on the cast iron.", badge: "25-year warranty" },
-  K15: MAUVIEL_HERITAGE,
   K21: MAUVIEL_HERITAGE,
-  K16: DUPARQUET,
-  K17: DUPARQUET,
-  K18: BLENHEIM,
   K22: BLENHEIM,
   K19: {
     madeIn: "USA",

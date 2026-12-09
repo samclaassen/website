@@ -19,13 +19,13 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 415 | 102 | 279 | 34 |
-| hub | 77 | 64 | 13 | 0 |
+| piece | 420 | 122 | 259 | 39 |
+| hub | 78 | 69 | 9 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 40 | 0 | 40 | 0 |
 | best-of | 20 | 0 | 20 | 0 |
-| **all** | **650** | **215** | **401** | **34** |
+| **all** | **656** | **240** | **377** | **39** |
 
 ## Entries
 
@@ -245,26 +245,26 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 212 | D096 | piece | House of Antique Hardware — Victorian Style Decorative Coat Hook in Unlacquered Brass | live |
 | 213 | D097 | piece | House of Antique Hardware — Solid Brass Victorian Rope Door Knocker | live |
 | 214 | D098 | piece | House of Antique Hardware — Pasadena Door Set with Mission Knobs | live |
-| 215 | - | piece | Arts and Crafts entry door set, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 216 | - | piece | Arts and Crafts cabinet or drawer pull, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 217 | - | piece | Arts and Crafts hinge, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 218 | - | piece | Arts and Crafts latch or bolt, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 219 | - | piece | Arts and Crafts plate or escutcheon, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 220 | - | piece | Arts and Crafts hook, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 221 | - | piece | Arts and Crafts door knocker, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 222 | - | piece | Colonial interior door set, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 223 | - | piece | Colonial entry door set, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 224 | - | piece | Colonial cabinet or drawer pull, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 225 | - | piece | Colonial hinge, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 226 | - | piece | Colonial latch or bolt, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 227 | - | piece | Colonial plate or escutcheon, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 228 | - | piece | Colonial hook, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 229 | - | piece | Colonial door knocker, slot 1 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 230 | - | piece | Federal interior door set, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 231 | - | piece | Federal entry door set, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 232 | - | piece | Federal cabinet or drawer pull, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 233 | - | piece | Federal hinge, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 234 | - | piece | Federal latch or bolt, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 215 | D104 | piece | Nostalgic Warehouse — Craftsman Entry Set with New York Knob in Oil-Rubbed Bronze | live |
+| 216 | D105 | piece | House of Antique Hardware — Mission-Style Vertical Cabinet Ring Pull in Unlacquered Brass | live |
+| 217 | D106 | piece | House of Antique Hardware — 3-Inch Arts & Crafts Ball-Tipped Door Hinge | live |
+| 218 | - | piece | Arts and Crafts latch or bolt, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | skipped: no orderable latch with a documented Arts and Crafts fit |
+| 219 | - | piece | Arts and Crafts plate or escutcheon, slot 1 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | skipped: Mission, Prairie and Pasadena backplates show Sold Out and no purchasable variant was verified |
+| 220 | D107 | piece | House of Antique Hardware — 5 1/2-Inch Cast Iron Mission-Style Coat Hook | live |
+| 221 | D108 | piece | Atlas Homewares — Mission Door Knocker | live |
+| 222 | D109 | piece | House of Antique Hardware — Rough Iron 6 3/4-Inch Bean Rim-Latch Set | live |
+| 223 | D110 | piece | Historic Housefitters — Durham Entrance Set | live |
+| 224 | D111 | piece | House of Antique Hardware — Colonial Iron Bin Pull with Lacquered Antique Finish | live |
+| 225 | D112 | piece | House of Antique Hardware — Rough Forged Iron Strap Door Hinge with Heart Design | live |
+| 226 | D113 | piece | House of Antique Hardware — Forged Iron Surface Door Bolt with Rolled Handle | live |
+| 227 | D114 | piece | House of Antique Hardware — Cast-Brass Plain Keyhole Cover in Antique-By-Hand | live |
+| 228 | D115 | piece | House of Antique Hardware — 1 1/2-Inch Forged-Iron Colonial Heart Hook | live |
+| 229 | D116 | piece | Historic Housefitters — Hand-Forged Iron Colonial Door Knocker | live |
+| 230 | - | piece | Federal interior door set, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: the Federal mortise set is sold out in both checked finishes |
+| 231 | - | piece | Federal entry door set, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: the sourced Hadlyme thumblatch is already listed as W15 |
+| 232 | D118 | piece | House of Antique Hardware — Federal Style Key Bow Pull with Pierced Back Plate | live |
+| 233 | - | piece | Federal hinge, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no maker listing with current availability and a specific Federal-period basis |
+| 234 | D117 | piece | Historic Housefitters — Hand-Forged Interior Norfolk Thumblatch Set | live |
 | 235 | - | piece | Federal plate or escutcheon, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
 | 236 | - | piece | Federal hook, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
 | 237 | - | piece | Federal door knocker, slot 1 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
@@ -637,14 +637,14 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 604 | - | hub | /periods/art-deco (opens at the minimum member count) | planned |
 | 605 | - | hub | /periods/colonial-revival (opens at the minimum member count) | planned |
 | 606 | - | hub | /rooms/bath | live |
-| 607 | - | hub | /types/door-knockers (opens at the minimum member count) | planned |
+| 607 | - | hub | /types/door-knockers | live |
 | 608 | - | hub | /types/towel-bars (opens at the minimum member count) | planned |
 | 609 | - | hub | /types/kettles (opens at the minimum member count) | planned |
 | 610 | - | hub | /periods/arts-and-crafts/interior-door-sets (opens at the minimum member count) | planned |
-| 611 | - | hub | /periods/arts-and-crafts/entry-door-sets (opens at the minimum member count) | planned |
-| 612 | - | hub | /periods/colonial/cabinet-and-drawer-pulls (opens at the minimum member count) | planned |
+| 611 | - | hub | /periods/arts-and-crafts/entry-door-sets | live |
+| 612 | - | hub | /periods/colonial/cabinet-and-drawer-pulls | live |
 | 613 | - | hub | /periods/colonial/hinges (opens at the minimum member count) | planned |
-| 614 | - | hub | /periods/federal/cabinet-and-drawer-pulls (opens at the minimum member count) | planned |
+| 614 | - | hub | /periods/federal/cabinet-and-drawer-pulls | live |
 | 615 | - | hub | /periods/victorian/entry-door-sets (opens at the minimum member count) | planned |
 | 616 | - | hub | /periods/victorian/hinges (opens at the minimum member count) | planned |
 | 617 | - | hub | /materials/other (opens at the minimum member count) | planned |
@@ -681,3 +681,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 648 | D102 | piece | Le Creuset — Signature Dutch Oven 5.5 qt | live |
 | 649 | D103 | piece | Staub — La Cocotte 5.5 qt | live |
 | 650 | - | hub | /makers/vintage-hardware-lighting | live |
+| 651 | D119 | piece | Smithey — 5.5 qt Dutch Oven | live |
+| 652 | D120 | piece | Mauviel 1830 — M'Heritage Sauce Pan | live |
+| 653 | D121 | piece | Duparquet — 11.25" Sauté | live |
+| 654 | D122 | piece | Duparquet — 8.5" Fait Tout | live |
+| 655 | D123 | piece | Blenheim Forge — Gyuto 230mm | live |
+| 656 | - | hub | /periods/colonial/plates-and-escutcheons | live |
