@@ -36,38 +36,8 @@
       "kitchen"
     ]
   },
-  "K13": {
-    "objectType": "dutch-ovens-and-braisers",
-    "rooms": [
-      "kitchen"
-    ]
-  },
   "K14": {
     "objectType": "dutch-ovens-and-braisers",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K15": {
-    "objectType": "saucepans-and-saute-pans",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K16": {
-    "objectType": "saucepans-and-saute-pans",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K17": {
-    "objectType": "saucepans-and-saute-pans",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K18": {
-    "objectType": "knives",
     "rooms": [
       "kitchen"
     ]

@@ -4600,5 +4600,909 @@
       }
     ],
     "id": "D103"
+  },
+  {
+    "id": "D104",
+    "name": "Craftsman Entry Set with New York Knob in Oil-Rubbed Bronze",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Nostalgic Warehouse cites the American Arts and Crafts movement of the early 1900s as its model.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze"
+      }
+    ],
+    "material": "Solid forged brass with oil-rubbed bronze finish",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "6.75 × 3 in. interior plate; 2.125 in. knob diameter; 1 3/4 in. door thickness",
+    "price": "$390.00",
+    "availability": "in-production",
+    "availabilityNote": "Nostalgic Warehouse’s product feed lists both backsets in stock.",
+    "productUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze",
+    "line": "A hand-hammered plate with a smooth round knob.",
+    "why": "This forged-brass Craftsman entry set fits a 1 3/4-inch pre-bored door and comes with a smooth New York knob and single-cylinder deadbolt.",
+    "facts": [
+      "The deadbolt has a one-inch throw and a face 4.188 inches high.",
+      "The maker offers both 2 3/8-inch and 2 3/4-inch backsets with universal handing."
+    ],
+    "form": "Hammered long plates frame a round knob and a separate deadbolt.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze",
+        "label": "Nostalgic Warehouse listing",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze.js",
+        "label": "Nostalgic Warehouse stock and price feed",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D105",
+    "name": "Mission-Style Vertical Cabinet Ring Pull in Unlacquered Brass",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The product description specifies Mission and Arts and Crafts cabinets and furniture.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass"
+      }
+    ],
+    "material": "Solid brass with an unlacquered finish",
+    "materialFamily": "brass",
+    "materialBadge": "Unlacquered solid brass",
+    "dimensions": "3 1/2 in. high × 1 in. wide; 1/2 in. projection",
+    "price": "$14.09",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass",
+    "line": "A narrow ring pull for a tall cabinet stile.",
+    "why": "This solid-brass Mission ring pull has a one-inch-wide vertical plate for a narrow cabinet stile.",
+    "facts": [
+      "A 1 1/4-inch ring hangs from the vertical plate.",
+      "The through-mount uses a one-inch machine screw and four nails."
+    ],
+    "form": "A narrow vertical plate carries a hanging ring.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D106",
+    "name": "3-Inch Arts & Crafts Ball-Tipped Door Hinge",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker describes the hammered, ball-tipped casting as Craftsman design.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge"
+      }
+    ],
+    "material": "Cast brass with an oil-rubbed bronze finish",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "3 × 3 in. excluding tips; 4 5/16 in. overall; 1/8 in. leaf thickness",
+    "price": "$29.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge",
+    "line": "A hammered cast-brass hinge with ball finials.",
+    "why": "This Craftsman hinge pairs a hammered cast-brass surface with ball finials that extend its three-inch body to 4 5/16 inches.",
+    "facts": [
+      "The knuckle is 7/16 inch in diameter.",
+      "Each leaf is 1 1/4 inches wide."
+    ],
+    "form": "A ball finial caps each end of the knuckle.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D107",
+    "name": "5 1/2-Inch Cast Iron Mission-Style Coat Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker lists this double hook as Mission style.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/cast-iron-hooks-mission-style"
+      }
+    ],
+    "material": "Cast iron with a matte black finish",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Matte black cast iron",
+    "dimensions": "5 1/2 in. high overall; 3 1/2 in. projection; base 2 × 1 1/16 in.",
+    "price": "$17.89",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/cast-iron-hooks-mission-style",
+    "line": "Two hanging points on one cast-iron hook.",
+    "why": "This Mission-style cast-iron coat hook has a high arm for hats and coats and a lower arm for lighter items.",
+    "facts": [
+      "The mounting plate is 2 inches high and 1 1/16 inches wide.",
+      "The upper arm projects 3 1/2 inches from the wall."
+    ],
+    "form": "Two hooks share a single rectangular mounting plate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cast-iron-hooks-mission-style",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D108",
+    "name": "Mission Door Knocker",
+    "maker": "Atlas Homewares",
+    "retailer": "Van Dyke’s Restorers",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Atlas places the piece in its Mission collection, and Van Dyke’s describes its rectangular windowpane design as Craftsman.",
+        "sourceUrl": "https://www.vandykes.com/atlas-homewares-mission-door-knocker/p/245402/"
+      }
+    ],
+    "material": "Brass",
+    "materialFamily": "other",
+    "materialBadge": "Brass",
+    "dimensions": "5 1/2 in. high × 2 1/8 in. wide; 13/16 in. projection",
+    "price": "$187.80",
+    "availability": "in-production",
+    "availabilityNote": "Atlas lists it in stock at a $187.80 retail price, and Van Dyke’s Restorers offers it to order.",
+    "productUrl": "https://www.vandykes.com/atlas-homewares-mission-door-knocker/p/245402/",
+    "line": "A shallow, windowpane-style brass knocker.",
+    "why": "Atlas’s Mission knocker uses a narrow rectangular windowpane design with a projection of just 13/16 inch.",
+    "facts": [
+      "The face measures 5 1/2 inches high by 2 1/8 inches wide.",
+      "Van Dyke’s lists a screw-mounted knocker in aged bronze and brushed nickel finishes."
+    ],
+    "form": "A windowpane grid gives the rectangular knocker its Mission profile.",
+    "sources": [
+      {
+        "url": "https://www.atlashomewares.com/mission-door-knocker.html",
+        "label": "Atlas Homewares listing",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://www.vandykes.com/atlas-homewares-mission-door-knocker/p/245402/",
+        "label": "Van Dyke’s Restorers specifications and order page",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "solidReason": "Van Dyke’s lists brass but does not specify whether the casting is solid.",
+    "solidStatus": "unverified",
+    "priceNote": "Manufacturer’s listed retail price."
+  },
+  {
+    "id": "D109",
+    "name": "Rough Iron 6 3/4-Inch Bean Rim-Latch Set",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker calls its bean-tip handle an Early American style for Colonial houses.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron"
+      }
+    ],
+    "material": "Forged iron, phosphate-treated and lacquered",
+    "materialFamily": "forged",
+    "materialBadge": "Forged iron",
+    "dimensions": "Handle 6 3/4 × 2 1/8 in.; projection 1 5/8 in.; fits 7/8 to 1 3/4 in. doors",
+    "price": "$35.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron",
+    "line": "A reversible bean-tip latch with a privacy lock.",
+    "why": "This Colonial-style bean rim-latch set fits left- or right-handed interior doors as thin as 7/8 inch.",
+    "facts": [
+      "The set includes a privacy lock and mounting hardware.",
+      "The pull is suitable for inswing and outswing applications, including a reverse-bevel setup."
+    ],
+    "form": "A bean-tip pull operates a surface-mounted rim latch.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "madeIn": "USA"
+  },
+  {
+    "id": "D110",
+    "name": "Durham Entrance Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The Durham uses an iron thumb-operated entrance handle. The Plymouth collection documents thumb-operated iron latches on early Colonial doors. The Durham adapts the form to a pre-bored door.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/plymouth-style-collection"
+      }
+    ],
+    "material": "Machine-forged iron with a textured flat-black finish",
+    "materialFamily": "forged",
+    "materialBadge": "Machine-forged iron",
+    "dimensions": "14 in. high × 2 3/4 in. wide; 2 3/8 or 2 3/4 in. backset",
+    "price": "$498.00",
+    "availability": "in-production",
+    "availabilityNote": "Historic Housefitters offers it to order in left- or right-handed versions.",
+    "productUrl": "https://www.historichousefitters.com/black-entrance-durham-thumb-latch-door-set.html",
+    "line": "An iron exterior thumbpiece for a pre-bored door.",
+    "why": "Historic Housefitters’ Durham entrance set pairs an exterior iron thumblatch with an interior lever for a pre-bored door.",
+    "facts": [
+      "A single-cylinder deadbolt comes with the set. The maker also offers a double-cylinder version.",
+      "Instead of the matching interior lever, the maker offers an oval or round interior knob."
+    ],
+    "form": "An exterior thumblatch operates a modern pre-bored entry set.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/black-entrance-durham-thumb-latch-door-set.html",
+        "label": "Historic Housefitters Durham product page",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Machine%20Forged%20Iron/PRE-BORED%20ENTRANCE%20DOOR%20HARDWARE",
+        "label": "Historic Housefitters pre-bored entry set specifications",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+        "label": "House of Antique Hardware on early Colonial thumb latches",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D111",
+    "name": "Colonial Iron Bin Pull with Lacquered Antique Finish",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker includes it in its Plymouth collection and describes it as suited to early Colonial homes.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/drawer-pulls-for-kitchen-colonial-iron-3-5-8"
+      }
+    ],
+    "material": "Cast iron with an antiqued, lacquered finish",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Lacquered cast iron",
+    "dimensions": "3 9/16 in. wide × 1 1/8 in. high; 3/4 in. projection; nominal 3 1/8 in. centers",
+    "price": "$7.09",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the cast iron pull for direct order.",
+    "productUrl": "https://www.houseofantiquehardware.com/drawer-pulls-for-kitchen-colonial-iron-3-5-8",
+    "line": "An iron bin pull with slotted wood screws.",
+    "why": "This early Colonial-style iron bin pull has nominal 3 1/8-inch screw centers. The maker advises measuring each casting before drilling.",
+    "facts": [
+      "The fasteners are No. 6 by 3/8-inch oval-head slotted wood screws.",
+      "The cup projects 3/4 inch and has a lacquered antique finish."
+    ],
+    "form": "A cupped iron pull fastens from the front.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/drawer-pulls-for-kitchen-colonial-iron-3-5-8",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D112",
+    "name": "Rough Forged Iron Strap Door Hinge with Heart Design",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker describes this heart-tip strap hinge as Colonial American in character and lists it in its Plymouth collection.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart"
+      }
+    ],
+    "material": "Forged iron, phosphate-treated and lacquered",
+    "materialFamily": "forged",
+    "materialBadge": "Forged iron",
+    "dimensions": "9, 13, 17 or 20 1/2 in. strap measured from tip to knuckle center",
+    "price": "$23.29–$49.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+    "line": "A heart-tip strap hinge with a reversible pad.",
+    "why": "This Colonial-style iron strap hinge has a loose pin and reversible pad for either full- or half-surface mounting.",
+    "facts": [
+      "The 9- and 13-inch sizes have a 3 1/8 by 1 3/8-inch pad.",
+      "The maker rates three of the 17- or 20 1/2-inch hinges for a door up to 175 pounds and 36 inches wide."
+    ],
+    "form": "A heart tip finishes a working surface strap.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D113",
+    "name": "Forged Iron Surface Door Bolt with Rolled Handle",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker describes the rolled-handle bolt as suited to Colonial houses and includes it in its Plymouth collection.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled"
+      }
+    ],
+    "material": "Forged iron with smooth black finish",
+    "materialFamily": "forged",
+    "materialBadge": "Forged iron",
+    "dimensions": "Nominal 3 1/4, 5 or 6 7/8 in. bolt length; 3/4, 1 1/2 or 1 5/8 in. throw, respectively",
+    "price": "$48.99–$70.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled",
+    "line": "A rolled-handle bolt with three strike options.",
+    "why": "This Colonial-style surface bolt comes with mortise, rim and surface strikes so the keeper can match the mounting position.",
+    "facts": [
+      "The nominal five-inch bolt has a 1 1/2-inch throw and a four-inch backplate.",
+      "The maker gives a length range for each size because the rolled handle varies with hand forging."
+    ],
+    "form": "A rolled iron grip operates a sliding surface bolt.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D114",
+    "name": "Cast-Brass Plain Keyhole Cover in Antique-By-Hand",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker describes the cut-corner keyhole cover as suited to Colonial interiors.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/cast-brass-plain-keyhole-cover-in-antique-by-hand"
+      }
+    ],
+    "material": "Cast brass with an Antique-By-Hand finish",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "1 3/4 in. high × 15/16 in. wide; keyhole 11/16 in. high",
+    "price": "$14.39",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/cast-brass-plain-keyhole-cover-in-antique-by-hand",
+    "line": "A cut-corner plate for a cabinet keyhole.",
+    "why": "This cast-brass Colonial-style keyhole cover has clipped corners and an 11/16-inch-tall opening.",
+    "facts": [
+      "The plate is 15/16 inch wide and 1 3/4 inches high.",
+      "The Antique-By-Hand finish is designed to develop a natural patina."
+    ],
+    "form": "Clipped corners give the cast escutcheon a plain outline.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cast-brass-plain-keyhole-cover-in-antique-by-hand",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D115",
+    "name": "1 1/2-Inch Forged-Iron Colonial Heart Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker names it a Colonial heart hook and includes it in its early New England collection.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart"
+      }
+    ],
+    "material": "Hand-forged iron, phosphate-treated and lacquered",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "1 1/2 in. high × 7/8 in. wide; 3/4 in. projection",
+    "price": "$10.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart",
+    "line": "A small heart hook for keys or a hand towel.",
+    "why": "This small Colonial heart hook projects 3/4 inch and is sized for keys, a hand towel or a pot holder.",
+    "facts": [
+      "The heart hook measures 7/8 inch across.",
+      "The maker identifies it as hand-forged in the United States."
+    ],
+    "form": "A heart-shaped mounting end sits above a short hook.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09",
+    "madeIn": "USA"
+  },
+  {
+    "id": "D116",
+    "name": "Hand-Forged Iron Colonial Door Knocker",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker identifies this as the Colonial knocker in its group of patterns suitable for 18th- and early 19th-century houses.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "8 in. high × 2 1/4 in. wide",
+    "price": "$144.75",
+    "availability": "in-production",
+    "availabilityNote": "Historic Housefitters offers part 1904-1 for direct order.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html",
+    "line": "A narrow 18th-century-style iron knocker.",
+    "why": "Historic Housefitters’ hand-forged Colonial knocker is eight inches tall and just 2 1/4 inches wide for a narrow door stile.",
+    "facts": [
+      "The maker catalogs the eight-inch pattern under part number 1904-1.",
+      "The dedicated listing identifies the material as hand-forged iron."
+    ],
+    "form": "A tall iron knocker with a narrow mounting footprint.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html",
+        "label": "Historic Housefitters listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D117",
+    "name": "Hand-Forged Interior Norfolk Thumblatch Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "House of Antique Hardware identifies the Norfolk latch as a hardware form used in the Federal era.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/timeline-federal"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "7 in. long × 1 1/2 in. wide; trim options for doors up to 2 1/2 in. thick",
+    "price": "$205.75",
+    "availability": "in-production",
+    "availabilityNote": "Historic Housefitters offers standard and reverse-bevel trim for direct order.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-interior-norfolk-thumb-latch.html",
+    "line": "A seven-inch interior Norfolk latch with two trim choices.",
+    "why": "Historic Housefitters’ interior Norfolk latch pairs a hand-forged handle with a narrow plate and a choice of knob trim or reverse-bevel trim.",
+    "facts": [
+      "The maker supplies standard trim with a knob or a reverse-bevel trim set at the same price.",
+      "The seven-inch latch is offered with trim for doors up to 2 1/2 inches thick."
+    ],
+    "form": "A narrow backplate supports the forged Norfolk handle.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-interior-norfolk-thumb-latch.html",
+        "label": "Historic Housefitters Norfolk product page",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/timeline-federal",
+        "label": "House of Antique Hardware Federal-era hardware timeline",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D118",
+    "name": "Federal Style Key Bow Pull with Pierced Back Plate",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "The maker traces pierced escutcheons with key-bow pulls to Federal secretary and breakfront cabinets.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal"
+      }
+    ],
+    "material": "Lacquered solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Escutcheon 6 3/4 in. high × 7/8 in. wide; bow 1 1/8 in. high × 1 1/16 in. projection",
+    "price": "$23.09",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this piece for sale.",
+    "productUrl": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal",
+    "line": "A key-shaped pull on a pierced brass plate.",
+    "why": "This Federal-style brass cabinet pull uses a key-shaped handle and a pierced plate of the kind the maker associates with period secretary and breakfront cabinets.",
+    "facts": [
+      "The escutcheon is 6 3/4 inches tall and 7/8 inch across.",
+      "The key-shaped pull mounts from the rear with a machine screw."
+    ],
+    "form": "A pierced escutcheon frames a key-shaped cabinet grip.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal",
+        "label": "House of Antique Hardware listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-12-09"
+  },
+  {
+    "id": "D119",
+    "name": "5.5 qt Dutch Oven",
+    "maker": "Smithey",
+    "makerBase": "USA",
+    "retailer": "Smithey",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Polished bare cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Bare cast iron",
+    "dimensions": "5.5 qt capacity; about 8.2 in. high with lid",
+    "price": "$300",
+    "availability": "in-production",
+    "availabilityNote": "Smithey offers it to order at $300, and its product feed lists the oven as available.",
+    "madeIn": "USA",
+    "warranty": "Lifetime guarantee",
+    "warrantyStatus": "pass",
+    "productUrl": "https://smithey.com/products/5-5-qt-dutch-oven",
+    "line": "A polished-iron oven with a lid that also fits Smithey’s No. 10 skillet.",
+    "why": "Smithey’s 5.5-quart Dutch oven has a polished cast-iron interior and a domed lid sized to fit its No. 10 Traditional Cast Iron Skillet.",
+    "facts": [
+      "The domed lid has channels to recirculate moisture into the pot.",
+      "The oven stands about 8.2 inches high with the lid in place."
+    ],
+    "form": "A deep lidded pot with a domed, interchangeable cover.",
+    "affiliate": "likely",
+    "sources": [
+      {
+        "url": "https://smithey.com/products/5-5-qt-dutch-oven",
+        "label": "Smithey product listing",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://smithey.com/products/5-5-qt-dutch-oven.js",
+        "label": "Smithey product availability feed",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D120",
+    "name": "M'Heritage Sauce Pan",
+    "maker": "Mauviel 1830",
+    "makerBase": "France",
+    "retailer": "Mauviel USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "2.5 mm copper and stainless-steel bilaminate with brass handle",
+    "materialFamily": "copper",
+    "materialBadge": "2.5 mm copper construction",
+    "dimensions": "1.8 qt: 5.5 in. diameter × 3.1 in. high",
+    "price": "$500.00",
+    "priceNote": "Price for the 1.8-quart size.",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product feed lists the 1.8-quart size as available at $500.00.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle?variant=53889151598964",
+    "line": "A lidded, stainless-lined copper saucepan with a brass handle.",
+    "why": "This 1.8-quart Mauviel saucepan pairs a 2.5 mm copper-and-stainless wall with a brass handle and a lid.",
+    "facts": [
+      "Mauviel describes the wall as 90 percent polished copper and 10 percent stainless steel.",
+      "The 1.8-quart saucepan measures 5.5 inches across and 3.1 inches high."
+    ],
+    "form": "A straight-sided copper saucepan with a matching lid.",
+    "affiliate": "confirmed",
+    "sources": [
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle?variant=53889151598964",
+        "label": "Mauviel USA product listing",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle.js",
+        "label": "Mauviel sizes, prices and availability",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D121",
+    "name": "11.25\" Sauté",
+    "maker": "Duparquet",
+    "makerBase": "USA",
+    "retailer": "Duparquet",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "1/8 in. copper, hand-applied tin lining and cast-iron handle",
+    "materialFamily": "copper",
+    "materialBadge": "1/8-inch tinned copper",
+    "tinned": true,
+    "dimensions": "11.25 in. diameter × 2 7/8 in. tall; 4.5 qt",
+    "price": "from $650.00",
+    "availability": "in-production",
+    "availabilityNote": "Duparquet lists the sauté pan for direct order and offers a silver lining as an option.",
+    "madeIn": "USA",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://duparquet.com/products/1125-saut",
+    "line": "A shallow 4.5-quart sauté pan with 1/8-inch copper walls.",
+    "why": "Duparquet’s 11.25-inch straight-sided sauté pan holds 4.5 quarts while standing just 2 7/8 inches high.",
+    "facts": [
+      "The maker specifies a nine-pound pan with a cast-iron handle.",
+      "Hand-set 3/8-inch copper rivets secure the handle."
+    ],
+    "form": "Low straight sides define this copper sauté pan.",
+    "sources": [
+      {
+        "url": "https://duparquet.com/products/1125-saut",
+        "label": "Duparquet product listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D122",
+    "name": "8.5\" Fait Tout",
+    "maker": "Duparquet",
+    "makerBase": "USA",
+    "retailer": "Duparquet",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "1/8 in. copper, hand-applied tin lining and cast-iron handle",
+    "materialFamily": "copper",
+    "materialBadge": "1/8-inch tinned copper",
+    "tinned": true,
+    "dimensions": "8.5 in. diameter × 3 in. high",
+    "price": "from $570.00",
+    "availability": "in-production",
+    "availabilityNote": "Duparquet offers the pan to order, with a silver-lined version also listed.",
+    "madeIn": "USA",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://duparquet.com/products/85-fait-tout",
+    "line": "An 8.5-inch copper Windsor pan for sauces.",
+    "why": "Duparquet’s Fait Tout is an 8.5-inch Windsor pan for sauces, with a hand-tinned copper body and a cast-iron handle.",
+    "facts": [
+      "The pan weighs 5.4 pounds.",
+      "The Windsor body stands three inches high at an 8.5-inch diameter."
+    ],
+    "form": "A Windsor pan with sloping sides.",
+    "sources": [
+      {
+        "url": "https://duparquet.com/products/85-fait-tout",
+        "label": "Duparquet product listing",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-10-18"
+  },
+  {
+    "id": "D123",
+    "name": "Gyuto 230mm",
+    "maker": "Blenheim Forge",
+    "makerBase": "London, UK",
+    "retailer": "Blenheim Forge",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hand-forged carbon steel with folded-iron or stainless-steel cladding",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged laminated steel",
+    "dimensions": "230 mm blade; 375 mm overall; 3 mm thick at the handle",
+    "price": "US$440.00–US$480.00",
+    "priceNote": "The maker’s U.S. price range for the two cladding options.",
+    "availability": "in-production",
+    "availabilityNote": "Blenheim Forge’s store lists the Gyuto in stock. Choose folded-iron or stainless cladding.",
+    "madeIn": "Peckham, London",
+    "productUrl": "https://blenheimforge.co.uk/product/gyuto/",
+    "line": "A 230 mm gyuto with a flatter heel and a curved tip.",
+    "why": "Blenheim Forge’s 230 mm gyuto has a flatter heel for chopping and an edge that curves toward the tip for rocking cuts.",
+    "facts": [
+      "It measures 375 mm overall, and the blade is 3 mm thick at the handle.",
+      "The maker offers a choice of folded-iron or stainless-steel cladding on the laminated blade."
+    ],
+    "form": "A long Japanese-style chef’s knife with a pointed tip.",
+    "sources": [
+      {
+        "url": "https://blenheimforge.co.uk/product/gyuto/",
+        "label": "Blenheim Forge product listing",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/wp-json/wc/store/v1/products?slug=gyuto&_fields=name,prices,is_in_stock",
+        "label": "Blenheim Forge store inventory and U.S. prices",
+        "checkedAt": "2026-12-09"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/sharpening-service/",
+        "label": "Blenheim Forge lifetime sharpening and repair",
+        "checkedAt": "2026-12-09"
+      }
+    ],
+    "checkedAt": "2026-12-09",
+    "addedAt": "2026-10-18",
+    "warranty": "Free sharpening, service and repair for life",
+    "warrantyStatus": "pass",
+    "warrantyBadge": "Lifetime service & repair"
   }
 ]

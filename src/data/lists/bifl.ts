@@ -594,7 +594,7 @@ const kitchen: PieceListPage = {
         "The pot for braises, stews, soups and bread. Bare cast iron seasons like a skillet and has nothing to chip; enameled iron needs no seasoning, takes acidic food in its stride, and lasts as long as the enamel does.",
       picks: [
         {
-          id: "K13",
+          id: "D119",
           label: "Nothing to chip",
           verdict:
             "Bare cast iron with no enamel to chip or craze, made in the USA with a lifetime guarantee. It seasons with use like Smithey's skillets, and it's the one Dutch oven here whose cooking surface can always be renewed.",
@@ -628,23 +628,23 @@ const kitchen: PieceListPage = {
         "The most responsive pans there are, and among the few built to be relined: when the tin wears thin, a specialist re-tins it and it goes back to work.",
       picks: [
         {
-          id: "K17",
+          id: "D122",
           label: "The do-everything pan",
           verdict:
             "A fait tout, the French \"do-everything\" pan, in 3 mm copper lined with tin, hand-made in Norwood, Massachusetts. Duparquet offers a lifetime warranty and re-tins its own pans.",
           chooseIf: "you want one copper pan that does most things",
         },
         {
-          id: "K16",
+          id: "D121",
           label: "The sauté pan",
           verdict:
             "The same 3 mm tinned copper from Duparquet as an 11¼-inch sauté pan, with the same lifetime warranty and re-tinning.",
         },
         {
-          id: "K15",
+          id: "D120",
           label: "From Mauviel, since 1830",
           verdict:
-            "2.5 mm copper with a brass handle, from the French maker that has worked in copper since 1830, with a limited lifetime warranty. We're still confirming the lining and handle construction, which keeps it below the Duparquet pans.",
+            "Mauviel pairs 2.5 mm copper-and-stainless construction with a brass handle. Its stainless-steel lining sets it apart from the two tin-lined Duparquet pans, and it carries a limited lifetime warranty.",
         },
       ],
     },
@@ -654,7 +654,7 @@ const kitchen: PieceListPage = {
       intro: "A forged blade is sharpened, not replaced.",
       picks: [
         {
-          id: "K18",
+          id: "D123",
           label: "Sharpened for life",
           verdict:
             "A 230 mm gyuto, the Japanese chef's knife, hand-forged in Blenheim Forge's London workshop, with free sharpening, service and repair for life.",

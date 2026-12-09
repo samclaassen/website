@@ -295,7 +295,7 @@ const forTheCook: PieceListPage = {
           verdict: "Lighter cast iron than most modern skillets. Made in the USA, with a lifetime warranty.",
         },
         {
-          id: "K13",
+          id: "D119",
           label: "The bare-iron Dutch oven",
           verdict:
             "No enamel to chip or craze; it seasons with use like Smithey's skillets. Made in the USA, with a lifetime guarantee.",
@@ -324,7 +324,7 @@ const forTheCook: PieceListPage = {
             "End-grain black walnut, 2¼ inches thick: the traditional butcher's surface, and gentle on knife edges.",
         },
         {
-          id: "K17",
+          id: "D122",
           label: "The copper pan",
           verdict:
             "A fait tout, the French \"do-everything\" pan, in 3 mm tinned copper, hand-made in Norwood, Massachusetts. Duparquet re-tins its own pans.",
@@ -336,7 +336,7 @@ const forTheCook: PieceListPage = {
       heading: "From a UK maker",
       picks: [
         {
-          id: "K18",
+          id: "D123",
           label: "The knife",
           verdict:
             "A 230 mm gyuto, the Japanese chef's knife, hand-forged in London, with free sharpening, service and repair for life.",
@@ -414,7 +414,7 @@ const newHome: PieceListPage = {
       heading: "For the kitchen",
       picks: [
         {
-          id: "K13",
+          id: "D119",
           label: "For the registry",
           verdict: "Smithey's bare-iron Dutch oven, made in the USA, with nothing to chip and a lifetime guarantee.",
         },
@@ -533,7 +533,7 @@ const splurge: PieceListPage = {
             "End-grain black walnut, 2¼ inches thick: the traditional butcher's surface, sanded and re-oiled for decades.",
         },
         {
-          id: "K16",
+          id: "D121",
           label: "For the cook",
           verdict:
             "3 mm copper lined with tin, hand-made in Norwood, Massachusetts, with a lifetime warranty. When the tin wears, Duparquet re-tins it.",
