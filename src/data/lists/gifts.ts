@@ -318,7 +318,7 @@ const forTheCook: PieceListPage = {
             "Le Creuset has cast enameled iron in France since 1925, and this is its signature piece. Limited lifetime warranty.",
         },
         {
-          id: "K20",
+          id: "D140",
           label: "The board to keep",
           verdict:
             "End-grain black walnut, 2¼ inches thick: the traditional butcher's surface, and gentle on knife edges.",
@@ -429,7 +429,7 @@ const newHome: PieceListPage = {
           verdict: "Le Creuset's round Dutch oven, cast in France, where Le Creuset has made enameled iron since 1925.",
         },
         {
-          id: "K20",
+          id: "D140",
           label: "For the counter",
           verdict: "An end-grain black walnut block, 2¼ inches thick, that can be sanded and re-oiled for decades.",
         },
@@ -527,7 +527,7 @@ const splurge: PieceListPage = {
       heading: "The gifts",
       picks: [
         {
-          id: "K20",
+          id: "D140",
           label: "For the counter",
           verdict:
             "End-grain black walnut, 2¼ inches thick: the traditional butcher's surface, sanded and re-oiled for decades.",
@@ -568,13 +568,13 @@ const splurge: PieceListPage = {
             "Rocky Mountain Hardware's Bordeaux entry set in cast silicon bronze, with a lifetime residential guarantee: the hardware a house keeps.",
         },
         {
-          id: "K21",
+          id: "D141",
           label: "A kitchen of copper",
           verdict:
             "Ten pieces of Mauviel's M'Heritage in 2.5 mm copper with brass handles, from a French maker working in copper since 1830. A set like this is bought once.",
         },
         {
-          id: "K22",
+          id: "D142",
           label: "A set of knives",
           verdict:
             "Every blade hand-forged in Blenheim Forge's London workshop, with free sharpening, service and repair for life.",

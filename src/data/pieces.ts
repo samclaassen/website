@@ -136,59 +136,6 @@ const RAW: Raw[] = [
     form: "The lidded cast-iron casserole.",
   },
   {
-    id: "K19", name: "Hand Grain Mill", maker: "Country Living", makerBase: "USA",
-    retailer: "Country Living Grain Mills", tier: "M", price: "$810", material: "Replaceable plates",
-    family: "other", kind: "tool", matBadge: "Replaceable plates",
-    flag: "Body material to confirm", worth: "We haven't confirmed what the body is made of.",
-    aff: ["amazon"], url: "https://www.countrylivinggrainmills.com/products/grain-mill/",
-    line: "A hand-cranked mill with replaceable grinding plates.",
-    why: "Country Living, a US maker, builds this hand grain mill with grinding plates that can be replaced as they wear. We're confirming what the body is made of.",
-    form: "The hand grain mill, a traditional kitchen tool.",
-    checks: {
-      solid: { status: "unverified", reason: "Body material not yet confirmed." },
-      repair: { status: "pass", reason: "The grinding plates are replaceable.", badge: "Replaceable plates" },
-      ages: { status: "unverified", reason: "Depends on the body material, which we're confirming." },
-    },
-  },
-  {
-    id: "K20", name: "Walnut End-Grain Block", maker: "John Boos", makerBase: "USA",
-    retailer: "John Boos", tier: "M", price: "$541.95", material: "Black walnut",
-    family: "hardwood", kind: "board", matBadge: "Solid black walnut",
-    flag: "1-year warranty", worth: "John Boos's warranty is 1 year.",
-    aff: ["likely", "Amazon"], url: "https://www.johnboos.com/products/walnut-chopping-block-reversible-end-grain-2-1-4-thick-ccb-series",
-    line: "End-grain black walnut, 2¼ inches thick.",
-    why: "An end-grain chopping block in black walnut from John Boos, 2¼ inches thick. End grain is the traditional butcher's surface: the knife edge slips between the wood fibres instead of cutting across them.",
-    form: "The end-grain chopping block.",
-  },
-  {
-    id: "K21", name: "M'Heritage 10-pc Set", maker: "Mauviel 1830", makerBase: "France",
-    retailer: "Mauviel USA", tier: "P", price: "$2,999.95", material: "2.5 mm copper",
-    family: "copper", kind: "cookware", matBadge: "2.5 mm copper",
-    aff: ["confirmed"], url: "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-10-piece-cookware-set-brass-handles",
-    line: "A full kitchen of 2.5 mm copper.",
-    why: "Ten pieces of Mauviel's M'Heritage cookware in 2.5 mm copper with brass handles, from a French maker working in copper since 1830. A set like this is bought once.",
-    form: "A classic copper batterie de cuisine.",
-  },
-  {
-    id: "K22", name: "The Forge Set", maker: "Blenheim Forge", makerBase: "London, UK",
-    retailer: "Blenheim Forge", tier: "P", price: "£1,260+", priceNote: "UK price.",
-    material: "Hand-forged steel", family: "forged", kind: "blade", matBadge: "Hand-forged steel",
-    aff: ["none"], url: "https://blenheimforge.co.uk/product/classic-range-kit/",
-    line: "A full set of hand-forged knives.",
-    why: "Blenheim Forge's full knife kit, every blade hand-forged in its London workshop.",
-    form: "A classic set of kitchen knives.",
-  },
-  {
-    id: "K23", name: "AA Maple Butcher Block", maker: "John Boos", makerBase: "USA",
-    retailer: "John Boos", tier: "P", price: "$1,559+", material: "End-grain maple",
-    family: "hardwood", kind: "board", matBadge: "End-grain maple",
-    flag: "1-year warranty", worth: "John Boos's warranty is 1 year.",
-    aff: ["likely", "Amazon"], url: "https://www.johnboos.com/products/aa-maple-butcher-block-with-16-thick-end-grain-top",
-    line: "A butcher block with a 16-inch-thick end-grain top.",
-    why: "John Boos's butcher block, built around a 16-inch-thick top of end-grain maple. It's the traditional butcher's block, made to be resurfaced rather than replaced.",
-    form: "The traditional butcher block.",
-  },
-  {
     id: "K24", name: "AGA Classic 100", maker: "AGA", makerBase: "UK",
     retailer: "AGA Living (UK)", tier: "P", price: "£13,500", priceNote: "UK price. US pricing is through agarangeusa.com.",
     material: "Cast iron + enamel", family: "enameled-cast-iron", kind: "stove", matBadge: "Enameled cast iron",
@@ -483,25 +430,6 @@ interface MakerFacts {
   badge?: string;
 }
 
-const BOOS: MakerFacts = {
-  madeIn: "USA (domestic and imported materials)",
-  warranty: "1 year",
-  w: "partial",
-  reason: "A 1-year warranty: real, but short for a board meant to last decades.",
-};
-const MAUVIEL_HERITAGE: MakerFacts = {
-  warranty: "Limited lifetime",
-  w: "pass",
-  reason: "Mauviel's limited lifetime warranty.",
-  badge: "Limited lifetime warranty",
-};
-const BLENHEIM: MakerFacts = {
-  madeIn: "London, UK",
-  warranty: "Free sharpening, service and repair for life",
-  w: "pass",
-  reason: "Blenheim Forge sharpens, services and repairs its knives free for life.",
-  badge: "Lifetime service & repair",
-};
 const HISTORIC_HOUSEFITTERS: MakerFacts = {
   madeIn: "USA",
   warranty: "No formal warranty (return guarantee only)",
@@ -541,18 +469,7 @@ const FACTS: Record<string, MakerFacts> = {
   H25: { madeIn: "Hand crafted in USA" },
 
   // Kitchen
-  K20: BOOS,
-  K23: BOOS,
   K14: { madeIn: "Sweden", warranty: "25-year warranty on cast iron", w: "pass", reason: "25-year warranty on the cast iron.", badge: "25-year warranty" },
-  K21: MAUVIEL_HERITAGE,
-  K22: BLENHEIM,
-  K19: {
-    madeIn: "USA",
-    warranty: "Lifetime on all parts except grinding plates",
-    w: "pass",
-    reason: "Lifetime warranty on every part except the grinding plates.",
-    badge: "Lifetime parts warranty",
-  },
   K24: { madeIn: "Telford, UK" },
   K25: {
     madeIn: "Villedieu-les-Poêles, France",
