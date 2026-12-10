@@ -14,7 +14,7 @@ export const TIERS: Tier[] = ["accessible", "mid", "premium"];
  * shortlist order is kept, except that a few pieces lead their category: the kitchen opens
  * with wood and copper for the table rather than a skillet.
  */
-const BROWSE_LEADS = ["K20", "D120", "D099"];
+const BROWSE_LEADS = ["D140", "D120", "D099"];
 export function browseOrder(pieces: Piece[] = PIECES): Piece[] {
   const lead = (p: Piece) => {
     const i = BROWSE_LEADS.indexOf(p.id);
@@ -92,7 +92,7 @@ export function related(p: Piece, n = 3) {
  * Ring Andirons (Ponderosa Forge), Round Door Knocker (Rocky Mountain Hardware),
  * Walnut End-Grain Block (John Boos).
  */
-export const FEATURED_IDS = ["H20", "W16", "K20"];
+export const FEATURED_IDS = ["H20", "W16", "D140"];
 export function featured() {
   return FEATURED_IDS.map((id) => PIECES.find((p) => p.id === id)!).filter(Boolean);
 }

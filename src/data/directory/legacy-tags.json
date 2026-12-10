@@ -42,36 +42,6 @@
       "kitchen"
     ]
   },
-  "K19": {
-    "objectType": "kitchen-tools",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K20": {
-    "objectType": "cutting-boards",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K21": {
-    "objectType": "saucepans-and-saute-pans",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K22": {
-    "objectType": "knives",
-    "rooms": [
-      "kitchen"
-    ]
-  },
-  "K23": {
-    "objectType": "cutting-boards",
-    "rooms": [
-      "kitchen"
-    ]
-  },
   "K24": {
     "objectType": "stoves-and-ranges",
     "rooms": [

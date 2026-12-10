@@ -5504,5 +5504,925 @@
     "warranty": "Free sharpening, service and repair for life",
     "warrantyStatus": "pass",
     "warrantyBadge": "Lifetime service & repair"
+  },
+  {
+    "id": "D124",
+    "name": "New York Large-Plate Mortise Entry Set",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The listing dates this design to the early 20th century and names Colonial Revival as one of its fits.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Large-Plate-Mortise-Entry-Set"
+      }
+    ],
+    "material": "Forged brass plates and wrought brass knobs",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass plates and wrought brass knobs",
+    "dimensions": "Plates 8 × 2 1/2 in. with 1/4 in. projection. Fits doors 1 5/8–1 7/8 in. thick.",
+    "price": "$619.90 - $622.90",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/Large-Plate-Mortise-Entry-Set",
+    "line": "Early-20th-century plates with a reversible mortise case.",
+    "why": "This Colonial Revival-compatible entry set pairs eight-inch forged-brass plates with a field-reversible mortise lock. The lock has an egress function that retracts the deadbolt when the door knob is turned.",
+    "facts": [
+      "The matching interior and exterior plates project 1/4 inch.",
+      "The supplied brass strike is 4 7/8 × 1 1/4 inches with a 5/8-inch tongue projection."
+    ],
+    "form": "An early-20th-century long plate with round wrought-brass knobs.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Large-Plate-Mortise-Entry-Set",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D125",
+    "name": "Large Colonial Revival Single-Post Pull",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The seller identifies the hardware as Colonial Revival.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post"
+      }
+    ],
+    "material": "Stamped brass plate and cast handle",
+    "materialFamily": "brass",
+    "materialBadge": "Stamped brass plate and cast handle",
+    "dimensions": "1 1/2 in. high × 3 in. wide.",
+    "price": "$14.19",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
+    "line": "An oval stamped plate with a cast handle and single post.",
+    "why": "This three-inch Colonial Revival drawer pull uses one mounting post behind the center rosette. Its handle is cast brass and the oval plate is stamped brass.",
+    "facts": [
+      "The oval plate is 1 1/2 inches tall.",
+      "The plate carries one rosette centered at the handle mount."
+    ],
+    "form": "A center-mounted bail framed by a horizontal oval plate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D126",
+    "name": "Colonial Revival Flush-Mount H Cabinet Hinge",
+    "maker": "Hardwick & Sons",
+    "retailer": "Hardwick & Sons",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "Hardwick & Sons identifies this traditional H hinge as a Colonial Revival reproduction.",
+        "sourceUrl": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount"
+      }
+    ],
+    "material": "Solid brass with lacquered finish",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass with lacquered finish",
+    "dimensions": "3 1/2 in. high × 1 1/2 in. wide. Leaves 3/32 in. thick.",
+    "price": "$17.29",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product data confirms the single listed variant is available.",
+    "productUrl": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount",
+    "line": "A lacquered-brass H hinge with a fixed pin.",
+    "why": "This Colonial Revival H hinge mounts flush on a cabinet face and uses a fixed pin. Hardwick sells the lacquered brass hinge singly.",
+    "facts": [
+      "Both leaves are 3/32 inch thick and have beveled edges.",
+      "The BMH1582PLX listing includes six slotted flathead screws for one hinge."
+    ],
+    "form": "The traditional beveled H pattern with surface-mounted leaves.",
+    "sources": [
+      {
+        "url": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount",
+        "label": "Hardwick & Sons product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount.js",
+        "label": "Hardwick & Sons product data for the flush-mount variant",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D127",
+    "name": "Solid Brass Colonial Revival Keyhole Escutcheon",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The seller calls its escutcheon Colonial Revival and identifies a late-18th-century Chippendale-style model.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-colonial-brass"
+      }
+    ],
+    "material": "Solid sheet brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid sheet brass",
+    "dimensions": "2 1/8 in. high × 3 1/2 in. wide.",
+    "price": "$10.79",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-colonial-brass",
+    "line": "A sheet-brass cover cut in a Chippendale pattern.",
+    "why": "This Colonial Revival escutcheon covers a cabinet or drawer keyhole with a late-18th-century Chippendale-style pattern cut from sheet brass. The polished brass is left unlacquered.",
+    "facts": [
+      "The escutcheon is 3 1/2 inches wide and 2 1/8 inches tall.",
+      "The manufacturer cuts the outline from brass sheet."
+    ],
+    "form": "A broad horizontal furniture escutcheon cut to a Chippendale-style pattern.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-colonial-brass",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D128",
+    "name": "Streamline Deco Door Set with Matching Knobs and Keyhole",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The listing describes it as Streamline Modern and modeled on a 1930s original.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/streamline-deco-door-set-with-matching-knobs-and-keyhole"
+      }
+    ],
+    "material": "Forged brass plates",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass plates",
+    "dimensions": "Knobs 2 1/8 in. diameter. Plates 7 × 2 1/4 in. Fits doors 1 3/8–1 3/4 in. thick.",
+    "price": "$164.90 - $263.90",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/streamline-deco-door-set-with-matching-knobs-and-keyhole",
+    "line": "A 1930s-style keyed plate with a tubular-latch option.",
+    "why": "This Streamline Modern interior set keeps the keyhole from the 1930s pattern on a seven-inch forged-brass plate. The tubular-latch configuration lets you fit it to a modern door.",
+    "facts": [
+      "Each matching Deco knob is 2 1/8 inches across.",
+      "The listed tubular latch has a 7/8-inch case and a 2 1/4 × 1-inch face plate."
+    ],
+    "form": "A 1930s-pattern long plate and matching knobs with the original keyhole motif.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/streamline-deco-door-set-with-matching-knobs-and-keyhole",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D129",
+    "name": "Carré Short Plate Entry Set with Georgetown Lever in Antique Pewter",
+    "maker": "Grandeur Hardware",
+    "retailer": "Grandeur Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "House of Antique Hardware describes the Carré entry set with Georgetown levers as a blend of Art Deco and modern influences.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/grandeur-carre-entry-door-set-with-georgetown-levers"
+      }
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "2 3/8 in. backset for the selected left-handed configuration.",
+    "price": "$538.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product data lists the left-handed, 2 3/8-inch non-CSM configuration as available.",
+    "productUrl": "https://grandeurhardware.com/products/carre-short-plate-georgetown-lever-entry-set-antique-pewter?variant=42723326754977",
+    "line": "Parallel Carré plates with a left-handed Georgetown lever.",
+    "why": "Grandeur’s Art Deco-influenced Carré entry set pairs a short parallel-sided plate with a Georgetown lever and matching deadbolt. This Antique Pewter configuration is left-handed with a 2 3/8-inch backset.",
+    "facts": [
+      "The $538.50 Antique Pewter variant uses the standard screw mounting with visible interior fasteners.",
+      "Grandeur offers a separate concealed-screw version under the same finish."
+    ],
+    "form": "Parallel lines carry across the short lever plate and the separate deadbolt.",
+    "sources": [
+      {
+        "url": "https://grandeurhardware.com/products/carre-short-plate-georgetown-lever-entry-set-antique-pewter?variant=42723326754977",
+        "label": "Grandeur Hardware product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://grandeurhardware.com/products/carre-short-plate-georgetown-lever-entry-set-antique-pewter.js",
+        "label": "Grandeur variant availability and price",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/grandeur-carre-entry-door-set-with-georgetown-levers",
+        "label": "House of Antique Hardware Carré and Georgetown design description",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D130",
+    "name": "Large Art Deco Pull, 4-Inch Centers",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The listing calls this Art Deco and says it recasts a vintage original of a type used on 1930s cabinets.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/vintage-drawer-pulls-and-knobs-art-deco-4"
+      }
+    ],
+    "material": "Cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "4 1/2 × 1 in. with 7/8 in. projection and 4 in. screw centers.",
+    "price": "$21.59",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/vintage-drawer-pulls-and-knobs-art-deco-4",
+    "line": "A recast 1930s cabinet pull with four-inch centers.",
+    "why": "This stepped solid-brass pull copies a vintage Art Deco original and fits four-inch screw centers. Mount the curved handle horizontally on a drawer or vertically on a cupboard door.",
+    "facts": [
+      "The handle projects 7/8 inch from the cabinet face.",
+      "Its 4 1/2-inch overall width is half an inch greater than the screw spacing."
+    ],
+    "form": "A curved stepped grip cast from a vintage cabinet-pull pattern.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/vintage-drawer-pulls-and-knobs-art-deco-4",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D131",
+    "name": "Solid Brass Art Deco Surface Cabinet Hinges",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The listing describes these as an Art Deco design dating from the 1930s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/surface-hinge-art-deco-brass"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "1 1/2 × 2 1/4 in. overall. Door leaf 1 3/8 in. wide and frame leaf 5/8 in. wide.",
+    "price": "$29.19 - $34.99",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/surface-hinge-art-deco-brass",
+    "line": "A pair of 1930s-pattern surface hinges with unequal leaves.",
+    "why": "These surface-mounted Art Deco cabinet hinges reproduce a 1930s design in solid brass. The leaf that goes on the frame is narrower than the door leaf.",
+    "facts": [
+      "Both leaves are 1 1/2 inches tall, with 1 3/8-inch and 5/8-inch widths respectively.",
+      "The pair comes with slotted mounting screws."
+    ],
+    "form": "An exposed Streamline hinge with a broad door leaf and narrow frame leaf.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/surface-hinge-art-deco-brass",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D132",
+    "name": "Streamline Style Brass Coat Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker describes this as an Art Deco hook with styling popular in the 1920s and 1930s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/brass-hooks-deco-style"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "2 7/8 in. high with 2 1/4 in. projection. Base plate 1 5/8 × 15/16 in.",
+    "price": "$16.29 - $18.49",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/brass-hooks-deco-style",
+    "line": "A narrow-backed solid-brass coat hook in 1920s and 1930s Streamline style.",
+    "why": "This Art Deco coat hook projects 2 1/4 inches from a mounting plate under an inch wide. It is made from solid brass.",
+    "facts": [
+      "The base plate measures 1 5/8 × 15/16 inches.",
+      "The whole hook is 2 7/8 inches high and the maker lists two finishes."
+    ],
+    "form": "A streamline coat hook with a narrow rectangular mounting plate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/brass-hooks-deco-style",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D133",
+    "name": "Largo Door Set with Keyhole and Chateau Crystal Glass Knobs",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The listing traces the Largo pattern to Yale & Towne's Flemish Renaissance line around 1910.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/victorian-door-set-with-keyhole-and-chateau-crystal-glass-knobs"
+      }
+    ],
+    "material": "Forged solid brass and crystal glass",
+    "materialFamily": "other",
+    "materialBadge": "Forged solid brass and crystal glass",
+    "dimensions": "Knobs 2 3/4 × 1 3/4 in. with 2 1/4 in. projection. Plates 8 1/4 × 2 3/4 in.",
+    "price": "$166.90 - $267.90",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/victorian-door-set-with-keyhole-and-chateau-crystal-glass-knobs",
+    "line": "A Largo plate with a keyhole and tall oval crystal knobs.",
+    "why": "This Largo interior door set puts oval Chateau crystal knobs on forged-brass plates patterned after Yale & Towne's circa-1910 design. The modern tubular-latch set retains the old keyhole in its plate.",
+    "facts": [
+      "The oval Chateau knob projects 2 1/4 inches.",
+      "The updated eight-and-a-quarter-inch backplate is sized for modern predrilled doors."
+    ],
+    "form": "A Renaissance revival plate with scrollwork, foliage and a retained keyhole.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/victorian-door-set-with-keyhole-and-chateau-crystal-glass-knobs",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "solidReason": "The plates are forged solid brass and the Chateau knobs are crystal glass."
+  },
+  {
+    "id": "D134",
+    "name": "Victorian Plate F Grip Entry Set with Victorian Knob in Antique Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Nostalgic Warehouse identifies this handleset and its interior plate and knob as Victorian.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-f-grip-victorian-long-plate-victorian-knob-antique-brass"
+      }
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "Grip 8.4735 in. long, 8.8 in. mounting centers. Fits 1 3/4–2 in. doors.",
+    "price": "$491.25",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the set for purchase with shipping in 1–3 days.",
+    "productUrl": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-f-grip-victorian-long-plate-victorian-knob-antique-brass",
+    "line": "A Victorian front-door grip with a 4.5-inch deadbolt plate.",
+    "why": "This antique-brass Victorian front-door set pairs an exterior F grip with a long interior plate and matching knob. The forged-brass set fits doors 1 3/4 to 2 inches thick.",
+    "facts": [
+      "The grip mounts on 8.8-inch centers and projects 3.29 inches from the exterior face.",
+      "The interior plate measures 8.25 × 2.875 inches and the deadbolt has a one-inch throw."
+    ],
+    "form": "A curving Victorian exterior grip paired with a long embellished interior plate.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-f-grip-victorian-long-plate-victorian-knob-antique-brass",
+        "label": "Nostalgic Warehouse product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-f-grip-victorian-long-plate-victorian-knob-antique-brass.js",
+        "label": "Nostalgic Warehouse variant data",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "madeIn": "Hand assembled in the USA"
+  },
+  {
+    "id": "D135",
+    "name": "Victorian-Era Cast Brass Bail Pull, 3-Inch Centers",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker describes this bail pull as a Victorian-era design and reproduces the originals in cast brass.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/decorative-drawer-cast-brass-bail-pull-3"
+      }
+    ],
+    "material": "Cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "Backplate 1 1/2 × 3 3/4 in. with 3 in. screw centers.",
+    "price": "$14.19",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/decorative-drawer-cast-brass-bail-pull-3",
+    "line": "A decorated backplate and cast bail on three-inch centers.",
+    "why": "This cast-brass Victorian bail pull fits three-inch screw centers on a desk, chest or cabinet. Both the backplate and the handle carry decoration.",
+    "facts": [
+      "The backplate spans 3 3/4 inches and is 1 1/2 inches tall.",
+      "The seller lists unlacquered and antique-brass finishes for this pull."
+    ],
+    "form": "A decorative full backplate behind a swinging cast-brass bail.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/decorative-drawer-cast-brass-bail-pull-3",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D136",
+    "name": "Late Victorian Solid-Brass Slide Cabinet Latch",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker dates the original for this late-Victorian slide latch to about the 1880s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/late-victorian-solid-brass-slide-cabinet-latch"
+      }
+    ],
+    "material": "Cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "Latch 1 7/16 × 2 in. Catch 1 7/16 × 1 in. Projection 7/8 in.",
+    "price": "$22.79",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/late-victorian-solid-brass-slide-cabinet-latch",
+    "line": "A leafy, berry-knob cabinet latch reproduced from an 1880s original.",
+    "why": "This late-Victorian cupboard latch reproduces an 1880s pattern in cast brass. The slide knob carries a cluster of berries within the leafy design.",
+    "facts": [
+      "The catch is exactly half as wide as the two-inch latch body.",
+      "The installed slide latch projects 7/8 inch."
+    ],
+    "form": "A surface-mounted slide latch with a cast berry-cluster knob.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/late-victorian-solid-brass-slide-cabinet-latch",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D137",
+    "name": "Eastlake Decorative Stamped Brass Keyhole Cover",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker calls this keyhole cover Victorian and identifies the pattern as Eastlake.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antique-brass-keyhole-cover-decorative-stamped"
+      }
+    ],
+    "material": "Solid stamped brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid stamped brass",
+    "dimensions": "1 1/4 in. high × 2 in. wide.",
+    "price": "$6.99",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/antique-brass-keyhole-cover-decorative-stamped",
+    "line": "A small Eastlake keyhole cover with a beaded outline.",
+    "why": "This two-inch Eastlake keyhole cover is stamped in solid brass and has a curved, beaded outline. Its polished face is left unlacquered.",
+    "facts": [
+      "The two-inch-wide Eastlake cover is 1 1/4 inches tall.",
+      "The decorative border is stamped into the plate as a curved bead pattern."
+    ],
+    "form": "An Eastlake-style beaded outline around an exposed furniture keyhole.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-brass-keyhole-cover-decorative-stamped",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D138",
+    "name": "Acorn Tip Hat and Coat Hook in Unlacquered Brass",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker describes this acorn-tipped double hook as a reproduction of a popular Victorian design.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/brass-hooks-hardware-acorn-design"
+      }
+    ],
+    "material": "Unlacquered cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Unlacquered cast brass",
+    "dimensions": "2 7/8 in. high. Base plate 1 1/2 in. square. Projection 3 3/4 in.",
+    "price": "$19.59",
+    "availability": "in-production",
+    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "productUrl": "https://www.houseofantiquehardware.com/brass-hooks-hardware-acorn-design",
+    "line": "A surface-mounted Victorian double hook with acorn tips.",
+    "why": "This Victorian double hook puts a cast-brass acorn at the end of each arm. It projects 3 3/4 inches from a square surface-mount plate.",
+    "facts": [
+      "The mounting plate is 1 1/2 inches square and the hook is 2 7/8 inches tall.",
+      "The brass is supplied unlacquered so the finish can develop a patina."
+    ],
+    "form": "Two acorn-tipped arms on one square brass mounting plate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/brass-hooks-hardware-acorn-design",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-12-10"
+  },
+  {
+    "id": "D139",
+    "name": "Hand Grain Mill",
+    "maker": "Country Living",
+    "retailer": "Country Living Grain Mills",
+    "category": "kitchen",
+    "kind": "tool",
+    "objectType": "kitchen-tools",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cast aluminum frame and high-carbon steel plates",
+    "materialFamily": "other",
+    "materialBadge": "Cast aluminum frame and high-carbon steel plates",
+    "dimensions": "10 × 13 × 15 in. with a 12 in. flywheel.",
+    "price": "$925.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker accepts backorders and says it will arrive after December 25.",
+    "productUrl": "https://www.countrylivinggrainmills.com/product/grain-mill/",
+    "line": "A hand-cranked dry-grain mill with a 12-inch flywheel.",
+    "why": "Country Living’s hand-cranked mill grinds dry grain with adjustable high-carbon steel plates housed in a cast aluminum frame. The large-grain auger is sold separately.",
+    "facts": [
+      "The 12-inch aluminum flywheel accepts a 1/2-inch V-belt for motor or pedal drive.",
+      "The standard stainless steel spring auger is designed for small grains."
+    ],
+    "form": "An adjustable hand mill with an open I-beam frame and a separate flywheel.",
+    "sources": [
+      {
+        "url": "https://www.countrylivinggrainmills.com/product/grain-mill/",
+        "label": "Country Living Grain Mills product listing",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-10-18",
+    "solidReason": "Cast aluminum I-beam and flywheel, stainless steel shaft, and high-carbon steel grinding plates.",
+    "priceNote": "Currently offered on backorder.",
+    "madeIn": "Made in the USA",
+    "affiliate": "amazon",
+    "warranty": "Lifetime warranty excluding the wear-item grinding plates",
+    "warrantyStatus": "pass"
+  },
+  {
+    "id": "D140",
+    "name": "Walnut End-Grain Block",
+    "maker": "John Boos",
+    "retailer": "John Boos",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "American black walnut end grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "American black walnut end grain",
+    "dimensions": "20 × 15 × 2 1/4 in. for model WAL-CCB2015-225.",
+    "price": "$541.95",
+    "availability": "in-production",
+    "availabilityNote": "The 20 × 15 in. size is listed for purchase on the maker’s site.",
+    "productUrl": "https://www.johnboos.com/products/walnut-chopping-block-reversible-end-grain-2-1-4-thick-ccb-series?Size=20%22+x+15%22+x+2-1%2F4%22",
+    "line": "A two-sided walnut chopping block with recessed finger grips.",
+    "why": "This 20-by-15-inch John Boos chopping block uses American black walnut end grain and can be flipped to use either face. Recessed finger grips are cut into the sides.",
+    "facts": [
+      "The maker lists this 2 1/4-inch-thick size as model WAL-CCB2015-225 and gives a weight of 18 pounds.",
+      "The walnut has an oil finish."
+    ],
+    "form": "A reversible end-grain block with recessed grips for turning it over.",
+    "sources": [
+      {
+        "url": "https://www.johnboos.com/products/walnut-chopping-block-reversible-end-grain-2-1-4-thick-ccb-series?Size=20%22+x+15%22+x+2-1%2F4%22",
+        "label": "John Boos product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://www.johnboos.com/warranty-policy",
+        "label": "John Boos one-year warranty policy",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-10-18",
+    "madeIn": "Made in the USA with domestic and imported materials",
+    "affiliate": "likely",
+    "warranty": "1-year warranty against manufacturing defects",
+    "warrantyStatus": "partial"
+  },
+  {
+    "id": "D141",
+    "name": "M'Heritage 10-pc Set",
+    "maker": "Mauviel 1830",
+    "retailer": "Mauviel USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "2.5 mm copper with brass handles",
+    "materialFamily": "copper",
+    "materialBadge": "2.5 mm copper with brass handles",
+    "dimensions": "The former listing described frying pans of 10.2 in. and 11.8 in.",
+    "price": "$2,999.95",
+    "availability": "discontinued",
+    "availabilityNote": "The former product URL leads to the storefront, the collection product URL returned 404, and the exact 10-piece configuration is absent from the current M’250 B collection.",
+    "productUrl": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-10-piece-cookware-set-brass-handles",
+    "line": "A former 10-piece M’250 B set in 2.5 mm copper.",
+    "why": "Mauviel USA no longer lists this exact 10-piece M’Heritage M’250 B set. The former set paired 2.5 mm copper cookware with brass handles.",
+    "facts": [
+      "The old 10-piece set included both 10.2-inch and 11.8-inch frying pans.",
+      "The current M’250 B collection lists a separate 12-piece brass-handled set."
+    ],
+    "form": "A matched set of saucepans, frying pans and a stewpan with brass handles.",
+    "sources": [
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-10-piece-cookware-set-brass-handles",
+        "label": "Mauviel USA product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://mauviel-usa.com/collections/m-heritage-m250-b/products/mauviel-mheritage-m250-b-10-piece-cookware-set-brass-handles",
+        "label": "Former maker listing for the exact 10-piece set",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://mauviel-usa.com/collections/m-heritage-m250-b",
+        "label": "Current Mauviel M’Heritage M’250 B collection",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-10-18",
+    "priceNote": "Historical catalog price.",
+    "flag": "Discontinued"
+  },
+  {
+    "id": "D142",
+    "name": "The Forge Set",
+    "maker": "Blenheim Forge",
+    "retailer": "Blenheim Forge",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Laminated steel blades, English walnut handles and copper ferrules",
+    "materialFamily": "other",
+    "materialBadge": "Laminated steel blades, English walnut handles and copper ferrules",
+    "dimensions": "Blade lengths: Petty 125 mm, Nakiri 165 mm, Santoku 175 mm and Gyuto 230 mm.",
+    "price": "£1,260.00 – £1,380.00",
+    "availability": "in-production",
+    "availabilityNote": "The set is listed in stock, with both cladding versions shown as purchasable in the maker’s product data.",
+    "productUrl": "https://blenheimforge.co.uk/product/classic-range-kit/",
+    "line": "Four kitchen knives with walnut handles in a stitched leather roll.",
+    "why": "Blenheim Forge’s four-knife set bundles its Petty, Nakiri, Santoku and Gyuto with an Owen Leather roll. The maker lists a choice of folded iron or stainless steel cladding.",
+    "facts": [
+      "The Petty measures 250 mm overall and the Gyuto 375 mm overall.",
+      "The blades are fitted with English walnut handles and copper ferrules."
+    ],
+    "form": "A kitchen set from a 125 mm utility blade to a 230 mm chef’s blade.",
+    "sources": [
+      {
+        "url": "https://blenheimforge.co.uk/product/classic-range-kit/",
+        "label": "Blenheim Forge product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/wp-json/wc/store/v1/products?slug=classic-range-kit&_fields=name,prices,is_in_stock",
+        "label": "Blenheim Forge store data for availability",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/product/petty/",
+        "label": "Blenheim Forge petty knife dimensions",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/product/nakiri/",
+        "label": "Blenheim Forge nakiri knife dimensions",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/product/santoku/",
+        "label": "Blenheim Forge santoku knife dimensions",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/product/gyuto/",
+        "label": "Blenheim Forge gyuto knife dimensions",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-10-18",
+    "solidReason": "Laminated steel blades with an option for iron or stainless cladding, plus English walnut and copper handles.",
+    "priceNote": "UK listing. The maker also quotes a separate US-dollar price.",
+    "warranty": "Free sharpening, service and repair for life",
+    "warrantyStatus": "pass",
+    "warrantyReason": "Blenheim Forge sharpens, services and repairs every knife free for life. Return postage applies if mailed.",
+    "warrantyBadge": "Lifetime service & repair"
+  },
+  {
+    "id": "D143",
+    "name": "AA Maple Butcher Block",
+    "maker": "John Boos",
+    "retailer": "John Boos",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Northern hard rock maple end grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Northern hard rock maple end grain",
+    "dimensions": "24 × 18 in. top, 16 in. thick, for model AA01.",
+    "price": "$1,559.00",
+    "availability": "made-to-order",
+    "availabilityNote": "The maker quotes a 5–7 week lead time.",
+    "productUrl": "https://www.johnboos.com/products/aa-maple-butcher-block-with-16-thick-end-grain-top?Top+Size=24%22+x+18%22+x+16%22",
+    "line": "A 16-inch-thick maple block with L-4 pencil legs.",
+    "why": "The AA01 John Boos butcher block stands on L-4 pencil legs and has a 16-inch-thick northern hard rock maple end-grain top. John Boos builds this size to order.",
+    "facts": [
+      "The 24 × 18-inch AA01 model is listed at 215.70 pounds.",
+      "The maker specifies its beeswax block cream for the top finish."
+    ],
+    "form": "A freestanding end-grain butcher block with four pencil legs.",
+    "sources": [
+      {
+        "url": "https://www.johnboos.com/products/aa-maple-butcher-block-with-16-thick-end-grain-top?Top+Size=24%22+x+18%22+x+16%22",
+        "label": "John Boos product listing",
+        "checkedAt": "2026-12-10"
+      },
+      {
+        "url": "https://www.johnboos.com/warranty-policy",
+        "label": "John Boos one-year warranty policy",
+        "checkedAt": "2026-12-10"
+      }
+    ],
+    "checkedAt": "2026-12-10",
+    "addedAt": "2026-10-18",
+    "priceNote": "Price for the 24 × 18 in. AA01 configuration.",
+    "madeIn": "Made in the USA with domestic and imported materials",
+    "affiliate": "likely",
+    "warranty": "1-year warranty against manufacturing defects",
+    "warrantyStatus": "partial"
   }
 ]

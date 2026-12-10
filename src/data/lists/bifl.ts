@@ -668,7 +668,7 @@ const kitchen: PieceListPage = {
         "Hardwood is sanded flat and re-oiled for decades. John Boos's warranty is a year, which is why both boards verify four tests and a partial.",
       picks: [
         {
-          id: "K20",
+          id: "D140",
           label: "The board to keep",
           verdict:
             "End-grain black walnut, 2¼ inches thick. End grain is the traditional butcher's surface: the knife edge slips between the wood fibres instead of cutting across them, so it's gentler on knives.",
