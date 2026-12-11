@@ -192,7 +192,7 @@ const dutchOvens: PieceListPage = {
         "Lodge's Luxe enameled pots are made in China, per Lodge. Its bare cast iron, including the Blacklock and Classic lines on our lists, is made in the USA.",
     },
   ],
-  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron", "remove-stains-from-enameled-cast-iron", "store-cast-iron"],
+  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron", "remove-stains-from-enameled-cast-iron", "store-cast-iron", "cook-with-a-dutch-oven-over-coals"],
   image: "mat-dutch-oven-coals",
   motif: "enameled-cast-iron",
   published: "2026-12-11",

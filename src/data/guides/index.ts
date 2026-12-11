@@ -31,6 +31,10 @@ import { cleanForgedIronFireplaceTools } from "./clean-forged-iron-fireplace-too
 import { cleanPorcelainDoorKnobs } from "./clean-porcelain-door-knobs";
 import { cleanGlassDoorKnobs } from "./clean-glass-door-knobs";
 import { fixAStickingMortiseLock } from "./fix-a-sticking-mortise-lock";
+import { sharpenACarbonSteelKnife } from "./sharpen-a-carbon-steel-knife";
+import { fixACrackedCuttingBoard } from "./fix-a-cracked-cutting-board";
+import { careForACastIronTetsubin } from "./care-for-a-cast-iron-tetsubin";
+import { cookWithADutchOvenOverCoals } from "./cook-with-a-dutch-oven-over-coals";
 
 /**
  * The material guides: how to keep each material for good. Care guides come first and the
@@ -59,10 +63,14 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       restoreRustyCastIron,
       storeCastIron,
       removeStainsFromEnameledCastIron,
+      cookWithADutchOvenOverCoals,
       seasonCarbonSteelPan,
       oilACuttingBoard,
+      fixACrackedCuttingBoard,
       cleanCopperPans,
       careForCarbonSteelKnife,
+      sharpenACarbonSteelKnife,
+      careForACastIronTetsubin,
     ],
   },
   {

@@ -28,10 +28,10 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | hub | 78 | 72 | 6 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
-| care-question | 46 | 31 | 15 | 0 |
-| best-of | 28 | 22 | 5 | 1 |
+| care-question | 46 | 35 | 11 | 0 |
+| best-of | 28 | 23 | 4 | 1 |
 | comparison | 19 | 17 | 2 | 0 |
-| **all** | **758** | **397** | **310** | **51** |
+| **all** | **758** | **402** | **305** | **51** |
 
 ## Entries
 
@@ -485,25 +485,25 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 446 | - | best-of | Best gifts for someone who loves an old house → /gifts/for-an-old-house | live |
 | 447 | - | best-of | Best reproduction mortise-lock sets → /buy-it-for-life/mortise-lock-sets | live |
 | 448 | - | comparison | John Boos vs. J.K. Adams cutting boards → /compare/john-boos-vs-jk-adams | live |
-| 449 | - | best-of | Best cast-iron braisers | planned |
-| 450 | - | best-of | Best period drawer pulls for antique furniture | planned |
-| 451 | - | best-of | Best soapstone wood stoves | planned |
-| 452 | - | best-of | Best hardware for a Colonial cupboard | planned |
-| 453 | - | best-of | Best Dutch ovens for bread | planned |
-| 454 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
-| 455 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
-| 456 | - | care-question | How do I fix a cracked cutting board? | planned |
-| 457 | - | care-question | How do I sharpen a carbon-steel kitchen knife? | planned |
-| 458 | - | care-question | How do I rust-proof outdoor iron hardware? | planned |
-| 459 | - | care-question | How do I clean a cast-iron tetsubin kettle? | planned |
-| 460 | - | care-question | How do I care for a leather log carrier? | planned |
-| 461 | - | care-question | What is the difference between forged, cast and stamped brass? | planned |
-| 462 | - | care-question | How do I match new hardware to an old finish? | planned |
-| 463 | - | care-question | How do I re-use old screw holes when changing hardware? | planned |
-| 464 | - | care-question | What size cabinet pull do I need? | planned |
-| 465 | - | care-question | How do I fit a drop-leaf table hinge to a rule joint? | planned |
-| 466 | - | care-question | How do I clean a hand-forged iron hook or rail? | planned |
-| 467 | - | care-question | How do I care for a cast-iron Dutch oven used over coals? | planned |
+| 449 | - | best-of | Best period drawer pulls for antique furniture → /buy-it-for-life/antique-furniture-drawer-pulls | live |
+| 450 | - | care-question | How do I fix a cracked cutting board? → /care/fix-a-cracked-cutting-board | live |
+| 451 | - | care-question | How do I sharpen a carbon-steel kitchen knife? → /care/sharpen-a-carbon-steel-knife | live |
+| 452 | - | care-question | How do I clean a cast-iron tetsubin kettle? → /care/care-for-a-cast-iron-tetsubin | live |
+| 453 | - | care-question | How do I care for a cast-iron Dutch oven used over coals? → /care/cook-with-a-dutch-oven-over-coals | live |
+| 454 | - | best-of | Best cast-iron braisers | planned |
+| 455 | - | best-of | Best soapstone wood stoves | planned |
+| 456 | - | best-of | Best hardware for a Colonial cupboard | planned |
+| 457 | - | best-of | Best Dutch ovens for bread | planned |
+| 458 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
+| 459 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
+| 460 | - | care-question | How do I rust-proof outdoor iron hardware? | planned |
+| 461 | - | care-question | How do I care for a leather log carrier? | planned |
+| 462 | - | care-question | What is the difference between forged, cast and stamped brass? | planned |
+| 463 | - | care-question | How do I match new hardware to an old finish? | planned |
+| 464 | - | care-question | How do I re-use old screw holes when changing hardware? | planned |
+| 465 | - | care-question | What size cabinet pull do I need? | planned |
+| 466 | - | care-question | How do I fit a drop-leaf table hinge to a rule joint? | planned |
+| 467 | - | care-question | How do I clean a hand-forged iron hook or rail? | planned |
 | 468 | - | care-question | How do I keep a wooden spoon from cracking? | planned |
 | 469 | - | care-question | How do I clean brass bed hardware? | planned |
 | 470 | - | care-question | How do I care for hand-cut glass cabinet handles? | planned |
