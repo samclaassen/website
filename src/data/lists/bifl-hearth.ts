@@ -1,7 +1,7 @@
 import type { PieceListPage } from "./types";
 
 /**
- * Hearth rankings added in the Dec 11, 2026 overhaul: andirons and fireplace screens. Every pick's
+ * Hearth rankings added in the Dec 11, 2026 overhaul: soapstone wood stoves, andirons and fireplace screens. Every pick's
  * facts come from its record in src/data/directory/pieces.json. The fireplace tool and wood stove
  * rankings live in bifl.ts.
  */
@@ -287,4 +287,155 @@ const fireplaceScreens: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const HEARTH_LISTS: PieceListPage[] = [andirons, fireplaceScreens];
+const soapstoneStoves: PieceListPage = {
+  slug: "soapstone-wood-stoves",
+  type: "bifl",
+  group: "hearth",
+  title: "Soapstone wood stoves, ranked",
+  metaTitle: "Soapstone wood stoves, ranked (2026)",
+  shortTitle: "Soapstone wood stoves",
+  kicker: "Buy it for life · The hearth",
+  description:
+    "Soapstone wood stoves from HearthStone and Woodstock Soapstone, ranked: firebox, log length, EPA emissions, warranty and price, from $3,749.00.",
+  question: "What is the best soapstone wood stove?",
+  answer:
+    "HearthStone's Mansfield ($4,649.00): more than 230 pounds of soapstone, a firebox 21½ by 20½ inches that takes 21-inch logs, certified at 0.54 g/hr, with a limited lifetime warranty that HearthStone's manual defines as 10 years on the stone and cast iron. For a smaller house, its Castleton ($3,749.00) is rated for up to 1,500 square feet. Woodstock's Progress Hybrid ($4,850.00) is built in New Hampshire, with soapstone inside and out.",
+  method:
+    "None of these stoves passes our repair test yet: we haven't verified parts and service for any of them. HearthStone's Mansfield, Manchester and Castleton rank first because their warranty, which the owner's manuals define as 10 years on stone and cast iron, passes our maker test; Woodstock's year on parts is a partial pass. Prices are list prices before freight and installation; heat output and emissions are the makers' and the EPA's figures.",
+  sections: [
+    {
+      id: "ranked",
+      heading: "Six soapstone stoves",
+      intro:
+        "HearthStone, based in Vermont, shows prices on its own site and sells through dealers. Woodstock Soapstone builds its stoves in West Lebanon, New Hampshire, and sells them direct.",
+      picks: [
+        {
+          id: "D214",
+          label: "The largest",
+          verdict:
+            "HearthStone calls it its largest soapstone stove: more than 230 pounds of soapstone around a firebox 21½ by 20½ inches, for 21-inch logs. Certified at 0.54 g/hr; HearthStone rates it at up to 80,000 BTU an hour and 2,500 square feet. Ten years on the stone and cast iron. $4,649.00 in Matte Black.",
+          chooseIf: "you heat a whole house with wood",
+        },
+        {
+          id: "D216",
+          label: "Long logs, side door",
+          verdict:
+            "Cast iron lined with soapstone blocks, with a left-side door that takes 24-inch logs into a 2.45-cubic-foot firebox, and an air channel that carries warm air up the back and across the top. Certified at 0.65 g/hr and 78% HHV; 520 pounds; rear heat shield and ash pan included. Ten years on the stone and cast iron. $4,949.00.",
+        },
+        {
+          id: "D215",
+          label: "For a smaller house",
+          verdict:
+            "A square 1.9-cubic-foot firebox, 19 by 17 inches, for 18-inch logs, rated for up to 45,000 BTU an hour and 1,500 square feet, with a top or rear flue. Ten years on the stone and cast iron. $3,749.00, the lowest price here.",
+          chooseIf: "you heat a few rooms, not the whole house",
+        },
+        {
+          id: "D213",
+          label: "Soapstone inside and out",
+          verdict:
+            "Soapstone bricks inside and soapstone panels outside a 7-gauge welded steel body, with both a catalytic combustor and secondary combustion; the EPA certificate lists 0.46 g/hr and 80% efficiency. The 2.8-cubic-foot firebox takes 22-inch logs, and the soapstone top panels lift to show a three-burner cooktop. 700 pounds. One year on parts and three on the combustor. $4,850.00, stove only.",
+          chooseIf: "you want the lowest emissions here, and a cooktop",
+        },
+        {
+          id: "D146",
+          label: "The side-loader",
+          verdict:
+            "Cast iron lined with 1¼-inch soapstone, with a side door on the left or right, a 2.2-cubic-foot firebox for 21-inch logs and HearthStone's TruHybrid catalyst; HearthStone rates it at 77% HHV. We haven't verified its warranty. From $4,649.00.",
+        },
+        {
+          id: "D079",
+          label: "The ornate one",
+          verdict:
+            "Soapstone with ornamental cast iron in five finishes, from matte black to metallic blue, and a rear-only 6-inch flue with its center 22.75 inches up. Woodstock lists it in stock. We haven't verified its warranty. $4,250.00.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "specs",
+    heading: "Firebox, logs, emissions and warranty",
+    intro: "As published by each maker or on the EPA certificate. Blank means not published or not verified.",
+    columns: ["Stove", "Firebox", "Logs", "Emissions", "Warranty"],
+    rows: [
+      ["[HearthStone Mansfield](/pieces/hearthstone-mansfield-truhybrid-soapstone-stove)", "21½ × 20½ in.", "21 in.", "0.54 g/hr", "10 years, stone and iron"],
+      ["[HearthStone Manchester](/pieces/hearthstone-manchester-truhybrid-stove)", "2.45 cu ft", "24 in.", "0.65 g/hr", "10 years, stone and iron"],
+      ["[HearthStone Castleton](/pieces/hearthstone-castleton-truhybrid-soapstone-stove)", "1.9 cu ft", "18 in.", "—", "10 years, stone and iron"],
+      ["[HearthStone Heritage](/pieces/hearthstone-heritage-truhybrid-stove)", "2.2 cu ft", "21 in.", "—", "—"],
+      ["[Woodstock Progress Hybrid](/pieces/woodstock-soapstone-progress-hybrid-wood-stove)", "2.8 cu ft", "22 in.", "0.46 g/hr", "1 year parts, 3 years combustor"],
+      ["[Woodstock Fireview](/pieces/woodstock-soapstone-fireview-soapstone-stove)", "—", "—", "—", "—"],
+    ],
+    note: "Where a maker's pages disagree with each other, the piece page uses only the figures they agree on, or the EPA certificate.",
+  },
+  guide: [
+    {
+      id: "why",
+      heading: "Why soapstone",
+      blocks: [
+        {
+          type: "p",
+          text: "Soapstone takes longer to warm than cast iron, then gives its heat back slowly for hours after the fire dies down, which suits a house heated all day. [Soapstone vs. cast-iron wood stoves](/compare/soapstone-vs-cast-iron-wood-stove) weighs the two, and our [wood stove ranking](/buy-it-for-life/wood-stoves) includes the cast-iron stoves.",
+        },
+      ],
+    },
+    {
+      id: "size",
+      heading: "Size it to the house",
+      blocks: [
+        {
+          type: "p",
+          text: "HearthStone rates the Castleton for up to 1,500 square feet and the Mansfield for up to 2,500. Those are the makers' ratings; a dealer or installer will size a stove for your house, your climate and your chimney, and freight and installation are on top of the prices here.",
+        },
+      ],
+    },
+    {
+      id: "clean",
+      heading: "Clean burning",
+      blocks: [
+        {
+          type: "p",
+          text: "The EPA certifies wood stoves for particle emissions, in grams per hour; lower is cleaner. Of the stoves here with published figures, Woodstock's Progress Hybrid is lowest at 0.46 g/hr. All of them burn cleanest on dry wood: [how dry should firewood be](/care/dry-firewood) explains how to check.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "Keeping it",
+      blocks: [
+        {
+          type: "p",
+          text: "[How to clean a soapstone stove](/care/clean-soapstone-stove), [how to replace a wood stove gasket](/care/replace-wood-stove-gasket) and [how to clean wood stove glass](/care/clean-wood-stove-glass) cover the routine work.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Are soapstone wood stoves worth it?",
+      answer:
+        "If you heat for long stretches: soapstone gives its heat back slowly after the fire dies down. They cost more: $3,749.00 to $4,949.00 here, before freight and installation.",
+    },
+    {
+      question: "HearthStone or Woodstock?",
+      answer:
+        "HearthStone sells through dealers and covers stone and cast iron for 10 years, per its current manuals. Woodstock builds its stoves in New Hampshire and sells them direct, with a year on parts and three on the catalytic combustor.",
+    },
+    {
+      question: "How long does a soapstone stove take to heat up?",
+      answer:
+        "Longer than cast iron. Woodstock says 30 to 45 minutes for its Fireview; [soapstone vs. cast iron](/compare/soapstone-vs-cast-iron-wood-stove) has the details.",
+    },
+    {
+      question: "Where can I buy a soapstone wood stove?",
+      answer:
+        "HearthStone's stoves through its dealers, with prices on its own site; Woodstock Soapstone's direct from the maker. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["clean-soapstone-stove", "replace-wood-stove-gasket", "clean-wood-stove-glass", "dry-firewood"],
+  image: "mat-soapstone",
+  motif: "soapstone",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const HEARTH_LISTS: PieceListPage[] = [soapstoneStoves, andirons, fireplaceScreens];

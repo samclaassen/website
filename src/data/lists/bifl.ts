@@ -424,7 +424,7 @@ const doorHardware: PieceListPage = {
         "On what we can verify, Rocky Mountain Hardware: cast bronze, 100% made in the USA, guaranteed for life on the bronze and 50 years on the mechanism. Baldwin's Estate line and Emtek also back their solid brass with lifetime mechanical cover, for less.",
     },
   ],
-  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware", "fix-a-sticking-mortise-lock", "clean-glass-door-knobs", "fix-stripped-screw-holes", "forged-cast-or-stamped-brass"],
+  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware", "fix-a-sticking-mortise-lock", "clean-glass-door-knobs", "fix-stripped-screw-holes", "forged-cast-or-stamped-brass", "match-new-hardware-to-an-old-finish"],
   image: "cat-hardware-brass-lever",
   motif: "brass",
   published: "2026-10-25",
@@ -477,7 +477,7 @@ const woodStoves: PieceListPage = {
           id: "D146",
           label: "Soapstone, from Vermont",
           verdict:
-            "Cast iron lined with soapstone 1¼ inches thick, from HearthStone in Vermont. Lehman's, which sells it, showed every version out of stock on Dec 11, and HearthStone sells through dealers. We haven't been able to verify its warranty.",
+            "Cast iron lined with soapstone 1¼ inches thick, from HearthStone in Vermont, from $4,649.00 on HearthStone's own site; it sells through dealers. We haven't been able to verify its warranty.",
         },
       ],
     },
@@ -558,7 +558,7 @@ const woodStoves: PieceListPage = {
     {
       question: "Is a soapstone stove worth it?",
       answer:
-        "If you want steady, gentle heat for hours after the fire dies down, yes: soapstone soaks up heat and gives it back slowly. It's slower to warm up from cold, and it costs more: the two on our list are $4,250 (Woodstock Fireview) and from $4,999 (HearthStone Heritage).",
+        "If you want steady, gentle heat for hours after the fire dies down, yes: soapstone soaks up heat and gives it back slowly. It's slower to warm up from cold, and it costs more: [soapstone wood stoves](/buy-it-for-life/soapstone-wood-stoves) ranks six, from $3,749.00 to $4,949.00.",
     },
     {
       question: "Morsø or Jøtul?",
@@ -935,7 +935,7 @@ const fireplaceTools: PieceListPage = {
         "Keep them dry, and once or twice a year rub on a thin coat of paste wax or oil and buff it off. If rust appears, take it off with steel wool, then oil and wax. Indoors, that's all forged iron needs.",
     },
   ],
-  care: ["forged-iron", "dry-firewood", "clean-forged-iron-fireplace-tools"],
+  care: ["forged-iron", "dry-firewood", "clean-forged-iron-fireplace-tools", "care-for-a-leather-and-canvas-log-carrier"],
   motif: "forged",
   published: "2026-10-25",
   updated: "2026-12-11",

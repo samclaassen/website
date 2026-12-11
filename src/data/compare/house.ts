@@ -90,7 +90,7 @@ const brassVsBronze: ComparePage = {
     },
   ],
   lists: ["solid-brass-door-hardware", "door-knockers"],
-  care: ["brass-and-bronze", "clean-bronze-hardware", "solid-brass-or-plated", "forged-cast-or-stamped-brass"],
+  care: ["brass-and-bronze", "clean-bronze-hardware", "solid-brass-or-plated", "forged-cast-or-stamped-brass", "match-new-hardware-to-an-old-finish"],
   motif: "bronze",
   image: "mat-bronze-handles",
   published: "2026-12-11",
@@ -181,7 +181,7 @@ const lacqueredVsUnlacquered: ComparePage = {
     },
   ],
   lists: ["solid-brass-door-hardware", "solid-brass-cabinet-hardware"],
-  care: ["brass-and-bronze", "remove-lacquer-from-brass", "clean-brass-door-hardware"],
+  care: ["brass-and-bronze", "remove-lacquer-from-brass", "clean-brass-door-hardware", "clean-a-brass-bed", "match-new-hardware-to-an-old-finish"],
   motif: "brass",
   image: "detail-brass-pulls",
   published: "2026-12-11",
@@ -394,7 +394,7 @@ const soapstoneVsCastIronStoves: ComparePage = {
     "Soapstone vs. cast-iron wood stoves: how each heats, warm-up time, care, price and the stoves on our list from Woodstock, HearthStone, Morsø and Jøtul.",
   question: "Soapstone or cast iron: which wood stove is better?",
   answer:
-    "Both last for decades with care. Cast iron heats up fast and gives off strong heat while the fire burns: right for a room you heat in the evening. Soapstone takes longer to warm, 30 to 45 minutes for Woodstock's Fireview, then gives the heat back gently for hours after the fire dies down: right for a house heated all day. Soapstone stoves cost more; on our list they're $4,250.00 and $4,999.00, against $1,900.00 and $2,045.00 for small cast-iron stoves.",
+    "Both last for decades with care. Cast iron heats up fast and gives off strong heat while the fire burns: right for a room you heat in the evening. Soapstone takes longer to warm, 30 to 45 minutes for Woodstock's Fireview, then gives the heat back gently for hours after the fire dies down: right for a house heated all day. Soapstone stoves cost more: the six in our soapstone ranking run from $3,749.00 to $4,949.00, against $1,900.00 and $2,045.00 for the two small cast-iron stoves on our wood stove list.",
   sides: ["Soapstone", "Cast iron"],
   rows: [
     { label: "Warm-up", values: ["Slow: Woodstock says 30 to 45 minutes for the Fireview", "Fast"] },
@@ -402,7 +402,7 @@ const soapstoneVsCastIronStoves: ComparePage = {
     { label: "Best for", values: ["A house heated all day", "Evening fires and quick heat"] },
     { label: "Care", values: ["Break-in fires; dust; sand out scratches", "Gaskets, ash and an occasional coat of stove polish"] },
     { label: "Weakness", values: ["Hurried, very hot fires can crack stone or iron", "Overfiring warps and cracks it too"] },
-    { label: "On our list", values: ["$4,250.00 to $4,999.00", "$1,900.00 to $2,045.00"] },
+    { label: "On our lists", values: ["$3,749.00 to $4,949.00", "$1,900.00 to $2,045.00"] },
   ],
   choose: [
     { side: "soapstone", text: "the stove heats the house through the day and you want steady warmth after the fire dies down" },
@@ -435,7 +435,7 @@ const soapstoneVsCastIronStoves: ComparePage = {
       blocks: [
         {
           type: "p",
-          text: "In soapstone: Woodstock Soapstone's Fireview ($4,250.00) and HearthStone's Heritage ($4,999.00 at Lehman's, which showed it out of stock on Dec 11). In cast iron: the Morsø 1410 ($1,900.00), with a 10-year guarantee on its castings, and the Jøtul F 602 V3 ($2,045.00). [Wood stoves built to last](/buy-it-for-life/wood-stoves) ranks them, and [Morsø vs. Jøtul](/compare/morso-vs-jotul) compares the two cast-iron stoves.",
+          text: "In soapstone: Woodstock Soapstone's Fireview ($4,250.00) and HearthStone's Heritage (from $4,649.00 on HearthStone's site, sold through its dealers). In cast iron: the Morsø 1410 ($1,900.00), with a 10-year guarantee on its castings, and the Jøtul F 602 V3 ($2,045.00). [Wood stoves built to last](/buy-it-for-life/wood-stoves) ranks them, [soapstone wood stoves](/buy-it-for-life/soapstone-wood-stoves) ranks six soapstone stoves from HearthStone and Woodstock, and [Morsø vs. Jøtul](/compare/morso-vs-jotul) compares the two cast-iron stoves.",
         },
       ],
     },
@@ -457,7 +457,7 @@ const soapstoneVsCastIronStoves: ComparePage = {
         "Both last for decades if they're not overfired and their gaskets, bricks and glass are replaced as they wear. The maker's parts support matters more than the material.",
     },
   ],
-  lists: ["wood-stoves"],
+  lists: ["wood-stoves", "soapstone-wood-stoves"],
   care: ["clean-soapstone-stove", "restore-cast-iron-stove-finish", "wood-stoves", "dry-firewood"],
   examples: ["D079", "D146", "D083", "D084"],
   sources: [

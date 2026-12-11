@@ -16,6 +16,7 @@ import { hubsForPiece, termLabel } from "@/lib/directory";
 import { PRICE_CHECKED } from "@/data/pieces";
 import type { Piece } from "@/lib/piece-types";
 import { COMPARISONS, comparePath } from "@/lib/compare";
+import { firstSentence } from "@/lib/text";
 
 interface Params {
   slug: string;
@@ -33,7 +34,7 @@ export function generateStaticParams() {
  */
 function pieceDescription(p: Piece) {
   const tail = ` ${p.price} at ${p.retailer}.`;
-  const first = p.whyHeirloom.split(/(?<=[.!?])\s+/)[0] ?? p.whyHeirloom;
+  const first = firstSentence(p.whyHeirloom);
   let d = `${first}${tail}`;
   if (d.length > 158) d = `${fullName(p)}: ${p.material}.${tail}`;
   if (d.length > 158) d = `${d.slice(0, 154).replace(/\s+\S*$/, "")}…`;

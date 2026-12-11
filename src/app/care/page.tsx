@@ -8,6 +8,7 @@ import { CARE_GUIDES } from "@/lib/guides";
 import { HOW_TO_GROUPS, MATERIAL_GUIDES } from "@/data/guides";
 import { COMPARE_PATH } from "@/lib/compare";
 import { FRONT_DOOR_HARDWARE } from "@/data/front-door-hardware";
+import { firstSentence } from "@/lib/text";
 
 const DESCRIPTION =
   "Care guides and how-tos for cast iron, carbon steel, copper, brass and bronze, forged iron, hardwood boards and wood stoves: the short answer first, then the method.";
@@ -19,9 +20,6 @@ export const metadata = generatePageMetadata({
 });
 
 /** The first sentence of a guide's answer, for the how-to index. */
-function firstSentence(text: string) {
-  return text.split(/(?<=[.!?])\s+/)[0] ?? text;
-}
 
 export default function CarePage() {
   return (

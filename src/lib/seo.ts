@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_NAME, SITE_DESCRIPTION, SITE_DISAMBIGUATION, SITE_URL, SOCIAL, SITE_TAGLINE } from "./constants";
+import { sentences } from "./text";
 
 interface PageSeoOptions {
   title: string;
@@ -20,7 +21,7 @@ export function metaDescription(text: string, max = 158) {
   const t = text.replace(/\s+/g, " ").trim();
   if (t.length <= max) return t;
   let out = "";
-  for (const sentence of t.split(/(?<=[.!?])\s+/)) {
+  for (const sentence of sentences(t)) {
     const next = out ? `${out} ${sentence}` : sentence;
     if (next.length > max) break;
     out = next;
@@ -42,7 +43,10 @@ export function generatePageMetadata({
   keywords = [],
 }: PageSeoOptions): Metadata {
   const url = `${SITE_URL}${path}`;
-  const fullTitle = path === "" || path === "/" ? title : `${title} | ${SITE_NAME}`;
+  // The site name goes on the end unless it would push the title past about 70 characters, where
+  // search results cut it off; then the page's own title stands alone.
+  const suffixed = `${title} | ${SITE_NAME}`;
+  const fullTitle = path === "" || path === "/" || suffixed.length > 70 ? title : suffixed;
   // A page's openGraph object replaces the one it would inherit, so pages without their own
   // photo point at the site card (app/opengraph-image.tsx) rather than sharing with no image.
   const image = ogImage ?? `${SITE_URL}/opengraph-image`;

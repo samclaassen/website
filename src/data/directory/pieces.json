@@ -6597,7 +6597,7 @@
     "id": "D146",
     "name": "Heritage TruHybrid Stove",
     "maker": "HearthStone",
-    "retailer": "Lehman's",
+    "retailer": "HearthStone",
     "category": "hearth",
     "kind": "stove",
     "objectType": "stoves-and-ranges",
@@ -6608,10 +6608,10 @@
     "materialFamily": "soapstone",
     "materialBadge": "Cast iron & soapstone",
     "dimensions": "Model 8024; 2.2 cu ft firebox; takes logs up to 21 in.; 535 lbs (maker)",
-    "price": "$4,999.00",
+    "price": "from $4,649.00",
     "availability": "in-production",
-    "availabilityNote": "HearthStone still lists the Heritage 8024 through its dealers. Lehman's said \"Sorry, this item is out of stock\" for every variant on Dec 11, 2026, with a back-in-stock sign-up.",
-    "productUrl": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove",
+    "availabilityNote": "HearthStone lists the Heritage 8024 with a price on its own site and sells its stoves through dealers.",
+    "productUrl": "https://www.hearthstonestoves.com/product/heritage/",
     "line": "A side-loading wood stove of cast iron lined with soapstone.",
     "why": "HearthStone's Heritage is a cast-iron wood stove lined with 1¼-inch soapstone. Its TruHybrid system adds a catalyst, opened by a side lever for startup.",
     "facts": [
@@ -6641,12 +6641,17 @@
         "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_Heritage8024.pdf",
         "label": "HearthStone Heritage 8024 sales sheet (PDF)",
         "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-json/wc/store/v1/products?search=heritage",
+        "label": "HearthStone store data (price range)",
+        "checkedAt": "2026-12-11"
       }
     ],
     "checkedAt": "2026-12-11",
     "addedAt": "2026-10-18",
     "makerBase": "Vermont, USA",
-    "priceNote": "Lehman's price for Matte Black; its product feed lists Seafoam at $5,799.00.",
+    "priceNote": "HearthStone's own starting price on Dec 11, 2026; its store data lists finishes up to $5,399.00. Lehman's, which listed it at $4,999.00, showed it out of stock.",
     "affiliate": "confirmed"
   },
   {
@@ -10140,5 +10145,242 @@
     "makerBase": "France",
     "priceNote": "Price checked for Cerise; Flame and Licorice showed the same price.",
     "madeIn": "France"
+  },
+  {
+    "id": "D213",
+    "name": "Progress Hybrid Wood Stove",
+    "maker": "Woodstock Soapstone",
+    "retailer": "Woodstock Soapstone",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Soapstone inside and out over a 7-gauge welded steel body, with a cast-iron frame",
+    "materialFamily": "soapstone",
+    "materialBadge": "Soapstone, steel and cast iron",
+    "dimensions": "33.5 in. high × 30.5 in. wide × 25 in. deep on the standard 10 in. legs (28.5 in. high on short legs); 2.8 cu ft firebox; logs up to 22 in.; 700 lbs",
+    "price": "$4,850.00",
+    "availability": "in-production",
+    "availabilityNote": "Woodstock lists the Progress Hybrid in stock and offers a $250.00 deposit for a production slot.",
+    "warranty": "1-year parts warranty; 3-year catalytic combustor warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.woodstove.com/the-progress-hybrid-wood-stove",
+    "line": "Two layers of soapstone around a welded steel box, with a catalyst and secondary burn.",
+    "why": "Woodstock's Progress Hybrid has 1.125-inch soapstone bricks inside and 0.75-inch soapstone panels outside, with a 7-gauge welded steel box between them. It uses both a catalytic combustor and a secondary combustion system.",
+    "facts": [
+      "EPA's 2025 certificate of compliance for model 209b lists 0.46 g/hr particulate emissions, 80% efficiency and a heat output range of 15,257 to 35,222 BTU/hr.",
+      "The 6-inch flue collar is reversible for top or rear venting; the flue center sits at 27.75 inches on the standard legs and 22.75 inches on the short legs.",
+      "Lifting the soapstone top panels reveals a three-burner cast-iron cooktop, included with every stove.",
+      "The 209b manual lists an 11 x 9 inch loading door and a 12.25 x 16 inch viewing window."
+    ],
+    "form": "A soapstone-paneled box stove in a cast-iron frame, with a side loading door and a cooktop under the lid.",
+    "sources": [
+      {
+        "url": "https://www.woodstove.com/the-progress-hybrid-wood-stove",
+        "label": "Woodstock Soapstone Progress Hybrid product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.woodstove.com/image/catalog/209%20Progress/Progress%20209b%20Manual/1-209b-Covers-&-Specs.pdf",
+        "label": "Woodstock Progress Hybrid 209b owner's manual: specifications and warranty (PDF)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.woodstove.com/image/catalog/209%20Progress/Documentation/Woodstock-209b-Progress-Hybrid-Certificate-Letter-406-25.pdf",
+        "label": "EPA certificate of compliance 406-25, Progress Hybrid 209b (PDF)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.woodstove.com/our-guarantee",
+        "label": "Woodstock Soapstone 6-month guarantee",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "New Hampshire, USA",
+    "priceNote": "Woodstock's list price for the stove only; the ash pan (+$195.00), rear heat shield (+$95.00) and freight are extra.",
+    "madeIn": "Built at Woodstock's factory in West Lebanon, New Hampshire",
+    "warrantyReason": "Woodstock replaces parts defective in material or workmanship for one year and warrants the catalytic combustor for three years. It also offers a six-month in-home trial with a buy-back at the price paid.",
+    "warrantyBadge": "1-year parts warranty"
+  },
+  {
+    "id": "D214",
+    "name": "Mansfield TruHybrid Soapstone Stove",
+    "maker": "HearthStone",
+    "retailer": "HearthStone",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Soapstone (over 230 lbs) with cast-iron parts",
+    "materialFamily": "soapstone",
+    "materialBadge": "Soapstone & cast iron",
+    "dimensions": "Model 8013; 32 in. high × 28 in. wide × 24 1/8 in. deep (owner's manual); firebox 21½ in. wide × 20½ in. deep; logs up to 21 in.",
+    "price": "$4,649.00",
+    "availability": "in-production",
+    "availabilityNote": "HearthStone shows the price on its product page and sends buyers to its dealers or a quote form; its store data listed both finishes in stock on Dec 11, 2026.",
+    "warranty": "Limited lifetime, defined as 10 years, on stone and cast iron",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.hearthstonestoves.com/product/mansfield/",
+    "line": "HearthStone's largest soapstone stove.",
+    "why": "HearthStone calls the Mansfield its largest soapstone stove; it is built with over 230 pounds of soapstone. It burns with HearthStone's TruHybrid system of primary, secondary and catalytic combustion.",
+    "facts": [
+      "Built with over 230 pounds of soapstone.",
+      "The firebox measures 21½ inches wide by 20½ inches deep.",
+      "Certified at 0.54 g/hr; the owner's manual gives an EPA-tested heat output of 14,043 to 32,200 Btu.",
+      "HearthStone rates it at up to 80,000 BTU per hour and up to 2,500 square feet."
+    ],
+    "form": "A large soapstone box stove with a 6-inch flue that exits from the top or the rear.",
+    "sources": [
+      {
+        "url": "https://www.hearthstonestoves.com/product/mansfield/",
+        "label": "HearthStone Mansfield product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-json/wc/store/v1/products?slug=mansfield",
+        "label": "HearthStone store data: Mansfield prices and stock",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-content/uploads/2021/07/220411_Sales-sheets_Mansfield8013.pdf",
+        "label": "HearthStone Mansfield 8013 sales sheet (PDF)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://hearthstonetech.com/wp-content/uploads/2023/04/hearthstone-mansfield-iii-8013-manual.pdf",
+        "label": "HearthStone Mansfield 8013 owner's manual, specifications and warranty (PDF)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Vermont, USA",
+    "priceNote": "HearthStone's displayed price for Matte Black; its store data lists Brown Enamel at $5,299.00.",
+    "warrantyReason": "HearthStone's owner's manual covers stone and cast iron under a Limited Lifetime warranty that it defines as 10 years from the start of coverage. Door handles, latches and steel components get 5 years; enamel finish gets 1 year.",
+    "warrantyBadge": "10-year limited lifetime"
+  },
+  {
+    "id": "D215",
+    "name": "Castleton TruHybrid Soapstone Stove",
+    "maker": "HearthStone",
+    "retailer": "HearthStone",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Soapstone with cast-iron parts",
+    "materialFamily": "soapstone",
+    "materialBadge": "Soapstone & cast iron",
+    "dimensions": "Model 8031; 27 1/2 in. high × 25 1/2 in. wide × 21 7/8 in. deep (owner's manual); 1.9 cu ft firebox; logs up to 18 in.",
+    "price": "$3,749.00",
+    "availability": "in-production",
+    "availabilityNote": "HearthStone shows the price on its product page and sends buyers to its dealers or a quote form; its store data listed all three finishes in stock on Dec 11, 2026.",
+    "warranty": "Limited lifetime, defined as 10 years, on stone and cast iron",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.hearthstonestoves.com/product/castleton/",
+    "line": "A mid-sized soapstone stove with a square firebox.",
+    "why": "The Castleton is a soapstone wood stove from HearthStone's Soapstone Family with a square firebox, 19 inches wide by 17 inches deep. It is rated for up to 45,000 BTU per hour and up to 1,500 square feet.",
+    "facts": [
+      "The square firebox is 19 inches wide by 17 inches deep and holds 1.9 cubic feet.",
+      "Rated for up to 45,000 BTU per hour and up to 1,500 square feet.",
+      "The 6-inch flue exits from the top or the rear.",
+      "Offered in Matte Black, Brown Enamel and Seafoam Enamel."
+    ],
+    "form": "A compact soapstone box stove with a square firebox and a top or rear flue.",
+    "sources": [
+      {
+        "url": "https://www.hearthstonestoves.com/product/castleton/",
+        "label": "HearthStone Castleton product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-json/wc/store/v1/products?slug=castleton",
+        "label": "HearthStone store data: Castleton prices and stock",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_Castleton8031.pdf",
+        "label": "HearthStone Castleton 8031 sales sheet (PDF)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://hearthstonetech.com/wp-content/uploads/2020/12/hearthstone-castleton-i-8031-manual.pdf",
+        "label": "HearthStone Castleton 8031 owner's manual, specifications and warranty (PDF)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Vermont, USA",
+    "priceNote": "HearthStone's displayed price for Matte Black; its store data lists Brown Enamel and Seafoam Enamel at $4,399.00.",
+    "warrantyReason": "HearthStone's owner's manual covers stone and cast iron under a Limited Lifetime warranty that it defines as 10 years from the start of coverage. Door handles, latches and steel components get 5 years; enamel finish gets 1 year.",
+    "warrantyBadge": "10-year limited lifetime"
+  },
+  {
+    "id": "D216",
+    "name": "Manchester TruHybrid Stove",
+    "maker": "HearthStone",
+    "retailer": "HearthStone",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron lined with soapstone blocks",
+    "materialFamily": "soapstone",
+    "materialBadge": "Cast iron & soapstone",
+    "dimensions": "Model 8362; 32 1/8 in. high × 30 1/4 in. wide × 20 in. deep; 2.45 cu ft firebox; logs up to 24 in. through the side door; 520 lbs",
+    "price": "$4,949.00",
+    "availability": "in-production",
+    "availabilityNote": "HearthStone shows the price on its product page and sends buyers to its dealers or a quote form; its store data listed both finishes in stock on Dec 11, 2026.",
+    "warranty": "Limited lifetime, defined as 10 years, on stone and cast iron",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.hearthstonestoves.com/product/manchester/",
+    "line": "A cast-iron stove lined with soapstone, with a side door and ash pan.",
+    "why": "HearthStone's Manchester is a cast-iron wood stove lined with soapstone blocks. It has a left-side loading door, an integral ash pan and a built-in cast-iron rear heat shield.",
+    "facts": [
+      "Takes logs up to 24 inches long through the left-side loading door.",
+      "An air channel runs up the back and across the top of the stove to move warm air by convection.",
+      "Certified at 0.65 g/hr and 78% HHV; the owner's manual gives an EPA-tested heat output of 14,000 to 33,000 Btu.",
+      "The rear heat shield and ash pan come with the stove."
+    ],
+    "form": "A soapstone-lined cast-iron stove with a side loading door and a 6-inch top or rear flue.",
+    "sources": [
+      {
+        "url": "https://www.hearthstonestoves.com/product/manchester/",
+        "label": "HearthStone Manchester product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-json/wc/store/v1/products?slug=manchester",
+        "label": "HearthStone store data: Manchester prices and stock",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_Manchester8362.pdf",
+        "label": "HearthStone Manchester 8362 sales sheet (PDF)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonetech.com/download/i/mark_dl/u/4011670632/4636247947/MANCHESTER%20II%208362%20Owners%20Manual%2005-28-19.pdf",
+        "label": "HearthStone Manchester 8362 owner's manual, specifications and warranty (PDF)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Vermont, USA",
+    "priceNote": "HearthStone's displayed price for Matte Black; its store data lists Brown Enamel at $5,749.00.",
+    "warrantyReason": "HearthStone's owner's manual covers stone and cast iron under a Limited Lifetime warranty that it defines as 10 years from the start of coverage. Door handles, latches and steel components get 5 years; enamel finish gets 1 year.",
+    "warrantyBadge": "10-year limited lifetime"
   }
 ]
