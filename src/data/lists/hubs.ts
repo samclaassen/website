@@ -48,7 +48,7 @@ export const BIFL_HUB: HubCopy = {
 export const GIFT_HUB: HubCopy = {
   title: "Heirloom gift guides",
   description:
-    "Holiday gift guides for gifts that last: under $100, under $250, for the cook, for a new home or a wedding, and splurges, all checked against five tests.",
+    "Holiday gift guides for gifts that last: under $50, under $100, under $250, for the cook, for a new home or a wedding, and splurges, checked against five tests.",
   question: "What makes a good heirloom gift?",
   answer:
     "Something used every day that gets better with use and can be handed down: a cast-iron skillet, a forged fire poker, a solid brass hook, a hardwood board. Every gift in these guides is solid material with nothing to wear out that can't be renewed, and verifies at least four of our five tests. Prices start at $29.90, for the Lodge 12-inch skillet.",
@@ -56,7 +56,7 @@ export const GIFT_HUB: HubCopy = {
     {
       question: "What's a good heirloom gift under $50?",
       answer:
-        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($36.95). Both are in [heirloom gifts under $100](/gifts/under-100).",
+        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($36.95). Both are in [heirloom gifts under $50](/gifts/under-50).",
     },
     {
       question: "What's a good housewarming gift that lasts?",

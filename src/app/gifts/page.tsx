@@ -34,7 +34,7 @@ export default function GiftsPage() {
 
       <PageHeader kicker="Gift guides · Holiday 2026" title="Heirloom gifts">
         <p>
-          Five guides for the holidays, by budget and by who it&apos;s for. Every gift is a piece from our list that
+          {GIFT_GUIDES.length} guides for the holidays, by budget and by who it&apos;s for. Every gift is a piece from our list that
           verifies at least {GIFT_FLOOR === 4 ? "four" : GIFT_FLOOR} of the five tests of the{" "}
           <Link href="/standard" className="link-underline">Heirloom Standard</Link>.
         </p>

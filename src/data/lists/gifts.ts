@@ -38,6 +38,85 @@ const PRICES_FAQ = {
     "Each piece shows the date we last checked its price and availability on the maker's or retailer's own page. Prices change, so check the retailer before you buy. Some links are affiliate links; that never decides what we include.",
 };
 
+const underFifty: PieceListPage = {
+  slug: "under-50",
+  type: "gift",
+  title: "Heirloom gifts under $50",
+  metaTitle: "Buy-it-for-life gifts under $50 (2026)",
+  shortTitle: "Under $50",
+  kicker: "Gift guide · Under $50",
+  description:
+    "Buy-it-for-life gifts under $50: a Lodge cast-iron or carbon-steel skillet, a hand-forged iron hook, solid brass hooks and a Japanese cast-iron trivet.",
+  question: "What's a good buy-it-for-life gift under $50?",
+  answer:
+    "The Lodge 12-inch cast-iron skillet ($29.90): one piece of American cast iron that passes all five of our tests and will outlast any nonstick pan. Lodge's 12-inch carbon-steel skillet ($44.90) and Urban Forge's hand-forged iron hook ($43.68) also pass all five. For a smaller gift, a solid brass hook from House of Antique Hardware or Horton Brasses costs under $20.",
+  method:
+    "Every piece here has a listed price under $50 and verifies at least four of our five tests; where one is still open, the entry says so. From the lowest price.",
+  sections: [
+    {
+      id: "gifts",
+      heading: "The gifts",
+      picks: [
+        {
+          id: "D115",
+          label: "For keys by the door",
+          verdict: "A small Colonial heart hook, hand-forged in the United States, that projects 3/4 inch: right for keys, a hand towel or a pot holder.",
+        },
+        {
+          id: "D024",
+          label: "Hand-finished in Connecticut",
+          verdict: "A small solid brass hook, hand-finished in Horton Brasses' Connecticut factory, with matching solid brass screws.",
+        },
+        {
+          id: "D138",
+          label: "For a Victorian hall",
+          verdict: "A double hook in unlacquered cast brass with an acorn at the end of each arm. It darkens with use and polishes back whenever you like.",
+        },
+        {
+          id: "D085",
+          label: "For anyone who cooks",
+          verdict: "One piece of American cast iron that passes all five tests. Nonstick wears out in a few years; this gets better every time it's used.",
+        },
+        {
+          id: "D050",
+          label: "For the table",
+          verdict: "A cast-iron trivet from Iwachu in Morioka, Japan: solid iron with nothing to break, for a hot pan or a teapot.",
+        },
+        {
+          id: "D022",
+          label: "For the front hall",
+          verdict: "A coat hook forged by hand from recycled iron in Arkansas, with Urban Forge's guarantee on the iron forever.",
+        },
+        {
+          id: "D179",
+          label: "For the cook who has cast iron",
+          verdict: "Lodge's 12-inch carbon-steel skillet: lighter than cast iron and quick to heat, made in the USA, with Lodge's lifetime warranty.",
+        },
+      ],
+    },
+  ],
+  guide: [GIVE_WITH_CARE, ORDER_EARLY],
+  faqs: [
+    {
+      question: "What's the best buy-it-for-life gift for a cook under $50?",
+      answer:
+        "The Lodge 12-inch cast-iron skillet, at $29.90. If they already have one, Lodge's 12-inch carbon-steel skillet ($44.90) is lighter and quicker to heat, and lasts just as long.",
+    },
+    {
+      question: "Is a $20 brass hook really solid brass?",
+      answer:
+        "The ones on this list are: House of Antique Hardware's acorn hook is unlacquered cast brass, and Horton Brasses' hook is solid brass with brass screws. Avoid hooks sold as \"brass finish\" or \"antique brass\" without the metal named.",
+    },
+    PRICES_FAQ,
+  ],
+  care: ["cast-iron", "forged-iron", "brass-and-bronze"],
+  image: "hero-cast-iron-skillet",
+  motif: "cast-iron",
+  budget: { max: 50 },
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 const underHundred: PieceListPage = {
   slug: "under-100",
   type: "gift",
@@ -150,10 +229,10 @@ const underTwoFifty: PieceListPage = {
   shortTitle: "Under $250",
   kicker: "Gift guide · $100 to $250",
   description:
-    "Gifts from $100 to $250 that pass the Heirloom Standard: Smithey, FINEX and Field skillets, carbon steel, a Nambu kettle, sand-cast bronze, andirons and more.",
+    "Gifts from $100 to $250 that pass the Heirloom Standard: Smithey, FINEX and Field skillets, carbon steel, a Nambu kettle, solid bronze, a forged poker and more.",
   question: "What's a good heirloom gift under $250?",
   answer:
-    "For a cook, a Smithey No. 10 skillet ($180) or de Buyer's carbon-steel Mineral B ($105); for a new home, Sun Valley Bronze's solid bronze hook ($224.00); for a fireplace, Pilgrim's blacksmith-style andirons ($239). All four pass all five of our tests. Everything here is listed from $100 to $250; for less, see [heirloom gifts under $100](/gifts/under-100).",
+    "For a cook, a Smithey No. 10 skillet ($180) or de Buyer's carbon-steel Mineral B ($105); for a new home, Sun Valley Bronze's solid bronze hook ($224.00); for a fireplace, Urban Forge's hand-forged poker ($103.95). All four pass all five of our tests. Everything here is listed from $100 to $250; for less, see [heirloom gifts under $100](/gifts/under-100).",
   method:
     "Every piece here has a listed price from $100 up to $250 and verifies at least four of our five tests; where one is still open, the entry says so. From the lowest price.",
   sections: [
@@ -192,12 +271,6 @@ const underTwoFifty: PieceListPage = {
             "A bare cast-iron Nambu kettle from Iwachu in Morioka, Japan, made in a tradition that goes back centuries and meant for daily use, for years.",
         },
         {
-          id: "D048",
-          label: "For a home with a fireplace",
-          verdict:
-            "Canvas and riveted leather from Duluth Pack in Minnesota. Both soften with use and can be mended rather than thrown away.",
-        },
-        {
           id: "D089",
           label: "For the cook who has everything",
           verdict:
@@ -226,12 +299,6 @@ const underTwoFifty: PieceListPage = {
           label: "For a new home",
           verdict:
             "A single-prong hook in solid bronze with a sand-cast texture, made in the USA, with Sun Valley Bronze's lifetime guarantee on materials and workmanship. It's made to order, so allow time.",
-        },
-        {
-          id: "D066",
-          label: "For a fireplace without andirons",
-          verdict:
-            "Blacksmith-style iron andirons in a vintage iron finish, with a limited lifetime warranty from Pilgrim.",
         },
       ],
     },
@@ -404,7 +471,7 @@ const newHome: PieceListPage = {
     "Housewarming and wedding gifts that pass the Heirloom Standard: a silicon bronze door knocker, solid brass and bronze hooks, Dutch ovens, boards and fire tools.",
   question: "What's a good housewarming or wedding gift that will last?",
   answer:
-    "Something for the house itself, or for its kitchen. Rocky Mountain Hardware's silicon bronze door knocker ($660) and Sun Valley Bronze's sand-cast hook ($224) both pass all five of our tests; Armac Martin's solid brass coat hook ($74.20) is the small version. For the kitchen or a registry, a Dutch oven from Smithey, Staub or Le Creuset ($300–455) or a John Boos board will be used for decades.",
+    "Something for the house itself, or for its kitchen. Rocky Mountain Hardware's cast bronze door knocker ($660.00) and Sun Valley Bronze's solid bronze hook ($224.00) both pass all five of our tests; Armac Martin's solid brass coat hook ($74.20) is the small version. For the kitchen or a registry, a Dutch oven from Smithey, Staub or Le Creuset ($300–455) or a John Boos board will be used for decades.",
   method:
     "Every piece here verifies at least four of our five tests; where one is still open, the entry says so. Grouped by where it goes in the house.",
   sections: [
@@ -478,11 +545,6 @@ const newHome: PieceListPage = {
             "Urban Forge's Meadow set: five pieces of forged iron, guaranteed forever, with the broom covered for a year.",
         },
         {
-          id: "D048",
-          label: "For carrying the wood in",
-          verdict: "Canvas and riveted leather from Duluth Pack in Minnesota; it softens with use and can be mended.",
-        },
-        {
           id: "D047",
           label: "The poker",
           verdict: "Hand-forged iron with a square loop handle, guaranteed forever.",
@@ -540,7 +602,7 @@ const splurge: PieceListPage = {
     "Gifts worth saving for that pass the Heirloom Standard: tin-lined copper, a cast bronze entry set, hand-forged knives, forged fire tools and end-grain walnut.",
   question: "What's a luxury gift that will actually last generations?",
   answer:
-    "Tin-lined copper, cast bronze and hand-forged iron and steel. Mauviel's tinned copper fish kettle ($1,950), Duparquet's tinned copper sauté pan (from $650), Blenheim Forge's hand-forged knife set (from £1,260), Urban Forge's Meadow fire set ($710.64) and Rocky Mountain Hardware's cast bronze entry set ($2,546) all pass every one of our five tests, and each is made to be relined, sharpened or repaired rather than replaced.",
+    "Tin-lined copper, cast bronze and hand-forged iron and steel. Mauviel's tinned copper fish kettle ($1,950.00), Duparquet's tinned copper sauté pan (from $650.00), Urban Forge's Meadow fire set ($710.64) and Rocky Mountain Hardware's cast bronze entry set ($2,546.00) all pass every one of our five tests, and Blenheim Forge's hand-forged knife set (from £1,260) passes four. Each is made to be relined, sharpened or repaired rather than replaced.",
   method:
     "Every piece here has a listed price of $500 or more and verifies at least four of our five tests; where one is still open, the entry says so. From the lowest price, with the knife set at its UK price.",
   sections: [
@@ -590,12 +652,6 @@ const splurge: PieceListPage = {
             "Rocky Mountain Hardware's Bordeaux entry set, cast in bronze and 100% made in the USA, guaranteed for life on the bronze and 50 years on the mechanism: the hardware a house keeps.",
         },
         {
-          id: "D141",
-          label: "A kitchen of copper",
-          verdict:
-            "Ten pieces of Mauviel's M'Heritage in 2.5 mm copper with brass handles, from a French maker working in copper since 1830. A set like this is bought once.",
-        },
-        {
           id: "D142",
           label: "A set of knives",
           verdict:
@@ -627,4 +683,4 @@ const splurge: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const GIFT_GUIDES: PieceListPage[] = [underHundred, underTwoFifty, forTheCook, newHome, splurge];
+export const GIFT_GUIDES: PieceListPage[] = [underFifty, underHundred, underTwoFifty, forTheCook, newHome, splurge];
