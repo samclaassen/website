@@ -291,6 +291,11 @@ function directoryPiece(d: DirectoryPieceRecord): Piece {
     design: { status: "pass", reason: d.form, badge: d.periods?.length ? "Period pattern" : "Traditional form" },
     maker: makerCheck(facts),
   };
+  if (kind === "hardware" && d.materialFamily === "cast-iron") {
+    checks.solid = { status: "pass", reason: "The hardware is made from cast iron.", badge: d.materialBadge };
+    checks.repair = { status: "unverified", reason: "Repair and parts support not yet verified." };
+    checks.ages = { status: "unverified", reason: "The wear characteristics of the finish have not been verified." };
+  }
   if (d.materialFamily === "other") {
     // A steel blade, stainless or not, is sharpened rather than replaced; other mixed-material
     // pieces wait until their repair and parts support is verified.

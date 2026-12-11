@@ -357,7 +357,7 @@
     "price": "$94.95",
     "priceNote": "Price is for the plate; knobs are sold separately.",
     "availability": "in-production",
-    "availabilityNote": "Listed for sale; the maker quotes 3 to 6 business days to ship.",
+    "availabilityNote": "The maker lists unlacquered brass in stock and quotes 3 to 6 business days to ship.",
     "warranty": "2-year warranty",
     "warrantyStatus": "partial",
     "productUrl": "https://www.houseofantiquehardware.com/door-backplate-art-deco-brass",
@@ -373,10 +373,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/door-backplate-art-deco-brass",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=door-backplate-art-deco-brass",
+        "label": "House of Antique Hardware finish-level stock and shipping data",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -601,7 +606,7 @@
     "price": "$33.99–$47.99",
     "priceNote": "Price depends on the finish.",
     "availability": "in-production",
-    "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+    "availabilityNote": "The maker lists antique brass, polished nickel and satin nickel in stock. Polished brass is out of stock.",
     "warranty": "2-year warranty",
     "warrantyStatus": "partial",
     "productUrl": "https://www.houseofantiquehardware.com/antique-handles-for-furniture-hexagonal-crystal",
@@ -617,10 +622,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/antique-handles-for-furniture-hexagonal-crystal",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=antique-handles-for-furniture-hexagonal-crystal",
+        "label": "House of Antique Hardware finish-level stock and price data",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -796,7 +806,7 @@
     "price": "$175",
     "priceNote": "Includes the 6-inch glass lid.",
     "availability": "in-production",
-    "availabilityNote": "Listed as available on the maker's site.",
+    "availabilityNote": "Listed as available on the maker’s site and in its variant data.",
     "madeIn": "Charleston, South Carolina, USA",
     "warranty": "Lifetime guarantee",
     "warrantyStatus": "pass",
@@ -813,15 +823,20 @@
       {
         "url": "https://smithey.com/products/1-qt-saucepan",
         "label": "Smithey product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://smithey.com/products/1-qt-saucepan.json",
         "label": "Smithey product data (price)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://smithey.com/products/1-qt-saucepan.js",
+        "label": "Smithey variant price and availability data",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -1058,7 +1073,7 @@
     "price": "$103.95–$133.35",
     "priceNote": "$103.95 for 16 in., $117.60 for 24 in., $133.35 for 32 in.",
     "availability": "in-production",
-    "availabilityNote": "Listed as available in three lengths.",
+    "availabilityNote": "The maker’s product feed lists all three lengths as available.",
     "madeIn": "USA",
     "warranty": "Iron \"Guaranteed Forever\"",
     "warrantyStatus": "pass",
@@ -1076,15 +1091,20 @@
       {
         "url": "https://urbanforge.com/products/rose-bud-artisan-iron-towel-bar.json",
         "label": "Urban Forge product data (prices and description)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://urbanforge.com/products/rose-bud-artisan-iron-towel-bar",
         "label": "Urban Forge product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://urbanforge.com/products/rose-bud-artisan-iron-towel-bar.js",
+        "label": "Urban Forge variant prices and availability",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -1194,7 +1214,7 @@
     "dimensions": "2 7/8 in. long open; for a rule joint in 3/4 in. stock",
     "price": "$63.53",
     "availability": "in-production",
-    "availabilityNote": "Listed in stock.",
+    "availabilityNote": "The maker lists the pair as in stock.",
     "madeIn": "Finished by hand in Horton's Connecticut factory",
     "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/2-7-8-drop-leaf-table-hinges/",
     "line": "Rule-joint hinges for a drop-leaf table in 3/4-inch stock.",
@@ -1209,16 +1229,17 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/2-7-8-drop-leaf-table-hinges/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=2-7-8-drop-leaf-table-hinges",
         "label": "Horton Brasses store data (price and stock)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "addedAt": "2026-12-02"
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-02",
+    "priceNote": "Price is for a pair."
   },
   {
     "id": "D027",
@@ -10382,5 +10403,689 @@
     "priceNote": "HearthStone's displayed price for Matte Black; its store data lists Brown Enamel at $5,749.00.",
     "warrantyReason": "HearthStone's owner's manual covers stone and cast iron under a Limited Lifetime warranty that it defines as 10 years from the start of coverage. Door handles, latches and steel components get 5 years; enamel finish gets 1 year.",
     "warrantyBadge": "10-year limited lifetime"
+  },
+  {
+    "name": "Ribbon and Wreath Victorian Door Knocker",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies the ribbon-and-wreath design as a Victorian reproduction.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=28061"
+      }
+    ],
+    "material": "Lost-wax cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid cast brass",
+    "dimensions": "6 5/8 in. high; 4 in. ring diameter; approximately 5 in. backplate diameter",
+    "price": "$195.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists a price and provides direct online ordering.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=28061",
+    "line": "A four-inch wreath ring with its own striking anvil.",
+    "why": "This Victorian reproduction pairs a four-inch wreath ring with a matching backplate and a separate striking anvil. The backplate is about five inches across, so measure the flat space on the door before ordering.",
+    "facts": [
+      "The ribbon-and-wreath version with the backplate is model ZLW-31WRP in polished unlacquered brass.",
+      "One 1/4-20 threaded rod secures the knocker through the door.",
+      "The maker offers antique brass and oil-rubbed bronze finish options for this casting."
+    ],
+    "form": "A hanging wreath and ribbon form the moving ring and the top of the mounting plate.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=28061",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D217"
+  },
+  {
+    "name": "L73 Interior Mortise Privacy Door Set",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker describes this solid-brass Art Deco pattern as suitable for Craftsman and Arts and Crafts interiors.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L73MKSET-2T"
+      }
+    ],
+    "material": "Solid brass door plates and knobs",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Plates 7 × 2 1/4 in.; knobs 2 1/4 in. diameter; mortise backset 2 1/4 or 2 5/8 in.",
+    "price": "$497.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists a price and provides direct online ordering.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=L73MKSET-2T",
+    "line": "A one-sided skeleton-key privacy lock with solid brass plates.",
+    "why": "The L73 interior set uses a skeleton key to lock a mortise from one side and a plain knob plate on the other. Match the existing backset to the maker’s 2 1/4- or 2 5/8-inch lock before choosing the set.",
+    "facts": [
+      "The set supplies two skeleton keys and only one of the two backplates has a functional keyhole.",
+      "The 2 5/8-inch backset lock body is 3 3/16 inches deep. The 2 1/4-inch backset lock body is 2 7/8 inches deep.",
+      "The shorter-backset lock uses a 1-by-6-inch faceplate that is 3/16 inch thick."
+    ],
+    "form": "Paired rectangular brass plates frame a mortise lock with a single working keyhole.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=L73MKSET-2T",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D218"
+  },
+  {
+    "name": "Craftsman Entry Set with Brown Porcelain Knob in Antique Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Nostalgic Warehouse identifies early-1900s American Arts and Crafts metalwork as the inspiration for the plate.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-brown-porcelain-knob-entry-set-antique-brass"
+      }
+    ],
+    "material": "Solid forged brass hardware and a kiln-fired porcelain knob",
+    "materialFamily": "other",
+    "materialBadge": "Brass and porcelain",
+    "dimensions": "Knob 2 1/4 in. diameter; 2.34 in. projection; interior plate 6 3/4 × 3 in.; 1 3/4 in. door thickness",
+    "price": "$390.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product feed lists both backsets as available.",
+    "productUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-brown-porcelain-knob-entry-set-antique-brass",
+    "line": "A kiln-fired brown porcelain knob on hammered brass plates.",
+    "why": "This version of the Craftsman entry set pairs a kiln-fired brown porcelain knob with a hammered brass plate. The knob projects 2.34 inches, a measurement worth checking if a storm door sits in front of the entry.",
+    "facts": [
+      "The brown porcelain knob measures 2 1/4 inches in diameter.",
+      "The maker lists a 1 3/8-inch thumbturn diameter for the deadbolt on this set.",
+      "The maker says entry sets bought in a single order are keyed alike."
+    ],
+    "form": "A dark porcelain knob sits on a rectangular Craftsman plate with a separate single-cylinder deadbolt.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-brown-porcelain-knob-entry-set-antique-brass",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-brown-porcelain-knob-entry-set-antique-brass.js",
+        "label": "Nostalgic Warehouse variant price and stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "solidReason": "The plates are forged brass and the knob is kiln-fired porcelain.",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "id": "D219"
+  },
+  {
+    "name": "4-Inch Mission Drawer Pull",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker calls this turn-of-the-century reproduction Mission style and describes the rectangular bar and flared pyramid bases.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/hardware-for-furniture-large-mission-pull-4"
+      }
+    ],
+    "material": "Cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "4 5/8 × 11/16 in.; 1 1/16 in. projection; 4 in. screw centers",
+    "price": "$22.79–$27.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s stock data lists all four finishes in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/hardware-for-furniture-large-mission-pull-4",
+    "line": "A rectangular Mission bar with 4-inch screw centers.",
+    "why": "This Mission pull fits 4-inch screw centers and spans 4 5/8 inches end to end. It has a straight bar and flared pyramid feet and the maker also lists it for use as a sash lift.",
+    "facts": [
+      "The pull projects 1 1/16 inches and is 11/16 inch high.",
+      "The bar and pyramid-shaped feet reproduce an antique in cast brass.",
+      "The same 4-inch mount is sold in unlacquered brass, polished nickel, satin nickel and oil-rubbed bronze finishes."
+    ],
+    "form": "A straight bar sits on two pyramidal feet, the Mission pattern shown on the maker’s original.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/hardware-for-furniture-large-mission-pull-4",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=hardware-for-furniture-large-mission-pull-4",
+        "label": "House of Antique Hardware finish-level price and stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D220"
+  },
+  {
+    "name": "Classic Surface-Mounted Screen Door Hinge with Ball Tips",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "House of Antique Hardware lists Arts & Crafts among the period styles for this ball-tip screen-door hinge in its catalog data.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=storm-door-hinge-surface-brass"
+      }
+    ],
+    "material": "Forged solid brass leaves and stainless steel spring",
+    "materialFamily": "other",
+    "materialBadge": "Brass and stainless steel",
+    "dimensions": "3 × 2 1/2 in. body; 3/16 in. thick; 4 3/8 in. tall with finials",
+    "price": "$60.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s stock data confirms polished brass, antique brass and oil-rubbed bronze are available.",
+    "productUrl": "https://www.houseofantiquehardware.com/storm-door-hinge-surface-brass",
+    "line": "A brass surface hinge with a fixed-tension stainless spring.",
+    "why": "This ball-tip hinge mounts on the surface of a screen or storm door and uses a fixed-tension stainless steel spring to pull the door closed. The tips bring the height to 4 3/8 inches, even though the hinge body is only three inches high.",
+    "facts": [
+      "The hinge body is 3/16 inch thick and 2 1/2 inches wide.",
+      "House of Antique Hardware forges the hinge leaves from solid brass and uses stainless steel for the spring.",
+      "The closing tension is fixed on this model."
+    ],
+    "form": "Ball finials cap a surface-mounted spring hinge for a screen or storm door.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/storm-door-hinge-surface-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=storm-door-hinge-surface-brass",
+        "label": "House of Antique Hardware period tags and finish-level stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "solidReason": "Solid forged brass leaves surround a stainless steel spring.",
+    "id": "D221"
+  },
+  {
+    "name": "Small Cast Brass Cupboard Latch with Oval Turn Piece",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker describes the latch as a turn-of-the-century American design and lists it under Arts & Crafts in its catalog.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=cabinet-latches-small-oval-brass"
+      }
+    ],
+    "material": "Solid cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid cast brass",
+    "dimensions": "Latch 1 3/4 × 1 1/8 in.; catch 1 3/4 × 3/8 in.",
+    "price": "$27.79",
+    "priceNote": "Price for the in-stock polished nickel finish.",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s stock data lists polished nickel, antique brass, satin nickel and oil-rubbed bronze as available.",
+    "productUrl": "https://www.houseofantiquehardware.com/cabinet-latches-small-oval-brass",
+    "line": "A compact oval turn latch with a narrow matching catch.",
+    "why": "This small solid-brass cupboard latch doubles as a pull and a catch. Its matching catch is only 3/8 inch wide, which is useful when the cabinet has little room beside the door.",
+    "facts": [
+      "The catch matches the 1 3/4-inch height of the latch and takes up 3/8 inch of width.",
+      "The oval turn piece is part of the pull, so this pattern serves as both cabinet hardware and closure."
+    ],
+    "form": "An oval thumb turn sits beside a separate narrow catch on the cabinet face.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cabinet-latches-small-oval-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=cabinet-latches-small-oval-brass",
+        "label": "House of Antique Hardware period tags, price and finish-level stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D222"
+  },
+  {
+    "name": "Rectangular Mission Brass Keyhole Cover",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker describes the horizontal stamped cover as a fit for Mission and Arts & Crafts desks and furniture.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-rectangular-mission-brass"
+      }
+    ],
+    "material": "Solid stamped brass",
+    "materialFamily": "brass",
+    "materialBadge": "Stamped solid brass",
+    "dimensions": "7/8 × 1 15/16 in.",
+    "price": "$7.79",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s catalog lists it as in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-rectangular-mission-brass",
+    "line": "A horizontal unlacquered keyhole cover for a desk or cabinet.",
+    "why": "This Mission keyhole cover spans 1 15/16 inches across a desk or furniture lock. The polished brass is left unlacquered so the exposed metal can develop a patina.",
+    "facts": [
+      "The plate measures 7/8 inch high by 1 15/16 inches wide.",
+      "House of Antique Hardware stamps this horizontal cover from solid brass and leaves the polished finish unlacquered."
+    ],
+    "form": "A horizontal rectangle frames the cabinet or desk keyhole.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-rectangular-mission-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=cabinet-key-escutcheon-rectangular-mission-brass",
+        "label": "House of Antique Hardware stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D223"
+  },
+  {
+    "name": "Small Arts and Crafts Cast-Iron Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker identifies this light-duty cast-iron pattern as an Arts and Crafts hook.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/small-arts-and-crafts-cast-iron-hook"
+      }
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "2 3/4 × 7/8 in.; 3 in. projection; 1 × 7/8 in. base",
+    "price": "$5.29–$5.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s stock data lists both finishes in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/small-arts-and-crafts-cast-iron-hook",
+    "line": "A light-duty hook with a narrow base and three inches of reach.",
+    "why": "This small Arts and Crafts hook projects three inches from a base only 7/8 inch wide. The maker describes it as a light-duty hook for mounting alone or in a row on a coat rack.",
+    "facts": [
+      "The base is one inch high and takes #5 by 3/4-inch wood screws.",
+      "Choose powder-coated black or lacquered antique iron."
+    ],
+    "form": "A narrow mounting foot suits a row of cast hooks on a backboard.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/small-arts-and-crafts-cast-iron-hook",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=small-arts-and-crafts-cast-iron-hook",
+        "label": "House of Antique Hardware finish-level price and stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D224"
+  },
+  {
+    "name": "Picket Design Arts and Crafts Door Knocker",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Vintage Hardware & Lighting identifies model ZC-119 as its Arts and Crafts picket-style knocker.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=27359"
+      }
+    ],
+    "material": "Lost-wax cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid cast brass",
+    "dimensions": "10 1/4 × 5 5/8 in.; 4 1/2 lb",
+    "price": "$442.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists a price and provides direct online ordering.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=27359",
+    "line": "A 4 1/2-pound cast-brass picket knocker with surface mounting.",
+    "why": "The solid-brass Picket knocker weighs 4 1/2 pounds and measures 10 1/4 inches tall, so reserve it for a door suited to a heavy surface-mounted fitting. The maker supplies four mounting screws.",
+    "facts": [
+      "Model ZC-119 is 5 5/8 inches wide and mounts from the face of the door with four screws.",
+      "The maker darkens and lacquers the brass to retain its varied finish."
+    ],
+    "form": "An oversized picket-pattern casting mounts from the front of the door.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=27359",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D225"
+  },
+  {
+    "name": "Curved-Handle Suffolk Heart Latch Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker describes its Suffolk pattern as common throughout the colonies in the 18th and early 19th centuries.",
+        "sourceUrl": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/"
+      }
+    ],
+    "material": "Machine-forged iron with matte-black finish",
+    "materialFamily": "forged",
+    "materialBadge": "Machine-forged iron",
+    "dimensions": "8 1/2 × 2 1/4 in.; fits doors up to 1 3/8 in. thick",
+    "price": "$44.85",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers it for direct order.",
+    "productUrl": "https://www.historichousefitters.com/machine-made-black-iron-interior-heart-door-thumb-latch-set.html",
+    "line": "A Suffolk latch set with a curved heart handle and both trims.",
+    "why": "This surface-mounted Suffolk latch fits interior doors up to 1 3/8 inches thick and comes with both standard and reverse-bevel trim. Its curved handle is 8 1/2 inches long.",
+    "facts": [
+      "The heart-pattern latch measures 2 1/4 inches across and has a smooth matte-black finish.",
+      "The manufacturer supplies both trim arrangements with this machine-forged interior set."
+    ],
+    "form": "A heart-ended pull operates a Suffolk thumb latch mounted on the door face.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/machine-made-black-iron-interior-heart-door-thumb-latch-set.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/",
+        "label": "Historic Housefitters history of Suffolk thumblatches",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D226"
+  },
+  {
+    "name": "Arrow-Head Entrance Thumblatch Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters lists the arrow-head under Suffolk entrance thumblatches and documents that pattern’s use in the colonies in the 18th and early 19th centuries.",
+        "sourceUrl": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "12 × 3 1/4 in.; suits doors up to 3 in. thick",
+    "price": "$284.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker accepts direct orders with standard or reverse-bevel trim.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-arrow-head-thumb-latch.html",
+    "line": "An entrance-sized arrow-head Suffolk latch for doors up to three inches thick.",
+    "why": "The 12-inch Arrow-Head entrance latch uses heavier forged stock than Historic Housefitters’ interior pattern. It fits doors up to three inches thick and has room to grasp the handle while wearing a glove.",
+    "facts": [
+      "Catalog part 2351 includes a large latch bar, a screw-mounted staple and a decorative drive catch.",
+      "The arrow-head entrance handle is 3 1/4 inches wide and the buyer specifies door thickness and trim type."
+    ],
+    "form": "Arrow-head ends frame the grip on a surface-mounted Suffolk entrance latch.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-arrow-head-thumb-latch.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/ENTRANCE%20THUMBLATCH%20SETS/",
+        "label": "Historic Housefitters entrance thumblatch catalog",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/",
+        "label": "Historic Housefitters history of Suffolk thumblatches",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "madeIn": "USA",
+    "id": "D227"
+  },
+  {
+    "name": "Hand-Forged Bean Cabinet Door Pull",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker sells the bean-ended pull in its reproduction cabinet collection for 18th-century kitchens and cupboards.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-bean-cabinet-door-pull.html"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "4 1/4 in. long; 3 1/2 in. hole centers; 1 in. projection",
+    "price": "$25.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers it for direct order.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-bean-cabinet-door-pull.html",
+    "line": "A bean-ended pull with 3 1/2-inch screw centers.",
+    "why": "Historic Housefitters’ hand-forged bean pull fits cabinet doors drilled on 3 1/2-inch centers. The handle projects one inch from the cabinet face and measures 4 1/4 inches overall.",
+    "facts": [
+      "The catalog identifies this door pull as 1149-1 and lists a separate five-inch bean drawer pull as 1150-1.",
+      "The maker specifies a one-inch projection and 3 1/2-inch mounting centers for the cabinet-door model."
+    ],
+    "form": "Bean-shaped tips mark the two front mounting points.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-bean-cabinet-door-pull.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/CABINET%20HARDWARE/",
+        "label": "Historic Housefitters hand-forged cabinet hardware catalog",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D228"
+  },
+  {
+    "name": "Flag Rat-Tail Cabinet Hinge",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters lists this hinge among its hand-forged cabinet hardware for 18th-century cupboards.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-flag-rat-tail-cabinet-hinge.html"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "3 3/4 × 1 3/4 in.",
+    "price": "$48.85",
+    "availability": "in-production",
+    "availabilityNote": "The maker accepts direct orders in left- and right-hand versions.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-flag-rat-tail-cabinet-hinge.html",
+    "line": "A handed flag hinge for a flush cupboard door.",
+    "why": "The flag rat-tail hinge is for flush-mount cabinet doors and comes in left- and right-hand versions. At 1 3/4 inches wide it is the broader of Historic Housefitters’ two rat-tail cabinet hinge patterns.",
+    "facts": [
+      "Historic Housefitters lists the 3 3/4-inch flag hinge under part number 418-1 and sells it individually.",
+      "The same catalog gives a 1 1/2-inch width for the bean rat-tail pattern and a 1 3/4-inch width for the flag pattern."
+    ],
+    "form": "A flag-shaped leaf pairs with a long rat-tail pivot on the cabinet face.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-flag-rat-tail-cabinet-hinge.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/CABINET%20HARDWARE/",
+        "label": "Historic Housefitters hand-forged cabinet hardware catalog",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "priceNote": "Price is per hinge.",
+    "id": "D229"
+  },
+  {
+    "name": "3-Inch Rat-Tail Cabinet Latch",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters offers this rat-tail latch in its hand-forged range for 18th-century kitchen cabinetry and cupboards.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-rat-tail-cabinet-latch.html"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "3 in. nominal size",
+    "price": "$47.85",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers it for direct order.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-rat-tail-cabinet-latch.html",
+    "line": "The hand-forged rat-tail latch in Historic Housefitters’ cupboard range.",
+    "why": "This three-inch hand-forged rat-tail latch is an option for an 18th-century-style cupboard. Historic Housefitters catalogs it as its own pattern alongside a separate H latch with a knob.",
+    "facts": [
+      "Historic Housefitters assigns part number 725-1 to the three-inch rat-tail latch.",
+      "The maker’s machine-forged cabinet hardware catalog uses the separate part number 725-8 for the machine-made pattern."
+    ],
+    "form": "A rat-tail profile gives the cabinet latch a narrow outline.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-rat-tail-cabinet-latch.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/CABINET%20HARDWARE/",
+        "label": "Historic Housefitters hand-forged cabinet hardware catalog",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Machine%20Forged%20Iron/CABINET%20HARDWARE/",
+        "label": "Historic Housefitters machine-forged cabinet hardware catalog",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "id": "D230"
   }
 ]
