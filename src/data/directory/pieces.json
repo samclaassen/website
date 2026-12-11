@@ -1356,10 +1356,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/hinges/rolled-barrel-butt-hinges/2-1-2-rolled-barrel-butt-hinges/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?search=DH-2",
+        "label": "Horton Brasses store data (price and stock)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -5034,10 +5039,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/drawer-pulls-for-kitchen-colonial-iron-3-5-8",
         "label": "House of Antique Hardware listing",
-        "checkedAt": "2026-12-09"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/items?url=drawer-pulls-for-kitchen-colonial-iron-3-5-8&fieldset=details",
+        "label": "House of Antique Hardware item data (price and stock)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-09"
   },
   {
@@ -5163,10 +5173,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/cast-brass-plain-keyhole-cover-in-antique-by-hand",
         "label": "House of Antique Hardware listing",
-        "checkedAt": "2026-12-09"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/items?url=cast-brass-plain-keyhole-cover-in-antique-by-hand&fieldset=details",
+        "label": "House of Antique Hardware item data (price and stock)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-09"
   },
   {

@@ -29,9 +29,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 39 | 7 | 0 |
-| best-of | 28 | 25 | 2 | 1 |
+| best-of | 28 | 26 | 1 | 1 |
 | comparison | 19 | 17 | 2 | 0 |
-| **all** | **763** | **413** | **299** | **51** |
+| **all** | **763** | **414** | **298** | **51** |
 
 ## Entries
 
@@ -501,8 +501,8 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 462 | - | care-question | What size cabinet pull do I need? → /care/cabinet-pull-size | live |
 | 463 | - | best-of | Best cast-iron braisers → /buy-it-for-life/braisers | live |
 | 464 | - | best-of | Best Dutch ovens for bread → /buy-it-for-life/dutch-ovens-for-bread | live |
-| 465 | - | best-of | Best soapstone wood stoves | planned |
-| 466 | - | best-of | Best hardware for a Colonial cupboard | planned |
+| 465 | - | best-of | Best hardware for a Colonial cupboard → /buy-it-for-life/colonial-cabinet-hardware | live |
+| 466 | - | best-of | Best soapstone wood stoves | planned |
 | 467 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
 | 468 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
 | 469 | - | care-question | How do I care for a leather log carrier? | planned |
