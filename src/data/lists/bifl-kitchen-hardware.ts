@@ -769,26 +769,20 @@ const victorianDoorHardware: PieceListPage = {
     "Reproduction Victorian door knobs, plates, mortise sets and entry sets still made in brass and porcelain, ranked, each with the catalogue original it copies.",
   question: "What is the best reproduction Victorian door hardware?",
   answer:
-    "House of Antique Hardware's Lancaster set: forged solid brass copied from Yale & Towne's 1884 catalogue, Design #8, at $262.90 with a 2-year warranty. Its Pisano set, Russell & Erwin's 1897 pattern in unlacquered cast brass, is the most ornate for the money. For a front door, Nostalgic Warehouse's Victorian entry set ($491.25) is solid forged brass, hand assembled in the USA. For a plain Victorian house, the period favourite was a white porcelain knob on an iron or brass rosette, and that's still made too.",
+    "House of Antique Hardware's Pisano set: Russell & Erwin's 1897 pattern in unlacquered cast solid brass, $140.90 to $348.90 by function, with a 2-year warranty. Its Largo set puts heavy oval knobs, a design from about 1910, on plain rosettes. For a front door, Nostalgic Warehouse's Victorian entry set ($491.25) is solid forged brass, hand assembled in the USA. For a plain Victorian house, the period favourite was a white porcelain knob on an iron or brass rosette, and that's still made too.",
   method:
-    "Every piece here copies a named original or is sold by its maker as Victorian; the basis is on each piece page. Brass rarely carries a long warranty, so House of Antique Hardware's and Nostalgic Warehouse's 2- and 5-year cover rank them first. Porcelain-knob sets rank lower only because porcelain isn't metal, so two of our tests stay open; they're often the most authentic choice.",
+    "Every piece here copies a named original or is sold by its maker as Victorian; the basis is on each piece page. Brass rarely carries a long warranty, so House of Antique Hardware's and Nostalgic Warehouse's 2- and 5-year cover rank them first. Porcelain-knob sets rank lower only because porcelain isn't metal, so two of our tests stay open; they're often the most authentic choice. House of Antique Hardware's Lancaster set, from Yale & Towne's 1884 catalogue, is off the list while its page shows Sold Out (Dec 11, 2026).",
   sections: [
     {
       id: "interior",
       heading: "Interior doors: knobs and plates",
       picks: [
         {
-          id: "D001",
-          label: "An 1884 catalogue pattern",
-          verdict:
-            "Yale & Towne's Design #8 from its 1884 catalogue, an Aesthetic Movement pattern, forged here in solid brass with 2 1/2-inch knobs on round rosettes 2 3/4 inches across. The original was cast in bronze. $262.90.",
-          chooseIf: "you want a documented 1880s pattern for the main rooms",
-        },
-        {
           id: "D004",
-          label: "The most ornate",
+          label: "An 1897 pattern",
           verdict:
             "Russell & Erwin's 1897 Pisano pattern, an Italian Renaissance design with a fluted border, cast in solid brass on tall plates 6 15/16 inches high. The hand-applied antique finish is unlacquered, so wear brings up highlights. $140.90 to $348.90 by function.",
+          chooseIf: "you want a documented 1890s pattern for the main rooms",
         },
         {
           id: "D003",
@@ -881,7 +875,6 @@ const victorianDoorHardware: PieceListPage = {
     intro: "The original or style each maker names, as published.",
     columns: ["Piece", "The original", "Metal"],
     rows: [
-      ["[Lancaster set](/pieces/house-of-antique-hardware-lancaster-door-set-with-lancaster-knobs)", "Yale & Towne, 1884 catalogue, Design #8", "Forged solid brass"],
       ["[Pisano set](/pieces/house-of-antique-hardware-pisano-design-door-set-in-antique-by-hand)", "Russell & Erwin, Pisano pattern, 1897", "Cast solid brass"],
       ["[Largo oval knobs](/pieces/house-of-antique-hardware-classic-rosette-door-set-with-largo-oval-knobs)", "Largo, Flemish Renaissance, about 1910", "Forged solid brass"],
       ["[Ovolo set](/pieces/house-of-antique-hardware-ovolo-door-set-with-matching-knobs)", "Neoclassical, about 1900", "Forged solid brass"],

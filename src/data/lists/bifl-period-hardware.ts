@@ -18,36 +18,10 @@ const craftsmanDoorHardware: PieceListPage = {
     "Craftsman and Mission door hardware still made in solid brass and iron: entry sets, interior sets, hammered hinges, pulls and hooks, ranked.",
   question: "What is the best reproduction Craftsman door hardware?",
   answer:
-    "House of Antique Hardware's Craftsman mortise entry set, at $1,085: Pacific Hardware's 1912 window-pane pattern in forged solid brass with a dark bronze finish, on a mortise lock, with a 2-year warranty. The same pattern comes as a $633.90 handleset for a modern bored door. Indoors, its Prairie set ($177.90 to $283.90) puts oval knobs on plain plates that take a standard latch. Nostalgic Warehouse's hammered-plate entry set is the lowest-priced front door here, at $390.00.",
+    "House of Antique Hardware's Prairie set, at $177.90 to $283.90: plain plates with oval knobs, all forged solid brass, that take a standard modern latch, with a 2-year warranty. Its Pasadena set puts plain Mission knobs on hand-hammered plates. For the front door, Nostalgic Warehouse's Craftsman entry set ($390.00) has hammered long plates, a smooth knob and a separate deadbolt for a pre-bored door. House of Antique Hardware's 1912 window-pane entry sets show Sold Out on its pages as of Dec 11, 2026.",
   method:
-    "Every piece here is sold by its maker as Craftsman, Mission, Prairie or Arts and Crafts, and two copy a dated original; the basis is on each piece page. We ranked by our five tests, then by the maker's warranty, which puts House of Antique Hardware's 2-year cover first.",
+    "Every piece here is sold by its maker as Craftsman, Mission, Prairie or Arts and Crafts; the basis is on each piece page. We ranked by our five tests, then by the maker's warranty, which puts House of Antique Hardware's 2-year cover first. Its entry sets in Pacific Hardware's 1912 window-pane pattern ($1,085.00 for the mortise set, $633.90 for the handleset) are off the list while their pages show Sold Out.",
   sections: [
-    {
-      id: "entry",
-      heading: "Front doors",
-      picks: [
-        {
-          id: "D005",
-          label: "The 1912 pattern, on a mortise lock",
-          verdict:
-            "Pacific Hardware of Los Angeles designed this window-pane pattern around 1912 and called it Bastile. Here it's forged solid brass, copper-plated and finished dark bronze, on 11-by-3-inch plates with a mortise lock; turning the inside lever also unlocks the deadbolt. Made for 1 3/4-inch exterior doors that open inward. $1,085, with a 2-year warranty.",
-          chooseIf: "the front door is already cut for a mortise lock, or you're restoring one that was",
-        },
-        {
-          id: "D006",
-          label: "The same pattern, for a bored door",
-          verdict:
-            "The 1912 window-pane pattern as a thumb-latch handleset in forged solid brass, for a modern door bored for a latch and a deadbolt 5 1/2 inches apart. Fits doors 1 3/4 to 2 1/8 inches thick, with a choice of knob or lever inside. $633.90, with a 2-year warranty.",
-          chooseIf: "the door is a modern one, drilled for a latch and a deadbolt",
-        },
-        {
-          id: "D104",
-          label: "Hammered plates, a plain knob",
-          verdict:
-            "Nostalgic Warehouse's Craftsman set: hammered long plates in solid forged brass, a smooth New York knob and a separate single-cylinder deadbolt with a 1-inch throw, for a 1 3/4-inch pre-bored door with a 2 3/8- or 2 3/4-inch backset. $390.00, the lowest price for a front door here.",
-        },
-      ],
-    },
     {
       id: "interior",
       heading: "Interior doors and hinges",
@@ -70,6 +44,19 @@ const craftsmanDoorHardware: PieceListPage = {
           label: "The ball-tipped hinge",
           verdict:
             "A 3-inch cast-brass hinge with a hammered surface and ball finials that take it to 4 5/16 inches, in an oil-rubbed bronze finish, with 1/8-inch leaves. $29.59.",
+        },
+      ],
+    },
+    {
+      id: "entry",
+      heading: "The front door",
+      picks: [
+        {
+          id: "D104",
+          label: "Hammered plates, a plain knob",
+          chooseIf: "the front door is a modern one, drilled for a latch and a deadbolt",
+          verdict:
+            "Nostalgic Warehouse's Craftsman set: hammered long plates in solid forged brass, a smooth New York knob and a separate single-cylinder deadbolt with a 1-inch throw, for a 1 3/4-inch pre-bored door with a 2 3/8- or 2 3/4-inch backset. $390.00, the lowest price for a front door here.",
         },
       ],
     },
@@ -106,8 +93,6 @@ const craftsmanDoorHardware: PieceListPage = {
     intro: "The original or style each maker names, as published, and the door each set is made for.",
     columns: ["Piece", "The design", "Fits"],
     rows: [
-      ["[Craftsman mortise entry set](/pieces/house-of-antique-hardware-craftsman-mortise-lock-entryset-with-arts-and-crafts-levers)", "Pacific Hardware's Bastile window-pane pattern, about 1912", "1 3/4-in. exterior doors cut for a mortise lock"],
-      ["[Arts & Crafts handleset](/pieces/house-of-antique-hardware-arts-and-crafts-tubular-handleset)", "The same 1912 pattern", "Doors 1 3/4 to 2 1/8 in. thick, bored 5 1/2 in. apart"],
       ["[Craftsman entry set](/pieces/nostalgic-warehouse-craftsman-entry-set-with-new-york-knob-in-oil-rubbed-bronze)", "Early-1900s American Arts and Crafts, per the maker", "1 3/4-in. pre-bored doors; 2 3/8- or 2 3/4-in. backset"],
       ["[Prairie set](/pieces/house-of-antique-hardware-prairie-style-door-set-with-oval-knobs)", "Prairie style; recommended for Craftsman and cottage houses", "A standard tubular latch; doors 1 3/8 to 1 3/4 in."],
       ["[Pasadena set](/pieces/house-of-antique-hardware-pasadena-door-set-with-mission-knobs)", "Arts & Crafts reproduction for Craftsman houses and bungalows", "Doors 1 3/8 to 1 3/4 in."],
@@ -122,7 +107,7 @@ const craftsmanDoorHardware: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "Check the edge of the door before you choose. A door cut for a mortise lock takes the mortise entry set; our guide to [mortise locks in a Craftsman house](/guides/craftsman-mortise-lock-and-trim) explains how to identify an old lock from its bolt and faceplate before you order trim. A door bored for a modern latch and deadbolt takes the handleset or Nostalgic Warehouse's set, and the Prairie set gives the keyhole look on a standard latch. [How to measure a door for new hardware](/care/measure-door-for-hardware) covers backset and thickness.",
+          text: "Check the edge of the door before you choose. A door bored for a modern latch and deadbolt takes Nostalgic Warehouse's set, and the Prairie set gives the keyhole look of an old mortise lock on a standard latch; House of Antique Hardware sells matching mortise-lock versions separately. If the door has an old mortise lock, our guide to [mortise locks in a Craftsman house](/guides/craftsman-mortise-lock-and-trim) explains how to identify it from its bolt and faceplate before you order trim. [How to measure a door for new hardware](/care/measure-door-for-hardware) covers backset and thickness.",
         },
       ],
     },
@@ -142,7 +127,7 @@ const craftsmanDoorHardware: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "Several pieces here are brass under a dark applied finish: copper plate and dark bronze on the mortise set, oil-rubbed bronze on Nostalgic Warehouse's set and the hinge. An applied finish wears where hands touch it, so clean it gently: [how to clean brass door hardware](/care/clean-brass-door-hardware) covers coated finishes, and [lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weighs the choice.",
+          text: "Some pieces here are brass under a dark applied finish: oil-rubbed bronze on Nostalgic Warehouse's set and on the hinge. An applied finish wears where hands touch it, so clean it gently: [how to clean brass door hardware](/care/clean-brass-door-hardware) covers coated finishes, and [lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weighs the choice.",
         },
       ],
     },
@@ -161,17 +146,17 @@ const craftsmanDoorHardware: PieceListPage = {
     {
       question: "What door hardware did Craftsman houses have?",
       answer:
-        "It varied by maker and by room. One early pattern still made is Pacific Hardware's 1912 window-pane design for front doors; inside, plain long plates with round or oval knobs are what makers sell as Craftsman today, like the Prairie and Pasadena sets here.",
+        "It varied by maker and by room. Plain long plates with round or oval knobs are what makers sell as Craftsman today, like the Prairie and Pasadena sets here, and House of Antique Hardware reproduces Pacific Hardware's 1912 window-pane pattern for front doors.",
     },
     {
       question: "Is Craftsman door hardware solid brass?",
       answer:
-        "Everything ranked here is: the door sets are forged brass, the hinge is cast brass and the coat hook is cast iron. Several have a dark plated or oil-rubbed finish over the brass.",
+        "Everything ranked here is solid metal: the door sets are forged brass, the hinge is cast brass and the coat hook is cast iron. Some have an oil-rubbed finish over the brass.",
     },
     {
       question: "Can I fit Craftsman hardware to a modern pre-drilled door?",
       answer:
-        "Yes. The Arts & Crafts handleset fits doors bored for a latch and deadbolt 5 1/2 inches apart, Nostalgic Warehouse's entry set fits a 1 3/4-inch pre-bored door, and the Prairie set takes a standard tubular latch. Only the mortise entry set needs a door cut for a mortise lock.",
+        "Yes. Nostalgic Warehouse's entry set fits a 1 3/4-inch pre-bored door with a 2 3/8- or 2 3/4-inch backset, and the Prairie and Pasadena sets take a standard latch.",
     },
     {
       question: "Where can I buy Craftsman door hardware that's still made?",

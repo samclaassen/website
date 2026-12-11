@@ -819,4 +819,147 @@ const forTheFireplace: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const GIFT_GUIDES: PieceListPage[] = [underFifty, underHundred, underTwoFifty, forTheCook, forTheFireplace, newHome, splurge];
+const forAnOldHouse: PieceListPage = {
+  slug: "for-an-old-house",
+  type: "gift",
+  title: "Gifts for someone who loves an old house",
+  metaTitle: "Gifts for old-house lovers that last (2026)",
+  shortTitle: "For an old house",
+  kicker: "Gift guide · For an old house",
+  description:
+    "Gifts for someone restoring or living in an old house: period door knockers, latches, hooks and door sets still made in brass and iron, from $10.59.",
+  question: "What's a good gift for someone who loves an old house?",
+  answer:
+    "Something for the front door: House of Antique Hardware's solid brass rope knocker ($56.95–$64.95) or Historic Housefitters' hand-forged Colonial knocker ($144.75). For less, a hand-forged heart hook made in the USA is $10.59. For a bigger gift, Historic Housefitters' Hadlyme thumblatch, re-created from a latch forged around 1810, is $481.00. Choose a piece from the house's own period, and make sure it can be exchanged if it doesn't fit.",
+  method:
+    "Every piece here verifies at least four of our five tests and copies a dated original or is sold by its maker for a period of house; the basis is on each piece page. Grouped by price.",
+  sections: [
+    {
+      id: "under-50",
+      heading: "Under $50",
+      picks: [
+        {
+          id: "D115",
+          label: "The heart hook",
+          verdict:
+            "A 1 1/2-inch Colonial heart hook, hand-forged in the United States, for keys, a hand towel or a pot holder by the back door. $10.59.",
+        },
+        {
+          id: "D136",
+          label: "For a Victorian cupboard",
+          verdict:
+            "A cast-brass slide latch copied from an 1880s pattern, with a cluster of berries in the leafy knob. $22.79.",
+        },
+        {
+          id: "D109",
+          label: "For a plain old door",
+          verdict:
+            "A bean-tipped iron rim latch with a privacy lock, for doors as thin as 7/8 inch, forged and made in the USA. $35.99.",
+        },
+        {
+          id: "D012",
+          label: "For the kitchen",
+          verdict:
+            "A plain cup pull in thick forged solid brass with a rolled edge, which the maker lists as Colonial and says suits Craftsman interiors too. $39.99, with a 2-year warranty.",
+        },
+        {
+          id: "D096",
+          label: "For the hall",
+          verdict:
+            "An 1890s-style hall-tree hook with four prongs on two levels, in unlacquered solid brass that darkens with use. It bolts through the back of a post. $44.99.",
+        },
+      ],
+    },
+    {
+      id: "front-door",
+      heading: "For the front door",
+      picks: [
+        {
+          id: "D097",
+          label: "The Victorian knocker",
+          verdict:
+            "A rope-pattern knocker in solid brass, 7⅝ inches tall, fixed with through-bolts and acorn nuts. $56.95 to $64.95 by finish.",
+          chooseIf: "the house is Victorian, or you're not sure of the period",
+        },
+        {
+          id: "D116",
+          label: "The Colonial knocker",
+          verdict:
+            "Hand-forged iron, 8 inches high and only 2 1/4 inches wide for a narrow door stile, from the maker's patterns for 18th- and early 19th-century houses. $144.75.",
+          chooseIf: "the house is Colonial or Federal",
+        },
+      ],
+    },
+    {
+      id: "to-hand-down",
+      heading: "To hand down",
+      picks: [
+        {
+          id: "D004",
+          label: "An 1897 door set",
+          verdict:
+            "Russell & Erwin's 1897 Pisano pattern, cast in solid brass on tall plates with a fluted border and an unlacquered, hand-antiqued finish that wear brings up to highlights. $140.90 to $348.90 by function, with a 2-year warranty.",
+        },
+        {
+          id: "D167",
+          label: "An 1810 latch",
+          verdict:
+            "Re-created by Historic Housefitters' blacksmiths from a latch forged in Hadlyme, Connecticut, around 1810: 19 inches long, hand-forged and made in the U.S.A. $481.00.",
+        },
+      ],
+    },
+  ],
+  guide: [
+    {
+      id: "period",
+      heading: "Match the house",
+      blocks: [
+        {
+          type: "p",
+          text: "Old-house people notice when a piece is from the wrong century. If you know the house's period, start with our rankings of [Victorian](/buy-it-for-life/victorian-door-hardware), [Craftsman](/buy-it-for-life/craftsman-door-hardware) and [Colonial](/buy-it-for-life/colonial-door-hardware) door hardware, or the [period guides](/guides). If you don't, a hook or a knocker is the safest gift: it doesn't have to fit an existing lock or bore.",
+        },
+      ],
+    },
+    {
+      id: "fit",
+      heading: "Door sets have to fit",
+      blocks: [
+        {
+          type: "p",
+          text: "Knobs, locks and latches depend on the door: its thickness, the backset and whether it's cut for a mortise lock. If the gift is a door set, check those first with [how to measure a door for new hardware](/care/measure-door-for-hardware), or give it with the receipt. [Rim lock vs. mortise lock](/compare/rim-lock-vs-mortise-lock) explains the two kinds of old door.",
+        },
+      ],
+    },
+    GIVE_WITH_CARE,
+    ORDER_EARLY,
+  ],
+  faqs: [
+    {
+      question: "What do you get someone who is restoring an old house?",
+      answer:
+        "Something period-correct that they'd use every day: a knocker for the front door, a forged hook or a cabinet latch. Our care guides, such as [getting paint off old hardware](/care/strip-paint-from-old-hardware), make a good printed extra.",
+    },
+    {
+      question: "Is reproduction hardware a good gift for an old house?",
+      answer:
+        "If it copies the house's own period. Every piece here copies a dated original or is sold by its maker for a period of house, and the piece page names the source.",
+    },
+    PRICES_FAQ,
+  ],
+  care: ["strip-paint-from-old-hardware", "clean-brass-door-hardware", "forged-iron", "measure-door-for-hardware"],
+  image: "hist-open-doors",
+  motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const GIFT_GUIDES: PieceListPage[] = [
+  underFifty,
+  underHundred,
+  underTwoFifty,
+  forTheCook,
+  forTheFireplace,
+  forAnOldHouse,
+  newHome,
+  splurge,
+];
