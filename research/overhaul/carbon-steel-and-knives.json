@@ -1,0 +1,526 @@
+{
+  "slice": "carbon-steel-and-knives",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-CS-01",
+      "name": "Black Carbon Steel Frying Pan, 11 5/8\"",
+      "maker": "Matfer Bourgeat",
+      "makerBase": "France",
+      "retailer": "Matfer Bourgeat USA",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "Uncoated black carbon steel, 3 mm, with a welded steel handle",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "11 5/8 in. size (SKU 062005); 3 mm thick",
+      "price": "$113.00",
+      "priceNote": "The maker lists an MSRP of $129.00 for this size.",
+      "availability": "in-production",
+      "availabilityNote": "The product page said \"Available in stock\" for the 11 5/8-inch size, and the store data listed it as available.",
+      "madeIn": "France",
+      "warranty": "Limited lifetime warranty on Black Steel Cookware",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Matfer Bourgeat USA's warranty page lists Black Steel Cookware under its limited lifetime warranty. It covers faulty construction or materials; the customer pays return freight.",
+      "productUrl": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan?variant=52008691564865",
+      "line": "A 3 mm French steel pan with a welded handle and no rivets.",
+      "why": "Matfer Bourgeat makes this fry pan from a single 3 mm plate of uncoated black carbon steel. The handle is welded on, so there are no rivets inside the pan.",
+      "facts": [
+        "The handle is welded to the pan body, so there are no rivets inside the pan.",
+        "Made from one 3 mm plate of black carbon steel with no PTFE, PFOA or other chemical coating.",
+        "Sold in nine sizes from 8 1/2 to 17 7/8 inches; the 11 5/8-inch size is SKU 062005.",
+        "Matfer says not to cook acidic ingredients such as lemon juice, vinegar or tomato sauce in it."
+      ],
+      "form": "A single-plate steel fry pan with an angled, welded handle.",
+      "sources": [
+        {
+          "url": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan?variant=52008691564865",
+          "label": "Matfer Bourgeat USA product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan.js",
+          "label": "Matfer Bourgeat USA product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://matferbourgeatusa.com/pages/warranty",
+          "label": "Matfer Bourgeat USA warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-CS-02",
+      "name": "12\" Seasoned Carbon Steel Skillet",
+      "maker": "Lodge",
+      "makerBase": "USA",
+      "retailer": "Lodge Cast Iron",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "Carbon steel, seasoned with vegetable oil",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "12 in. size (CRS12); 4.15 lb",
+      "price": "$44.90",
+      "priceNote": "Sale price for CRS12. Lodge lists the regular price as $49.95.",
+      "availability": "in-production",
+      "availabilityNote": "The 12-inch CRS12 was available to order on the maker's US store.",
+      "madeIn": "USA",
+      "warranty": "Lodge Made Right limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Lodge's warranty page names Seasoned Carbon Steel and says it will replace carbon steel that cracks or warps in normal household use. Rust, pitting and flaking seasoning are not covered.",
+      "productUrl": "https://www.lodgecastiron.com/products/carbon-steel-skillet?variant=51685748998516",
+      "line": "Lodge's 12-inch carbon-steel skillet, made in the USA.",
+      "why": "Lodge's 12-inch carbon-steel skillet comes seasoned with vegetable oil and weighs 4.15 pounds. It is made in the USA and covered by the same lifetime warranty as Lodge cast iron.",
+      "facts": [
+        "The 12-inch CRS12 weighs 4.15 pounds.",
+        "Lodge seasons it with 100% natural vegetable oil before it ships.",
+        "Lodge's lifetime warranty covers its seasoned carbon steel against cracking or warping in normal household use."
+      ],
+      "form": "A round, seasoned steel skillet with a long straight handle.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/carbon-steel-skillet?variant=51685748998516",
+          "label": "Lodge product listing, 12-inch size",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/carbon-steel-skillet.js",
+          "label": "Lodge product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-CS-03",
+      "name": "12\" Seasoned Carbon Steel Frying Pan",
+      "maker": "Made In",
+      "retailer": "Made In",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "Carbon steel, 2 mm, pre-seasoned",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "12.5 in. total diameter; 9.25 in. cooking surface; 21.5 in. long; 2.25 in. deep; 2 mm thick; 4.31 lb",
+      "price": "$129",
+      "availability": "in-production",
+      "availabilityNote": "The 12-inch pan was offered with an Add to Cart button on the maker's store.",
+      "madeIn": "Sweden",
+      "warranty": "Lifetime warranty on carbon steel",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Made In's warranty page says its carbon steel has a lifetime warranty covering defects that affect use or longevity. Changes in appearance and rust are not covered.",
+      "productUrl": "https://madeincookware.com/products/carbon-steel-frying-pan/12-inch",
+      "line": "A 2 mm Swedish-made steel pan, seasoned before it ships.",
+      "why": "Made In stamps this 12-inch pan from 2 mm carbon steel in Sweden. It ships with its first two seasonings, done with shea nut oil and coconut oil.",
+      "facts": [
+        "Pre-seasoned with a mix of shea nut oil and coconut oil; the maker says it has done the first two seasonings.",
+        "The 12.5-inch pan has a 9.25-inch cooking surface and measures 21.5 inches with the handle.",
+        "Made In lists it as heat-safe to 1200°F (650°C)."
+      ],
+      "form": "A sloped-wall steel frying pan with a long handle.",
+      "sources": [
+        {
+          "url": "https://madeincookware.com/products/carbon-steel-frying-pan/12-inch",
+          "label": "Made In product listing, 12-inch size",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://madeincookware.com/pages/warranty",
+          "label": "Made In warranty policy",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-CS-04",
+      "name": "Saute Pan n.25",
+      "maker": "Darto",
+      "makerBase": "Buenos Aires, Argentina",
+      "retailer": "Darto International",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "One-piece carbon steel, 3 mm, coated with linseed oil",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "25 cm (9.8 in) outside diameter; 21 cm (8.2 in) flat cooking area; 46.5 cm (18.31 in) long; 4 cm (1.5 in) high; 3 mm thick; 1.85 kg (4.08 lb)",
+      "price": "$72.00",
+      "priceNote": "Sale price. The maker lists the regular price as $80.00.",
+      "availability": "in-production",
+      "availabilityNote": "Darto International's store showed the n.25 with an Add to Cart button. The maker states it has no return or exchange policy.",
+      "madeIn": "Argentina",
+      "productUrl": "https://www.dartointernational.com/product/Sautepan-n25/3",
+      "line": "A 25 cm pan pressed, handle and all, from one 3 mm steel sheet.",
+      "why": "Darto presses the n.25 from a single 3 mm sheet of carbon steel, with no welds or rivets. The pan weighs 1.85 kg and has a 21 cm flat cooking area.",
+      "facts": [
+        "Pressed from one 3 mm sheet of carbon steel with no welds or rivets.",
+        "It weighs 1.85 kg (4.08 lb) and measures 46.5 cm (18.31 in) with the handle.",
+        "Ships coated with linen (linseed) oil rather than pre-seasoned; it turns from grey to dark grey or black once seasoned.",
+        "Darto is a small company from Buenos Aires that makes its pans in Argentina."
+      ],
+      "form": "A one-piece pressed steel pan with an integral handle.",
+      "sources": [
+        {
+          "url": "https://www.dartointernational.com/product/Sautepan-n25/3",
+          "label": "Darto International product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.dartointernational.com/",
+          "label": "Darto International home page: where the pans are made",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-CS-05",
+      "name": "M'STEEL Black Carbon Steel Round Frying Pan, 11 In",
+      "maker": "Mauviel 1830",
+      "makerBase": "France",
+      "retailer": "Mauviel USA",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "Black carbon steel, 2 to 2.5 mm, with an iron handle and 18/10 stainless rivets",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "11 in. diameter; 8.4 in. inside base; 1.8 in. high; 20 in. long with handle; 3.3 lb; 2.4 qt",
+      "price": "$120.00",
+      "availability": "in-production",
+      "availabilityNote": "Mauviel's store data listed the 11-inch size (SKU 365128) as available. The rendered page also showed an \"Unavailable\" label; see notes.",
+      "madeIn": "France",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Mauviel's warranty page offers a limited lifetime warranty covering defects in material, construction or workmanship, with repair or replacement.",
+      "productUrl": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle?variant=53897874473332",
+      "line": "An 11-inch French steel pan with an iron handle, shipped in beeswax.",
+      "why": "Mauviel's 11-inch M'STEEL pan is black carbon steel 2 to 2.5 mm thick, with an uncoated iron handle. It ships in a beeswax coating that is washed off before seasoning.",
+      "facts": [
+        "The iron handle is fixed with 18/10 stainless-steel rivets.",
+        "Ships with a food-safe beeswax coating that is washed off with very hot water before first use.",
+        "The 11-inch size weighs 3.3 pounds, holds 2.4 quarts and has an 8.4-inch inside base.",
+        "Mauviel lists it as oven-safe to 680°F."
+      ],
+      "form": "A straight-sided steel frying pan with a riveted iron handle.",
+      "sources": [
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle?variant=53897874473332",
+          "label": "Mauviel USA product listing, 11-inch size",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle",
+          "label": "Mauviel USA product listing: specifications by size",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle.js",
+          "label": "Mauviel USA product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/pages/warranty-policy",
+          "label": "Mauviel limited lifetime warranty policy",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-KN-01",
+      "name": "Classic 8\" Chef's Knife",
+      "maker": "WÜSTHOF",
+      "makerBase": "Solingen, Germany",
+      "retailer": "WÜSTHOF",
+      "kind": "blade",
+      "objectType": "knives",
+      "material": "Forged stainless steel, 58 HRC",
+      "materialFamily": "other",
+      "materialBadge": "Forged stainless steel",
+      "solidReason": "Forged stainless-steel blade hardened to 58 HRC.",
+      "dimensions": "8.0 in. blade, 1.9 in. wide; 4.5 in. handle",
+      "price": "$170.00",
+      "priceNote": "Price for the black handle (SKU 1040100120). Some coloured-handle versions show other prices.",
+      "availability": "in-production",
+      "availabilityNote": "The black-handled version was available to order on the maker's US store.",
+      "madeIn": "Solingen, Germany",
+      "warranty": "Limited lifetime warranty against manufacturer defects",
+      "warrantyStatus": "pass",
+      "productUrl": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120?variant=42567823392919",
+      "line": "WÜSTHOF's forged 8-inch chef's knife from Solingen.",
+      "why": "WÜSTHOF forges the Classic 8-inch chef's knife in Solingen, Germany, and hardens it to 58 HRC. The blade is 1.9 inches wide.",
+      "facts": [
+        "The 8.0-inch blade is 1.9 inches wide and hardened to 58 HRC.",
+        "The handle is 4.5 inches long.",
+        "The number etched on the blade gives the year it was made: add \"20\" in front of it."
+      ],
+      "form": "A forged Western chef's knife with a bolster and a curved edge.",
+      "sources": [
+        {
+          "url": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120?variant=42567823392919",
+          "label": "WÜSTHOF product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120.js",
+          "label": "WÜSTHOF product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://wusthof.com/pages/warranty",
+          "label": "WÜSTHOF warranty page",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-KN-02",
+      "name": "G-Fusion 9\" Chef",
+      "maker": "New West KnifeWorks",
+      "makerBase": "Victor, Idaho, USA",
+      "retailer": "New West KnifeWorks",
+      "kind": "blade",
+      "objectType": "knives",
+      "material": "CPM S35VN stainless steel blade with a G10 handle",
+      "materialFamily": "other",
+      "materialBadge": "CPM S35VN steel and G10",
+      "solidReason": "CPM S35VN particle-metallurgy steel blade with a G10 fiberglass-epoxy handle.",
+      "dimensions": "8.625 in. blade, 2 in. high; 14.75 in. overall; 0.095 in. spine; 7.5 oz",
+      "price": "$460.00",
+      "priceNote": "G10 handle colours. The store data lists the Ironwood handle at $510.00.",
+      "availability": "in-production",
+      "availabilityNote": "The default Huckleberry handle was listed on backorder, shipping in 4 to 6 weeks. The store data showed 10 of 11 handle options orderable.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee for home use and free lifetime sharpening",
+      "warrantyStatus": "pass",
+      "warrantyReason": "New West KnifeWorks replaces a knife free if a home user is unhappy with its performance, replaces abuse damage at half price, and sharpens its knives free for life.",
+      "warrantyBadge": "Lifetime guarantee & sharpening",
+      "productUrl": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife",
+      "line": "A 9-inch chef's knife in CPM S35VN steel, made in the USA.",
+      "why": "New West KnifeWorks makes the 9-inch G-Fusion chef in the USA from CPM S35VN steel, hardened to 58-60 HRC. It sharpens its knives free for life.",
+      "facts": [
+        "The blade is CPM S35VN steel, hardened to 58-60 HRC.",
+        "It weighs 7.5 oz and measures 14.75 inches overall, with an 8.625-inch blade.",
+        "The maker sharpens its knives free for life, by drop-off at its stores or by mail to its factory in Victor, Idaho."
+      ],
+      "form": "A long, thin-ground Western chef's knife.",
+      "sources": [
+        {
+          "url": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife",
+          "label": "New West KnifeWorks product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife.js",
+          "label": "New West KnifeWorks product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.newwestknifeworks.com/pages/lifetime-guarantee-returns",
+          "label": "New West KnifeWorks lifetime guarantee and sharpening",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-KN-03",
+      "name": "8.5\" Chef Knife - Black Burlap Micarta, Carbon Pommel",
+      "maker": "Town Cutler",
+      "makerBase": "USA",
+      "retailer": "Town Cutler",
+      "kind": "blade",
+      "objectType": "knives",
+      "material": "52100 carbon steel blade with a burlap Micarta handle and stainless steel bolster and pommel",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "52100 carbon steel",
+      "dimensions": "8.5 in. blade, 2 in. high at the heel; 13 in. overall; 0.100 in. spine; 8.2 oz",
+      "price": "$305.50",
+      "priceNote": "Sale price. The maker lists the regular price as $470.00.",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock on the maker's store.",
+      "madeIn": "USA",
+      "warranty": "Free lifetime sharpening",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Town Cutler's sharpening page says its knives receive free lifetime sharpening. The service is mail-in only after the company's early-2026 move; contact the maker first.",
+      "warrantyBadge": "Lifetime sharpening",
+      "productUrl": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel",
+      "line": "An 8.5-inch chef's knife in 52100 carbon steel, at 62 HRC.",
+      "why": "Town Cutler makes this 8.5-inch chef's knife in the USA from 52100 carbon steel, hardened to 62 on the Rockwell scale. The blade will take on a patina with use.",
+      "facts": [
+        "The blade is 52100 carbon steel with a stonewash finish, hardened to Rockwell 62.",
+        "It weighs 8.2 oz, with a 0.100-inch spine and a 50:50 bevel grind.",
+        "The burlap Micarta handle has a welded stainless-steel bolster and pommel."
+      ],
+      "form": "A full-tang Western chef's knife with a bolster and pommel.",
+      "sources": [
+        {
+          "url": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel",
+          "label": "Town Cutler product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel.js",
+          "label": "Town Cutler product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://towncutler.com/pages/knife-sharpening-services",
+          "label": "Town Cutler free lifetime sharpening",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11",
+      "id": "NEW-KN-04",
+      "name": "Meridian Elite Chef's Knife - 8\"",
+      "maker": "Messermeister",
+      "retailer": "Messermeister",
+      "kind": "blade",
+      "objectType": "knives",
+      "material": "Hand-forged Thyssen-Krupp 1.4116 steel with a triple-riveted POM handle",
+      "materialFamily": "other",
+      "materialBadge": "Forged German steel",
+      "solidReason": "Hand-forged Thyssen-Krupp 1.4116 steel blade with a full tang and triple-riveted polyoxymethylene (POM) handle.",
+      "dimensions": "Blade 8.03 in. (204 mm) long, 1.93 in. (49 mm) wide, 3.0 mm at the spine; handle 5.47 in. (139 mm) including bolster",
+      "price": "$169.95",
+      "availability": "in-production",
+      "availabilityNote": "Available to order on the maker's US store (SKU E/3686-8).",
+      "madeIn": "Solingen, Germany",
+      "productUrl": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1",
+      "line": "A hand-forged 8-inch chef's knife from Solingen with a 15° edge.",
+      "why": "Messermeister hand-forges the Meridian Elite 8-inch chef's knife in Solingen from Thyssen-Krupp 1.4116 steel. It has a 15-degree edge and a full-tang, triple-riveted handle.",
+      "facts": [
+        "The blade steel is Thyssen-Krupp 1.4116, hardened to 58 HRC.",
+        "Ground with a 15º edge angle and a flat grind, hand finished in three stages.",
+        "The blade is 3.0 mm thick at the spine and 49 mm wide."
+      ],
+      "form": "A forged Western chef's knife with a full tang and riveted handle.",
+      "sources": [
+        {
+          "url": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1",
+          "label": "Messermeister product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1.js",
+          "label": "Messermeister product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.messermeister.com/pages/product-warranty",
+          "label": "Messermeister product warranty page",
+          "checkedAt": "2026-12-11"
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "ref": "Smithey — Carbon Steel Farmhouse Skillet",
+      "reason": "Not added: Smithey is already in the directory for carbon steel (D018 Fish Skillet, D061 Carbon Steel Lid), and the brief asks for makers not yet listed for carbon steel."
+    },
+    {
+      "ref": "Blu Skillet Ironware — carbon-steel skillets",
+      "reason": "Sold only through a monthly lottery. The site says the next lottery opens Jan 3. There was no standing listing with a price on 2026-12-11."
+    },
+    {
+      "ref": "Merten & Storck — Carbon Steel 12\" Frypan",
+      "reason": "The maker's domain (mertenandstorck.com) now sends product links to a Martha Stewart Electrics 404 page. We found the pan only on greenpan.us and Amazon, not on a maker page with a price."
+    },
+    {
+      "ref": "BK — Black Steel Open Frypan 12-Inch",
+      "reason": "The maker's site (bk-cookware.com/black-steel) shows no prices. It sends buyers to retailers."
+    },
+    {
+      "ref": "Darto — Saute Pan n.27",
+      "reason": "Shown as out of stock on the maker's store. We used the n.25 instead."
+    },
+    {
+      "ref": "Shun — Classic 8\" Chef's Knife (DM0706)",
+      "reason": "The maker's page showed Out of Stock with a notify-me form. It also contradicts itself on the Damascus layer count (34 per side, 68 total vs. a 69-layer spec)."
+    },
+    {
+      "ref": "New West KnifeWorks — G-Fusion 8\" Chef",
+      "reason": "Its blade is 7.625 inches, below the 8–10 inch range. We used the 9\" Chef (8.625-inch blade) instead."
+    },
+    {
+      "ref": "Town Cutler — 7\" Chef Knife, Carbon Pommel",
+      "reason": "The 7-inch blade is below the 8–10 inch range. We used the 8.5-inch carbon version instead."
+    },
+    {
+      "ref": "Middleton Made Knives — Echo 8\" Chef Knife",
+      "reason": "Listed at $240.00 with Blue/Black available (14C28N stainless). It was held back: /pages/warranty returned 404, and no page we opened says where it is made. The four knives with a stated origin were preferred."
+    }
+  ],
+  "notes": [
+    "Placeholder ids NEW-CS-01..05 and NEW-KN-01..04 need real D-numbers. 'Lodge' matches D085 and 'Mauviel 1830' matches Wave 1 K25. New makers: Matfer Bourgeat, Made In, Darto, WÜSTHOF, New West KnifeWorks, Town Cutler and Messermeister.",
+    "Shopify .js endpoints returned HTTP 429 'local_rate_limited' from the sandbox. All product data endpoints were read through web fetch on 2026-12-11 instead. They are listed in sources.",
+    "Mauviel NEW-CS-05: the store data says the 11 In variant is available (available: true), but the rendered page text includes an 'Unavailable' label, and the default 7.9 In variant shows 'More stock coming soon'. Recheck on a live page before publishing, or drop it.",
+    "Matfer NEW-CS-01: the rendered page shows 'Variant sold out or unavailable' next to every size, apparently hidden template text. It also says 'Available in stock', and the data shows every size available. We took it as available.",
+    "Lodge NEW-CS-02: the Dimensions block lists Length, Width and Height as 0.0 IN, which contradicts the dimension drawings (20.87 in total length, 12 in width). We left out all length, width and height figures and kept only the weight (4.15 lb) and the 12-inch size.",
+    "Darto NEW-CS-04: the n.25 is 25 cm (9.8 in) across the outside, just under the 10-inch target. The maker's page description calls it '25 cm / 10 in wide'. No warranty is stated, and the maker states it has no return policy, so warranty fields are omitted.",
+    "Made In NEW-CS-03: the made-in claim comes from the product page's 'Made in Sweden' line. No makerBase is given because no page we opened states the company's base. The warranty page names the company as Boston Foundry, Inc.",
+    "WÜSTHOF NEW-KN-01: the steel grade is not named on the US page ('special stainless steel'), so no grade is given. The edge angle conflicts between the FAQ (14° per side) and a Q&A answer (14.5°), and image alt text gives two different rivet counts. Both facts were left out. The record uses the maker's own capitalization 'WÜSTHOF'.",
+    "Messermeister NEW-KN-04: the warranty page uses the name 'Knife For Life' but states no duration. It also says manufacturing defects must be reported within 10 days of receipt. Warranty fields are omitted as unclear. The warranty page is still listed as a source.",
+    "Town Cutler NEW-KN-03: the product page says the knives are made in Reno, Nevada. The sharpening page says the company relocated in early 2026 and sharpening is now mail-in only. madeIn is therefore 'USA', which both pages support, not Reno.",
+    "Knife mix: 2 records have lifetime sharpening (New West KnifeWorks, Town Cutler). 2 have a lifetime warranty (WÜSTHOF, plus New West's guarantee). 1 has a carbon-steel blade (Town Cutler, 52100). Pans: 4 of 5 have a lifetime warranty.",
+    "Not checked this run: Misono and Takamura (no US maker store with price and warranty was looked for). Photos are omitted on every record, per the image rules."
+  ]
+}
