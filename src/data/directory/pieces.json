@@ -9859,5 +9859,271 @@
     "makerBase": "Chicago, USA",
     "priceNote": "For the listed 40.13 × 34.63 in. size; other sizes and finishes are custom.",
     "madeIn": "Custom hand-made in Chicago"
+  },
+  {
+    "id": "D208",
+    "name": "Signature Round Braiser 3.5 qt",
+    "maker": "Le Creuset",
+    "retailer": "Le Creuset",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "3.5 qt. Interior 11.8 in. across, 2.2 in. high. Exterior 15.8 × 12.5 × 5.2 in.",
+    "price": "$400.00",
+    "availability": "in-production",
+    "availabilityNote": "The 3.5 qt. Cerise variant is listed in stock on Dec 11, 2026.",
+    "warranty": "Limited Lifetime Warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.lecreuset.com/braiser/21180US.html?dwvar_21180US_color=Cerise&dwvar_21180US_size=3%201%2F2%20qt.",
+    "line": "A 3.5-quart enameled braiser with a domed lid.",
+    "why": "Le Creuset's Signature braiser is a wide, shallow enameled cast-iron pan with a light interior. The 3.5-quart size is 11.8 inches across inside and is made in France.",
+    "facts": [
+      "The 3.5-quart size is 11.8 inches across inside and 2.2 inches deep.",
+      "The exterior measures 15.8 by 12.5 inches and stands 5.2 inches high.",
+      "Le Creuset's care notes give an oven limit of 500°F for this braiser."
+    ],
+    "form": "A wide, shallow pan with a domed lid and two loop handles.",
+    "sources": [
+      {
+        "url": "https://www.lecreuset.com/braiser/21180US.html?dwvar_21180US_color=Cerise&dwvar_21180US_size=3%201%2F2%20qt.",
+        "label": "Le Creuset Signature Round Braiser product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lecreuset.com/on/demandware.store/Sites-LeCreuset-Site/en_US/Product-Variation?dwvar_21180US_color=Cerise&dwvar_21180US_size=3%201%2F2%20qt.&pid=21180US&quantity=1",
+        "label": "Le Creuset variant specifications, price and stock (3.5 qt., Cerise)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lecreuset.com/warranty.html",
+        "label": "Le Creuset warranty page (enameled cast iron lifetime limited warranty)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "priceNote": "Price checked for Cerise in the 3.5 qt. size. The page also lists a 5 qt. size and shows $400.00–$460.00 across sizes.",
+    "madeIn": "France"
+  },
+  {
+    "id": "D209",
+    "name": "3.5 qt Braiser",
+    "maker": "Staub",
+    "retailer": "Staub",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron with a textured black matte enamel interior and a cast-iron lid",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "3.5 qt; approx. 10-inch cooking surface",
+    "price": "$369.99",
+    "availability": "in-production",
+    "availabilityNote": "Grenadine listed in stock on Dec 11, 2026; Matte Black was out of stock.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.staub.com/us/product/cast-iron-3.5-qt-braiser-grenadine/40511-981-0.html",
+    "line": "A 3.5-quart braiser with a spiked cast-iron lid.",
+    "why": "Staub's 3.5-quart braiser is a shallow enameled cast-iron pan with a heavy lid. Spikes under the lid drip moisture back onto the food. It is made in France.",
+    "facts": [
+      "Staub gives the cooking surface as approximately 10 inches.",
+      "The underside of the heavy lid is spiked to catch condensation and drip it back onto the food.",
+      "The interior is Staub's textured black matte enamel, not a light enamel.",
+      "Staub lists the braiser as oven safe up to 500°F."
+    ],
+    "form": "A shallow round pan with side handles and a heavy domed lid.",
+    "sources": [
+      {
+        "url": "https://www.staub.com/us/product/cast-iron-3.5-qt-braiser-grenadine/40511-981-0.html",
+        "label": "Staub 3.5 qt Braiser, Grenadine, product page (price, stock, specifications)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.staub.com/us/product/cast-iron-3.5-qt-braiser-matte-black/40511-978-0.html",
+        "label": "Staub 3.5 qt Braiser, Matte Black, product page (out of stock)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.staub.com/us/product/cast-iron-3.5-qt-braiser-with-glass-lid-matte-black/40501-983-0.html",
+        "label": "Staub 3.5 qt Braiser With Glass Lid product page (sale price)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.staub.com/us/warranty-information.html",
+        "label": "Staub warranty page (lifetime limited warranty)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "priceNote": "Price checked for Grenadine. A version with a glass lid is a separate product, on sale at $199.99 (regular $329.99) on Dec 11, 2026.",
+    "madeIn": "Made in France"
+  },
+  {
+    "id": "D210",
+    "name": "3.2 Quart Seasoned Cast Iron Combo Cooker",
+    "maker": "Lodge",
+    "retailer": "Lodge Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cast iron, seasoned with 100% natural vegetable oil",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Solid cast iron",
+    "dimensions": "16.56 in. long × 10.5 in. wide × 4.56 in. high; 12.85 lb",
+    "price": "$59.90",
+    "availability": "in-production",
+    "availabilityNote": "Listed as available to order on Dec 11, 2026.",
+    "warranty": "Made Right limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.lodgecastiron.com/products/cast-iron-combo-cooker",
+    "line": "A 3.2-quart pot whose lid is a shallow skillet.",
+    "why": "Lodge sells the Combo Cooker as a sourdough bread pan. It is a 3.2-quart cast-iron pot with a skillet that doubles as its lid, made in the USA.",
+    "facts": [
+      "Lodge calls it a 3.2-quart sourdough bread pan: a Dutch oven with a skillet that doubles as the lid.",
+      "The two pieces together weigh 12.85 lb and measure 16.56 by 10.5 inches.",
+      "Lodge lists it for any stovetop including induction, the oven, a grill or a campfire.",
+      "Sold under Lodge item number LCC3."
+    ],
+    "form": "Two nesting pieces: a deep pot and a shallow skillet that serves as its lid.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/cast-iron-combo-cooker",
+        "label": "Lodge product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/cast-iron-combo-cooker.js",
+        "label": "Lodge product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "USA",
+    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $69.95.",
+    "madeIn": "Made in the USA"
+  },
+  {
+    "id": "D211",
+    "name": "Challenger Bread Pan",
+    "maker": "Challenger Breadware",
+    "retailer": "Challenger Breadware",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cast iron, hand-seasoned",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Solid cast iron",
+    "dimensions": "Interior 11.5 in. long × 9 in. wide × 5 in. high; 10.5 in. wide with handles; 20.0 lb (lid 11.3 lb, base 8.7 lb)",
+    "price": "US$299.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock on Dec 11, 2026.",
+    "productUrl": "https://challengerbreadware.com/product/the-challenger-bread-pan/",
+    "line": "An oval cast-iron bread pan with a low base and domed lid.",
+    "why": "Challenger Breadware made this pan for bread. Shaped dough goes onto a shallow base, and a domed lid holds steam against it. It weighs 20 lb and is made in the USA.",
+    "facts": [
+      "The lid weighs 11.3 lb and the base 8.7 lb, 20.0 lb in total.",
+      "Inside, the pan is 11.5 inches long, 9 inches wide and 5 inches high.",
+      "Challenger rates the pan for heat up to 500°F (260°C).",
+      "The maker says the shallow base eases the transfer of shaped dough and the domed lid holds steam on its surface."
+    ],
+    "form": "An elongated oval cloche: a low base under a tall domed lid.",
+    "sources": [
+      {
+        "url": "https://challengerbreadware.com/product/the-challenger-bread-pan/",
+        "label": "Challenger Bread Pan product page (price, stock, heat rating, weight)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://challengerbreadware.com/baking-faq/",
+        "label": "Challenger Breadware FAQ (interior dimensions, weights, made in the U.S.A.)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://challengerbreadware.com/return-policy/",
+        "label": "Challenger Breadware return and warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is US$324.00. A free bread sling was offered for a limited time.",
+    "madeIn": "Manufactured in the U.S.A."
+  },
+  {
+    "id": "D212",
+    "name": "Signature Round Bread Oven",
+    "maker": "Le Creuset",
+    "retailer": "Le Creuset",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron with a matte black interior enamel",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "Interior 9.4 in. across, 1.6 in. high. Exterior 12.8 × 9.9 × 6.8 in.",
+    "price": "$325.00",
+    "availability": "in-production",
+    "availabilityNote": "Cerise, Flame and Licorice listed in stock on Dec 11, 2026.",
+    "warranty": "Limited Lifetime Warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.lecreuset.com/bread-oven/21301.html",
+    "line": "A low enameled base under a domed lid, made for bread.",
+    "why": "Le Creuset made this bread oven for baking loaves. A low base sits under a domed lid that traps steam, and ridges in the base mark the crust with three rings.",
+    "facts": [
+      "The low base is 9.4 inches across and 1.6 inches deep inside.",
+      "Raised ridges in the base mark the loaf with Le Creuset's three rings.",
+      "Le Creuset says the bread oven and its knob are oven-safe up to 500°F.",
+      "The exterior is 12.8 by 9.9 inches and 6.8 inches tall."
+    ],
+    "form": "A bread cloche: a shallow round base under a tall domed lid.",
+    "sources": [
+      {
+        "url": "https://www.lecreuset.com/bread-oven/21301.html",
+        "label": "Le Creuset Signature Round Bread Oven product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lecreuset.com/on/demandware.store/Sites-LeCreuset-Site/en_US/Product-Variation?dwvar_21301_color=Cerise&pid=21301&quantity=1",
+        "label": "Le Creuset variant specifications, price and stock (Cerise)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lecreuset.com/warranty.html",
+        "label": "Le Creuset warranty page (enameled cast iron lifetime limited warranty)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "priceNote": "Price checked for Cerise; Flame and Licorice showed the same price.",
+    "madeIn": "France"
   }
 ]

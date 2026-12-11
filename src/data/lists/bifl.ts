@@ -424,7 +424,7 @@ const doorHardware: PieceListPage = {
         "On what we can verify, Rocky Mountain Hardware: cast bronze, 100% made in the USA, guaranteed for life on the bronze and 50 years on the mechanism. Baldwin's Estate line and Emtek also back their solid brass with lifetime mechanical cover, for less.",
     },
   ],
-  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware", "fix-a-sticking-mortise-lock", "clean-glass-door-knobs"],
+  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware", "fix-a-sticking-mortise-lock", "clean-glass-door-knobs", "fix-stripped-screw-holes", "forged-cast-or-stamped-brass"],
   image: "cat-hardware-brass-lever",
   motif: "brass",
   published: "2026-10-25",
