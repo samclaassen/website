@@ -692,4 +692,173 @@ const antiqueFurniturePulls: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [craftsmanDoorHardware, colonialDoorHardware, mortiseLockSets, antiqueFurniturePulls];
+const colonialCabinetHardware: PieceListPage = {
+  slug: "colonial-cabinet-hardware",
+  type: "bifl",
+  group: "hardware",
+  title: "Colonial cabinet and cupboard hardware, ranked",
+  metaTitle: "Colonial cabinet hardware still made, ranked (2026)",
+  shortTitle: "Colonial cabinet hardware",
+  kicker: "Buy it for life · Colonial",
+  description:
+    "Cupboard and cabinet hardware for Colonial and Colonial Revival houses: cup and bin pulls, bails, rolled-barrel and H hinges and keyhole covers, ranked.",
+  question: "What hardware suits Colonial cabinets and cupboards?",
+  answer:
+    "House of Antique Hardware's forged solid-brass cup pull ($39.99), which it lists as Colonial, with a 2-year warranty, or its cast-iron bin pull from an early Colonial collection at $7.09. For hinges, Horton Brasses' 2 1/2-inch rolled-barrel butt hinges ($23.34 a pair), solid brass about the thickness of a dime, which Horton calls the standard for 18th- and 19th-century cabinetry. For a Colonial Revival kitchen, Hardwick & Sons' flush-mount H hinge is $17.29.",
+  method:
+    "Every piece here copies a dated pattern or is sold by its maker for Colonial, Federal or Colonial Revival interiors; the basis is on each piece page. Ranked by our five tests, then the maker's guarantee, then how plain and period-correct each one is.",
+  sections: [
+    {
+      id: "pulls",
+      heading: "Pulls",
+      picks: [
+        {
+          id: "D012",
+          label: "The cup pull",
+          verdict:
+            "A plain cup pull in thick forged solid brass with a rolled edge, on 3-inch centers and projecting 13/16 inch, with two lengths of screw for most cabinet thicknesses and nine finishes, unlacquered among them. The maker lists its style as Colonial. $39.99, with a 2-year warranty.",
+          chooseIf: "you want one pull for every drawer in a Colonial-style kitchen",
+        },
+        {
+          id: "D009",
+          label: "The swan-neck bail",
+          verdict:
+            "A smooth swan-neck bail on double-ringed rosettes, reproduced from a late-18th-century pattern in cast solid brass, on 3-inch centers; unlacquered or antique brass. $19.09 to $24.89, with a 2-year warranty.",
+        },
+        {
+          id: "D111",
+          label: "Iron, for an early house",
+          verdict:
+            "A cast-iron bin pull with a lacquered antique finish from House of Antique Hardware's Plymouth collection, which it describes as suited to early Colonial homes; nominal 3 1/8-inch centers, and the maker advises measuring each casting before you drill. $7.09, the lowest price here.",
+        },
+        {
+          id: "D118",
+          label: "For a secretary",
+          verdict:
+            "A key-bow pull on a pierced plate 6 3/4 inches tall, in lacquered solid brass, of the kind the maker traces to Federal secretaries and breakfronts. $23.09.",
+        },
+      ],
+    },
+    {
+      id: "hinges",
+      heading: "Hinges",
+      picks: [
+        {
+          id: "D029",
+          label: "The rolled-barrel hinge",
+          verdict:
+            "Solid brass about 1/16 inch thick, roughly the thickness of a dime, with five knuckles on a tight pin, for full-mortise fitting, sold by the pair with solid-brass screws. Horton calls the rolled barrel the standard for 18th- and 19th-century cabinetry. $23.34 a pair.",
+          chooseIf: "the cupboard doors are set into the frame and the old hinges were mortised",
+        },
+        {
+          id: "D126",
+          label: "The H hinge",
+          verdict:
+            "A Colonial Revival H hinge that mounts flush on the cabinet face, in lacquered solid brass with beveled 3/32-inch leaves and a fixed pin, sold singly with six screws. $17.29.",
+        },
+      ],
+    },
+    {
+      id: "keyholes",
+      heading: "Keyhole covers",
+      picks: [
+        {
+          id: "D114",
+          label: "The plain cover",
+          verdict:
+            "A cast-brass keyhole cover with clipped corners, 1 3/4 by 15/16 inches, in a hand-antiqued finish designed to develop a patina; the maker says it suits Colonial interiors. $14.39.",
+        },
+        {
+          id: "D127",
+          label: "The Chippendale escutcheon",
+          verdict:
+            "A Chippendale-style escutcheon cut from solid sheet brass, 3 1/2 by 2 1/8 inches, polished and left unlacquered; the seller calls it Colonial Revival. $10.79.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "fit",
+    heading: "Period and size",
+    intro: "As each maker lists them.",
+    columns: ["Piece", "Period", "Size or spacing"],
+    rows: [
+      ["[Cup pull](/pieces/house-of-antique-hardware-traditional-solid-brass-cup-pull)", "Colonial", "3 in. centers"],
+      ["[Swan-neck bail](/pieces/house-of-antique-hardware-swan-neck-bail-pull-with-ringed-round-rosettes)", "Late 18th century", "3 in. centers"],
+      ["[Iron bin pull](/pieces/house-of-antique-hardware-colonial-iron-bin-pull-with-lacquered-antique-finish)", "Early Colonial", "Nominal 3 1/8 in. centers"],
+      ["[Key-bow pull](/pieces/house-of-antique-hardware-federal-style-key-bow-pull-with-pierced-back-plate)", "Federal", "One rear screw"],
+      ["[Rolled-barrel hinges](/pieces/horton-brasses-dh-2-2-1-2-inch-rolled-barrel-butt-hinges)", "18th- and 19th-century cabinetry", "2 1/2 × 1 5/8 in."],
+      ["[H hinge](/pieces/hardwick-and-sons-colonial-revival-flush-mount-h-cabinet-hinge)", "Colonial Revival", "3 1/2 × 1 1/2 in."],
+      ["[Keyhole cover](/pieces/house-of-antique-hardware-cast-brass-plain-keyhole-cover-in-antique-by-hand)", "Colonial", "1 3/4 × 15/16 in."],
+      ["[Escutcheon](/pieces/house-of-antique-hardware-solid-brass-colonial-revival-keyhole-escutcheon)", "Colonial Revival", "3 1/2 × 2 1/8 in."],
+    ],
+    note: "The basis for each period claim, with its source, is on the piece page.",
+  },
+  guide: [
+    {
+      id: "hinges",
+      heading: "Mortised or on the face",
+      blocks: [
+        {
+          type: "p",
+          text: "Check how the old doors were hung before you order. Rolled-barrel butt hinges sit in mortises in the door edge and the frame; Horton offers them as a lighter, more period-correct choice than heavy machined hinges for Shaker and colonial cupboards. An H hinge mounts flush on the face of the cabinet instead. Our guide to [Colonial hinges](/guides/colonial-hinges) covers the H-L and strap hinges Colonial Williamsburg records.",
+        },
+      ],
+    },
+    {
+      id: "holes",
+      heading: "Use the old holes",
+      blocks: [
+        {
+          type: "p",
+          text: "Measure the old pulls center to center before you buy: most here are on 3-inch centers and the iron bin pull on a nominal 3 1/8. [What size cabinet pulls do you need?](/care/cabinet-pull-size) covers spacing and placement, and [how to fix stripped screw holes](/care/fix-stripped-screw-holes) covers old holes that won't hold. The period guides on [Colonial](/guides/colonial-kitchen-cabinet-pulls) and [Colonial Revival](/guides/colonial-revival-kitchen-cabinet-pulls) cabinet pulls show what each era used.",
+        },
+      ],
+    },
+    {
+      id: "doors",
+      heading: "With the doors",
+      blocks: [
+        {
+          type: "p",
+          text: "For the room's doors, our [Colonial door hardware ranking](/buy-it-for-life/colonial-door-hardware) has the thumb latches, rim latches and strap hinges, and [drawer pulls for antique furniture](/buy-it-for-life/antique-furniture-drawer-pulls) covers chests and secretaries.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What hinges suit a Colonial cupboard?",
+      answer:
+        "Rolled-barrel butt hinges for doors set into the frame, which Horton calls the standard for 18th- and 19th-century cabinetry, or an H hinge mounted flush on the face, as in Hardwick & Sons' Colonial Revival reproduction.",
+    },
+    {
+      question: "What pulls suit a Colonial kitchen?",
+      answer:
+        "Plain ones: a forged-brass cup pull, a cast-iron bin pull for an early house, or a swan-neck bail on round rosettes. All three are here, from $7.09.",
+    },
+    {
+      question: "Are these solid brass?",
+      answer: "The brass pieces are: forged, cast or sheet solid brass. The bin pull is cast iron.",
+    },
+    {
+      question: "Where can I buy Colonial cabinet hardware?",
+      answer:
+        "Every piece here links to its maker or seller: House of Antique Hardware, Horton Brasses and Hardwick & Sons. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["cabinet-pull-size", "clean-brass-door-hardware", "forged-iron", "fix-stripped-screw-holes"],
+  image: "detail-brass-knob-sunlight",
+  motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [
+  craftsmanDoorHardware,
+  colonialDoorHardware,
+  colonialCabinetHardware,
+  mortiseLockSets,
+  antiqueFurniturePulls,
+];
