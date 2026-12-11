@@ -95,7 +95,7 @@ export const cleanGlassDoorKnobs: CareGuide = {
           "Restorer Scott Sidler of The Craftsman Blog calls this the most common fault with old glass knobs: the glass comes loose from its brass base, so the knob turns without working the latch. His repair, with the knob off the door: drill carefully through the back of the metal base just until you reach the glass, clear out the shavings, inject clear epoxy into the gap between metal and glass, let it set for 10 to 15 minutes, and test it. Go slowly; drilling into the glass can break it, and too much epoxy can stop the knob threading back onto the spindle.",
         ),
         p(
-          "A glass knob can also chip if the door swings hard into a wall. Nostalgic Warehouse suggests a door stop. For period sets that suit an old house, see our ranked lists of [Victorian door hardware](/buy-it-for-life/victorian-door-hardware) and [solid brass door hardware](/buy-it-for-life/solid-brass-door-hardware).",
+          "A glass knob can also chip if the door swings hard into a wall. Nostalgic Warehouse suggests a door stop. Glass knobs and pulls on cabinets and drawers have their own guide: [how to care for glass cabinet knobs and handles](/care/care-for-glass-cabinet-handles). For period sets that suit an old house, see our ranked lists of [Victorian door hardware](/buy-it-for-life/victorian-door-hardware) and [solid brass door hardware](/buy-it-for-life/solid-brass-door-hardware).",
         ),
       ],
     },

@@ -46,7 +46,7 @@ export const keepOutdoorIronFromRusting: CareGuide = {
           "Galvanizing. For steel, This Old House notes hot-dip galvanizing as a durable zinc coating, used on fences and structural pieces.",
         ]),
         p(
-          "For interior forged iron and the yearly wax routine, see [keeping forged iron from rust](/care/forged-iron).",
+          "For interior forged iron and the yearly wax routine, see [keeping forged iron from rust](/care/forged-iron), and for hooks and rails, [how to clean a hand-forged iron hook or rail](/care/clean-a-forged-iron-hook).",
         ),
       ],
     },
