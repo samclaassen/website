@@ -14,7 +14,7 @@ export const forgedIron: CareGuide = {
   excludeKinds: ["blade", "stove"],
   motif: "forged",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "finish",
@@ -71,6 +71,20 @@ export const forgedIron: CareGuide = {
         p(
           "Surface rust, even heavy, comes off and leaves a sound piece, sometimes with shallow pitting that reads as age. What matters is structure: a latch bar thinned by decades of rust, a hinge pin seized solid, a grate burned through. Those are rare on forged work and are a job for a smith, who can re-forge, replace a pin or weld a bar. Many of the makers we feature repair their own pieces; ask them first.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[How to clean forged-iron fireplace tools](/care/clean-forged-iron-fireplace-tools).",
+          "[How to clean a hand-forged iron hook or rail](/care/clean-a-forged-iron-hook).",
+          "[How to keep outdoor iron hardware from rusting](/care/keep-outdoor-iron-from-rusting).",
+          "[How to get paint off old door hardware](/care/strip-paint-from-old-hardware).",
+        ]),
+        p("The pieces that pass our tests are ranked in [fireplace tools](/buy-it-for-life/fireplace-tools), [coat hooks](/buy-it-for-life/coat-hooks), [andirons](/buy-it-for-life/andirons) and [Colonial door hardware](/buy-it-for-life/colonial-door-hardware)."),
       ],
     },
   ],

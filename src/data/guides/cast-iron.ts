@@ -15,7 +15,7 @@ export const castIron: CareGuide = {
   motif: "cast-iron",
   image: "hero-cast-iron-skillet",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "seasoning",
@@ -82,6 +82,22 @@ export const castIron: CareGuide = {
         p(
           "Usually the pan was not hot enough before the food went in, there was too little fat, or the food was moved before it had formed a crust and released on its own. Thin seasoning makes all three worse; it improves with every meal.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[How to restore a rusty cast-iron skillet](/care/restore-rusty-cast-iron).",
+          "[How to season a cast-iron skillet in the oven](/care/season-cast-iron-in-the-oven).",
+          "[Can you use soap on cast iron? What makers say](/care/can-you-use-soap-on-cast-iron).",
+          "[How to store cast iron so it doesn't rust](/care/store-cast-iron).",
+          "[How to cook with a Dutch oven over coals](/care/cook-with-a-dutch-oven-over-coals).",
+          "[How to care for a cast-iron tetsubin kettle](/care/care-for-a-cast-iron-tetsubin).",
+        ]),
+        p("Comparing before you buy: [Smithey vs. Lodge](/compare/smithey-vs-lodge), [cast iron vs. carbon steel](/compare/cast-iron-vs-carbon-steel) and [Smithey vs. FINEX](/compare/smithey-vs-finex). The pieces that pass our tests are ranked in [cast-iron skillets](/buy-it-for-life/cast-iron-skillets), [made-in-USA cast iron](/buy-it-for-life/cast-iron-made-in-usa) and [lightweight cast-iron skillets](/buy-it-for-life/lightweight-cast-iron-skillets)."),
       ],
     },
   ],

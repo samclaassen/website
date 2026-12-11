@@ -14,7 +14,7 @@ export const wood: CareGuide = {
   motif: "hardwood",
   image: "about-wooden-spoons",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "daily",
@@ -79,6 +79,19 @@ export const wood: CareGuide = {
         p(
           "Small end checks (fine cracks at the ends) are normal and close up with oil. A split along a glue line on a laminated board is a repair for the maker, and the good ones do it; ask before you throw anything away.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[How to oil a wooden cutting board, and how often](/care/oil-a-cutting-board).",
+          "[How to fix a cracked cutting board, or retire it](/care/fix-a-cracked-cutting-board).",
+          "[How to keep wooden spoons from cracking](/care/keep-wooden-spoons-from-cracking).",
+        ]),
+        p("Comparing before you buy: [end grain vs. edge grain](/compare/end-grain-vs-edge-grain), [walnut vs. maple boards](/compare/walnut-vs-maple-cutting-board) and [John Boos vs. J.K. Adams](/compare/john-boos-vs-jk-adams). The pieces that pass our tests are ranked in [cutting boards](/buy-it-for-life/cutting-boards)."),
       ],
     },
   ],

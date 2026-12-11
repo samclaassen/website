@@ -15,7 +15,7 @@ export const woodStoves: CareGuide = {
   motif: "soapstone",
   image: "cat-hearth-modern-stove",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "fuel",
@@ -96,6 +96,23 @@ export const woodStoves: CareGuide = {
         p(
           "Wipe with a damp cloth. Stains lift with a light rub of fine sandpaper (the stone is soft), and the surface evens out with use. Hairline cracks in individual stones are common after years of heating and cooling and are not a safety issue in themselves; stones are replaceable.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[How to clean wood stove glass](/care/clean-wood-stove-glass).",
+          "[How to replace a wood stove door gasket](/care/replace-wood-stove-gasket).",
+          "[How dry firewood should be, and how to check it](/care/dry-firewood).",
+          "[How to clean and care for a soapstone stove](/care/clean-soapstone-stove).",
+          "[How to restore the finish on a cast-iron stove](/care/restore-cast-iron-stove-finish).",
+          "[How to clean forged-iron fireplace tools](/care/clean-forged-iron-fireplace-tools).",
+          "[How to care for a leather and canvas log carrier](/care/care-for-a-leather-and-canvas-log-carrier).",
+        ]),
+        p("Comparing before you buy: [Morsø vs. Jøtul](/compare/morso-vs-jotul), [soapstone vs. cast iron](/compare/soapstone-vs-cast-iron-wood-stove) and [HearthStone vs. Woodstock](/compare/hearthstone-vs-woodstock). The pieces that pass our tests are ranked in [wood stoves](/buy-it-for-life/wood-stoves), [soapstone wood stoves](/buy-it-for-life/soapstone-wood-stoves) and [fireplace tools](/buy-it-for-life/fireplace-tools)."),
       ],
     },
   ],
