@@ -1,0 +1,730 @@
+{
+  "slice": "wave1-a",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "W1",
+      "replaces": "W1",
+      "name": "30\" Strap Hinge",
+      "maker": "Historic Housefitters",
+      "makerBase": "USA",
+      "retailer": "Historic Housefitters",
+      "objectType": "hinges",
+      "rooms": [
+        "interior-doors",
+        "entry"
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "30 in. long × 2 in. wide × 1/4 in. thick",
+      "price": "$138.75",
+      "priceNote": "Price is for one hinge; the maker sells the pintles separately at $49.75 to $54.50 each.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for direct order with a bean, arrow-head, ball-and-spear or heart finial.",
+      "madeIn": "Handcrafted in U.S.A.",
+      "warranty": "30-day return guarantee",
+      "warrantyStatus": "partial",
+      "warrantyReason": "Historic Housefitters accepts returns for refund or exchange within 30 days. Special orders can't be returned. No product warranty is stated.",
+      "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-30",
+      "affiliate": "none",
+      "line": "A 30-inch strap hinge, forged by hand, with a choice of four finials.",
+      "why": "Historic Housefitters forges this 30-inch strap hinge by hand in iron. The maker says the surface of each hinge is fully worked and a deep bevel is hammered into each edge.",
+      "facts": [
+        "Part 4030 is 2 inches wide and 1/4 inch thick.",
+        "Pintles for the 30- and 24-inch straps take a 1/2-inch pin.",
+        "The drive pintle goes into the framing behind the casing at a 20° angle.",
+        "The maker says a strap hinge usually spans half to two-thirds of the door's width."
+      ],
+      "form": "A long iron strap hung on a pintle, which the maker calls the sturdiest of period hinge styles.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-30",
+          "label": "Historic Housefitters 30-inch strap hinge page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/STRAP%20HINGE%20HARDWARE",
+          "label": "Historic Housefitters strap hinge catalogue page (sizes, pintles, prices)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/ordering.asp",
+          "label": "Historic Housefitters ordering terms and guarantee",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/faq.asp",
+          "label": "Historic Housefitters FAQ (guarantee)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W2",
+      "replaces": "W2",
+      "name": "Heart Thumblatch Set",
+      "maker": "Historic Housefitters",
+      "makerBase": "USA",
+      "retailer": "Historic Housefitters",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "12 in. long × 3 1/4 in. wide; for entrance doors up to 3 in. thick",
+      "price": "$284.00",
+      "availability": "in-production",
+      "availabilityNote": "Listed for direct order with standard or reverse-bevel trim; the buyer specifies door thickness.",
+      "madeIn": "Handcrafted in U.S.A.",
+      "warranty": "30-day return guarantee",
+      "warrantyStatus": "partial",
+      "warrantyReason": "Historic Housefitters accepts returns for refund or exchange within 30 days. Special orders can't be returned. No product warranty is stated.",
+      "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-heart-thumb-latch.html",
+      "affiliate": "none",
+      "line": "A hand-forged entrance thumblatch in the heart pattern.",
+      "why": "Historic Housefitters forges this heart-pattern entrance thumblatch by hand. It is made from heavier stock than the maker's interior latches, with a pull large enough to grasp in a gloved hand.",
+      "facts": [
+        "Part 2352 comes with a large latch bar, a screw-mount staple and a decorative drive catch.",
+        "It measures 12 inches long and 3 1/4 inches wide.",
+        "It belongs to the maker's Suffolk entrance series, with bean, arrow-head and ball-and-spear versions."
+      ],
+      "form": "The thumb-operated entrance latch, with a separate latch bar and catch inside the door.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-heart-thumb-latch.html",
+          "label": "Historic Housefitters Heart Entrance Thumblatch Set page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/ENTRANCE%20THUMBLATCH%20SETS",
+          "label": "Historic Housefitters entrance thumblatch catalogue page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/ordering.asp",
+          "label": "Historic Housefitters ordering terms and guarantee",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/faq.asp",
+          "label": "Historic Housefitters FAQ (guarantee)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W3",
+      "replaces": "W3",
+      "name": "Heart Tip Rim Latch",
+      "maker": "Acorn Mfg.",
+      "makerBase": "Massachusetts, USA",
+      "retailer": "Doorware.com",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Iron",
+      "materialFamily": "other",
+      "materialBadge": "Iron",
+      "solidReason": "Doorware lists the latch as iron. Acorn names it a cast set and Doorware calls it forged, so we don't say how it was formed.",
+      "dimensions": "Standard set fits doors 7/8 to 1 3/4 in. thick",
+      "price": "$192.60",
+      "priceNote": "Doorware's sale price against a listed $214.00; Acorn's own store lists the set at $214.00.",
+      "availability": "in-production",
+      "availabilityNote": "Doorware lists it in stock, with estimated shipping in 1–2 business days. Acorn's own store shows 3 in stock.",
+      "productUrl": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi",
+      "affiliate": "amazon",
+      "line": "A surface-mounted iron latch with a heart-tip handle on each side.",
+      "why": "Acorn's heart-tip rim latch mounts on the face of the door. It has a heart-tip handle on both sides and a flip-down locking device for privacy.",
+      "facts": [
+        "Acorn sells extended sets for doors up to 2 1/2 or 3 inches thick for $18.00 more.",
+        "Acorn says one set works on passage, closet, storm or screen doors that swing in or out.",
+        "Doorware lists it under SKU ACO-RUFBI; Acorn's own part number is RUFBI."
+      ],
+      "form": "A rim latch that sits on the door's surface instead of in a mortise.",
+      "sources": [
+        {
+          "url": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi",
+          "label": "Doorware.com product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi.js",
+          "label": "Doorware.com product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://acornmfg.com/small-cast-double-heart-thumb-latch-set.html",
+          "label": "Acorn Manufacturing product page (RUFBI)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W4",
+      "replaces": "W4",
+      "name": "Prairie Crystal Knob Set",
+      "maker": "Nostalgic Warehouse",
+      "retailer": "Nostalgic Warehouse",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Forged solid brass plates with lead-free crystal knobs",
+      "materialFamily": "other",
+      "materialBadge": "Forged brass & crystal",
+      "solidReason": "Solid forged brass plates with genuine lead-free crystal knobs.",
+      "dimensions": "Plate 7.125 in. high × 2.625 in. wide; knob 2.125 in. diameter, 2.595 in. projection; doors 1 3/8–1 3/4 in. thick",
+      "price": "$229.50",
+      "priceNote": "Price for passage, privacy and double-dummy sets in Antique Brass; a single dummy is $142.50.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for purchase; the maker says it ships within 1–3 days.",
+      "madeIn": "Hand assembled in USA",
+      "warranty": "5-year mechanical and 5-year finish warranty",
+      "warrantyStatus": "partial",
+      "warrantyReason": "Five years on the mechanism and five on the finish for residential use; no finish warranty on living finishes.",
+      "productUrl": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass",
+      "affiliate": "amazon",
+      "line": "A long brass plate with a fluted crystal knob.",
+      "why": "Nostalgic Warehouse pairs its plain Prairie long plate in forged brass with a crystal knob whose smooth center runs into fluted edges. Sets come with knobs pre-mounted.",
+      "facts": [
+        "The Prairie long plate measures 7.125 by 2.625 inches.",
+        "The crystal knob is 2.125 inches across and projects 2.595 inches.",
+        "SKU 705331 is the passage set with a 2 3/8-inch backset."
+      ],
+      "form": "The long-plate crystal knob set, with a plain rectangular plate.",
+      "sources": [
+        {
+          "url": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass",
+          "label": "Nostalgic Warehouse product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass.js",
+          "label": "Nostalgic Warehouse variant data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://cdn.shopify.com/s/files/1/0429/0353/5776/files/NW3yr_warranty.pdf?v=1643398132",
+          "label": "Nostalgic Warehouse warranty PDF linked from the product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W5",
+      "replaces": "W5",
+      "name": "Classic Brass Egg Knob",
+      "maker": "Emtek",
+      "retailer": "Doorware.com",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Knob 2 1/2 in. high × 1 1/2 in. wide, 2 3/4 in. projection; Quincy rose 4 3/8 × 2 9/16 in.; doors 1 1/4–3 in. thick",
+      "price": "$156.80",
+      "priceNote": "Doorware's sale price against a listed $196.00; unlacquered brass adds $16.00.",
+      "availability": "in-production",
+      "availabilityNote": "Doorware lists it in stock, with estimated shipping in 3–5 business days.",
+      "warranty": "Lifetime limited warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Emtek covers defects in material and workmanship for the original residential user. Finish cover runs from none (unlacquered brass) to five years or lifetime, depending on the finish.",
+      "productUrl": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e",
+      "affiliate": "amazon",
+      "line": "A solid brass egg knob on Emtek's Quincy rose.",
+      "why": "Emtek's egg-shaped knob comes in solid brass, here on the Quincy rose. Doorware sells it in dummy, passage and privacy functions on the same page.",
+      "facts": [
+        "The knob stands 2 1/2 inches high and 1 1/2 inches wide and projects 2 3/4 inches.",
+        "The Quincy rose is 4 3/8 inches high and 2 9/16 inches wide.",
+        "Emtek sells the egg knob as a complete set with latch and strike plate."
+      ],
+      "form": "The egg knob, a traditional door-knob shape.",
+      "sources": [
+        {
+          "url": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e",
+          "label": "Doorware.com product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e.js",
+          "label": "Doorware.com product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.emtek.com/all-products/door-hardware/knobs-lever-and-rosettes/knobsets/egg-knobset/",
+          "label": "Emtek Egg Knob product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.emtek.com/support/warranty/",
+          "label": "Emtek warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W6",
+      "replaces": "W6",
+      "name": "Emry Crystal Knob Set",
+      "maker": "Rejuvenation",
+      "retailer": "Rejuvenation",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid brass with crystal knobs",
+      "materialFamily": "other",
+      "materialBadge": "Solid brass & crystal",
+      "solidReason": "Solid brass backplates with crystal knobs.",
+      "dimensions": "Crystal knob 2.36 in. diameter, 2.95 in. projection; round backplate 2.36 in. diameter; doors 1 3/8–1 3/4 in. thick; 2 3/8 in. backset",
+      "price": "$279",
+      "availability": "in-production",
+      "availabilityNote": "Rejuvenation lists the passage set with crystal knobs at $279 and says most items arrive in 4–5 business days.",
+      "flag": "Origin and warranty",
+      "worthKnowing": "Rejuvenation doesn't say where it's made or give a warranty on the product page.",
+      "productUrl": "https://www.rejuvenation.com/products/emry-round-interior-door-set/?subGroupId=emry-round-interior-door-set-SLAV-handletype-crystalknob",
+      "affiliate": "likely",
+      "line": "Round solid brass plates with crystal knobs.",
+      "why": "Rejuvenation's Emry set pairs a round solid brass backplate with a crystal knob. It uses a tube latch that fits most modern doors.",
+      "facts": [
+        "The crystal knob is 2.36 inches across and projects 2.95 inches.",
+        "The round backplate is 2.36 inches in diameter and 0.27 inch thick.",
+        "The tube latch comes with a 1 5/8 by 2 1/4-inch D-strike.",
+        "Designed at Rejuvenation's Portland, Oregon studio."
+      ],
+      "form": "The round crystal door knob on a round plate.",
+      "sources": [
+        {
+          "url": "https://www.rejuvenation.com/products/emry-round-interior-door-set/?subGroupId=emry-round-interior-door-set-SLAV-handletype-crystalknob",
+          "label": "Rejuvenation product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W7",
+      "replaces": "W7",
+      "name": "Sash Cabinet Pull",
+      "maker": "Rocky Mountain Hardware",
+      "retailer": "San Diego Hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "material": "Solid bronze",
+      "materialFamily": "bronze",
+      "materialBadge": "Solid bronze",
+      "dimensions": "4 1/2 in. long; 3 13/16 in. center to center; 15/16 in. projection",
+      "price": "$73.00",
+      "priceNote": "Price for the 4 1/2-inch size, the same as on Rocky Mountain's own page.",
+      "availability": "made-to-order",
+      "availabilityNote": "San Diego Hardware lists it as made to order and final sale, with an ETA of Feb 19 to Feb 26.",
+      "madeIn": "Handcrafted in Idaho",
+      "warranty": "Lifetime guarantee on material and workmanship",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Rocky Mountain Hardware gives residential buyers a lifetime guarantee on its bronze products. It doesn't warrant the living patina finish.",
+      "productUrl": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull",
+      "affiliate": "none",
+      "line": "A front-mount sash pull in solid bronze.",
+      "why": "Rocky Mountain Hardware makes this front-mount sash pull from solid bronze in Idaho. The retailer says the bronze will not rust, and the patina lightens where it is handled.",
+      "facts": [
+        "The 4 1/2-inch pull (CK400) mounts on 3 13/16-inch centers and projects 15/16 inch.",
+        "Rocky Mountain lists 12 finishes in silicon bronze and white bronze."
+      ],
+      "form": "The sash pull, a traditional window and cabinet pull.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull",
+          "label": "San Diego Hardware product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull.js",
+          "label": "San Diego Hardware product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/product/front-mounting-sash-cabinet-pull-4-1-2/",
+          "label": "Rocky Mountain Hardware CK400 product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/warranty/",
+          "label": "Rocky Mountain Hardware warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W8",
+      "replaces": "W8",
+      "name": "Bronze Girth Hook",
+      "maker": "Sun Valley Bronze",
+      "makerBase": "Idaho, USA",
+      "retailer": "San Diego Hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid bronze with a sand-cast texture",
+      "materialFamily": "bronze",
+      "materialBadge": "Solid bronze",
+      "dimensions": "1.5 in. wide × 2 in. high; 1.5 in. projection; 0.25 in. backplate",
+      "price": "$224.00",
+      "priceNote": "Price for the raw silicon bronze finish; the polished finishes are $313.60.",
+      "availability": "made-to-order",
+      "availabilityNote": "San Diego Hardware says it is made to order and final sale.",
+      "madeIn": "Made in the USA",
+      "warranty": "Lifetime guarantee on materials and workmanship",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Sun Valley Bronze gives a lifetime guarantee against defects in materials and workmanship on its bronze hardware. Patina finishes are not covered.",
+      "productUrl": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook",
+      "affiliate": "none",
+      "line": "A single-prong tack-room hook in solid bronze.",
+      "why": "Sun Valley Bronze makes this single-prong girth hook from solid bronze with a natural sand-cast texture. It is part of the maker's barn and equestrian line.",
+      "facts": [
+        "The backplate is 0.25 inch thick and the prong 0.25 inch in diameter.",
+        "The hook projects 1.5 inches from the wall.",
+        "It comes in ten finishes, from raw silicon bronze to a dark grey-black patina on white bronze."
+      ],
+      "form": "A simple single-prong hook.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook",
+          "label": "San Diego Hardware product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook.js",
+          "label": "San Diego Hardware product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.sunvalleybronze.com/catalog/equestrian-hardware/bdl-924-single-prong-girth-hook",
+          "label": "Sun Valley Bronze BDL-924 product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.sunvalleybronze.com/resources/warranty",
+          "label": "Sun Valley Bronze warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W9",
+      "replaces": "W9",
+      "name": "Cotswold Coat Hook",
+      "maker": "Armac Martin",
+      "makerBase": "England",
+      "retailer": "Armac Martin",
+      "objectType": "hooks",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Two sizes: 127 mm and 152 mm",
+      "price": "$74.20",
+      "priceNote": "US price for the 127 mm size in aged brass, including shipping, import duty and taxes; the 152 mm size starts at $86.80.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for order; Armac Martin says many products are made to order and ship within 2–4 weeks.",
+      "madeIn": "Hand-finished in Armac Martin's Birmingham factory",
+      "productUrl": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook",
+      "affiliate": "amazon",
+      "line": "A double hat and coat hook in solid brass.",
+      "why": "Armac Martin makes the Cotswold double hat and coat hook in solid brass, in two sizes. It comes with brass woodscrews finished to match.",
+      "facts": [
+        "A double hook sold in 127 mm and 152 mm sizes.",
+        "Offered in 20 finishes, including unlacquered polished and satin brass.",
+        "The 127 mm size is product code 0810/127."
+      ],
+      "form": "The traditional double hat and coat hook.",
+      "sources": [
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook",
+          "label": "Armac Martin product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook.js",
+          "label": "Armac Martin product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W10",
+      "replaces": "W10",
+      "name": "Cotswold Cupboard Latch",
+      "maker": "Armac Martin",
+      "makerBase": "England",
+      "retailer": "Armac Martin",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "49 mm wide × 32 mm projection",
+      "price": "$169.10",
+      "priceNote": "US price in aged brass, including shipping, import duty and taxes; other finishes are $186.10 or $211.40.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for order; Armac Martin says nearly all its brass products are made to order, with some finishes ready to ship.",
+      "madeIn": "Hand-finished in Armac Martin's Birmingham factory",
+      "productUrl": "https://www.armacmartin.com/products/cotswold-cupboard-latch",
+      "affiliate": "amazon",
+      "line": "A solid brass cupboard latch.",
+      "why": "Armac Martin's Cotswold cupboard latch is made from solid brass to keep cupboard doors closed. The maker pairs it with Shaker-style kitchen cabinets.",
+      "facts": [
+        "The latch is 49 mm wide and projects 32 mm.",
+        "Sold in one size under product code COT/LATCH.",
+        "Lacquered, plated and darker finishes cost $186.10 or $211.40."
+      ],
+      "form": "The cupboard latch, a traditional cabinet catch.",
+      "sources": [
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-cupboard-latch",
+          "label": "Armac Martin product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-cupboard-latch.js",
+          "label": "Armac Martin product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W11",
+      "replaces": "W11",
+      "name": "Rosette Bail Pull",
+      "maker": "Horton Brasses (Londonderry)",
+      "retailer": "Horton Brasses",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "material": "Lost-wax cast (metal not named)",
+      "materialFamily": "other",
+      "materialBadge": "Lost-wax cast",
+      "solidReason": "Horton says it is lost-wax cast from a period original but doesn't name the metal.",
+      "solidStatus": "unverified",
+      "dimensions": "3 1/4 in. boring; backplates 15/16 in. diameter; 1.37 oz",
+      "price": "$114.24",
+      "availability": "made-to-order",
+      "availabilityNote": "Horton lists it as made to order and cast to order.",
+      "flag": "Metal not named",
+      "worthKnowing": "The seller doesn't name the metal, so we can't yet call it solid brass.",
+      "productUrl": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-rosette-pulls/ld-rp-9-3-1-4-rosette-pull/",
+      "affiliate": "none",
+      "line": "A lost-wax cast bail pull on round rosettes.",
+      "why": "Horton Brasses sells this LD-RP-9 rosette pull from its Londonderry line. It is lost-wax cast from a period original and finished by hand; Horton doesn't name the metal.",
+      "facts": [
+        "The LD-RP-9 weighs 1.37 ounces.",
+        "Its round backplates are 15/16 inch across.",
+        "The posts are bored 3 1/4 inches apart."
+      ],
+      "form": "The bail pull on round rosettes, a classic furniture drawer pull.",
+      "sources": [
+        {
+          "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-rosette-pulls/ld-rp-9-3-1-4-rosette-pull/",
+          "label": "Horton Brasses LD-RP-9 product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W12",
+      "replaces": "W12",
+      "name": "Colonial Bronze Lever",
+      "maker": "Ashley Norton",
+      "retailer": "San Diego Hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid bronze",
+      "materialFamily": "bronze",
+      "materialBadge": "Solid bronze",
+      "dimensions": "Lever 5 3/8 in. long; backplate 2 1/2 in. wide × 5 1/8 in. high; doors 1 3/8–2 1/2 in. thick",
+      "price": "$288.00",
+      "priceNote": "San Diego Hardware's sale price for the passage set against a listed $360.00; privacy is $300.80 and a single-sided dummy $144.00.",
+      "availability": "in-production",
+      "availabilityNote": "San Diego Hardware lists it for order with an ETA of Jan 8 to Jan 26.",
+      "madeIn": "India",
+      "warranty": "10-year mechanism warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Ashley Norton gives the original residential buyer a 10-year warranty on the mechanism. It doesn't guarantee the bronze patina finishes.",
+      "productUrl": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set",
+      "affiliate": "amazon",
+      "line": "A solid bronze lever on a rectangular backplate.",
+      "why": "Ashley Norton's Colonial (490) lever is cast from solid bronze and sold here on a rectangular backplate. It fits doors from 1 3/8 to 2 1/2 inches thick.",
+      "facts": [
+        "The Colonial lever is 5 3/8 inches long.",
+        "The backplate is 2 1/2 inches wide and 5 1/8 inches high.",
+        "Dummy levers are sold as half sets, one side of the door each."
+      ],
+      "form": "A lever handle on a tall rectangular backplate.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set",
+          "label": "San Diego Hardware product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set.js",
+          "label": "San Diego Hardware product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.ashleynorton.com/interior-door-sets/colonial-490-lever.aspx",
+          "label": "Ashley Norton Colonial (490) lever page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.ashleynorton.com/resources/warranty.aspx",
+          "label": "Ashley Norton warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W13",
+      "replaces": "W13",
+      "name": "Estate Rope Knobset",
+      "maker": "Baldwin Estate",
+      "retailer": "Doorware.com",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Rose 2 5/8 in. diameter; doors 1 3/8 or 1 3/4 in. thick; 2 3/8 or 2 3/4 in. backset",
+      "price": "$157.99",
+      "priceNote": "Doorware's base price, shown with the half-dummy function; it adds $156.80 for a full dummy and $235.20 for passage or privacy.",
+      "availability": "in-production",
+      "availabilityNote": "Doorware lists it in stock, with estimated shipping in 10–14 business days.",
+      "warranty": "Lifetime mechanical warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Baldwin warrants Estate products against mechanical defects for as long as the original buyer lives in the home. Lifetime PVD finishes carry a lifetime finish warranty; living finishes carry none.",
+      "productUrl": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064",
+      "affiliate": "amazon",
+      "line": "A solid brass knob and rose with rope detailing.",
+      "why": "Baldwin pairs its Estate 5064 rope knob with the 5004 rope rose, both in solid brass. The rose mounts with concealed screws.",
+      "facts": [
+        "Baldwin's privacy set includes an adjustable 2 3/8- to 2 3/4-inch latch, full-lip strike, T-strike, dust box and pre-bore adaptor.",
+        "Baldwin lists 12 finishes for the 5064, five of them Lifetime PVD.",
+        "The 5004 rope rose is 2 5/8 inches in diameter."
+      ],
+      "form": "The rope-pattern knob and rose, a traditional brass motif.",
+      "sources": [
+        {
+          "url": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064",
+          "label": "Doorware.com product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064.js",
+          "label": "Doorware.com product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/p/5064-knob-with-5004-rose-privacy?variant=priv-5064x5004-033",
+          "label": "Baldwin 5064 knob with 5004 rose product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/support/warranty-information",
+          "label": "Baldwin Estate warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "category": "hardware",
+      "kind": "hardware",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    }
+  ],
+  "skipped": [],
+  "notes": [
+    "All 13 product pages were live on 2026-12-11. None is discontinued, so no successor URLs are reported.",
+    "W1, W2: productUrl moved from the catalogue page to the maker's own product page (/hand-forged-black-iron-strap-hinge-30 and /hand-forged-black-iron-entrance-door-heart-thumb-latch.html). The catalogue pages are kept as sources. W2 price is unchanged ($284 became $284.00).",
+    "W1, W2 warranty: the 30-day return guarantee is in both sources, but the ordering page counts from the invoice date and the FAQ counts from the delivery date. The record leaves the start date out. FACTS madeIn 'USA' is now 'Handcrafted in U.S.A.' (product-page header; the ordering page says all hand-forged iron is made in the U.S.A.). W1 has no period tag: the maker says the hinges reflect '18th century' design, but it doesn't name a period slug.",
+    "W3 material conflict: Acorn's own page calls RUFBI the 'Small Cast Heart Thumb Latch Set', but Doorware's title says 'Forged Iron'. The record drops 'forged' and uses materialFamily 'other' with material 'Iron' (Doorware's word). Acorn's page doesn't name the metal. Integrator: confirm with Acorn or keep it neutral.",
+    "W3 price: Doorware shows $192.60 (sale, compare-at $214.00); Acorn's own store shows $214.00. The record keeps the Doorware price and URL because the affiliate path is Doorware. FACTS madeIn ('Mansfield, Massachusetts factory, not yet confirmed') could not be sourced and is left out. Acorn's site gives a Mansfield, MA address, which only supports makerBase.",
+    "W3 dimensions are thin: no published dimensions, only the door-thickness range. Acorn's text says the set 'can be modified' up to 2 1/2 in. doors, while its option list also offers 'up to 3\"' for +$18.00. The record states only the option list.",
+    "W4: the warranty PDF file is named 'NW3yr_warranty.pdf', but its text and the product page both say 5-year mechanical and 5-year finish, so the 5-year terms are used. The maker says the Prairie plate 'evokes a spirit reminiscent of the Craftsman style'. I didn't add an arts-and-crafts period, because that is not a firm style statement. The integrator can decide. materialFamily changed from brass to 'other' (brass and crystal, as the contract requires for mixed materials).",
+    "W5: Doorware's SKU 8531E is the double dummy (8131E passage, 8231E privacy, same page; the variant price doesn't change with function). FACTS madeIn ('Assembled in Los Angeles from global components') was not found on today's sources and is left out. The warranty is still a lifetime limited warranty, but the finish term varies: lifetime for the Polished Brass-Lifetime finishes, none for unlacquered brass, five years for the rest. The old '5-year finish' summary only fits some finishes. Emtek's own page gives no dimensions or price (dealer only), so the dimensions are Doorware's.",
+    "W6: Rejuvenation's page shows no stock status, origin or warranty. The flag 'Origin and warranty' is kept. materialFamily changed from brass to 'other' (brass and crystal). Curl got a 403; the page was read with the web fetcher.",
+    "W7 stock signals conflict: San Diego Hardware shows 'Made to order', 'Final Sale' and an ETA of Feb 19 to Feb 26, and also a 'Stocked in San Diego' badge. The record uses made-to-order. Rocky Mountain's own page says the front-mount sash pull comes in '3 13/16\" & 9 7/8\" center-to-center sizes', but the retailer lists five lengths (4 1/2 to 14 in.). No size-count fact was used. Material changed from 'Hand-cast bronze' to 'Solid bronze': neither source says 'cast'. FACTS madeIn 'Hailey, Idaho' is now 'Handcrafted in Idaho' (retailer wording; the town isn't stated). Warranty is unchanged: a lifetime guarantee on bronze products, plus 50 years on internal mechanisms.",
+    "W8 stock signals conflict: San Diego Hardware's shipping section says 'made to order and considered final sale', but the page also shows a 'Stocked in San Diego' badge, with no ETA shown. The record uses made-to-order. FACTS warranty wording 'Lifetime mechanical warranty' is corrected to the maker's 'lifetime guarantee … free of defects in materials and workmanship' (patina not covered). makerBase 'Idaho, USA' comes from the maker's Bellevue, Idaho address. The dimensions agree between the maker (1.5 in. × 2 in.) and the retailer.",
+    "W9, W10: madeIn is the maker's own wording, 'hand-finished in our Birmingham factory'. That describes finishing, so the integrator may prefer to drop it. The W9 dimensions are thin: only the two sizes (127 mm, 152 mm) are on the page, and the tearsheet wasn't opened. Armac Martin gives no warranty; returns are accepted only for faulty items.",
+    "W10 dimension conflict: the size option says '54mm', but the description says '55m (H) x 49mm (W) x 32mm (P)'. The height is left out and only width and projection are used.",
+    "W11: the metal is still not named; solidStatus is 'unverified' and the 'Metal not named' flag is kept. The lead time conflicts on the page ('4-6 weeks' in the specs, 'roughly 4 weeks' in the description), so it is left out. 'Exact copy of a specific period original' gives no catalogue, maker or year, so there is no period tag.",
+    "W12: Ashley Norton's own page confirms the 5 3/8 in. lever but shows no price. The San Diego Hardware page shows an ETA of Jan 8 to Jan 26 next to a 'Stocked in San Diego' badge. 'Colonial' is the product name, not a style statement, so there is no period tag. madeIn 'India' and the 10-year mechanical warranty are unchanged and re-sourced.",
+    "W13 price: RAW $393.19 was the passage configuration. Doorware's page now shows a $157.99 base (half dummy) and adds $235.20 for passage or privacy, which totals $393.19. The record follows the rule and uses the price beside the add-to-cart button ($157.99), explained in priceNote. Integrator: consider 'from $157.99' or the passage total if the card should reflect a working knobset.",
+    "W13 material changed from 'Forged brass' to 'Solid brass': Baldwin and Doorware both say solid brass, not forged. The knob dimensions conflict (Doorware: 2 5/8 in. diameter, 2 1/4 in. projection; Baldwin: 2.2 in. diameter, 2.3 in. projection), so knob size is left out. The warranty is upgraded from FACTS 'partial' (finish only) to 'pass': Baldwin's Estate warranty gives lifetime mechanical cover while the buyer occupies the home. Baldwin says its privacy set ships within 5 business days, while Doorware says 10–14 business days. The record uses Doorware's wording because it is the productUrl.",
+    "No photos were added. Every source checkedAt is 2026-12-11 (UTC)."
+  ]
+}
