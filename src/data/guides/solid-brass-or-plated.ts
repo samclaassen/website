@@ -7,7 +7,7 @@ export const solidBrassOrPlated: CareGuide = {
   question: "How can you tell solid brass from brass-plated or “brass finish” hardware?",
   kicker: "Buying guide · Brass",
   description:
-    "Five tests (magnet, weight, wear, scratch and the product listing) that tell solid brass from brass-plated steel and zinc, and what the words on a product page actually mean.",
+    "Five tests (magnet, weight, wear, scratch and the listing) that tell solid brass from brass-plated steel and zinc, and what product pages really mean.",
   answer:
     "Hold a magnet to it: brass is not magnetic, so a firm pull means steel under plating. Then check the weight (solid brass is heavy for its size), look at the edges and high points for a silver or grey metal showing through, and scratch a hidden spot: solid brass is yellow all the way down. A magnet that does not stick is not proof on its own, because zinc is not magnetic either, so use weight and the scratch test too.",
   families: ["brass"],

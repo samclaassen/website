@@ -7,7 +7,7 @@ export const woodStoves: CareGuide = {
   question: "How do you maintain a cast-iron or soapstone wood stove so it lasts for decades?",
   kicker: "Wood stoves",
   description:
-    "Fuel, firing, ash, glass, gaskets, chimney and finish: the yearly routine that keeps a cast-iron or soapstone wood stove safe and working for decades, with an end-of-season checklist.",
+    "Fuel, firing, ash, glass, gaskets, chimney and finish: the yearly routine that keeps a cast-iron or soapstone wood stove safe and working for decades.",
   answer:
     "Burn only dry, seasoned wood (under 20% moisture), keep fires hot enough to burn clean but never overfire, empty the ash before it reaches the air inlets, and have the chimney inspected and swept at least once a year. Replace the door gasket when a strip of paper slides out of the closed door without resistance, and keep bare iron blacked or painted. Stoves fail from wet wood, neglect and overfiring, not from age.",
   families: ["cast-iron", "soapstone", "enameled-cast-iron", "forged", "other"],

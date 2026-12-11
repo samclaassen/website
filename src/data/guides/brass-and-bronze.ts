@@ -7,7 +7,7 @@ export const brassAndBronze: CareGuide = {
   question: "How do you clean solid brass and bronze hardware, and should you let it patina?",
   kicker: "Solid brass & bronze",
   description:
-    "How unlacquered brass, lacquered brass and living-finish bronze age, how to clean each without harm, how to brighten brass if you want to, and how wax protects the finish you choose.",
+    "How to clean unlacquered brass, lacquered brass and living-finish bronze without harm, brighten brass if you want to, and protect the finish with wax.",
   answer:
     "Unlacquered brass and bronze darken on their own; a wipe with a dry or barely damp cloth is usually all they need. To brighten brass, use a mild brass polish or a paste of lemon and salt, rinse, and dry. Never polish lacquered brass (the lacquer must come off first) or living-finish bronze, which is meant to darken. A thin coat of paste wax protects whichever look you choose.",
   families: ["brass", "bronze"],
