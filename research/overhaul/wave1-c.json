@@ -1,0 +1,475 @@
+{
+  "slice": "wave1-c",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "H15",
+      "replaces": "H15",
+      "name": "Colonial Andirons",
+      "maker": "Rumford",
+      "retailer": "Rumford",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "andirons",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged solid steel",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged steel",
+      "dimensions": "11 in. wide × 18 in. tall × 14 in. deep",
+      "price": "$550.00",
+      "availability": "made-to-order",
+      "availabilityNote": "Rumford's andirons page lists them as custom hand-forged at $550.00, taken by phone, with about four weeks for delivery. A note hidden in the page's code, not shown to visitors, says the smith will no longer make them.",
+      "flag": "Availability to confirm",
+      "worthKnowing": "The visible page still offers these andirons, but a hidden note in the same page says the smith has stopped making them. Call Rumford to confirm before ordering.",
+      "productUrl": "https://rumford.com/store/andirons.html",
+      "affiliate": "none",
+      "line": "Custom hand-forged steel andirons in a Colonial pattern.",
+      "why": "Rumford sells these Colonial-pattern andirons custom forged by hand from solid steel. Orders go through Rumford by phone.",
+      "facts": [
+        "Rumford lists the pair at 11 inches wide, 18 inches tall and 14 inches deep.",
+        "The store asks buyers to allow about four weeks for delivery.",
+        "Orders are taken by phone at 360 385 9974."
+      ],
+      "form": "A plain Colonial andiron with a forged upright and arched legs.",
+      "sources": [
+        {
+          "url": "https://rumford.com/store/andirons.html",
+          "label": "Rumford Store andirons page (visible listing and page source)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "H16",
+      "replaces": "H16",
+      "name": "Spade Topped Andirons",
+      "maker": "Rumford",
+      "retailer": "Rumford",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "andirons",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged solid steel",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged steel",
+      "dimensions": "9 in. wide × 16 in. high × 15 in. deep",
+      "price": "$800.00",
+      "availability": "made-to-order",
+      "availabilityNote": "Rumford's andirons page lists them as custom hand-forged at $800.00, with about four weeks for delivery. A note hidden in the page's code, not shown to visitors, names spade andirons among pieces the smith will no longer make.",
+      "flag": "Availability to confirm",
+      "worthKnowing": "The visible page still offers these andirons, but a hidden note in the same page says the smith has stopped making spade andirons. Call Rumford to confirm before ordering.",
+      "productUrl": "https://rumford.com/store/andirons.html",
+      "affiliate": "none",
+      "line": "Scrolled forged-steel andirons with spade finials.",
+      "why": "Rumford's spade-topped andirons are forged by hand from solid steel, with scrolled legs and spade-shaped finials. Each pair is made to order.",
+      "facts": [
+        "The pair measures 9 inches wide, 16 inches high and 15 inches deep.",
+        "Rumford includes shipping within the continental US in the $800.00 price."
+      ],
+      "form": "A scrolled andiron with a spade finial, a traditional forged design.",
+      "sources": [
+        {
+          "url": "https://rumford.com/store/andirons.html",
+          "label": "Rumford Store andirons page (visible listing and page source)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "H19",
+      "replaces": "H19",
+      "name": "Heritage TruHybrid Stove",
+      "maker": "HearthStone",
+      "makerBase": "Vermont, USA",
+      "retailer": "Lehman's",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Cast iron with a 1¼ in. soapstone lining",
+      "materialFamily": "other",
+      "solidReason": "A full cast-iron body lined with 1¼-inch soapstone.",
+      "materialBadge": "Cast iron & soapstone",
+      "dimensions": "Model 8024; 2.2 cu ft firebox; takes logs up to 21 in.; 535 lbs (maker)",
+      "price": "$4,999.00",
+      "priceNote": "Lehman's price for Matte Black; its product feed lists Seafoam at $5,799.00.",
+      "availability": "in-production",
+      "availabilityNote": "HearthStone still lists the Heritage 8024 through its dealers. Lehman's said \"Sorry, this item is out of stock\" for every variant on Dec 11, 2026, with a back-in-stock sign-up.",
+      "productUrl": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove",
+      "affiliate": "confirmed",
+      "line": "A side-loading wood stove of cast iron lined with soapstone.",
+      "why": "HearthStone's Heritage is a cast-iron wood stove lined with 1¼-inch soapstone. Its TruHybrid system adds a catalyst, opened by a side lever for startup.",
+      "facts": [
+        "HearthStone produces the iron parts in its own foundry in Spain.",
+        "The firebox holds 2.2 cubic feet and takes logs up to 21 inches long.",
+        "The side loading door can be ordered on the left or the right.",
+        "HearthStone rates it at 77% HHV efficiency."
+      ],
+      "form": "A soapstone-lined box stove with a side loading door.",
+      "sources": [
+        {
+          "url": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove",
+          "label": "Lehman's product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove.js",
+          "label": "Lehman's product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.hearthstonestoves.com/product/heritage/",
+          "label": "HearthStone Heritage product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_Heritage8024.pdf",
+          "label": "HearthStone Heritage 8024 sales sheet (PDF)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "H25",
+      "replaces": "H25",
+      "name": "RF70 Solid Brass Double Rail Fender",
+      "maker": "Fireplace Treatments",
+      "makerBase": "USA",
+      "retailer": "Fireplace Treatments",
+      "category": "hearth",
+      "kind": "hardware",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "100% virgin solid brass, polished",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Made to size; no standard dimensions published",
+      "price": "from $1800.00",
+      "priceNote": "Catalog starting price; Fireplace Treatments quotes each order.",
+      "availability": "discontinued",
+      "availabilityNote": "The maker told Legacy Homeware on Oct 29, 2026 that the RF70 is discontinued. Its fenders page still showed the RF70 \"Price From: $1800.00\" on Dec 11, 2026.",
+      "flag": "Discontinued",
+      "madeIn": "Hand crafted in the USA",
+      "productUrl": "https://fireplacetreatments.com/fireplace-chenets",
+      "affiliate": "none",
+      "line": "A plain double-rail fender in polished solid brass.",
+      "why": "Fireplace Treatments made the RF70, a plain double-rail fender in polished solid brass, to order. The maker has told us it is discontinued.",
+      "facts": [
+        "The catalog calls it a plain double-rail fender in polished brass.",
+        "The same catalog lists the RF71, a double-rail fender with urns, from $3000.00."
+      ],
+      "form": "The double-rail fender, a traditional hearth piece.",
+      "sources": [
+        {
+          "url": "https://fireplacetreatments.com/fireplace-chenets",
+          "label": "Fireplace Treatments chenets and fenders page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "K2",
+      "replaces": "K2",
+      "name": "USA Enamel Dutch Oven",
+      "maker": "Lodge",
+      "makerBase": "USA",
+      "retailer": "Lodge Cast Iron",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Enameled cast iron with a steel knob",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "4.5 qt; 13.44 in. long × 10.31 in. wide × 7.23 in. high; 13.21 lb (Lodge's archived listing)",
+      "price": "$164.95",
+      "priceNote": "Last sale price in an Oct 28, 2026 archived copy of Lodge's page (regular price $249.95); Lodge no longer lists it.",
+      "availability": "discontinued",
+      "availabilityNote": "Lodge's product page returned 404 on Dec 11, 2026, and the piece is gone from Lodge's sitemap. An archived copy from Oct 28, 2026 showed two of its three colors sold out.",
+      "flag": "Discontinued",
+      "madeIn": "Made in the USA with imported hardware",
+      "warranty": "Lodge Made Right limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Lodge's warranty page names USA Enamel and replaces damaged pieces with a similar product if the original is no longer made.",
+      "productUrl": "https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+      "affiliate": "confirmed",
+      "line": "Lodge's US-made enameled Dutch oven, now gone from its shop.",
+      "why": "Lodge's USA Enamel Dutch oven was enameled cast iron made in the US with imported hardware. Lodge has removed it from its shop, and its warranty still covers the line.",
+      "facts": [
+        "The 4.5-quart U4ID400 weighed 13.21 pounds, per Lodge's archived listing.",
+        "Lodge rated it for induction and for ovens up to 500°F.",
+        "If a damaged USA Enamel piece is out of production, Lodge replaces it with a similar product of equal value."
+      ],
+      "form": "The round lidded Dutch oven.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+          "label": "Lodge product URL (404)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/sitemap.xml",
+          "label": "Lodge sitemap and product sitemap",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "http://web.archive.org/web/20261028101156/https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+          "label": "Lodge product page, Internet Archive copy of Oct 28, 2026",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "K5",
+      "replaces": "K5",
+      "name": "10\" Skillet",
+      "maker": "FINEX",
+      "makerBase": "USA",
+      "retailer": "FINEX",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Machined cast iron with a stainless steel coil handle",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "17.25 in. long × 10.5 in. wide × 2 in. high; 8 in. cooking surface; 6.3 lbs",
+      "price": "$200.00",
+      "availability": "in-production",
+      "availabilityNote": "Both lidless 10-inch versions, stainless or mixed-metal handle, were available to order at $200.00 on Dec 11, 2026. FINEX allows 5 business days for order processing.",
+      "madeIn": "Made In America",
+      "warranty": "Guaranteed Good Forever (repair or replace)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "FINEX repairs or replaces cookware that fails, excluding abuse, theft or loss.",
+      "productUrl": "https://www.finexusa.com/products/cast-iron-skillet-stainless",
+      "affiliate": "likely",
+      "line": "An octagonal cast-iron skillet with a coiled steel handle.",
+      "why": "FINEX's 10-inch skillet is octagonal cast iron, stone-tumbled smooth and seasoned with flaxseed oil. Buyers choose an all-stainless handle or a mixed-metal one with a brass end cap.",
+      "facts": [
+        "The 10-inch pan weighs 6.3 pounds and has an 8-inch cooking surface.",
+        "FINEX pre-seasons it with flaxseed oil.",
+        "Lids are not offered with the all-stainless handle."
+      ],
+      "form": "An eight-sided skillet with a coiled spring handle.",
+      "sources": [
+        {
+          "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless",
+          "label": "FINEX product listing (old URL redirects here)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless?variant=67791560966280",
+          "label": "FINEX 10-inch variant page with dimensions",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless.js",
+          "label": "FINEX product data and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "K14",
+      "replaces": "K14",
+      "name": "Casserole 5.5 L",
+      "maker": "Skeppshult",
+      "makerBase": "Sweden",
+      "retailer": "Skeppshult",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Cast iron with a cast-iron lid",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Solid cast iron",
+      "dimensions": "5,5 L; diameter 29,2 cm; height 10,4 cm; length 34,5 cm; 6,6 kg",
+      "price": "$359.00",
+      "priceNote": "US price on skeppshult.com, shown as sold out; the Swedish store lists it at 2,295 kr.",
+      "availability": "in-production",
+      "availabilityNote": "Listed by Skeppshult; the US view showed \"Sold out\" on Dec 11, 2026, while the Swedish store showed it available.",
+      "madeIn": "Shaped by hand in Sweden",
+      "warranty": "25-year cast iron warranty",
+      "warrantyStatus": "pass",
+      "warrantyBadge": "25-year warranty",
+      "productUrl": "https://skeppshult.com/products/casserole-round-5-5-iron-lid",
+      "affiliate": "amazon",
+      "line": "A Swedish cast-iron casserole with an iron lid.",
+      "why": "Skeppshult's 5.5-litre casserole is cast iron with a cast-iron lid and handles. It arrives pre-seasoned, with no synthetic coating.",
+      "facts": [
+        "Article 0500 has a 23 cm base and weighs 6,6 kg.",
+        "Skeppshult pre-seasons it with organic canola oil.",
+        "Skeppshult backs all its cast iron with a 25-year warranty."
+      ],
+      "form": "The lidded cast-iron casserole.",
+      "sources": [
+        {
+          "url": "https://skeppshult.com/products/casserole-round-5-5-iron-lid",
+          "label": "Skeppshult product listing (US and Swedish views)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://skeppshult.com/products/casserole-round-5-5-iron-lid.js",
+          "label": "Skeppshult product data and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "K24",
+      "replaces": "K24",
+      "name": "AGA Classic 100",
+      "maker": "AGA",
+      "makerBase": "UK",
+      "retailer": "AGA Living (UK)",
+      "category": "kitchen",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Cast-iron ovens with an enamel finish",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "987 mm wide × 698 mm deep × 915 mm high; 444 kg",
+      "price": "£13,500.00",
+      "priceNote": "UK price for the Cream twin-hotplate model; AGA's US site gives no price and quotes through dealers.",
+      "availability": "in-production",
+      "availabilityNote": "AGA Living lists the electric Classic 100 Twin Hotplates in Cream at £13,500.00. The page links to its store locator rather than a basket.",
+      "madeIn": "Made at AGA's factory in Telford",
+      "productUrl": "https://www.agaliving.com/products/aga-classic/aga-classic-100-twin-hotplates-cream/",
+      "affiliate": "none",
+      "line": "An electric heat-storage range with three cast-iron ovens.",
+      "why": "The AGA Classic 100 is an electric range with three cast-iron heat-storage ovens set at preset temperatures. Its two hotplates can be switched on only when needed.",
+      "facts": [
+        "AGA lists the cream model as SKU R71003ERCRM, weighing 444 kg.",
+        "The two hotplates heat up in 10 to 12 minutes.",
+        "Four temperature settings include a slumber mode.",
+        "AGA says its cookers have been made in Telford since 1947."
+      ],
+      "form": "The heat-storage range cooker, a British kitchen classic.",
+      "sources": [
+        {
+          "url": "https://www.agaliving.com/products/aga-classic/aga-classic-100-twin-hotplates-cream/",
+          "label": "AGA Living product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.agaliving.com/our-story/",
+          "label": "AGA Living, Our story",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.agarangeusa.com/classic/ranges/product/aga-r7-100",
+          "label": "AGA Range USA R7 100 page (no price; quote only)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "K25",
+      "replaces": "K25",
+      "name": "M'Tradition Tinned Copper Fish Kettle",
+      "maker": "Mauviel 1830",
+      "makerBase": "France",
+      "retailer": "Mauviel USA",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "saucepans-and-saute-pans",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Hand-made hammered copper, tin-lined, with brass handles",
+      "materialFamily": "copper",
+      "materialBadge": "Tinned copper",
+      "tinned": true,
+      "dimensions": "10.5 qt; 23.6 × 5.9 in.; 5 in. high",
+      "price": "$1,950.00",
+      "priceNote": "Price of the 10.5-quart size; the 4-quart ($1,325.00) and 6-quart ($1,685.00) sizes were sold out.",
+      "availability": "in-production",
+      "availabilityNote": "The 10.5-quart size was available to order on Mauviel USA's store on Dec 11, 2026; the 4- and 6-quart sizes showed sold out.",
+      "madeIn": "Made in France",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Mauviel's limited lifetime warranty covers defects in workmanship; retinning is treated as normal maintenance.",
+      "warrantyBadge": "Limited lifetime warranty",
+      "productUrl": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle",
+      "affiliate": "confirmed",
+      "line": "A long hammered-copper fish kettle with a grid, lined with tin.",
+      "why": "Mauviel's M'Tradition fish kettle is hand-made hammered copper with a tin lining, a lid, a grid and brass handles. The tin can be renewed when it wears.",
+      "facts": [
+        "The 10.5-quart kettle measures 23.6 by 5.9 inches and stands 5 inches high.",
+        "Mauviel sets 440°F as the oven limit for the tin lining.",
+        "It works on induction only with the M'PLUS interface disc, sold separately.",
+        "Mauviel's warranty excludes retinning, which it calls normal maintenance."
+      ],
+      "form": "The long lidded fish kettle with a lifting grid.",
+      "sources": [
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle",
+          "label": "Mauviel USA product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle.js",
+          "label": "Mauviel USA product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/pages/warranty-policy",
+          "label": "Mauviel limited lifetime warranty policy",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    }
+  ],
+  "skipped": [],
+  "notes": [
+    "H15/H16 Rumford: the visible andirons page (dated 4/13/25) lists Colonial at $550.00 (11\" W, 18\" H, 14\" D) and Spade Topped at $800.00 (9\" W, 16\" H, 15\" D), custom hand-forged, about four weeks, order by phone. An HTML comment in the same page (not displayed) says \"These items are not available until further notice\" and quotes the smith: \"I will no longer be making ... SPADE ANDIRONS, KEY ANDIRONS, GOOSENECK ANDIRONS, COLONIAL ANDIRONS\"; it also gives Blacksmith andirons as \"250.00 a pair\" against the visible $500.00. No second price for Colonial or Spade was found today, and no separate catalog page with different prices turned up. Both records are kept as made-to-order, with flag \"Availability to confirm\". A phone or email check with Rumford (360 385 9974) is needed before ranking them; if the smith confirms, mark both discontinued.",
+    "H19 HearthStone: Lehman's shows out of stock for all three variants (Matte Black left/right $4,999.00; Seafoam right $5,799.00 in the .js feed). HearthStone's own Heritage page has no price (dealer quote) and still lists the model. Left out because sources disagree: emissions (HearthStone's page says both 1.1 g/hr and 0.54 g/hr; the sales sheet and Lehman's say 0.54), heating area (maker 2,000 sq ft vs Lehman's 2,100) and weight (maker 535 lbs vs Lehman's 560 lb; the record uses the maker's 535). HearthStone's warranty document sits behind a dealer login (hearthstonetech.com), so warranty stays unknown and the old \"Written warranty\" claim was dropped. The old madeIn \"Vermont, USA\" was not restated by today's pages; only the Spanish foundry for iron parts is stated, so madeIn is omitted (the Morrisville, VT address supports makerBase). materialFamily changed from Wave 1 \"soapstone\" to \"other\" with solidReason (cast iron + soapstone), per the mixed-materials rule; this removes it from the soapstone material hub, so revert if you prefer.",
+    "H25 Fireplace Treatments: discontinued on the owner's Oct 29 word, but the catalog page still shows \"RF70 Solid Brass Plain Double Rail Fender in Polished Brass. Price From: $1800.00\" on Dec 11. No dimensions are published. The RF71 double-rail fender with urns (from $3000.00, same page) is the nearest listed piece; the maker has not called it a replacement.",
+    "K2 Lodge: the product URL returns 404 and the product is absent from Lodge's product sitemap. Price, dimensions and made-in come from the Internet Archive copy of Oct 28, 2026 (4.5 Qt U4ID400, sale $164.95, regular $249.95, two of three colors sold out); please accept or drop that archived basis. Lodge's warranty page still names USA Enamel. There is no maker-confirmed successor; Lodge's current enamel lines are Essential Enamel and Luxe (e.g. https://www.lodgecastiron.com/products/4-5-quart-enamel-dutch-oven, $69.90 in search). Their origin was not checked, so they are not equivalents.",
+    "K5 FINEX: the old URL now redirects to /products/cast-iron-skillet-stainless (productUrl updated). The .js feed shows both lidless 10-inch variants available at $200.00 (and 10\" with lid at $250.00). The \"Sold out\" text and \"Variant sold out or unavailable\" labels in the server HTML are hidden theme elements (a CSS-toggled badge and visually-hidden labels); the Add to cart button is not disabled. That explains the earlier conflicting stock signals. The default page view shows the 8-inch dimensions; the record uses the 10-inch variant view.",
+    "K14 Skeppshult: skeppshult.com shows $359.00 and \"Sold out\" for US shoppers, but 2,295 kr and available for Sweden. The maker's \"Shop USA & Canada\" link goes to skeppshult1906.com (WooCommerce). It sells a \"5.75 qt Round Cast Iron Dutch Oven\" at $270.00, in stock (https://skeppshult1906.com/product/dutch-oven-5-5-liter/, SKU 7317930500009, which appears to contain article 0500). That page contradicts itself (5.75 qt vs a \"Round 5.8 qt\" option; oven-safe 200°C/392°F vs 500°F/260°C) and differs from skeppshult.com (28 cm and 7 kg vs 29,2 cm and 6,6 kg). It is a possible US successor URL, but not confirmed as the same piece.",
+    "K24 AGA: agarangeusa.com publishes no price for the Classic/R7 100 (Find a Dealer / Get a Quote only), so the UK price stays. The US R7 100 is listed at 36\" H × 38 7/8\" W × 27 1/2\" D and \"838 lbs. / 815 lbs.\", against 444 kg on the UK page, so the US and UK models may differ. Not merged. madeIn now rests on AGA's Our story page (\"made at our factory in Telford\" since 1947).",
+    "K25 Mauviel: $1,950.00 is the 10.5 Qt size, the only size in stock (4 Qt $1,325.00 and 6 Qt $1,685.00 sold out). The page contradicts itself on thickness (\"2.6mm thickness\" in the description vs \"2.0 to 3.5 mm\" in the specifications) and on the middle size (6 Qt option vs 6.1 Qt in the table), so the old \"2.6 mm\" material claim and badge were dropped. Its dimensions are labelled \"Diameter: 23.6 x 5.9 In\"; the record gives them as 23.6 × 5.9 in.",
+    "Record ids equal the Wave 1 ids as instructed. The integrator must assign new D ids when moving these into pieces.json. No photo fields. All sources are dated 2026-12-11."
+  ]
+}
