@@ -848,7 +848,7 @@ const colonialCabinetHardware: PieceListPage = {
         "Every piece here links to its maker or seller: House of Antique Hardware, Horton Brasses and Hardwick & Sons. Each piece page lists its sources and the date we checked the price.",
     },
   ],
-  care: ["cabinet-pull-size", "clean-brass-door-hardware", "forged-iron", "fix-stripped-screw-holes", "match-new-hardware-to-an-old-finish"],
+  care: ["cabinet-pull-size", "clean-brass-door-hardware", "forged-iron", "fix-stripped-screw-holes", "match-new-hardware-to-an-old-finish", "fit-a-drop-leaf-table-hinge"],
   image: "detail-brass-knob-sunlight",
   motif: "brass",
   published: "2026-12-11",

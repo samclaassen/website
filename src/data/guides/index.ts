@@ -43,6 +43,9 @@ import { keepWoodenSpoonsFromCracking } from "./keep-wooden-spoons-from-cracking
 import { cleanABrassBed } from "./clean-a-brass-bed";
 import { careForALeatherAndCanvasLogCarrier } from "./care-for-a-leather-and-canvas-log-carrier";
 import { matchNewHardwareToAnOldFinish } from "./match-new-hardware-to-an-old-finish";
+import { fitADropLeafTableHinge } from "./fit-a-drop-leaf-table-hinge";
+import { cleanAForgedIronHook } from "./clean-a-forged-iron-hook";
+import { careForGlassCabinetHandles } from "./care-for-glass-cabinet-handles";
 
 /**
  * The material guides: how to keep each material for good. Care guides come first and the
@@ -105,14 +108,17 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       cleanBronzeHardware,
       cleanPorcelainDoorKnobs,
       cleanGlassDoorKnobs,
+      careForGlassCabinetHandles,
       fixAStickingMortiseLock,
       fixStrippedScrewHoles,
       stripPaintFromOldHardware,
       measureDoorForHardware,
       cabinetPullSize,
+      fitADropLeafTableHinge,
       forgedCastOrStampedBrass,
       matchNewHardwareToAnOldFinish,
       keepOutdoorIronFromRusting,
+      cleanAForgedIronHook,
     ],
   },
 ];
