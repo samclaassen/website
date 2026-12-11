@@ -1,0 +1,965 @@
+{
+  "slice": "recheck-hoah",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "D001",
+      "name": "Lancaster Door Set with Lancaster Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "Reproduces Design #8 from Yale & Towne's 1884 catalogue, an Aesthetic Movement pattern.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-interior-door-knobs-lancaster-matching-set"
+        }
+      ],
+      "material": "Forged solid brass rosettes and knobs",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Knobs 2 1/2 in. diameter; rosettes 2 3/4 in. diameter; fits doors 1 1/4 to 2 in. thick",
+      "price": "$262.90",
+      "availability": "in-production",
+      "availabilityNote": "House of Antique Hardware shows \"Sold Out\" beside the $262.90 price on Dec 11, 2026, though the page still has Add to Cart, quotes 3 to 6 business days to ship and its page data says in stock.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-interior-door-knobs-lancaster-matching-set",
+      "line": "Yale & Towne's 1884 Design #8, forged in solid brass.",
+      "why": "House of Antique Hardware reproduces a door set that Yale & Towne listed in its 1884 catalogue as Design #8. The original was cast in bronze; this one is forged from solid brass with spring-assisted knobs.",
+      "facts": [
+        "Listed in Yale & Towne's 1884 catalogue as Design #8; the original was cast in bronze.",
+        "Round rosettes 2 3/4 inches across with 2 1/2-inch knobs.",
+        "Fits doors from 1 1/4 to 2 inches thick."
+      ],
+      "form": "A rosette-and-knob passage set copied from an 1884 catalogue pattern.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-interior-door-knobs-lancaster-matching-set",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02",
+      "flag": "Sold out at the retailer",
+      "worthKnowing": "House of Antique Hardware shows it as sold out. Check with them before counting on the quoted ship time."
+    },
+    {
+      "id": "D002",
+      "name": "Iron Rosette Mortise Lock Set with White Porcelain Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker describes small iron rosettes with white porcelain knobs as a typical mid-Victorian combination.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/iron-rosette-mortise-lock-set-with-white-porcelain-door-knobs"
+        }
+      ],
+      "material": "Cast-iron rosettes, white porcelain knobs, mortise lock with a solid brass face plate",
+      "materialFamily": "other",
+      "materialBadge": "Cast iron & porcelain",
+      "solidReason": "Cast-iron rosettes and porcelain knobs; the lock's face plate and inner parts are solid brass.",
+      "dimensions": "Lock case 3 3/4 x 2 7/8 x 11/16 in.; backset 2 1/4 in.; fits doors 1 3/8 to 2 in. thick",
+      "price": "$150.90–$152.90",
+      "priceNote": "Price depends on the finish.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 2 to 3 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/iron-rosette-mortise-lock-set-with-white-porcelain-door-knobs",
+      "line": "Iron rosettes, white porcelain knobs and a real mortise lock.",
+      "why": "A complete mortise-lock set: small cast-iron rosettes, white porcelain knobs and a reproduction mortise lock whose face plate and working parts are solid brass in a cast-iron case.",
+      "facts": [
+        "The maker says the pairing suits anything from a Greek Revival town house to a plain farmhouse.",
+        "Includes a reproduction mortise lock with a 2 1/4-inch backset and a 3 3/4 by 2 7/8-inch case.",
+        "The lock face plate is 6 inches tall and 1 inch wide."
+      ],
+      "form": "Porcelain knobs on small iron rosettes, the everyday interior door of the mid-1800s.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/iron-rosette-mortise-lock-set-with-white-porcelain-door-knobs",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D003",
+      "name": "Classic Rosette Door Set with Largo Oval Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker sells it as a Victorian set; the Largo knob is a Flemish Renaissance design from around 1910.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/antique-door-knobs-for-sale-rosette-oval-set"
+        }
+      ],
+      "material": "Forged solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Oval knobs 2 3/4 x 1 3/4 in.; rosettes 2 1/2 in. diameter; fits doors 1 3/8 to 1 3/4 in. thick",
+      "price": "$147.90–$220.90",
+      "priceNote": "Price depends on the function (passage, privacy or dummy) and finish.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/antique-door-knobs-for-sale-rosette-oval-set",
+      "line": "Oval Largo knobs, a pattern from about 1910.",
+      "why": "Weighty oval knobs in the Largo pattern, a Flemish Renaissance design from around 1910, on plain round rosettes. Both are forged from solid brass.",
+      "facts": [
+        "The Largo knob pattern dates from about 1910 and is in the Flemish Renaissance style.",
+        "Oval knobs measure 2 3/4 by 1 3/4 inches.",
+        "Sold as passage, privacy or dummy sets, which is why the price ranges from $147.90 to $220.90."
+      ],
+      "form": "An oval knob on a round rosette, a turn-of-the-century interior door set.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/antique-door-knobs-for-sale-rosette-oval-set",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D004",
+      "name": "Pisano-Design Door Set in Antique-by-Hand",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "Recreates Russell & Erwin's Pisano pattern of 1897.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/pisano-design-door-set-with-matching-knobs-in-antique-by-hand"
+        }
+      ],
+      "material": "Cast solid brass, unlacquered hand-applied antique finish",
+      "materialFamily": "brass",
+      "materialBadge": "Cast solid brass",
+      "dimensions": "Back plates 6 15/16 x 2 15/16 in.; knobs 2 5/16 in. diameter; fits doors 1 3/8 to 1 3/4 in. thick",
+      "price": "$140.90–$348.90",
+      "priceNote": "Price depends on the function and backset; full passage and privacy sets are at the top of the range.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 5 to 7 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/pisano-design-door-set-with-matching-knobs-in-antique-by-hand",
+      "line": "Russell & Erwin's 1897 Pisano pattern, cast in solid brass.",
+      "why": "A recreation of Russell & Erwin's 1897 Pisano pattern, an Italian Renaissance design with a fluted border and floral accents, cast in solid brass. The antique finish is applied by hand and left unlacquered, so it keeps ageing with use.",
+      "facts": [
+        "Recreates Russell & Erwin's Pisano pattern of 1897.",
+        "Tall back plates, 6 15/16 by 2 15/16 inches, with knobs that project 2 9/16 inches overall.",
+        "The hand-applied antique finish is unlacquered, so wear brings up highlights over time."
+      ],
+      "form": "A long-plate Victorian door set with matching knobs.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/pisano-design-door-set-with-matching-knobs-in-antique-by-hand",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D005",
+      "name": "Craftsman Mortise Lock Entryset with Arts and Crafts Levers",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "The window-pane pattern, originally called Bastile, was designed by Pacific Hardware of Los Angeles around 1912.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/Craftsman-Mortise-Lock-Entryset-with-Arts-and-Crafts-Levers"
+        }
+      ],
+      "material": "Forged solid brass, copper-plated with a dark bronze finish (or satin nickel)",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Back plates 11 x 3 in.; levers 4 3/8 in. long; backset 2 1/2 or 2 3/4 in.; for 1 3/4 in. exterior doors",
+      "price": "$1,085.00",
+      "availability": "in-production",
+      "availabilityNote": "House of Antique Hardware shows \"Sold Out\" beside the $1,085.00 price on Dec 11, 2026, though the page still has Add to Cart, quotes 3 to 6 business days to ship and its page data says in stock.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/Craftsman-Mortise-Lock-Entryset-with-Arts-and-Crafts-Levers",
+      "line": "Pacific Hardware's 1912 Bastile pattern for the front door.",
+      "why": "A front-door mortise lock set in the window-pane pattern Pacific Hardware of Los Angeles designed around 1912, which it called Bastile. Forged solid brass, copper-plated and finished dark bronze.",
+      "facts": [
+        "The window-pane pattern was designed by Pacific Hardware of Los Angeles around 1912 and called Bastile.",
+        "The deadbolt unlocks when the inside lever is turned, so the door opens in one motion on the way out.",
+        "Made for 1 3/4-inch exterior doors that open inward; other doors need a call to the maker."
+      ],
+      "form": "A long-plate mortise entry set, the Craftsman bungalow's front door.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/Craftsman-Mortise-Lock-Entryset-with-Arts-and-Crafts-Levers",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02",
+      "flag": "Sold out at the retailer",
+      "worthKnowing": "House of Antique Hardware shows it as sold out. Check with them before counting on the quoted ship time."
+    },
+    {
+      "id": "D006",
+      "name": "Arts & Crafts Tubular Handleset",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "Uses the Bastille window-pane pattern Pacific Hardware of Los Angeles designed around 1912.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/antique-door-handles-arts-and-crafts-handleset-entry-set"
+        }
+      ],
+      "material": "Forged solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Back plates 11 x 3 in.; handle 8 3/4 x 1 1/8 in.; fits doors 1 3/4 to 2 1/8 in. thick with 5 1/2 in. between bores",
+      "price": "$633.90",
+      "availability": "in-production",
+      "availabilityNote": "House of Antique Hardware shows \"Sold Out\" beside the $633.90 price on Dec 11, 2026, though the page still has Add to Cart, quotes 3 to 6 business days to ship and its page data says in stock.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/antique-door-handles-arts-and-crafts-handleset-entry-set",
+      "line": "The 1912 window-pane pattern for a modern bored door.",
+      "why": "The same 1912 Pacific Hardware window-pane pattern in a tubular handleset, made for a modern front door bored for a latch and a deadbolt rather than cut for a mortise lock.",
+      "facts": [
+        "Fits doors bored for a latch and deadbolt 5 1/2 inches apart, the common modern layout.",
+        "Takes doors 1 3/4 to 2 1/8 inches thick; an extended version goes to 3 inches by phone order.",
+        "Choice of interior knob or lever."
+      ],
+      "form": "A thumb-latch handleset on long Arts and Crafts plates.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/antique-door-handles-arts-and-crafts-handleset-entry-set",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02",
+      "flag": "Sold out at the retailer",
+      "worthKnowing": "House of Antique Hardware shows it as sold out. Check with them before counting on the quoted ship time."
+    },
+    {
+      "id": "D007",
+      "name": "Prairie Style Door Set with Oval Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "The maker recommends it for Craftsman and cottage houses, and names it for the Prairie style.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/antique-brass-knob-prairie-oval-set"
+        }
+      ],
+      "material": "Forged solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Back plates 7 1/8 x 2 5/8 in.; oval knobs 2 3/4 x 1 11/16 in.; fits doors 1 3/8 to 1 3/4 in. thick",
+      "price": "$177.90–$283.90",
+      "priceNote": "Price depends on the function and finish.",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/antique-brass-knob-prairie-oval-set",
+      "line": "A Prairie-style plate with a keyhole, for a modern latch.",
+      "why": "Plain Prairie-style back plates with oval knobs, forged from solid brass. The plate carries a keyhole like an old mortise lock, but the set fits an ordinary modern latch.",
+      "facts": [
+        "The plate has a keyhole for the look of a vintage mortise lock, but installs with a standard tubular latch.",
+        "Back plates are 7 1/8 by 2 5/8 inches.",
+        "Matching mortise-lock versions are sold separately."
+      ],
+      "form": "A plain long plate with an oval knob, the Prairie and Craftsman interior door.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/antique-brass-knob-prairie-oval-set",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D009",
+      "name": "Swan-Neck Bail Pull with Ringed Round Rosettes",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "A reproduction of a late 18th-century Colonial-style pull.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/drawer-pulls-antique-brass-swan-neck-3"
+        }
+      ],
+      "material": "Cast solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Cast solid brass",
+      "dimensions": "3 in. center to center; rosettes 1 in. wide",
+      "price": "$19.09–$24.89",
+      "priceNote": "Price depends on the finish (unlacquered or antique brass).",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/drawer-pulls-antique-brass-swan-neck-3",
+      "line": "A late-1700s swan-neck pull for a bureau or chest.",
+      "why": "A swan-neck bail on double-ringed round rosettes, reproduced from a late 18th-century pattern in solid brass. It suits new furniture or replaces a lost pull on an old chest.",
+      "facts": [
+        "Reproduces a late 18th-century Colonial-style pull with a smooth swan-neck bail.",
+        "Round rosettes 1 inch wide with double rings.",
+        "Comes unlacquered, so it can be left to darken, or in antique brass."
+      ],
+      "form": "The swan-neck bail pull, the drawer pull of the late 1700s.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/drawer-pulls-antique-brass-swan-neck-3",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D010",
+      "name": "Floral Victorian Bin Pull",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "Based on a popular 1880s design by Sargent & Co. of New Haven, Connecticut.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/floral-victorian-bin-pull"
+        }
+      ],
+      "material": "Forged brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged brass",
+      "dimensions": "4 1/4 x 1 5/8 in.; projects 5/8 in.; 3 in. between screw holes; cup about 1/2 in. deep",
+      "price": "$23.09",
+      "availability": "in-production",
+      "availabilityNote": "House of Antique Hardware shows \"Sold Out\" beside the $23.09 price on Dec 11, 2026, though the page still has Add to Cart, quotes 1 to 2 business days to ship and its page data says in stock.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/floral-victorian-bin-pull",
+      "line": "Sargent & Co.'s 1880s bin pull, in forged brass.",
+      "why": "A large Victorian bin pull based on an 1880s Sargent & Co. design, with a fluted border around a field of leaves and flowers. Forged from heavy brass.",
+      "facts": [
+        "Based on an 1880s design by Sargent & Co. of New Haven, Connecticut.",
+        "The cup is shallow, about 1/2 inch deep, so check it suits larger fingers.",
+        "4 1/4 inches wide, with screw holes 3 inches apart."
+      ],
+      "form": "The cup or bin pull, the Victorian kitchen and pantry drawer pull.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/floral-victorian-bin-pull",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02",
+      "flag": "Sold out at the retailer",
+      "worthKnowing": "House of Antique Hardware shows it as sold out. Check with them before counting on the quoted ship time."
+    },
+    {
+      "id": "D011",
+      "name": "American Oak Bail Pull",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker describes the ornate pattern as typical of the Victorian era.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/forged-brass-american-oak-bail-pull"
+        }
+      ],
+      "material": "Forged brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged brass",
+      "dimensions": "Back plate 2 x 4 3/8 in.; 3 in. center to center",
+      "price": "$17.99–$22.29",
+      "priceNote": "Price depends on the finish (antique or unlacquered brass).",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/forged-brass-american-oak-bail-pull",
+      "line": "An ornate Victorian bail pull for oak furniture.",
+      "why": "A decorated back plate and bail in forged brass, which the maker offers as typical of the Victorian era and recommends for china closets, chests and desk drawers.",
+      "facts": [
+        "Back plate 2 by 4 3/8 inches, wide enough to cover the marks of an older pull.",
+        "The maker recommends it for china closets, chests and desk drawers.",
+        "Comes in antique or unlacquered brass."
+      ],
+      "form": "The stamped-plate bail pull of late-Victorian oak furniture.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/forged-brass-american-oak-bail-pull",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D012",
+      "name": "Traditional Solid-Brass Cup Pull",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker lists its style as Colonial.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/traditional-solid-brass-cup-pull-3-inch-center-to-center"
+        },
+        {
+          "period": "arts-and-crafts",
+          "basis": "The maker says it is at home in Craftsman interiors.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/traditional-solid-brass-cup-pull-3-inch-center-to-center"
+        }
+      ],
+      "material": "Thick forged solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "1 3/16 x 3 7/16 in.; projects 13/16 in.; 3 in. center to center",
+      "price": "$39.99",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 3 to 6 business days to ship.",
+      "warranty": "2-year warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://www.houseofantiquehardware.com/traditional-solid-brass-cup-pull-3-inch-center-to-center",
+      "line": "A plain forged-brass cup pull with a rolled edge.",
+      "why": "A plain cup pull in thick forged brass with a smooth rolled edge. It is simple enough to sit in a Colonial or a Craftsman kitchen.",
+      "facts": [
+        "Projects 13/16 inch from the drawer front.",
+        "Comes with two lengths of mounting screw, so it fits most cabinet thicknesses.",
+        "Offered in nine finishes, including unlacquered brass."
+      ],
+      "form": "The rolled-edge cup pull, a traditional drawer pull.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/traditional-solid-brass-cup-pull-3-inch-center-to-center",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D031",
+      "name": "Scroll Rosette Mortise Lock Set with White Porcelain Door Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker describes the cast fleur-de-lis rosette as Victorian.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/scroll-rosette-mortise-lock-set-with-white-porcelain-door-knobs"
+        }
+      ],
+      "material": "Cast-brass rosettes, porcelain knobs and solid-brass lock trim",
+      "materialFamily": "other",
+      "materialBadge": "Cast brass & porcelain",
+      "solidReason": "The maker names cast brass for the rosettes, porcelain for the knobs and solid brass for the lock's face plate and interior components.",
+      "dimensions": "Knobs 2 3/8 in. diameter; rosettes 2 in. diameter; keyhole covers 1 7/8 x 1 1/8 in.; fits doors 1 3/8 to 2 in. thick",
+      "price": "$174.90–$184.90",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 2 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/scroll-rosette-mortise-lock-set-with-white-porcelain-door-knobs",
+      "line": "Cast fleur-de-lis rosettes with white porcelain knobs.",
+      "why": "This Victorian mortise set puts a cast-brass fleur-de-lis around each white porcelain knob and includes matching ornate keyhole covers.",
+      "facts": [
+        "Each scroll-pattern rosette is 2 inches across, paired with a 2 3/8-inch porcelain knob.",
+        "The separate decorative keyhole covers measure 1 7/8 by 1 1/8 inches."
+      ],
+      "form": "A separate scroll rosette and keyhole cover frame the porcelain knob and mortise lock.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/scroll-rosette-mortise-lock-set-with-white-porcelain-door-knobs",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D033",
+      "name": "Ovolo Door Set with Matching Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker dates the antique neoclassical original to about 1900, within the site's Victorian period range.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/ovolo-door-set-with-matching-knobs"
+        }
+      ],
+      "material": "Forged solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged solid brass",
+      "dimensions": "Knobs 2 1/4 in. diameter; plates 7 1/8 x 2 5/8 in.; fits doors 1 3/8 to 1 3/4 in. thick",
+      "price": "$166.90–$267.90",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/ovolo-door-set-with-matching-knobs",
+      "line": "Matching egg-and-dart borders on the knob and long plate.",
+      "why": "The Ovolo set copies a circa-1900 neoclassical design, with an egg-and-dart border on both the long plate and the round knob.",
+      "facts": [
+        "The maker dates the original Ovolo pattern to around 1900.",
+        "The egg-and-dart molding is forged into the face of the 2 1/4-inch knob as well as the plate."
+      ],
+      "form": "A matched egg-and-dart knob and long plate forged from solid brass.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/ovolo-door-set-with-matching-knobs",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "name": "Pasadena Door Set with Mission Knobs",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "The maker calls this a classic Arts & Crafts reproduction for Craftsman houses and bungalows.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs"
+        }
+      ],
+      "material": "Forged brass",
+      "materialFamily": "brass",
+      "materialBadge": "Forged brass",
+      "dimensions": "Knobs 2¼ in. diameter; plates 6¾ in. high × 3 in. wide; standard door thickness 1⅜ to 1¾ in.",
+      "price": "$164.90–$263.90",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs",
+      "line": "Mission knobs on hand-hammered Pasadena backplates.",
+      "why": "This Craftsman interior set places plain Mission knobs on hand-hammered Arts & Crafts backplates. The plates are three inches wide.",
+      "facts": [
+        "The Pasadena backplates measure 6¾ by 3 inches.",
+        "The ⅞-inch latch case uses a 2¼-by-1-inch faceplate.",
+        "The maker lists a standard door-thickness range of 1⅜ to 1¾ inches."
+      ],
+      "form": "A simple round Mission knob on a broad hand-hammered backplate.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/pasadena-door-set-with-mission-knobs",
+          "label": "House of Antique Hardware product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D098"
+    },
+    {
+      "id": "D105",
+      "name": "Mission-Style Vertical Cabinet Ring Pull in Unlacquered Brass",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "The product description specifies Mission and Arts and Crafts cabinets and furniture.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass"
+        }
+      ],
+      "material": "Solid brass with an unlacquered finish",
+      "materialFamily": "brass",
+      "materialBadge": "Unlacquered solid brass",
+      "dimensions": "3 1/2 in. high × 1 in. wide; 1/2 in. projection",
+      "price": "$14.09",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass",
+      "line": "A narrow ring pull for a tall cabinet stile.",
+      "why": "This solid-brass Mission ring pull has a one-inch-wide vertical plate for a narrow cabinet stile.",
+      "facts": [
+        "A 1 1/4-inch ring hangs from the vertical plate.",
+        "The through-mount uses a one-inch machine screw and four nails."
+      ],
+      "form": "A narrow vertical plate carries a hanging ring.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/mission-style-vertical-cabinet-ring-pull-in-unlacquered-brass",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D106",
+      "name": "3-Inch Arts & Crafts Ball-Tipped Door Hinge",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hinges",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "The maker describes the hammered, ball-tipped casting as Craftsman design.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge"
+        }
+      ],
+      "material": "Cast brass with an oil-rubbed bronze finish",
+      "materialFamily": "brass",
+      "materialBadge": "Cast brass",
+      "dimensions": "3 × 3 in. excluding tips; 4 5/16 in. overall; 1/8 in. leaf thickness",
+      "price": "$29.59",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge",
+      "line": "A hammered cast-brass hinge with ball finials.",
+      "why": "This Craftsman hinge pairs a hammered cast-brass surface with ball finials that extend its three-inch body to 4 5/16 inches.",
+      "facts": [
+        "The knuckle is 7/16 inch in diameter.",
+        "Each leaf is 1 1/4 inches wide."
+      ],
+      "form": "A ball finial caps each end of the knuckle.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/3-inch-arts-and-crafts-ball-tipped-door-hinge",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D109",
+      "name": "Rough Iron 6 3/4-Inch Bean Rim-Latch Set",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker calls its bean-tip handle an Early American style for Colonial houses.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron"
+        }
+      ],
+      "material": "Forged iron, phosphate-treated and lacquered",
+      "materialFamily": "forged",
+      "materialBadge": "Forged iron",
+      "dimensions": "Handle 6 3/4 × 2 1/8 in.; projection 1 5/8 in.; fits 7/8 to 1 3/4 in. doors",
+      "price": "$35.99",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron",
+      "line": "A reversible bean-tip latch with a privacy lock.",
+      "why": "This Colonial-style bean rim-latch set fits left- or right-handed interior doors as thin as 7/8 inch.",
+      "facts": [
+        "The set includes a privacy lock and mounting hardware.",
+        "The pull is suitable for inswing and outswing applications, including a reverse-bevel setup."
+      ],
+      "form": "A bean-tip pull operates a surface-mounted rim latch.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/rim-latch-lock-bean-iron",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09",
+      "madeIn": "USA"
+    },
+    {
+      "id": "D112",
+      "name": "Rough Forged Iron Strap Door Hinge with Heart Design",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hinges",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker describes this heart-tip strap hinge as Colonial American in character and lists it in its Plymouth collection.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart"
+        }
+      ],
+      "material": "Forged iron, phosphate-treated and lacquered",
+      "materialFamily": "forged",
+      "materialBadge": "Forged iron",
+      "dimensions": "9, 13, 17 or 20 1/2 in. strap measured from tip to knuckle center",
+      "price": "$23.29–$49.99",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+      "line": "A heart-tip strap hinge with a reversible pad.",
+      "why": "This Colonial-style iron strap hinge has a loose pin and reversible pad for either full- or half-surface mounting.",
+      "facts": [
+        "The 9- and 13-inch sizes have a 3 1/8 by 1 3/8-inch pad.",
+        "The maker rates three of the 17- or 20 1/2-inch hinges for a door up to 175 pounds and 36 inches wide."
+      ],
+      "form": "A heart tip finishes a working surface strap.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/black-iron-door-hinges-strap-heart",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D113",
+      "name": "Forged Iron Surface Door Bolt with Rolled Handle",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker describes the rolled-handle bolt as suited to Colonial houses and includes it in its Plymouth collection.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled"
+        }
+      ],
+      "material": "Forged iron with smooth black finish",
+      "materialFamily": "forged",
+      "materialBadge": "Forged iron",
+      "dimensions": "Nominal 3 1/4, 5 or 6 7/8 in. bolt length; 3/4, 1 1/2 or 1 5/8 in. throw, respectively",
+      "price": "$48.99–$70.95",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale; the maker quotes 1 to 3 business days to ship.",
+      "productUrl": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled",
+      "line": "A rolled-handle bolt with three strike options.",
+      "why": "This Colonial-style surface bolt comes with mortise, rim and surface strikes so the keeper can match the mounting position.",
+      "facts": [
+        "The nominal five-inch bolt has a 1 1/2-inch throw and a four-inch backplate.",
+        "The maker gives a length range for each size because the rolled handle varies with hand forging."
+      ],
+      "form": "A rolled iron grip operates a sliding surface bolt.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/antique-flush-bolt-forged-iron-curled",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    }
+  ],
+  "changes": [
+    {
+      "id": "D001",
+      "what": "availability: page now shows \"Sold Out\" beside the price (was \"Listed in stock; the maker quotes 3 to 6 business days to ship.\"); flag \"Sold out at the retailer\" and worthKnowing added"
+    },
+    {
+      "id": "D002",
+      "what": "availabilityNote \"Listed in stock; the maker quotes 2 to 3 business days to ship.\" → \"Listed for sale with Add to Cart; the maker quotes 2 to 3 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D003",
+      "what": "availabilityNote \"Listed in stock; the maker quotes 3 to 6 business days to ship.\" → \"Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D004",
+      "what": "availabilityNote \"Listed in stock for some functions; the maker quotes 5 to 7 business days to ship.\" → \"Listed for sale with Add to Cart; the maker quotes 5 to 7 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D005",
+      "what": "price $1,085 → $1,085.00 (formatting as displayed; amount unchanged)"
+    },
+    {
+      "id": "D005",
+      "what": "availability: page now shows \"Sold Out\" beside the price (was \"Listed in stock; the maker quotes 3 to 6 business days to ship.\"); flag \"Sold out at the retailer\" and worthKnowing added"
+    },
+    {
+      "id": "D006",
+      "what": "availability: page now shows \"Sold Out\" beside the price (was \"Listed in stock; the maker quotes 3 to 6 business days to ship.\"); flag \"Sold out at the retailer\" and worthKnowing added"
+    },
+    {
+      "id": "D007",
+      "what": "availabilityNote \"Listed in stock; the maker quotes 3 to 6 business days to ship.\" → \"Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D010",
+      "what": "availability: page now shows \"Sold Out\" beside the price (was \"Listed for sale; the maker quotes 1 to 2 business days to ship.\"); flag \"Sold out at the retailer\" and worthKnowing added"
+    },
+    {
+      "id": "D011",
+      "what": "availabilityNote \"Listed for sale on the maker's site.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    },
+    {
+      "id": "D031",
+      "what": "availabilityNote \"Listed in stock on the maker's product page.\" → \"Listed for sale with Add to Cart; the maker quotes 2 to 3 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D033",
+      "what": "availabilityNote \"Listed in stock on the maker's product page.\" → \"Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D098",
+      "what": "availabilityNote \"Listed in stock with function and finish selection; the displayed range covers those options.\" → \"Listed for sale with Add to Cart; the maker quotes 3 to 6 business days to ship.\" (dropped \"in stock\": the page shows no stock status and the store data lists every option at zero stock)"
+    },
+    {
+      "id": "D105",
+      "what": "availabilityNote \"The maker lists this piece for sale.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    },
+    {
+      "id": "D106",
+      "what": "availabilityNote \"The maker lists this piece for sale.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    },
+    {
+      "id": "D109",
+      "what": "availabilityNote \"The maker lists this piece for sale.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    },
+    {
+      "id": "D112",
+      "what": "availabilityNote \"The maker lists this piece for sale.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    },
+    {
+      "id": "D113",
+      "what": "availabilityNote \"The maker lists this piece for sale.\" → \"Listed for sale; the maker quotes 1 to 3 business days to ship.\" (added the ship time the page quotes)"
+    }
+  ],
+  "notes": [
+    "All 19 product pages returned HTTP 200 at the same URL on Dec 11, 2026; none redirected, none is discontinued, and no price changed. Sources re-opened per record: the productUrl (rendered page) plus the store's item API (https://www.houseofantiquehardware.com/api/items?url=<slug>&fieldset=details) for every option's price and stock. Warranty pages were not re-opened; the 2-year warranty on D001–D012 is still printed on each product page.",
+    "Sold out: D001, D005, D006 and D010 show \"Sold Out\" beside the price, while Add to Cart, the quoted ship time and the schema.org availability (InStock) remain. I followed today's D177 precedent (in-production, flag \"Sold out at the retailer\", worthKnowing). docs/directory.md says to remove a sold-out piece from its lists. These ids appear in bifl.ts and bifl-kitchen-hardware.ts (D001), bifl-period-hardware.ts (D005, D006) and bifl-more.ts (D010). The integrator decides; I edited no list.",
+    "Same underlying stock state, no visible label: D002, D003, D004, D007, D031, D033 and D098 have zero stock in every option in the store data (isinstock false, backorderable, mostly drop-ship). Their pages show a price range with Add to Cart and no \"Sold Out\" label, probably because the label only appears with a single price. Choosing an option may show it. I did not test that, so these stay unflagged, with \"in stock\" removed from availabilityNote.",
+    "Per-finish stock (store data, not shown until an option is chosen): D009 Unlacquered Brass in stock, Antique Brass at zero with a vendor ETA of 1/5/2027, and the page's schema markup says OutOfStock. D012 has stock only in Antique Brass (the other 8 finishes are at zero, drop-ship 3–6 days). D112 has stock in the 13\" and 20 1/2\" sizes only. D113's 5\" size is at zero. None of these pages shows Sold Out by default.",
+    "D005 price is unchanged; it is now written as the page shows it, \"$1,085.00\" (was \"$1,085\").",
+    "D006's page spells the pattern \"Bastille\", while D005's page says \"Bastile\". The D006 record doesn't use the name, so nothing changed.",
+    "Facts, dimensions, made-in (D109 USA) and periods were checked against today's descriptions. All still match, and none was changed."
+  ]
+}
