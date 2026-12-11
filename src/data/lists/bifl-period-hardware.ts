@@ -510,4 +510,186 @@ const mortiseLockSets: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [craftsmanDoorHardware, colonialDoorHardware, mortiseLockSets];
+const antiqueFurniturePulls: PieceListPage = {
+  slug: "antique-furniture-drawer-pulls",
+  type: "bifl",
+  group: "hardware",
+  title: "Drawer pulls for antique furniture, by period, ranked",
+  metaTitle: "Reproduction drawer pulls for antique furniture (2026)",
+  shortTitle: "Antique furniture pulls",
+  kicker: "Buy it for life · Furniture",
+  description:
+    "Reproduction drawer pulls for antique furniture: 18th-century bails, Hepplewhite copies, Victorian and Eastlake bails, Colonial Revival and Art Deco, ranked.",
+  question: "Where can I find reproduction drawer pulls for antique furniture?",
+  answer:
+    "Match the period first, then the screw holes. For late-18th-century pieces, House of Antique Hardware's swan-neck bail on ringed rosettes ($19.09–$24.89) reproduces a Colonial pattern in cast solid brass, with a 2-year warranty, and Horton Brasses' Londonderry line casts exact copies of Hepplewhite originals to order. For Victorian furniture, the forged-brass American Oak bail ($17.99–$22.29) and a Windsor bin pull from about 1885 ($13.39) fit 3- and 3⅜-inch centers.",
+  method:
+    "Every pull here copies a dated original or is sold by its maker for a period of furniture; the basis is on each piece page. Ranked within each period by our five tests, then the maker's guarantee. Horton's Londonderry copies rank lower only because Horton doesn't name the metal; for a Federal piece they're the closest copies here.",
+  sections: [
+    {
+      id: "eighteenth-century",
+      heading: "Late 18th century and Federal",
+      picks: [
+        {
+          id: "D009",
+          label: "The swan-neck bail",
+          verdict:
+            "A smooth swan-neck bail on double-ringed round rosettes 1 inch wide, reproduced from a late-18th-century pattern in cast solid brass, on 3-inch centers. Unlacquered, to darken with use, or antique brass. $19.09 to $24.89, with a 2-year warranty.",
+          chooseIf: "you're replacing lost pulls on an 18th-century chest",
+        },
+        {
+          id: "D118",
+          label: "For a secretary",
+          verdict:
+            "A key-bow pull on a pierced plate 6 3/4 inches tall, in lacquered solid brass, of the kind the maker traces to Federal secretaries and breakfronts. It mounts from the rear with a machine screw. $23.09.",
+        },
+        {
+          id: "D030",
+          label: "An exact Hepplewhite copy",
+          verdict:
+            "A copy of a specific Hepplewhite-period pull, not a generic shape, cast to order in 4 to 6 weeks and finished in fumed antique, for restoring Federal furniture. Horton doesn't name the metal. $64.18 each.",
+        },
+        {
+          id: "D055",
+          label: "The small ring pull",
+          verdict:
+            "A 1 1/16-inch lost-wax cast ring copied from a late-18th-century pull, down to its engraved tool marks, on a cast brass post that fastens through the drawer front with a nut. Made to order; Horton doesn't name the ring's alloy. $47.93 each.",
+        },
+      ],
+    },
+    {
+      id: "victorian",
+      heading: "Victorian and Eastlake",
+      picks: [
+        {
+          id: "D011",
+          label: "The decorated bail",
+          verdict:
+            "A decorated back plate 2 by 4 3/8 inches, wide enough to cover the marks of an older pull, with a bail in forged brass on 3-inch centers. The maker offers it as typical of the Victorian era for china closets, chests and desk drawers. $17.99 to $22.29, with a 2-year warranty.",
+          chooseIf: "the old pulls left marks you'd like to hide",
+        },
+        {
+          id: "D092",
+          label: "An 1885 bin pull",
+          verdict:
+            "A cast-brass bin pull reproducing Reading Hardware's Windsor pattern, an Aesthetic Movement design introduced around 1885, on 3⅜-inch centers. $13.39.",
+        },
+        {
+          id: "D035",
+          label: "The crown bail",
+          verdict: "An open crown pattern cast in solid brass, sized for furniture drawers drilled on 3-inch centers. $13.09 to $18.49.",
+        },
+        {
+          id: "D036",
+          label: "The scroll bail",
+          verdict: "A wide late-Victorian scroll plate with a cast brass handle, polished and unlacquered, on 3-inch centers. $16.89.",
+        },
+        {
+          id: "D034",
+          label: "Eastlake",
+          verdict: "An Eastlake bail for 2 1/2-inch hole spacing: a geometric stamped-brass plate with a cast handle. $15.59.",
+        },
+      ],
+    },
+    {
+      id: "twentieth-century",
+      heading: "Colonial Revival and Art Deco",
+      picks: [
+        {
+          id: "D125",
+          label: "Colonial Revival",
+          verdict:
+            "A 3-inch Colonial Revival pull on one mounting post behind the center rosette, with a cast brass handle on a stamped brass oval plate. $14.19.",
+        },
+        {
+          id: "D130",
+          label: "Art Deco",
+          verdict:
+            "A stepped solid-brass pull recast from a vintage Art Deco original of the kind used on 1930s cabinets, on 4-inch centers; it mounts across a drawer or upright on a door. $21.59.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "centers",
+    heading: "Period and screw spacing",
+    intro: "Measure your drawer's holes center to center before you order.",
+    columns: ["Pull", "Period", "Fixing"],
+    rows: [
+      ["[Swan-neck bail](/pieces/house-of-antique-hardware-swan-neck-bail-pull-with-ringed-round-rosettes)", "Late 18th century", "3 in. centers"],
+      ["[Key-bow pull](/pieces/house-of-antique-hardware-federal-style-key-bow-pull-with-pierced-back-plate)", "Federal", "One rear machine screw"],
+      ["[Hepplewhite pull](/pieces/horton-brasses-ld-hp-9-hepplewhite-pull)", "Federal (Hepplewhite)", "3 1/8 in. pull"],
+      ["[Hepplewhite ring pull](/pieces/horton-brasses-ld-hp-73-small-hepplewhite-ring-pull)", "Late 18th century", "One post and nut"],
+      ["[American Oak bail](/pieces/house-of-antique-hardware-american-oak-bail-pull)", "Victorian", "3 in. centers"],
+      ["[Windsor bin pull](/pieces/house-of-antique-hardware-solid-brass-windsor-bin-pull-with-3-3-8-inch-centers)", "About 1885", "3⅜ in. centers"],
+      ["[Crown bail](/pieces/house-of-antique-hardware-victorian-style-crown-brass-bail-pull)", "Victorian", "3 in. centers"],
+      ["[Scroll bail](/pieces/house-of-antique-hardware-late-victorian-scroll-bail-pull-3-inch-centers)", "Late Victorian", "3 in. centers"],
+      ["[Eastlake bail](/pieces/house-of-antique-hardware-eastlake-style-brass-bail-pull-2-1-2-inch-centers)", "Victorian (Eastlake)", "2 1/2 in. centers"],
+      ["[Colonial Revival pull](/pieces/house-of-antique-hardware-large-colonial-revival-single-post-pull)", "Colonial Revival", "One post"],
+      ["[Art Deco pull](/pieces/house-of-antique-hardware-large-art-deco-pull-4-inch-centers)", "1930s", "4 in. centers"],
+    ],
+    note: "The basis for each period claim, with its source, is on the piece page.",
+  },
+  guide: [
+    {
+      id: "holes",
+      heading: "Start from the old holes",
+      blocks: [
+        {
+          type: "p",
+          text: "On old furniture the screw holes and the shadow of the original backplate show what was there. A replacement that uses the same holes avoids drilling new ones, so measure center to center before you order: most pulls here are on 3-inch centers, the Eastlake bail on 2 1/2 and the Windsor on 3⅜. A wide backplate, like the American Oak bail's, can cover the marks of an older pull. Our period guides on [Victorian](/guides/victorian-kitchen-cabinet-pulls), [Colonial](/guides/colonial-kitchen-cabinet-pulls) and [Federal](/guides/federal-kitchen-cabinet-pulls) pulls show what each era used.",
+        },
+      ],
+    },
+    {
+      id: "originals",
+      heading: "Keep what survives",
+      blocks: [
+        {
+          type: "p",
+          text: "If some original pulls remain, clean and keep them, and use reproductions where pieces are missing. [How to clean brass hardware](/care/clean-brass-door-hardware) works for furniture brasses too, and [getting paint off old hardware](/care/strip-paint-from-old-hardware) covers pulls buried under paint.",
+        },
+      ],
+    },
+    {
+      id: "finish",
+      heading: "Bright or dark",
+      blocks: [
+        {
+          type: "p",
+          text: "Unlacquered and hand-antiqued brass darkens with handling, which suits an old piece; lacquered brass stays bright until the coat wears. [Lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weighs the two. For kitchen cabinets rather than furniture, see our [solid brass cabinet hardware](/buy-it-for-life/solid-brass-cabinet-hardware) ranking.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "How do I choose drawer pulls for antique furniture?",
+      answer:
+        "Start with the piece's period, then match the old screw holes. The pulls here are grouped by period, and the table gives each one's spacing.",
+    },
+    {
+      question: "Who makes reproduction furniture hardware?",
+      answer:
+        "Among the pieces we've checked: House of Antique Hardware, and Horton Brasses, whose Londonderry line casts copies of period originals to order.",
+    },
+    {
+      question: "Are reproduction drawer pulls solid brass?",
+      answer:
+        "Most here are cast or forged brass; the Eastlake and Colonial Revival pulls pair a cast handle with a stamped brass plate. Horton doesn't name the metal of its Londonderry castings.",
+    },
+    {
+      question: "Where can I buy them?",
+      answer:
+        "Every pull here links to its maker: House of Antique Hardware and Horton Brasses. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["clean-brass-door-hardware", "brass-and-bronze", "strip-paint-from-old-hardware"],
+  image: "detail-dovetail",
+  motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [craftsmanDoorHardware, colonialDoorHardware, mortiseLockSets, antiqueFurniturePulls];

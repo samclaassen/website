@@ -21,6 +21,7 @@ import { sitePhoto } from "@/lib/site-images";
 import { COMPARISONS, comparePath } from "@/lib/compare";
 import { AtAGlance } from "./AtAGlance";
 import { ComparisonTable } from "./ComparisonTable";
+import { OrderByTable } from "./OrderByTable";
 import { ListEntry } from "./ListEntry";
 import { ListVisual } from "./ListVisual";
 
@@ -196,6 +197,12 @@ export function ListPageView({ list }: { list: PieceListPage }) {
             </section>
           ))}
         </div>
+
+        {!ranked && (
+          <div className="wrap max-w-[760px] pt-4">
+            <OrderByTable retailers={[...new Set(picks.map((pk) => pk.piece.retailer))]} />
+          </div>
+        )}
 
         {list.comparison && (
           <div className="wrap max-w-[1040px] pt-10">

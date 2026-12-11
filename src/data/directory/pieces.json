@@ -1402,10 +1402,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-hp-9-3-1-8-hepplewhite-pull/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=ld-hp-9-3-1-8-hepplewhite-pull",
+        "label": "Horton Brasses store data (price and stock)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-02"
   },
   {
@@ -2440,10 +2445,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-hepplewhite/ld-mto-hp-73-hepplewhite-pull/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=ld-mto-hp-73-hepplewhite-pull",
+        "label": "Horton Brasses store data (price and stock)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-11",
     "addedAt": "2026-12-04"
   },
   {

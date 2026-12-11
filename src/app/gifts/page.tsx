@@ -3,6 +3,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { SubscribeSection } from "@/components/ui/Subscribe";
 import { ListCard } from "@/components/lists/ListCard";
+import { OrderByTable } from "@/components/lists/OrderByTable";
 import { Inline } from "@/components/guides/Inline";
 import { GIFT_HUB } from "@/data/lists/hubs";
 import { breadcrumbJsonLd, faqJsonLd, generatePageMetadata, itemListJsonLd, webPageJsonLd } from "@/lib/seo";
@@ -67,6 +68,7 @@ export default function GiftsPage() {
             last checked its price and availability; check the retailer for the price on the day. We may earn a
             commission from some links; it never decides what&apos;s included.
           </p>
+          <OrderByTable />
         </section>
 
         <section id="questions" className="mt-16" aria-labelledby="questions-heading">
