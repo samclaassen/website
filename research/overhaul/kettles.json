@@ -1,0 +1,299 @@
+{
+  "slice": "kettles",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "NEW-KT-01",
+      "name": "Simplex Kensington No.1",
+      "maker": "Newey & Bloomer",
+      "makerBase": "England",
+      "retailer": "Newey & Bloomer",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "kettles",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Solid copper body with a tin-lined interior, solid brass nuts and handle brackets, and a hand-turned beechwood handle",
+      "materialFamily": "copper",
+      "materialBadge": "Tin-lined solid copper",
+      "tinned": true,
+      "dimensions": "1.7 liters (1.9 quarts); 10 in. wide × 8 in. deep × 9 in. high",
+      "price": "$329.95",
+      "priceNote": "Price shown on Newey & Bloomer's store. The maker warns US buyers to expect about 45% in duties and taxes on delivery, after a 50% US tariff on copper products.",
+      "availability": "made-to-order",
+      "availabilityNote": "Made to order; Newey & Bloomer asks buyers to allow 3–4 weeks for dispatch.",
+      "madeIn": "Made in England",
+      "warranty": "12-month warranty",
+      "warrantyStatus": "partial",
+      "productUrl": "https://neweybloomer.com/products/the-kensington-no-1",
+      "line": "A tin-lined copper kettle that whistles through its lid.",
+      "why": "Newey & Bloomer first made the Kensington Simplex kettle in 1903 and still hand-spins each one in Birmingham, England. The body is solid copper with a tin lining, and the whistle sits in the lid.",
+      "facts": [
+        "Newey & Bloomer says each Kensington kettle takes over a month to make.",
+        "The maker lists it for gas and electric stoves; it needs an adapter on an induction hob.",
+        "The maker's care notes say to keep the water level just below the centre seam.",
+        "Holds 1.7 liters (1.9 quarts)."
+      ],
+      "form": "A flat-bottomed, seamed copper kettle with a bird's-mouth spout and a whistle in the lid.",
+      "sources": [
+        {
+          "url": "https://neweybloomer.com/products/the-kensington-no-1",
+          "label": "Newey & Bloomer product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://neweybloomer.com/products/the-kensington-no-1.js",
+          "label": "Newey & Bloomer price and availability data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://neweybloomer.com/pages/delivery",
+          "label": "Newey & Bloomer delivery page (US duties notice)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://neweybloomer.com/cart.js",
+          "label": "Newey & Bloomer cart data (store currency USD)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-KT-02",
+      "name": "1 qt Round Tea Kettle",
+      "maker": "Staub",
+      "makerBase": "France",
+      "retailer": "Staub",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "kettles",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Enameled cast iron with a black matte enamel interior and stainless-steel handles",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "1 qt capacity",
+      "price": "$249.99",
+      "availability": "in-production",
+      "availabilityNote": "Staub lists the Dark Blue kettle in stock at $249.99; some other colors show as out of stock or not orderable.",
+      "madeIn": "Made in France",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "productUrl": "https://www.staub.com/us/product/cast-iron-1-qt-round-tea-kettle-dark-blue/40510-618-0.html",
+      "line": "An enameled cast-iron kettle with a tea infuser in the lid.",
+      "why": "Staub's 1-quart tea kettle is enameled cast iron with a textured black matte interior. Its heavy lid holds an infuser for loose-leaf tea.",
+      "facts": [
+        "The heavyweight lid has an integrated infuser for loose-leaf tea.",
+        "The smooth enamel bottom works on all stovetops, including induction.",
+        "Staub lists the tea kettle as dishwasher safe."
+      ],
+      "form": "A round, lidded cast-iron kettle with stainless-steel handles.",
+      "sources": [
+        {
+          "url": "https://www.staub.com/us/product/cast-iron-1-qt-round-tea-kettle-dark-blue/40510-618-0.html",
+          "label": "Staub Dark Blue product page, price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.zwilling.com/us/staub/cast-iron/tea-kettles/",
+          "label": "Staub US tea kettle listing (stock by color)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.staub.com/us/warranty-information.html",
+          "label": "Staub limited lifetime warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-KT-03",
+      "name": "9093 Kettle",
+      "maker": "Alessi",
+      "makerBase": "Italy",
+      "retailer": "Alessi",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "kettles",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Mirror-polished 18/10 stainless steel with a magnetic steel bottom; handle and bird-shaped whistle in PA (polyamide)",
+      "materialFamily": "other",
+      "solidReason": "The body is 18/10 stainless steel with a magnetic steel base; the handle and bird whistle are PA plastic.",
+      "materialBadge": "18/10 stainless steel",
+      "dimensions": "200 cl (67.6 fl oz) capacity; 8.86 in. high × 8.66 in. diameter",
+      "price": "$350.00",
+      "availability": "in-production",
+      "availabilityNote": "Alessi's US store lists the 9093 at $350.00, and its product data shows light blue, white and black as available.",
+      "madeIn": "Made in Italy",
+      "productUrl": "https://us.alessi.com/products/9093-kettle",
+      "line": "Michael Graves's 1985 stainless kettle with a bird whistle.",
+      "why": "Michael Graves designed the 9093 for Alessi, which lists 1985 as its first year of production. It is mirror-polished 18/10 stainless steel, and a small bird whistle sings when the water boils.",
+      "facts": [
+        "Alessi lists 1985 as the year production of the 9093 started.",
+        "The magnetic steel bottom makes it suitable for induction cooking.",
+        "A smaller version, the 9093/1, holds 100 cl (33.8 fl oz) and is listed at $300.00."
+      ],
+      "form": "A mirror-polished kettle with a bird-shaped whistle, made since 1985.",
+      "sources": [
+        {
+          "url": "https://us.alessi.com/products/9093-kettle",
+          "label": "Alessi US product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://us.alessi.com/products/9093-kettle.js",
+          "label": "Alessi price, colors and availability data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://us.alessi.com/products/9093-1-kettle.js",
+          "label": "Alessi 9093/1 price and capacity data",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-KT-04",
+      "name": "Kettle K-008",
+      "maker": "Kaico",
+      "makerBase": "Japan",
+      "retailer": "Nalata Nalata",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "kettles",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Porcelain enamel on steel, with a maple and beech handle and lid knob and 18-8 stainless-steel parts",
+      "materialFamily": "other",
+      "solidReason": "The body is enamel on 1 mm steel; the handle and knob are maple and beech with 18-8 stainless steel.",
+      "materialBadge": "Enamel on steel",
+      "dimensions": "1.45 L full capacity; 220 × 155 × 195 mm (Kaico's figures)",
+      "price": "$190",
+      "priceNote": "Nalata Nalata's price. Kaico's own site lists the K-008 at ¥15,400 including tax but has no online checkout.",
+      "availability": "in-production",
+      "availabilityNote": "Nalata Nalata's product data lists it as available; Kaico's site lists the K-008 as a current model.",
+      "madeIn": "Made in Japan",
+      "productUrl": "https://shop.nalatanalata.com/products/kaico-tea-kettle",
+      "line": "A wide-based enamel kettle from Japan with a wooden handle.",
+      "why": "Kaico's kettle, designed by Makoto Koizumi, is enamel on 1 mm steel with a wide base to take heat. Its handle is natural wood around stainless steel, so it stays cooler to the touch.",
+      "facts": [
+        "Kaico lists the steel body as 1 mm thick.",
+        "Kaico lists it for direct flame and induction (IH).",
+        "Kaico's manual says the handle can't be replaced, but the maker now takes handle-replacement repairs for scorched or damaged handles, at the owner's cost."
+      ],
+      "form": "A wide-based enamel kettle with a wooden handle and knob.",
+      "sources": [
+        {
+          "url": "https://shop.nalatanalata.com/products/kaico-tea-kettle",
+          "label": "Nalata Nalata product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://shop.nalatanalata.com/products/kaico-tea-kettle.js",
+          "label": "Nalata Nalata price and availability data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://kaico.jp/%E3%82%B1%E3%83%88%E3%83%AB/?lang=ja",
+          "label": "Kaico kettle page (model, price, dimensions, materials, handle repair)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://kaico.jp/",
+          "label": "Kaico home page (designer)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-KT-05",
+      "name": "Enamel-on-Steel Anniversary Teakettle (2 Qt.)",
+      "maker": "Chantal",
+      "retailer": "Chantal",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "kettles",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "High-tensile carbon steel with a boiler-enamel interior and a triple-coated enamel exterior",
+      "materialFamily": "other",
+      "solidReason": "Enamel on a seamless one-piece carbon-steel body.",
+      "materialBadge": "Enamel on steel",
+      "dimensions": "2 qt capacity; 6.25 in. exterior base diameter; 3 lb",
+      "price": "$68.00",
+      "availability": "in-production",
+      "availabilityNote": "Chantal lists Tidal Teal in stock at $68.00; Chili Red and Canary Yellow show as out of stock.",
+      "worthKnowing": "Chantal notes it may need hand protection on a gas or professional stove.",
+      "productUrl": "https://www.chantal.com/products/eos-anniversary-teakettle",
+      "line": "A 2-quart enamel-on-steel whistling kettle, sold direct.",
+      "why": "Chantal's Anniversary teakettle is a seamless one-piece carbon-steel body with enamel inside and out. It holds 2 quarts and has a wide, flat bottom.",
+      "facts": [
+        "The body is high-tensile carbon steel in a seamless one-piece design.",
+        "Chantal says the interior is boiler enamel from a US porcelain enamel supplier.",
+        "The exterior enamel is triple-coated and fired at high temperatures.",
+        "It weighs 3 lb and measures 6.25 inches across the base."
+      ],
+      "form": "A flat-bottomed, seamless whistling kettle with a press-gate spout.",
+      "sources": [
+        {
+          "url": "https://www.chantal.com/products/eos-anniversary-teakettle",
+          "label": "Chantal product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.chantal.com/products/eos-anniversary-teakettle.js",
+          "label": "Chantal price and availability data by color",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    }
+  ],
+  "skipped": [
+    {
+      "ref": "Mauviel 1830 Copper Tea Kettle from the TABLE collection, 3.6-Qt ($570.00)",
+      "reason": "Out of stock at the maker: Mauviel USA's product data (https://mauviel-usa.com/products/mauviel-copper-kettle-from-the-table-collection-3-2-qt.js) shows available: false."
+    },
+    {
+      "ref": "Mauviel 1830 Stainless Steel Tea Kettle from the TABLE collection ($510.00)",
+      "reason": "Conflicting stock: the product page shows 'Unavailable' while the product data says available. It also has a stainless-steel interior, so it adds nothing over the Alessi stainless pick."
+    },
+    {
+      "ref": "Le Creuset Classic Whistling Kettle ($104.00–$140.00)",
+      "reason": "The maker's page and product data give no capacity or dimensions (a required field). They do state enamel on steel, country of origin Thailand and a 5-year warranty."
+    },
+    {
+      "ref": "Duparquet copper tea kettle",
+      "reason": "Duparquet's product list has no kettle."
+    },
+    {
+      "ref": "Oigen Nanbu Tetsubin kettle Jiyu (Akazuki, $302.95)",
+      "reason": "No maker page: Akazuki's product page never names Oigen (it only sits in Akazuki's Oigen collection), and no Oigen page was opened. Also bare cast iron, like D049."
+    }
+  ],
+  "notes": [
+    "Spread: solid copper (Simplex), enameled cast iron (Staub), stainless (Alessi 9093), enamel on steel (Kaico, Chantal). No new bare-cast-iron kettle; D049 already covers that.",
+    "Le Creuset's kettles are enamel on steel, not enameled cast iron, and its Classic Whistling Kettle is skipped for missing dimensions. Staub is the only enameled-cast-iron stovetop kettle found sold direct.",
+    "Simplex (NEW-KT-01): the store shows $329.95, and its cart data (https://neweybloomer.com/cart.js) reported USD for this check. Newey & Bloomer is a UK seller and may set the currency by visitor location. The delivery page warns US buyers of about 45% in duties and taxes. 12-month warranty, so `partial`.",
+    "Kaico (NEW-KT-04): Kaico's site lists the price (¥15,400) but has no checkout, so the record uses retailer Nalata Nalata ($190, available). The dimensions conflict: Kaico gives 220 × 155 × 195 mm and Nalata gives 197 × 171 × 127 mm (7.75 × 6.75 × 5 in). The record uses Kaico's figures. 'Made in Japan' and the 2006 Good Design Award come only from Nalata; the award is left out of the facts.",
+    "Chantal (NEW-KT-05): warranty left out. Chantal's general enamel-on-steel teakettle warranty PDF (https://s3.amazonaws.com/busites_www/chantal/old_store/files/downloads/warranty/0916_EOSTeakettle_Warranty.pdf) covers only the whistle, lid and handle for one year, and Chantal doesn't tie it to the Anniversary model. No made-in claim on the page. One on-page customer review reports rim rust within a year. It is the weakest 'buy once' case here, so the integrator may drop it.",
+    "Alessi (NEW-KT-03): no warranty page checked, so warranty is left out. The page has a hidden 'notify me when back in stock' form, but the product data and Add to Cart show all three colors available.",
+    "Staub (NEW-KT-02): the product page says 'Lifetime warranty' and the warranty page calls it a 'Limited Lifetime Warranty'; the record uses the warranty page's wording. Staub gives no dimensions beyond the 1-quart capacity.",
+    "Possible replacements if one record drops: Simplex Buckingham No.1 ($379.95, coiled base for gas) or the Alessi 9093/1 ($300.00, 100 cl)."
+  ]
+}
