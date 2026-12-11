@@ -14,7 +14,7 @@ export const brassAndBronze: CareGuide = {
   motif: "brass",
   image: "detail-brass-knob-sunlight",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "finishes",
@@ -70,6 +70,37 @@ export const brassAndBronze: CareGuide = {
       blocks: [
         p(
           "Indoors, brass and bronze need almost nothing. Bathrooms and kitchens are damper and tarnish faster: wax those pieces more often. Outdoors, salt air and rain work fast; exterior door furniture should be waxed every few months, and a coastal house should expect to wax monthly or accept a deep patina. Either is fine. The metal itself is not at risk.",
+        ),
+      ],
+    },
+    {
+      id: "polish-sparingly",
+      heading: "Polish sparingly",
+      blocks: [
+        p(
+          "Polishing is the one step that costs metal. The Canadian Conservation Institute (CCI) separates the two jobs: cleaning removes grease, dust, old polish and fingerprints, while polishing is abrasive and takes off tarnish along with some of the surface metal. Repeated polishing wears away detail. Where you're unsure whether a piece should be bright, CCI's advice is to clean it without polishing; when you do polish, start with the mildest method. It also notes that many metal polishes contain ammonia, which can dissolve copper in some conditions.",
+        ),
+        p(
+          "Wax is what lets you polish less. CCI says a protective coat of wax reduces how often a piece needs both cleaning and polishing.",
+        ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[Cleaning brass door hardware](/care/clean-brass-door-hardware): knobs, levers, hinges and knockers, lacquered or bare, on the door or off it.",
+          "[Cleaning bronze hardware](/care/clean-bronze-hardware) with soap, water and wax, so the foundry patina stays.",
+          "[Removing lacquer from brass](/care/remove-lacquer-from-brass) once the coating has failed.",
+          "[Cleaning a brass bed](/care/clean-a-brass-bed), whether it's lacquered, bare or plated.",
+          "[Matching new hardware to an old finish](/care/match-new-hardware-to-an-old-finish), so new and old age together.",
+          "[Telling solid brass from plated](/care/solid-brass-or-plated), and [forged, cast or stamped brass](/care/forged-cast-or-stamped-brass).",
+          "[Stripping paint from old hardware](/care/strip-paint-from-old-hardware), with lead safety for older homes.",
+        ]),
+        p(
+          "Choosing rather than cleaning? [Brass vs. bronze hardware](/compare/brass-vs-bronze-hardware) and [lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weigh the choices, and our rankings of [solid brass door hardware](/buy-it-for-life/solid-brass-door-hardware), [cabinet hardware](/buy-it-for-life/solid-brass-cabinet-hardware) and [door knockers](/buy-it-for-life/door-knockers) list pieces that pass our tests.",
         ),
       ],
     },
@@ -139,6 +170,11 @@ export const brassAndBronze: CareGuide = {
         "Verdigris, where moisture or salt sat on the metal. Clean it off with polish or lemon and salt, rinse, dry and wax. On the coast, wax more often.",
     },
     {
+      question: "Does polishing brass wear it away?",
+      answer:
+        "A little, every time. The Canadian Conservation Institute says polishing removes some surface metal and repeated polishing wears away detail, so polish only when you want it bright, start with the mildest method, and wax afterward.",
+    },
+    {
       question: "Is bronze harder to look after than brass?",
       answer:
         "Easier. A living-finish bronze wants a soft cloth and an occasional coat of wax and nothing more. The only mistake is polishing it.",
@@ -149,6 +185,16 @@ export const brassAndBronze: CareGuide = {
       name: "Armac Martin: Care guide",
       url: "https://www.armacmartin.co.uk/pages/care-guide",
       note: "a solid-brass hardware maker's own instructions for unlacquered, lacquered and plated finishes",
+    },
+    {
+      name: "Canadian Conservation Institute: The cleaning, polishing and protective waxing of brass and copper (CCI Notes 9/3)",
+      url: "https://www.canada.ca/en/conservation-institute/services/conservation-preservation-publications/canadian-conservation-institute-notes/care--brass-copper.html",
+      note: "cleaning vs. polishing; polishing removes surface metal and detail; mildest method first; clean without polishing when unsure; ammonia in polishes; wax reduces cleaning and polishing; checked Dec 11, 2026",
+    },
+    {
+      name: "Rejuvenation: Your guide to unlacquered brass",
+      url: "https://www.rejuvenation.com/pages/design-tips/unlacquered-brass-polish-tips-and-care-tips/",
+      note: "unlacquered brass as a living finish; soft cloth, warm water with mild dish soap, dry at once; air, use and a light water-and-vinegar wipe speed the patina; checked Dec 11, 2026",
     },
   ],
 };

@@ -14,7 +14,7 @@ export const enameledCastIron: CareGuide = {
   excludeKinds: ["stove"],
   motif: "enameled-cast-iron",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "what-enamel-is",
@@ -86,6 +86,14 @@ export const enameledCastIron: CareGuide = {
         p(
           "Store the pot dry, with the lid slightly ajar or a cloth between pot and lid, so air circulates and the rims do not grind. Do not stack other pans inside it without a cloth; that is how most interior chips happen.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Step by step: [how to remove stains from enameled cast iron](/care/remove-stains-from-enameled-cast-iron)."),
+        p("Comparing before you buy: [Le Creuset vs. Staub](/compare/le-creuset-vs-staub), [enameled vs. bare cast iron](/compare/enameled-vs-bare-cast-iron) and [Lodge vs. Le Creuset](/compare/lodge-vs-le-creuset). The pieces that pass our tests are ranked in [Dutch ovens](/buy-it-for-life/dutch-ovens), [braisers](/buy-it-for-life/braisers) and [Dutch ovens for bread](/buy-it-for-life/dutch-ovens-for-bread)."),
       ],
     },
   ],

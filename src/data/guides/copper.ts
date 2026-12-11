@@ -14,7 +14,7 @@ export const copper: CareGuide = {
   motif: "copper",
   image: "hero-copper-pans",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "why-tin",
@@ -71,6 +71,14 @@ export const copper: CareGuide = {
         p(
           "Do not attempt it at home. It involves molten metal, and the result has to be pure tin wiped thin and even; a lumpy or impure lining is worse than a worn one.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Step by step: [how to clean and polish copper pans](/care/clean-copper-pans)."),
+        p("Comparing before you buy: [tin-lined vs. stainless copper](/compare/tin-vs-stainless-lined-copper) and [Duparquet vs. Mauviel](/compare/duparquet-vs-mauviel). The pieces that pass our tests are ranked in [copper cookware](/buy-it-for-life/copper-cookware) and [kettles](/buy-it-for-life/kettles)."),
       ],
     },
   ],

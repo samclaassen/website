@@ -14,7 +14,7 @@ export const solidBrassOrPlated: CareGuide = {
   motif: "brass",
   image: "detail-brass-pulls",
   published: "2026-10-23",
-  updated: "2026-10-23",
+  updated: "2026-12-11",
   sections: [
     {
       id: "why",
@@ -76,6 +76,21 @@ export const solidBrassOrPlated: CareGuide = {
         p(
           "Lacquered solid brass is still solid brass; lacquer is a clear coat, not plating. Chrome-plated or nickel-plated solid brass (common on good taps and old door furniture) is solid brass under a different color: it passes the Standard, and it can be stripped back to brass if you ever want it so. Bronze is a different copper alloy, heavier and browner than brass; the same tests apply and the same words mislead, since “oil-rubbed bronze” is a finish name applied to zinc as often as to bronze. Once you know a piece is solid, our guide to [cleaning and patina](/care/brass-and-bronze) takes over.",
         ),
+      ],
+    },
+    {
+      id: "step-by-step",
+      heading: "Step by step, one job each",
+      blocks: [
+        p("Each of these covers one job in full:"),
+        list([
+          "[Forged, cast or stamped brass: what's the difference?](/care/forged-cast-or-stamped-brass).",
+          "[How to clean brass door knobs and handles](/care/clean-brass-door-hardware).",
+          "[How to remove lacquer from brass](/care/remove-lacquer-from-brass).",
+          "[How to match new hardware to an old finish](/care/match-new-hardware-to-an-old-finish).",
+          "[How to clean a brass bed without harming it](/care/clean-a-brass-bed).",
+        ]),
+        p("Comparing before you buy: [brass vs. bronze](/compare/brass-vs-bronze-hardware) and [lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass). The pieces that pass our tests are ranked in [brass & bronze door hardware](/buy-it-for-life/solid-brass-door-hardware) and [brass cabinet hardware](/buy-it-for-life/solid-brass-cabinet-hardware)."),
       ],
     },
   ],
