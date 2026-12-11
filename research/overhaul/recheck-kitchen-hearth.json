@@ -1,0 +1,1040 @@
+{
+  "slice": "recheck-kitchen-hearth",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "D018",
+      "name": "Fish Skillet",
+      "maker": "Smithey",
+      "makerBase": "USA",
+      "retailer": "Smithey",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Hand-forged carbon steel",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Hand-forged carbon steel",
+      "dimensions": "About 13.8 x 9.7 in. at the top; 21 in. long; 1.8 in. deep; 11 x 7 in. cooking surface; about 6 lb",
+      "price": "$300",
+      "availability": "in-production",
+      "availabilityNote": "Listed as available on the maker's site.",
+      "madeIn": "Charleston, South Carolina, USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://smithey.com/products/fish-skillet",
+      "line": "An oval carbon-steel pan, forged by blacksmiths.",
+      "why": "An oval carbon-steel skillet for fish, forged by Smithey's blacksmiths in an old Charleston shipyard. It carries a small anchor maker's mark for the company's 10th anniversary.",
+      "facts": [
+        "Forged by a team of blacksmiths in the old shipyard that is Smithey's Charleston home.",
+        "Stamped with a small anchor maker's mark for Smithey's 10th anniversary.",
+        "11 by 7-inch oval cooking surface, 21 inches long with the handle."
+      ],
+      "form": "The oval fish pan, an old kitchen shape.",
+      "sources": [
+        {
+          "url": "https://smithey.com/products/fish-skillet",
+          "label": "Smithey product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D019",
+      "name": "No. 11 American Anniversary Skillet",
+      "maker": "Smithey",
+      "makerBase": "USA",
+      "retailer": "Smithey",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Cast iron, polished interior",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Solid cast iron",
+      "dimensions": "11 in.; 9.25 in. cooking surface; 2.25 in. deep; about 7.7 lb",
+      "price": "$210",
+      "availability": "limited",
+      "availabilityNote": "Limited edition. Smithey says it is sold only through the end of 2026 or while supplies last.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://smithey.com/products/no-11-american-anniversary-skillet",
+      "line": "A limited No. 11 cast for America's 250th.",
+      "why": "A limited-edition No. 11 skillet cast with an in-flight bald eagle, 13 stars and commemorative dates on the underside to mark 250 years of the United States. Otherwise it is Smithey's usual polished cast-iron skillet.",
+      "facts": [
+        "The underside casting, modeled on the U.S. quarter, shows an in-flight bald eagle and 13 stars.",
+        "Sold only through the end of 2026 or while supplies last.",
+        "Weighs about 7.7 lb, with a 9.25-inch cooking surface."
+      ],
+      "form": "The cast-iron skillet, with a polished interior and three-hole helper handle.",
+      "sources": [
+        {
+          "url": "https://smithey.com/products/no-11-american-anniversary-skillet",
+          "label": "Smithey product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D020",
+      "name": "Blacklock 4 Quart Deep Skillet with Lid",
+      "maker": "Lodge",
+      "makerBase": "USA",
+      "retailer": "Lodge Cast Iron",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Lightweight cast iron, triple-seasoned",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Solid cast iron",
+      "dimensions": "17.37 x 10.31 in.; 6 in. tall with the lid; 10.76 lb",
+      "price": "$150",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale on the maker's site.",
+      "madeIn": "USA",
+      "warranty": "Lodge \"Made Right\" warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Lodge's \"Made Right\" warranty covers its cast iron.",
+      "productUrl": "https://www.lodgecastiron.com/products/blacklock-deep-skillet-with-lid",
+      "line": "A deep, lidded skillet from Lodge's lighter Blacklock line.",
+      "why": "A deep four-quart skillet with a lid from Blacklock, Lodge's thin, lightweight cast-iron line inspired by its original Blacklock Foundry. Lodge designed the deep sides for frying, simmering and braising.",
+      "facts": [
+        "Blacklock is cast in a thin, lightweight design inspired by Lodge's original Blacklock Foundry.",
+        "Four-quart capacity, 6 inches tall with the lid.",
+        "10.76 lb with the lid."
+      ],
+      "form": "The deep lidded skillet, a long-standing cast-iron shape.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-deep-skillet-with-lid",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D021",
+      "name": "Blacklock 4 Quart Braiser",
+      "maker": "Lodge",
+      "makerBase": "USA",
+      "retailer": "Lodge Cast Iron",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Lightweight cast iron, triple-seasoned",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Solid cast iron",
+      "dimensions": "14.38 x 12.06 in.; 5.06 in. tall; 11.52 lb",
+      "price": "$150",
+      "availability": "in-production",
+      "availabilityNote": "Listed for sale on the maker's site.",
+      "madeIn": "USA",
+      "warranty": "Lodge \"Made Right\" warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Lodge's \"Made Right\" warranty covers its cast iron.",
+      "productUrl": "https://www.lodgecastiron.com/products/blacklock-braiser",
+      "line": "A four-quart Blacklock braiser with a lid.",
+      "why": "A shallow, lidded four-quart braiser in Lodge's lightweight, triple-seasoned Blacklock cast iron, made in the USA.",
+      "facts": [
+        "Four quarts, 14.38 by 12.06 inches across the handles.",
+        "11.52 lb with the lid.",
+        "Made in the USA."
+      ],
+      "form": "The braiser, a shallow lidded pan for slow cooking.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-braiser",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D056",
+      "name": "Blacklock Lightweight Cast Iron Skillet Set",
+      "maker": "Lodge",
+      "retailer": "Lodge",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "10.25 in. and 12 in. skillets; 10.85 lb combined",
+      "price": "$99.95",
+      "priceNote": "Maker's listed sale price. Regular price $130.00.",
+      "availability": "in-production",
+      "availabilityNote": "Both pans are sold together under one orderable SKU.",
+      "madeIn": "USA",
+      "productUrl": "https://www.lodgecastiron.com/products/blacklock-skillet-set",
+      "line": "Two Blacklock skillets with raised handles.",
+      "why": "Lodge packages its 10.25- and 12-inch Blacklock cast iron skillets together under one SKU, with a listed combined weight of 10.85 pounds.",
+      "facts": [
+        "Bundle SKU BL2SETA includes both the 10.25-inch and 12-inch sizes.",
+        "The skillet pair is listed at 10.85 pounds."
+      ],
+      "form": "Two shallow, handled pans with pouring spouts.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-skillet-set",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-skillet-set.js",
+          "label": "Lodge variant price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "warranty": "Made Right limited lifetime warranty",
+      "warrantyStatus": "pass"
+    },
+    {
+      "id": "D058",
+      "name": "Luxe 6 Quart Enameled Cast Iron Dutch Oven",
+      "maker": "Lodge",
+      "retailer": "Lodge",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Porcelain-enameled cast iron",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "14.18 in. long × 10.75 in. wide × 7.5 in. high; 15.43 lb",
+      "price": "$129.90",
+      "availability": "in-production",
+      "availabilityNote": "Smoke was orderable on Dec 11, 2026; Pesto and Marine were sold out.",
+      "madeIn": "China",
+      "productUrl": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven",
+      "line": "A six-quart enameled Dutch oven for stovetop and oven cooking.",
+      "why": "The six-quart Lodge Luxe Dutch oven is a 7.5-inch-high porcelain-enameled cast iron pot with a matching lid and gold-colored knob.",
+      "facts": [
+        "Lodge lists the Dutch oven at 14.18 inches long and 15.43 pounds.",
+        "Lodge lists a 10.75-inch width for this six-quart model."
+      ],
+      "form": "A deep lidded pot with side handles for lifting.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/6-quart-luxe-enamel-dutch-oven.js",
+          "label": "Lodge variant price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "warranty": "Made Right limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95."
+    },
+    {
+      "id": "D059",
+      "name": "Luxe 3.6 Quart Enameled Cast Iron Braiser",
+      "maker": "Lodge",
+      "retailer": "Lodge",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Porcelain-enameled cast iron",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "15.43 in. long × 11.68 in. wide × 5.25 in. high; 14.4 lb",
+      "price": "$129.90",
+      "availability": "in-production",
+      "availabilityNote": "Marine and Smoke were orderable on Dec 11, 2026; Pesto was sold out.",
+      "madeIn": "China",
+      "productUrl": "https://www.lodgecastiron.com/products/luxe-enamel-braiser",
+      "line": "A shallow 3.6-quart braiser with a matching lid.",
+      "why": "The 3.6-quart Lodge Luxe braiser is a low porcelain-enameled cast iron pan that measures 5.25 inches high and 11.68 inches wide.",
+      "facts": [
+        "It measures 15.43 inches long and weighs 14.4 pounds.",
+        "This braiser holds 3.6 quarts and stands 5.25 inches high."
+      ],
+      "form": "A broad covered pan for braising and roasting.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/luxe-enamel-braiser",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/luxe-enamel-braiser.js",
+          "label": "Lodge variant price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "warranty": "Made Right limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95."
+    },
+    {
+      "id": "D060",
+      "name": "No. 6 Dual Handle Skillet",
+      "maker": "Smithey",
+      "retailer": "Smithey",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron with a polished cooking surface",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "Not yet verified: on Dec 11, 2026 Smithey's page gave two different sets of measurements.",
+      "price": "$85",
+      "availability": "in-production",
+      "availabilityNote": "The product is available to order from Smithey.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://smithey.com/products/no-6-dual-handle-skillet",
+      "line": "A small serving skillet with two handles.",
+      "why": "Smithey's No. 6 Dual Handle Skillet is a small cast-iron pan with two handles for carrying a hot dish from the stovetop to the table.",
+      "facts": [
+        "Smithey says the word SMITHEY is embossed on each handle, a detail exclusive to the No. 6.",
+        "Smithey says its 6-inch glass lid is made to fit the No. 6 Dual Skillet."
+      ],
+      "form": "A small shallow skillet with two carrying handles.",
+      "sources": [
+        {
+          "url": "https://smithey.com/products/no-6-dual-handle-skillet",
+          "label": "Smithey product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://smithey.com/products/no-6-dual-handle-skillet.js",
+          "label": "Smithey variant price and stock",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "id": "D063",
+      "name": "No. 8 Cast Iron Skillet",
+      "maker": "Field Company",
+      "retailer": "Field Company",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron with a polished cooking surface",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "10 1/4 in. top diameter; 8 3/4 in. cooking surface; 4.3 lb",
+      "price": "$165",
+      "availability": "in-production",
+      "availabilityNote": "The standalone skillet is available to order.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://fieldcompany.com/products/field-cast-iron-skillet",
+      "line": "Field's 10 1/4-inch skillet with an 8 3/4-inch cooking surface.",
+      "why": "Field Company's No. 8 is a 4.3-pound cast iron skillet with an 8 3/4-inch cooking surface.",
+      "facts": [
+        "The No. 8 measures 10 1/4 inches across its rim.",
+        "Field sizes this model for two to four servings."
+      ],
+      "form": "A polished cast iron skillet with a long handle.",
+      "sources": [
+        {
+          "url": "https://fieldcompany.com/products/field-cast-iron-skillet",
+          "label": "Field Company product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://fieldcompany.com/products/field-cast-iron-skillet.js",
+          "label": "Field Company variant price and stock",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "priceNote": "The regular price; on Dec 11, 2026 the page also showed $132 with the sitewide code GIFT20."
+    },
+    {
+      "id": "D064",
+      "name": "No. 6 Cast Iron Skillet",
+      "maker": "Field Company",
+      "retailer": "Field Company",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron with a polished cooking surface",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "8 3/8 in. top diameter; 7 in. cooking surface; 3 lb",
+      "price": "$135",
+      "availability": "in-production",
+      "availabilityNote": "The standalone skillet is available to order.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://fieldcompany.com/products/no-6-cast-iron-skillet",
+      "line": "A three-pound Field skillet for one or two servings.",
+      "why": "Field Company's No. 6 is a three-pound cast iron pan with a seven-inch cooking surface for small meals.",
+      "facts": [
+        "The No. 6 has an 8 3/8-inch rim diameter and a seven-inch cooking surface.",
+        "Field's size guide recommends this three-pound pan for one or two servings."
+      ],
+      "form": "A small cast iron skillet that handles a single grilled sandwich.",
+      "sources": [
+        {
+          "url": "https://fieldcompany.com/products/no-6-cast-iron-skillet",
+          "label": "Field Company product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://fieldcompany.com/products/no-6-cast-iron-skillet.js",
+          "label": "Field Company variant price and stock",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "priceNote": "The regular price; on Dec 11, 2026 the page also showed $108 with the sitewide code GIFT20."
+    },
+    {
+      "id": "D065",
+      "name": "No. 8 Cast Iron Skillet",
+      "maker": "Lancaster Cast Iron",
+      "retailer": "Lancaster Cast Iron",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron with a polished cooking surface",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "10 1/2 in. top diameter; 9 1/4 in. cooking surface; 2 in. deep; 15 7/8 in. handle to handle",
+      "price": "$175.00",
+      "availability": "in-production",
+      "availabilityNote": "The maker's storefront accepts orders for the standalone skillet (Add to cart; Shopify data lists it available on Dec 11, 2026).",
+      "madeIn": "Lancaster, Pennsylvania",
+      "warranty": "Lifetime warranty",
+      "warrantyStatus": "pass",
+      "productUrl": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet",
+      "line": "A four-pound skillet made in Lancaster, Pennsylvania.",
+      "why": "Lancaster's No. 8 is a four-pound cast iron skillet with a 9 1/4-inch cooking surface, two pour spouts and a helper handle.",
+      "facts": [
+        "The No. 8 spans 15 7/8 inches from its main handle to its helper handle.",
+        "The 10 1/2-inch rim surrounds a cooking surface measuring 9 1/4 inches across."
+      ],
+      "form": "A shallow cast iron skillet with a main handle and a helper grip.",
+      "sources": [
+        {
+          "url": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet",
+          "label": "Lancaster Cast Iron product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://lancastercastiron.com/products/lancaster-cast-iron-skillet.js",
+          "label": "Lancaster Cast Iron variant price and stock",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04"
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "availability": "in-production",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "name": "11\" Spun Iron Chef's Pan",
+      "maker": "Netherton Foundry",
+      "retailer": "Netherton Foundry",
+      "makerBase": "UK",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "material": "Spun iron, pre-seasoned with flax oil",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Spun iron",
+      "dimensions": "11 in. rim, 8¼ in. base, 2¼ in. pan height and 9⅝ in. handle.",
+      "price": "£125.02",
+      "priceNote": "Listed on the maker’s US-delivery page in pounds sterling.",
+      "availabilityNote": "Listed in stock on the US-delivery product page.",
+      "productUrl": "https://www.netherton-foundry.co.uk/We-ship-to-USA/11-inch-chef-pan-USA",
+      "line": "A deep spun-iron pan with an 8¼-inch base.",
+      "why": "Netherton’s 11-inch spun-iron chef’s pan is 2¼ inches deep and comes seasoned with flax oil. Its 8¼-inch base leaves room for the sides to flare up to the 11-inch rim.",
+      "facts": [
+        "It holds 2.7 litres to the rim or 1.7 litres measured ¾ inch below the rim.",
+        "The maker lists a weight of 3 lb 4 oz and a handle length of 9⅝ inches.",
+        "An 11-inch black-iron lid with an oak knob is available as a replacement part."
+      ],
+      "form": "A flared chef’s pan with a lid available separately.",
+      "madeIn": "Britain",
+      "affiliate": "amazon",
+      "sources": [
+        {
+          "url": "https://www.netherton-foundry.co.uk/We-ship-to-USA/11-inch-chef-pan-USA",
+          "label": "Netherton Foundry US-delivery product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "id": "D101"
+    },
+    {
+      "id": "D120",
+      "name": "M'Heritage Sauce Pan",
+      "maker": "Mauviel 1830",
+      "makerBase": "France",
+      "retailer": "Mauviel USA",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "saucepans-and-saute-pans",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "2.5 mm copper and stainless-steel bilaminate with brass handle",
+      "materialFamily": "copper",
+      "materialBadge": "2.5 mm copper construction",
+      "dimensions": "1.8 qt: 5.5 in. diameter × 3.1 in. high",
+      "price": "$500.00",
+      "priceNote": "Price for the 1.8-quart size.",
+      "availability": "in-production",
+      "availabilityNote": "The maker’s product feed lists the 1.8-quart size as available at $500.00.",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "productUrl": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle?variant=53889151598964",
+      "line": "A lidded, stainless-lined copper saucepan with a brass handle.",
+      "why": "This 1.8-quart Mauviel saucepan pairs a 2.5 mm copper-and-stainless wall with a brass handle and a lid.",
+      "facts": [
+        "Mauviel describes the wall as 90 percent polished copper and 10 percent stainless steel.",
+        "The 1.8-quart saucepan measures 5.5 inches across and 3.1 inches high."
+      ],
+      "form": "A straight-sided copper saucepan with a matching lid.",
+      "affiliate": "confirmed",
+      "sources": [
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle?variant=53889151598964",
+          "label": "Mauviel USA product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://mauviel-usa.com/products/mauviel-mheritage-m250-b-copper-sauce-pan-with-lid-brass-handle.js",
+          "label": "Mauviel sizes, prices and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "D048",
+      "name": "Log Carrier",
+      "maker": "Duluth Pack",
+      "retailer": "Duluth Pack",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "15 oz canvas and riveted leather",
+      "materialFamily": "other",
+      "materialBadge": "Canvas & riveted leather",
+      "dimensions": "39 x 24 in.",
+      "price": "$149.95",
+      "availability": "in-production",
+      "availabilityNote": "The maker takes online orders and lists store pickup for the selected black carrier.",
+      "productUrl": "https://duluthpack.com/products/carrier-log",
+      "line": "A flat-folding, 39-inch canvas sling with rolled leather handles.",
+      "why": "Duluth Pack's log carrier uses a 39-by-24-inch panel of 15-ounce canvas with riveted leather reinforcements and rolled handles.",
+      "facts": [
+        "The rolled leather handles are designed for carrying firewood with one hand.",
+        "The open loops let the carrier hang flat for drying or cleanup."
+      ],
+      "form": "A canvas sling that folds nearly flat for storage.",
+      "sources": [
+        {
+          "url": "https://duluthpack.com/products/carrier-log",
+          "label": "Duluth Pack product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18",
+      "makerBase": "Minnesota, USA",
+      "affiliate": "confirmed",
+      "priceNote": "Listed price for the black carrier.",
+      "solidReason": "Duluth Pack specifies 15-ounce canvas and riveted leather reinforcements."
+    },
+    {
+      "id": "D066",
+      "category": "hearth",
+      "kind": "tool",
+      "rooms": [
+        "fireside"
+      ],
+      "retailer": "Timeless Wrought Iron",
+      "name": "Blacksmith Andirons",
+      "maker": "Pilgrim",
+      "objectType": "andirons",
+      "material": "Iron with a vintage iron finish",
+      "materialFamily": "other",
+      "materialBadge": "Iron",
+      "solidReason": "The seller specifies iron. The maker does not state how it is formed.",
+      "dimensions": "11 in. wide × 18 in. high × 14 in. deep",
+      "price": "$239.00",
+      "availabilityNote": "Timeless Wrought Iron lists the pair as a stock item that ships in 2–5 business days. Pilgrim identifies it as stock code 18615.",
+      "affiliate": "amazon",
+      "line": "Pilgrim 18615 andirons, made to sit beneath a separate grate.",
+      "why": "Pilgrim's Blacksmith Andirons are an 18-inch-high iron pair whose rear supports sit beneath a separate burn grate.",
+      "facts": [
+        "Pilgrim gives stock code 18615 and a vintage iron finish.",
+        "The seller says the pair requires some assembly and includes instructions."
+      ],
+      "form": "Two freestanding iron andirons for use with a separate fire grate.",
+      "availability": "in-production",
+      "productUrl": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons",
+      "sources": [
+        {
+          "url": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons",
+          "label": "Timeless Wrought Iron product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.pilgrimhearth.com/product/blacksmith-andiron-2/",
+          "label": "Pilgrim product specifications",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://timelesswroughtiron.com/collections/fireplace-andirons/products/blacksmith-fireplace-andirons.js",
+          "label": "Timeless Wrought Iron variant price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.pilgrimhearth.com/warranty/",
+          "label": "Pilgrim limited lifetime warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Pilgrim covers material and workmanship defects for the life of the product for the original purchaser."
+    },
+    {
+      "id": "D078",
+      "name": "Country 4 Wood Stove",
+      "maker": "Charnwood",
+      "retailer": "Stoves Online (UK)",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Plate steel, cast iron and ceramic glass",
+      "materialFamily": "other",
+      "materialBadge": "Plate steel and cast iron",
+      "dimensions": "545 mm high × 416 mm wide × 242 mm deep, with a 125 mm flue",
+      "price": "£1,049",
+      "availability": "in-production",
+      "availabilityNote": "Charnwood lists the model and Stoves Online accepts orders for the UK Country 4 Blu.",
+      "productUrl": "https://www.stovesonline.co.uk/charnwood-country-4-blu",
+      "line": "A compact UK wood stove with a single glazed door.",
+      "why": "Charnwood’s Country 4 Blu is a compact wood stove with a single glazed door and space for logs up to 332 mm long. This listing is for the UK model at its UK price.",
+      "facts": [
+        "Charnwood lists a 332 mm (13 in.) maximum log length.",
+        "The UK retailer specifies a 125 mm flue and a choice of rear or top outlet.",
+        "Charnwood specifies a turned wooden door handle and a spinning primary air control."
+      ],
+      "form": "A compact wood stove built around a single glazed door.",
+      "sources": [
+        {
+          "url": "https://www.stovesonline.co.uk/charnwood-country-4-blu",
+          "label": "Stoves Online Country 4 Blu product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.charnwood.com/product/country-4/",
+          "label": "Charnwood Country 4 maker specifications",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.charnwood.com/files/documents/specifications/co4blu.pdf",
+          "label": "Charnwood Country 4 Blu model specifications",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-05",
+      "solidReason": "Charnwood specifies plate steel, cast iron and ceramic glass.",
+      "priceNote": "UK price including VAT. Delivery terms depend on location.",
+      "makerBase": "UK",
+      "flag": "UK model",
+      "worthKnowing": "This is the UK Country 4 Blu listing. US availability and pricing are unverified."
+    },
+    {
+      "id": "D079",
+      "name": "Fireview Soapstone Stove",
+      "maker": "Woodstock Soapstone",
+      "retailer": "Woodstock Soapstone",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Soapstone and ornamental cast iron",
+      "materialFamily": "soapstone",
+      "materialBadge": "Soapstone and cast iron",
+      "dimensions": "28 in. high × 26 in. wide × 20 in. deep, 6 in. rear flue",
+      "price": "$4,250.00",
+      "availability": "in-production",
+      "availabilityNote": "Woodstock lists the Fireview in stock and offers a $250.00 deposit for a production slot.",
+      "productUrl": "https://www.woodstove.com/fireview-soapstone-wood-stove",
+      "line": "Soapstone body with a rear-only flue.",
+      "why": "Woodstock’s Fireview is a soapstone wood stove with an ornamental cast-iron exterior and a rear-only flue. The flue center sits 22.75 inches above the floor.",
+      "facts": [
+        "The 6-inch flue exits through the rear, with its center at 22.75 inches.",
+        "Woodstock offers the iron castings in matte black, charcoal, and metallic gray, blue or brown."
+      ],
+      "form": "A rectangular soapstone stove with ornate castings and a single viewing window.",
+      "sources": [
+        {
+          "url": "https://www.woodstove.com/fireview-soapstone-wood-stove",
+          "label": "Woodstock Soapstone product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-05",
+      "makerBase": "New Hampshire, USA"
+    },
+    {
+      "id": "D081",
+      "name": "Bakeheart Cook Stove",
+      "maker": "ESSE",
+      "retailer": "Stoves Online (UK)",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside",
+        "kitchen"
+      ],
+      "material": "Cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "900 mm high × 500 mm wide × 600 mm deep",
+      "price": "£3,455.00",
+      "availability": "in-production",
+      "availabilityNote": "Stoves Online lists the Bakeheart in stock and accepts orders.",
+      "productUrl": "https://www.stovesonline.co.uk/wood_burning_stoves/Esse-Bakeheart-Stoves.html",
+      "line": "A cast-iron heater with a graduated hob and 32-litre oven.",
+      "why": "The ESSE Bakeheart combines a room heater, a graduated hob and a baking oven in one wood-fired cast-iron body. The oven holds 32 litres.",
+      "facts": [
+        "The graduated hob spans 190°C to 300°C according to ESSE.",
+        "The 32-litre oven measures 350 mm wide, 200 mm high and 450 mm deep inside.",
+        "ESSE lists a 192 kg unit weight and a 5 kW heat output."
+      ],
+      "form": "A wood-fired cooker with a separate oven compartment and a hob above the firebox.",
+      "sources": [
+        {
+          "url": "https://www.stovesonline.co.uk/wood_burning_stoves/Esse-Bakeheart-Stoves.html",
+          "label": "Stoves Online Bakeheart listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.esse.com/wood-fired-cook-stoves/bakeheart/",
+          "label": "ESSE Bakeheart specifications",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.esse.com/wp-content/themes/esse/downloads/guides-and-manuals/cookers/bakeheart-warmheart.pdf",
+          "label": "ESSE Bakeheart and Warmheart manual",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.esse.com/united-states/",
+          "label": "ESSE company location",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-06",
+      "makerBase": "UK",
+      "madeIn": "Barnoldswick, UK",
+      "priceNote": "UK retailer price including VAT and delivery to most UK areas; on Dec 11, 2026 the retailer also showed an RRP of £3,640.",
+      "warranty": "2-year manufacturing-defect guarantee",
+      "warrantyStatus": "partial",
+      "worthKnowing": "This is a UK listing. US EPA certification and a US selling price are unverified.",
+      "warrantyReason": "The two-year guarantee covers manufacturing defects when supplied by an ESSE Specialist. ESSE requires registration within one month of installation."
+    },
+    {
+      "id": "D082",
+      "name": "250 Multi-fuel Stove",
+      "maker": "Dovre",
+      "retailer": "Woodburner Warehouse (UK)",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "455 mm wide × 560 mm high × 405 mm deep",
+      "price": "£1,789.00",
+      "availability": "in-production",
+      "availabilityNote": "Woodburner Warehouse lists the DV-250 for sale with an Add to Cart button.",
+      "productUrl": "https://www.woodburnerwarehouse.co.uk/dovre-250-mfr-multi-fuel-stove.html",
+      "line": "A cast-iron stove with a riddling grate and a choice of flue exit.",
+      "why": "Dovre’s cast-iron 250 Multi-fuel Stove has a riddling grate and accepts wood or other solid fuels specified by the maker. The DV-250 can vent from the top or the rear.",
+      "facts": [
+        "Dovre identifies the matt-black multi-fuel model as DV-250.",
+        "The collar accepts a 125 mm flue and can exit through the top or rear.",
+        "Dovre lists 33 cm as the maximum log length for this model."
+      ],
+      "form": "A compact cast-iron stove with a glazed front and cast side panels.",
+      "sources": [
+        {
+          "url": "https://www.woodburnerwarehouse.co.uk/dovre-250-mfr-multi-fuel-stove.html",
+          "label": "Woodburner Warehouse DV-250 listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://dovre.co.uk/appliance/250-multi-fuel-wood-burning-stove/",
+          "label": "Dovre model and specifications",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://dovre.co.uk/solid-fuel-extended-warranty/",
+          "label": "Dovre UK solid-fuel warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-06",
+      "priceNote": "UK retailer sale price for the stove without the optional smoke control kit; the regular price shown on Dec 11, 2026 is £2,105.00.",
+      "warranty": "10-year extended UK warranty with conditions",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Dovre requires purchase from an authorized retailer, registration, qualifying installation and annual servicing. Coverage from years two to ten is parts only.",
+      "warrantyBadge": "10-year extended UK warranty",
+      "worthKnowing": "This is a UK listing. US EPA certification and a US selling price are unverified."
+    },
+    {
+      "id": "D083",
+      "name": "Morsø 1410 (squirrel sides)",
+      "maker": "Morsø",
+      "retailer": "Moscow & Pullman Building Supply",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "27¾ in. high × 15⅜ in. wide × 14½ in. deep",
+      "price": "$1,900.00",
+      "availability": "in-production",
+      "availabilityNote": "Moscow & Pullman Building Supply lists the 1410 B in stock, with local pickup or delivery.",
+      "productUrl": "https://mbspbs.com/p/morso-1410-b-wood-stove-1000-sq-ft/M1410",
+      "line": "A compact cast-iron radiant stove with squirrel reliefs.",
+      "why": "The Morsø 1410 B is a small radiant cast-iron stove with squirrel reliefs on its sides. It has a riddling grate and a separate ash tray.",
+      "facts": [
+        "The maker lists a gross weight of 215 pounds for the US 1410 B.",
+        "Morsø lists a spare-parts drawing specific to the North American 1410 B.",
+        "The castings guarantee covers manufacturing and material defects for ten years."
+      ],
+      "form": "A compact radiant stove with decorative cast side panels.",
+      "sources": [
+        {
+          "url": "https://mbspbs.com/p/morso-1410-b-wood-stove-1000-sq-ft/M1410",
+          "label": "Moscow & Pullman Building Supply listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://morsoe.com/us/product/indoor/wood-burning-stove/p1410_us",
+          "label": "Morsø US 1410 B model and specifications",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://morsoe.com/us/customer-service/indoor/warrantystoves",
+          "label": "Morsø United States and Canada warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-06",
+      "makerBase": "Denmark",
+      "warranty": "10-year castings guarantee",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Morsø covers casting material and manufacturing defects for ten years and lists spare-parts support for up to ten years after model discontinuation.",
+      "warrantyBadge": "10-year castings guarantee"
+    },
+    {
+      "id": "D084",
+      "name": "Jøtul F 602 V3",
+      "maker": "Jøtul",
+      "retailer": "Casual Furniture World",
+      "category": "hearth",
+      "kind": "stove",
+      "objectType": "stoves-and-ranges",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "25¼ in. high × 12⅝ in. wide × 21¼ in. deep",
+      "price": "$2,045.00",
+      "availability": "in-production",
+      "availabilityNote": "Casual Furniture World's matte-black variant was available to order on its product page and in its Shopify data on Dec 11, 2026.",
+      "productUrl": "https://casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove",
+      "line": "A 12⅝-inch-wide cast-iron stove.",
+      "why": "The Jøtul F 602 V3 is a compact cast-iron stove only 12⅝ inches wide. This version uses Jøtul’s Fusion combustion system.",
+      "facts": [
+        "Jøtul lists the stove at 160 pounds and 25¼ inches high.",
+        "The retailer identifies the matte-black stove as part 351810.",
+        "The front-loading firebox takes logs up to 16 inches long, according to the retailer."
+      ],
+      "form": "A narrow, front-loading cast-iron box stove.",
+      "sources": [
+        {
+          "url": "https://casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove",
+          "label": "Casual Furniture World product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.casualfurnitureworld.com/products/jotul-f-602-v3-wood-stove.js",
+          "label": "Casual Furniture World variant and price data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.jotul.com/us/products/wood-stoves/jotul-f-602-v3",
+          "label": "Jøtul US model and specifications",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-06",
+      "makerBase": "Norway",
+      "madeIn": "Norway"
+    }
+  ],
+  "changes": [
+    {
+      "id": "D058",
+      "what": "price $159.95 → $129.90 (sale; regular $159.95)"
+    },
+    {
+      "id": "D058",
+      "what": "availability note: only Smoke orderable now; Marine and Pesto sold out (was Marine and Smoke orderable)"
+    },
+    {
+      "id": "D058",
+      "what": "fact reworded: dimensions no longer attributed to the Marine colour (the page default is now Smoke; numbers unchanged)"
+    },
+    {
+      "id": "D059",
+      "what": "price $159.95 → $129.90 (sale; regular $159.95)"
+    },
+    {
+      "id": "D060",
+      "what": "dimension facts removed: the page's visible spec block now says 6.4 in. diameter, 1.5 in. deep, 4.5 in. cooking surface, 8.5 in. handle to handle, 2.1 lb, while the product description/.js still says 6 in., 1.3 in., 4.8 in., 11.25 in., about 2.5 lb; dimensions set to not yet verified; line and why no longer quote numbers; two new sourced facts (embossed handles, fits Smithey's 6-inch glass lid)"
+    },
+    {
+      "id": "D063",
+      "what": "priceNote added: $132 with sitewide code GIFT20 (price stays $165)"
+    },
+    {
+      "id": "D064",
+      "what": "priceNote added: $108 with sitewide code GIFT20 (price stays $135)"
+    },
+    {
+      "id": "D066",
+      "what": "availability note refreshed: stock item, ships in 2–5 business days (status unchanged)"
+    },
+    {
+      "id": "D081",
+      "what": "priceNote: now records the retailer's RRP £3,640 (price unchanged at £3,455.00)"
+    },
+    {
+      "id": "D082",
+      "what": "priceNote: now records the regular price £2,105.00 (sale price unchanged at £1,789.00)"
+    }
+  ],
+  "notes": [
+    "All 21 product URLs loaded (HTTP 200) on Dec 11, 2026; none discontinued or moved. Every listed source was re-opened today, so every source checkedAt is 2026-12-11. Sources re-opened per id: D018: product page and .js; D019: product page and .js; D020: product page, .js and Made Right warranty page; D021: product page, .js and Made Right warranty page; D056: product page, .js and Made Right warranty page; D058: product page, .js and Made Right warranty page; D059: product page, .js and Made Right warranty page; D060: product page and .js; D063: product page and .js; D064: product page and .js; D065: product page and .js; D101: product page; D120: product page and .js; D048: product page and .js; D066: Timeless Wrought Iron page and .js, Pilgrim product page and Pilgrim warranty page; D078: Stoves Online page, Charnwood product page and spec PDF; D079: product page; D081: Stoves Online page, ESSE product page, manual PDF and US page; D082: Woodburner Warehouse page, Dovre product page and warranty page; D083: retailer page, Morsø US product page and warranty page; D084: retailer page and .js, Jøtul US product page.",
+    "Unchanged prices: D018 $300, D019 $210 (still limited to the end of 2026 or while supplies last), D020 $150, D021 $150, D056 $99.95 sale (regular $130.00), D060 $85, D063 $165, D064 $135, D065 $175.00, D101 £125.02, D120 $500.00 (1.8 Qt), D048 $149.95, D066 $239.00, D078 £1,049, D079 $4,250.00, D081 £3,455.00, D082 £1,789.00, D083 $1,900.00, D084 $2,045.00.",
+    "Lists to fix after D058/D059: src/data/lists/bifl-more.ts verdicts for D058 and D059 say $159.95; src/data/compare/kitchen.ts quotes the Luxe 6-quart at $159.95 (lines ~105, 148, 431, 468, 706). Now $129.90 on sale (regular $159.95). Probably a holiday sale, so you could say 'regular $159.95, on sale for $129.90 on Dec 11'.",
+    "D060 verdict in src/data/lists/bifl-more.ts says 'a 4.8-inch cooking surface'. Smithey's page now contradicts itself on that number (4.5 in. in the spec block, 4.8 in. in the description), so drop the number from the verdict.",
+    "D065 (Lancaster): the page prints a hidden 'Sold Out - Notify me' label, but the Add to cart button is live and .js says available: true. Recorded as in production.",
+    "D084 (Casual Furniture World): the page prints a hidden 'Variant sold out or unavailable' label; Add to cart is live and .js says available: true.",
+    "D066 (Timeless Wrought Iron): the page shows 'Only -2 left!' next to Add to Cart, a negative stock counter, but also 'Stock Item | Ships in 2-5 business days', and .js says available: true. Kept as in production.",
+    "D020: Lodge's dimension-drawing alt text describes the cooking surface as 10.76 inches long, the same figure as the listed weight (10.76 LB). The record's weight fact matches the spec block; the alt text looks like a Lodge copy error.",
+    "D120: only the 1.8 Qt variant ($500.00) is the record's price, and it is available; the 1.2 Qt and 2.7 Qt variants are sold out (2.7 Qt shows $449.95, down from $630.00).",
+    "D058/D059 colours are from Lodge's .js available flags; the product page shows one Add to cart for the selected colour."
+  ]
+}
