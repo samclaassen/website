@@ -1,0 +1,198 @@
+{
+  "checkedAt": "2026-12-11",
+  "sellers": [
+    {
+      "seller": "Armac Martin",
+      "holidayDeadline": null,
+      "standardShipping": "\"Many of our products are made to order and shipped within 2-4 weeks from your order date. This excludes our Ready to Ship and a small number of other products which are pieces in stock now and will be dispatched within 24 hours.\" International: \"Free shipping by FedEx. Delivery times are 3-5 working days from despatch of order.\"",
+      "notes": "No holiday date published. Made to order in England; made-to-order pieces are non-returnable unless faulty. The US product page (armacmartin.com, Cotswold Hook D161) says the same 2-4 weeks and adds \"Quick Ship pieces, a small number of products that are dispatched within 1 day, and other items that may be on a longer lead time.\" FAQ adds: \"We currently do not provide tracking on orders.\"",
+      "url": "https://www.armacmartin.co.uk/pages/delivery",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Blenheim Forge",
+      "holidayDeadline": "\"To ensure your gifts arrive in time for Christmas, please place all orders by our holiday cutoff dates listed below: UK – Order by 12pm on December 22 International – Order by midnight December 10\"",
+      "standardShipping": "\"Please allow up to 5 working days to process and ship your order.\" \"International delivery times vary by country but generally take 1-2 weeks.\"",
+      "notes": "UK seller. The international (incl. US) cutoff of December 10 has passed as of Dec 11. Engraving: \"The engraving service will add up 7 working days to our standard delivery time.\" \"Special Editions can take up to 2 weeks to process.\" International buyers may owe import duties/taxes. Same text appears on the Gyuto (D123) and Forge Set (D142) product pages.",
+      "url": "https://blenheimforge.co.uk/faqs/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Duparquet",
+      "holidayDeadline": null,
+      "standardShipping": null,
+      "notes": "No holiday date and no processing, lead or shipping times published on the policies page, homepage, products index or product pages (11.25\" Sauté D121 checked). Pieces are hand-made in America with options (lid, tin or silver lining, stamped initials); custom pieces are final sale. Readers should contact the maker for timing.",
+      "url": "https://duparquet.com/policies",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "FINEX",
+      "holidayDeadline": null,
+      "standardShipping": "Product page: \"Please allow 5 business days for order processing.\" FAQ: \"Most FINEX items ship between 24 - 48 hours.\"",
+      "notes": "No holiday date found on the homepage, FAQ or product page. The product page (5 business days) and FAQ (24-48 hours) differ. \"FINEX ships to the US only at this time.\"",
+      "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Field Company",
+      "holidayDeadline": "\"Will it arrive by Christmas? Order by end of day Wednesday, December 16 with ground shipping, or by end of day Monday, December 21 with express shipping. Orders over $200 ship free.\"",
+      "standardShipping": "\"Most orders ship within 1–2 business days. Standard ground delivery takes 3–7 business days within the contiguous US.\"",
+      "notes": "Deadline is in the FAQ on the gifts collection page. \"We currently ship within the United States only.\"",
+      "url": "https://fieldcompany.com/collections/cast-iron-gifts",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Historic Housefitters",
+      "holidayDeadline": null,
+      "standardShipping": null,
+      "notes": "No holiday date and no processing or delivery times published. Ordering page says only: \"Our preference is to ship via ground UPS or 1st Class Mail.\" and \"Next Day or Second-Day Air UPS service is available at additional cost.\" Hand-forged iron is made by their blacksmiths; custom work by phone (1-800-247-4111). Readers should call for timing.",
+      "url": "https://www.historichousefitters.com/ordering.asp",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Horton Brasses",
+      "holidayDeadline": null,
+      "standardShipping": "\"We do our best to ship all orders within 24 hours from the time you placed it.\" USPS: \"Flat Rate Mail: 1-3 business days First Class Mail: 1-5 business days\"",
+      "notes": "No holiday date published. Lacquering, custom plating: \"A 2-3 week lead time may apply for any hardware you opt to have lacquered.\" \"the lead time for plating is about 2-3 weeks.\" Made-to-order hardware has a 25% restocking fee on returns.",
+      "url": "https://www.horton-brasses.com/frequently-asked-questions/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "House of Antique Hardware",
+      "holidayDeadline": null,
+      "standardShipping": "\"Ground orders typically are ready to ship within 1 to 2 business days from the time your order is placed.\" Flat-rate ground: \"Transit time is 1-7 business days.\" UPS 2nd Day Air: \"Transit time is 2 business days.\"",
+      "notes": "No holiday date published. Each product page shows its own \"Usually Ships In\". Gift-guide pieces today: Pisano Door Set (D004) \"5 to 7 Business Days\"; Cup Pull (D012) \"3 to 6 Business Days\"; Victorian Rope Door Knocker (D097) \"1 to 2 Business Days\"; Hall Tree Hook (D096), Bean Rim-Latch (D109), Colonial Heart Hook (D115), Slide Cabinet Latch (D136), Acorn Tip Hook (D138) \"1 to 3 Business Days\". Product pages render by JavaScript (curl sees none of this).",
+      "url": "https://www.houseofantiquehardware.com/shipping-policy",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Akazuki",
+      "holidayDeadline": null,
+      "standardShipping": "\"Everything ships from Fukuoka, Japan.\" \"Standard Airmail : about 2 weeks from order to door. Tracked and insured. Express Delivery (DHL / FedEx) : 5 to 8 business days from order to door, with priority dispatch and door-to-door tracking.\"",
+      "notes": "No holiday date published; the Christmas gifts page says only to \"check our delivery times by country\" and \"order early for December\". \"Customs checks in your country can add a few days\". The gift guide links a note on the new U.S. customs tariff (US duties). Sells Iwachu pieces (Nambu kettle D049, trivet D050).",
+      "url": "https://www.akazuki.com/pages/shipping-policies",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "John Boos",
+      "holidayDeadline": null,
+      "standardShipping": "\"Orders will be processed within 3 business days, with the exception of certain made to order items. Made to order items will be made within 5-7 weeks.\" \"For made to order items, your order will ship within 3 business days of being made.\" UPS Ground \"3-5 Business Days\"; UPS Select \"3 Business Days\".",
+      "notes": "No holiday date published (homepage says gift packs are \"Just in time for the holidays\" with no date). Product-dependent: the Walnut End-Grain Block (D140) page says \"Ships in 3-4 weeks upon order.\" The Maple R-Board page (D099) shows no lead time.",
+      "url": "https://www.johnboos.com/shipping-delivery",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "John Wright Co.",
+      "holidayDeadline": null,
+      "standardShipping": "\"In-stock products will ship within 1-2 business days in most cases. Typical delivery time is 2-7 additional business days but is not guaranteed. Rural areas may take additional time.\"",
+      "notes": "No holiday date published. Policy covers lower-48 orders.",
+      "url": "https://jwright.com/free-shipping-conditions/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Jonathan's Spoons",
+      "holidayDeadline": null,
+      "standardShipping": "\"we strive to ship out our retail orders no longer than 2-3 business days from when the order is received. We ship using USPS Priority mail, unless you choose another method.\"",
+      "notes": "No holiday date published. Un-oiled spoons: \"Our un-oiled inventory is limited, so please allow some extra time for this.\" Ships to the US and Canada only.",
+      "url": "https://woodspoon.com/faq/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Le Creuset",
+      "holidayDeadline": null,
+      "standardShipping": "\"In-stock merchandise is usually processed and shipped from our fulfillment center within three business days of the order's approval.\" \"For standard ground shipping, expect delivery four to six business days after order processing. For 2nd-day shipping, expect delivery two business days after order processing.\"",
+      "notes": "No holiday date found on the US site (lecreuset.com/holiday-shipping-deadlines.html returns 404). Le Creuset Canada publishes one, but it is for Canadian orders only; do not use it. \"Weekend and holiday delivery are not available.\" \"Our fulfillment center does not process orders on national holidays such as Christmas Day.\"",
+      "url": "https://www.lecreuset.com/shipping.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Lodge Cast Iron",
+      "holidayDeadline": null,
+      "standardShipping": null,
+      "notes": "No general holiday date and no processing or transit times on the shipping policy (it states only free standard shipping on orders of $75 or more). The homepage banner for the Custom Shop (engraved skillets) reads \"A gift they'll treasure! Order by November 29\", which has passed; custom products are excluded from free shipping.",
+      "url": "https://www.lodgecastiron.com/policies/shipping-policy",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Mauviel USA",
+      "holidayDeadline": "\"Order by these dates for delivery by Christmas (contiguous US) Ground shipping, free on orders over $300: Thursday, December 17 Expedited shipping: Monday, December 21\"",
+      "standardShipping": "\"Available store items are typically shipped (processed, packed, and submitted to UPS or USPS) within 2 business days unless otherwise specified. Special orders/requests may take longer to process.\"",
+      "notes": "Deadline is on the Holiday Gift Guide page, contiguous US only. Hawaii, Alaska and territories ship by USPS; express/overnight not available there.",
+      "url": "https://mauviel-usa.com/pages/holiday-gift-guide",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Ponderosa Forge",
+      "holidayDeadline": null,
+      "standardShipping": "\"In-stock items usually ship within 1-3 days from time of purchase. If an item is out of stock, you will be contacted via email on the status of your order and estimated date of shipment.\" \"Shipping times are calculated from day of shipment, not day of purchase.\"",
+      "notes": "No holiday date published. Product pages refer to the terms page for availability and shipping times.",
+      "url": "https://ponderosaforge.com/terms-conditions/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Rocky Mountain Hardware",
+      "holidayDeadline": null,
+      "standardShipping": "\"Generally our lead time is 8-10 weeks for mainline product and 12 weeks for custom. We do offer a Rush Program for an up charge which is available for mainline product with RMH approval.\"",
+      "notes": "No holiday date. \"All of our hardware is made to order.\" Bought through showrooms/dealers. The Round Door Knocker (D168) and Bordeaux Entry Set (D176) pages say \"Made to order\".",
+      "url": "https://www.rockymountainhardware.com/resources/faq/",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "San Diego Hardware",
+      "holidayDeadline": null,
+      "standardShipping": "\"Lead times vary by manufacturer. Many products are stocked and ready to ship, while others are handmade to order and will take longer to prepare. Each product will have its estimated delivery date shown on the product page. Due dates are estimated and not guaranteed.\" FAQ: \"Many of our products can get to you in as quickly as 1-2 days. However, products that are custom made or configured can take several weeks.\"",
+      "notes": "No holiday date published. Both gift-guide pieces are made to order: Sash Cabinet Pull (D159) and Bronze Girth Hook (D160) pages say \"This product is made to order and considered final sale.\" No estimated delivery date was visible in the fetched product pages (likely shown after option selection).",
+      "url": "https://sandiegohardware.com/pages/shipping-delivery",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Smithey",
+      "holidayDeadline": "\"Order by December 17th For holiday delivery with free shipping on U.S. orders.\" Engraved: \"Order with engraving by midnight on 12/10 for holiday delivery.\"",
+      "standardShipping": "\"We strive to ship all orders within on business day of being placed.\" Standard Ground \"2-4 days\"; Express \"2 business days\"; Overnight \"1 business day\". \"Our daily standard shipping cutoff time is 2:00 EST. Express orders placed prior to 3:00 EST will ship same day.\"",
+      "notes": "Gift guide FAQ: \"Order by December 17 for holiday delivery. Engraved pieces take longer to ship, so order those earlier.\" The engraving cutoff (12/10) has passed as of Dec 11. \"If you order an engraved skillet with express shipping, your order will jump the engraving queue\". Engraved items are final sale.",
+      "url": "https://smithey.com/pages/2026-gift-guide",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Solidteknics",
+      "holidayDeadline": null,
+      "standardShipping": "solidteknics.com/en-us: \"Please allow 2–4 business days for packing and dispatch.\" \"Orders are dispatched from our Sydney warehouse.\" \"International orders typically arrive within 6–20 business days\". USA orders are DDP (duties collected at checkout).",
+      "notes": "Two US storefronts: the gift guide links solidteknics.com/en-us (26cm Iron Frypan D089), which ships from Sydney; solidteknicsusa.com (Solidteknics USA, Inc) publishes no shipping times on its FAQ or terms. The en-us banner \"Christmas cut-off: Wed 16 Dec (Syd, Mel, Bris)\" applies to those Australian cities, not US delivery. Pre-order/backorder items: \"Estimated dispatch windows are shown on the product page\"; mixed orders ship only when all items are ready.",
+      "url": "https://solidteknics.com/en-us/policies/shipping-policy",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Staub",
+      "holidayDeadline": null,
+      "standardShipping": "\"Shipping times are in Business Days which do not include Saturdays, Sundays or Holidays.\" Contiguous US: \"FREE - Standard (5-7 business days) over $99\"; \"$6.99 - Standard (5-7 business days) under $99\"",
+      "notes": "No holiday date found on the US homepage or shipping page (homepage mentions holiday pricing \"now through December 31st\" only). US and listed territories only.",
+      "url": "https://www.staub.com/us/shipping-returns-cancellation.html",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "Urban Forge",
+      "holidayDeadline": null,
+      "standardShipping": "Site banner: \"In-stock pieces ship in 1 to 5 days. Built to order: the current lead time, on every product page.\"",
+      "notes": "No holiday date published. Product-dependent: Huntington Iron Hook (D022) \"In Stock – Ships in 1–5 Days.\" Square Loop Fire Poker (D047), Custom Iron Fire Screen (D076) and Meadow Tool Set (D077) each say \"Made to Order – Ships in 13 Weeks.\"",
+      "url": "https://urbanforge.com/pages/shipping-and-delivery",
+      "checkedAt": "2026-12-11"
+    },
+    {
+      "seller": "de Buyer USA",
+      "holidayDeadline": null,
+      "standardShipping": "\"Most orders are processed the same day.\"",
+      "notes": "No holiday date and no transit time published. Ships within the continental US only (no Alaska, Hawaii, Puerto Rico, PO Boxes or APO/FPO). Free shipping on orders $99+.",
+      "url": "https://www.debuyer-usa.com/policies/shipping-policy",
+      "checkedAt": "2026-12-11"
+    }
+  ],
+  "notes": [
+    "4 of 23 sellers publish a holiday order-by date: Field Company (Dec 16 ground / Dec 21 express), Smithey (Dec 17; engraving 12/10, passed), Mauviel USA (Dec 17 ground / Dec 21 expedited, contiguous US), Blenheim Forge (UK Dec 22 noon; international Dec 10, passed for US readers).",
+    "Two published cutoffs had already passed on Dec 11: Blenheim Forge international (Dec 10) and Smithey engraving (12/10). Lodge's Custom Shop banner (Nov 29) has also passed.",
+    "Do not show Solidteknics' 'Christmas cut-off: Wed 16 Dec' as a US date; it names Sydney, Melbourne and Brisbane. Do not use Le Creuset Canada's dates for the US site.",
+    "Made-to-order pieces in the gift guides cannot arrive by Dec 25 on the sellers' own published lead times: Urban Forge D047/D076/D077 (13 weeks), Rocky Mountain Hardware D168/D176 (8-10 weeks), Armac Martin D161 (2-4 weeks, ships from England), John Boos walnut block D140 (3-4 weeks). San Diego Hardware D159/D160 are made to order with no lead time shown in the fetched page. That conclusion is ours, not a seller statement; word it as the seller's lead time, not a date.",
+    "Duparquet, Historic Housefitters and Lodge publish no processing or transit times; Duparquet and Historic Housefitters are best shown as 'ask the maker'.",
+    "No dates were calculated; every quote is copied from the seller's page as seen on 2026-12-11. House of Antique Hardware, Urban Forge, Field and Akazuki product/collection pages were read with a rendering fetcher because curl got JavaScript shells or HTTP 429.",
+    "Re-check before publishing: banners and gift-guide FAQs change daily in December."
+  ]
+}
