@@ -1,0 +1,724 @@
+{
+  "slice": "wave1-b",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "W14",
+      "replaces": "W14",
+      "name": "New York Entry Set",
+      "maker": "Nostalgic Warehouse",
+      "retailer": "Nostalgic Warehouse",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid forged brass, Antique Brass finish",
+      "materialFamily": "brass",
+      "materialBadge": "Forged brass",
+      "dimensions": "Long plates 7 in. high; interior plate 7 × 2.25 in.; Homestead knob 2.75 × 1.625 in.; for 1 3/4 in. doors",
+      "price": "$390.00",
+      "priceNote": "Antique Brass with the Homestead knob; the 2 3/8 in. and 2 3/4 in. backset versions are the same price.",
+      "availability": "in-production",
+      "availabilityNote": "Listed as available on the maker's store; the page says it ships within 1–3 days.",
+      "madeIn": "Hand assembled in USA",
+      "warranty": "5-year mechanical and 5-year finish warranty",
+      "warrantyStatus": "partial",
+      "warrantyReason": "Five years on the mechanism and five on the finish, for the original buyer at the original home. Living finishes such as unlacquered brass have no finish warranty.",
+      "productUrl": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass",
+      "affiliate": "amazon",
+      "line": "A long-plate entry set with an oval Homestead knob, in forged brass.",
+      "why": "Nostalgic Warehouse pairs its New York long plate with the oval Homestead knob and a single-cylinder deadbolt. The maker says all its products are solid forged brass, hand assembled in the USA.",
+      "facts": [
+        "The deadbolt is 3.5 inches high and its strike is 1 inch wide.",
+        "The Homestead knob projects 2.777 inches from the door.",
+        "Specified for 1 3/4-inch doors with a 2 1/8-inch cross bore."
+      ],
+      "form": "A long backplate entry set with a matching deadbolt plate.",
+      "sources": [
+        {
+          "url": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass",
+          "label": "Nostalgic Warehouse product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass.js",
+          "label": "Nostalgic Warehouse product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/pages/warranty",
+          "label": "Nostalgic Warehouse warranty information",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W15",
+      "replaces": "W15",
+      "name": "Hadlyme Thumblatch (c.1810)",
+      "maker": "Historic Housefitters",
+      "makerBase": "USA",
+      "retailer": "Historic Housefitters",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "federal",
+          "basis": "Historic Housefitters says the latch copies an original “forged by a well-known blacksmith in Hadlyme, CT., circa 1810.”",
+          "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html"
+        }
+      ],
+      "material": "Hand-forged iron, traditional black (blacksmithing) finish",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "19 in. long × 3 1/4 in. wide",
+      "price": "$481.00",
+      "priceNote": "Blacksmithing (black) version, part 2349-B; the whitesmithing version, part 2349, is $643.00.",
+      "availability": "in-production",
+      "availabilityNote": "Listed with a price and a choice of standard or reverse-bevel trim; the page gives no stock or lead-time information.",
+      "madeIn": "Made in the U.S.A.",
+      "warranty": "30-day return guarantee",
+      "warrantyStatus": "partial",
+      "warrantyReason": "The maker's guarantee is a return for refund or exchange within 30 days of the invoice date; special-order items can't be returned.",
+      "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html",
+      "affiliate": "none",
+      "line": "A hand-forged entrance thumblatch after a c.1810 Connecticut original.",
+      "why": "Historic Housefitters' blacksmiths re-created this entrance thumblatch from an original forged in Hadlyme, Connecticut, around 1810. This is the traditional black version.",
+      "facts": [
+        "Re-created from a latch forged by a blacksmith in Hadlyme, Connecticut, around 1810.",
+        "The Hadlyme set measures 19 inches long by 3 1/4 inches wide.",
+        "It comes with an extra-large latch bar, a screw-mount staple and a footed drive catch."
+      ],
+      "form": "A long entrance thumblatch with a large latch bar and a footed catch.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html",
+          "label": "Historic Housefitters Hadlyme product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/ENTRANCE%20THUMBLATCH%20SETS",
+          "label": "Historic Housefitters entrance thumblatch sets page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/ordering.asp",
+          "label": "Historic Housefitters ordering, guarantee and origin",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W16",
+      "replaces": "W16",
+      "name": "Round Door Knocker",
+      "maker": "Rocky Mountain Hardware",
+      "retailer": "Rocky Mountain Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "door-knockers",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Cast bronze, in silicon bronze or white bronze finishes",
+      "materialFamily": "bronze",
+      "materialBadge": "Silicon bronze",
+      "dimensions": "8 1/4 in. × 8 1/4 in. round escutcheon",
+      "price": "$660.00",
+      "priceNote": "DK825 in the standard finishes; high-polished finishes cost more.",
+      "availability": "made-to-order",
+      "availabilityNote": "Priced on the maker's site. Orders go through authorized dealers, who place the order to begin production.",
+      "madeIn": "100% made in the USA",
+      "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+      "warrantyBadge": "Lifetime guarantee",
+      "productUrl": "https://www.rockymountainhardware.com/product/round-door-knocker-8-1-4/",
+      "affiliate": "none",
+      "line": "A round knocker, 8 1/4 inches across, cast in bronze.",
+      "why": "Rocky Mountain Hardware's DK825 is a round door knocker 8 1/4 inches across. It is cast in bronze and given a hand-applied patina.",
+      "facts": [
+        "Rocky Mountain catalogs it as DK825, a round escutcheon 8 1/4 by 8 1/4 inches.",
+        "Offered in 12 finishes: six silicon bronze, five white bronze and a high-polished bronze."
+      ],
+      "form": "A round door knocker on its own round plate.",
+      "sources": [
+        {
+          "url": "https://www.rockymountainhardware.com/product/round-door-knocker-8-1-4/",
+          "label": "Rocky Mountain Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/how-to-order/",
+          "label": "Rocky Mountain Hardware, how to order",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/warranty/",
+          "label": "Rocky Mountain Hardware warranty",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+          "label": "Rocky Mountain Hardware craftsmanship page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W17",
+      "replaces": "W17",
+      "name": "Classic Arched Lever",
+      "maker": "Rocky Mountain Hardware",
+      "retailer": "San Diego Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Cast bronze",
+      "materialFamily": "bronze",
+      "materialBadge": "Cast bronze",
+      "dimensions": "Lever 4-15/16 in. long × 1-5/8 in. high, 2-3/16 in. projection; escutcheon 2-1/2 in. wide × 5-1/2 in. high; doors 1-3/8 to 4 in. thick",
+      "price": "$724.00",
+      "priceNote": "Passage function (V754-PA) in any of the ten listed finishes; the dummy is $579.00 and privacy $746.00.",
+      "availability": "made-to-order",
+      "availabilityNote": "San Diego Hardware says the set is made to order and final sale; the same page also shows a “Stocked in San Diego” label.",
+      "madeIn": "100% made in the USA",
+      "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+      "warrantyBadge": "Lifetime guarantee",
+      "productUrl": "https://sandiegohardware.com/products/classic-arched-lever-set",
+      "affiliate": "none",
+      "line": "A cast bronze lever on a 5 1/2-inch arched plate.",
+      "why": "Rocky Mountain Hardware casts this lever and its arched escutcheon in bronze. San Diego Hardware sells it made to order in ten silicon and white bronze finishes.",
+      "facts": [
+        "The lever is 4-15/16 inches long and projects 2-3/16 inches.",
+        "Its arched escutcheon, E701, is 2 1/2 by 5 1/2 inches.",
+        "San Diego Hardware lists it for doors 1-3/8 to 4 inches thick."
+      ],
+      "form": "A plain lever on a small arched backplate.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/classic-arched-lever-set",
+          "label": "San Diego Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/classic-arched-lever-set.js",
+          "label": "San Diego Hardware product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/product/arched-escutcheon-2-1-2-x-5-1-2/",
+          "label": "Rocky Mountain Hardware arched escutcheon (E701) page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/warranty/",
+          "label": "Rocky Mountain Hardware warranty",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+          "label": "Rocky Mountain Hardware craftsmanship page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W18",
+      "replaces": "W18",
+      "name": "Bronze Cane Bolt",
+      "maker": "Sun Valley Bronze",
+      "retailer": "San Diego Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid bronze with a sand-cast texture",
+      "materialFamily": "bronze",
+      "materialBadge": "Solid bronze",
+      "dimensions": "12 in. long (also 18, 24, 30 and 36 in.); guides 2 × 2 in.; 1.125 in. projection; strike 1.5 × 3 in.",
+      "price": "$511.00",
+      "priceNote": "12-inch bolt in the Silicon Bronze (S) finish; longer bolts and polished finishes cost more, up to $1,010.80.",
+      "availability": "made-to-order",
+      "availabilityNote": "San Diego Hardware says “Made to order. Final Sale.”; the same page also shows a “Stocked in San Diego” label. Sun Valley Bronze lists the cane bolt in its own catalog.",
+      "madeIn": "Made in the USA (manufactured in Idaho)",
+      "warranty": "Lifetime guarantee on materials and workmanship",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Sun Valley Bronze guarantees its bronze hardware for life against defects in materials and workmanship. Patina finishes aren't covered.",
+      "warrantyBadge": "Lifetime guarantee",
+      "productUrl": "https://sandiegohardware.com/products/solid-bronze-cane-bolt",
+      "affiliate": "none",
+      "line": "A solid bronze drop bolt for gates and doors, in five lengths.",
+      "why": "Sun Valley Bronze makes this cane bolt in solid bronze with a sand-cast texture. It drops into a strike to hold a gate or door in place.",
+      "facts": [
+        "Sold in five lengths, from 12 to 36 inches.",
+        "The 12- and 18-inch bolts come with two guides; the 24-, 30- and 36-inch bolts come with three.",
+        "Each guide is 2 by 2 inches and the strike is 1.5 by 3 inches."
+      ],
+      "form": "The cane bolt: a long drop bolt held in surface guides.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/solid-bronze-cane-bolt",
+          "label": "San Diego Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/solid-bronze-cane-bolt.js",
+          "label": "San Diego Hardware product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.sunvalleybronze.com/catalog/door-hardware/surface-cane-bolts/bb-18-cane-bolt",
+          "label": "Sun Valley Bronze BB-18 cane bolt catalog page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.sunvalleybronze.com/resources/warranty",
+          "label": "Sun Valley Bronze warranty",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.sunvalleybronze.com/",
+          "label": "Sun Valley Bronze home page (made in the USA, Idaho)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W19",
+      "replaces": "W19",
+      "name": "Heritage Entry Set",
+      "maker": "Emtek",
+      "retailer": "San Diego Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Brass (materials from China, assembled in the USA)",
+      "materialFamily": "brass",
+      "materialBadge": "Brass",
+      "dimensions": "Exterior plate 17-1/2 in. high × 2-3/4 in. wide; interior 10 in. high; 5-1/2 in. center to center; doors 1-3/4 to 2-1/8 in. thick",
+      "price": "$480.80",
+      "priceNote": "Sale price for Satin Brass with the Aston lever, active function; San Diego Hardware lists the regular price as $601.00, and Unlacquered Brass is $500.80.",
+      "availability": "made-to-order",
+      "availabilityNote": "San Diego Hardware says the set is made to order and returns incur a manufacturer restocking fee; the same page also shows a “Stocked in San Diego” label.",
+      "madeIn": "Assembled in the USA; materials from China",
+      "warranty": "Lifetime limited warranty; 5-year finish warranty on most finishes",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Emtek's lifetime limited warranty covers defects in material and workmanship for the original residential user. Most finishes carry five years; unlacquered brass has no finish warranty.",
+      "warrantyBadge": "Lifetime limited warranty",
+      "worthKnowing": "San Diego Hardware lists the materials as from China, with assembly in the USA.",
+      "productUrl": "https://sandiegohardware.com/products/transitional-heritage-entry-set",
+      "affiliate": "amazon",
+      "line": "A tubular brass entry set with a 17 1/2-inch grip plate.",
+      "why": "Emtek's Transitional Heritage set has a one-piece grip plate and a choice of inside knob or lever. It fits a standard pre-drilled door.",
+      "facts": [
+        "The exterior grip plate is 17-1/2 inches high and 2-3/4 inches wide.",
+        "Fits doors 1-3/4 to 2-1/8 inches thick.",
+        "Emtek says any of its brass knobs or levers can be ordered as the inside trim; San Diego Hardware lists seven."
+      ],
+      "form": "A one-piece grip handleset with a beveled rosette.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/transitional-heritage-entry-set",
+          "label": "San Diego Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/transitional-heritage-entry-set.js",
+          "label": "San Diego Hardware product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.emtek.com/all-products/door-hardware/front-door-entry-sets/tubular-entry-sets/transitional-heritage-monolithic/",
+          "label": "Emtek Transitional Heritage Monolithic product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.emtek.com/support/warranty/",
+          "label": "Emtek warranty",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W20",
+      "replaces": "W20",
+      "name": "Cotswold Pot Rail + Hooks",
+      "maker": "Armac Martin",
+      "makerBase": "England",
+      "retailer": "Armac Martin",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "500 mm overall (425 mm bar), 450 mm between bracket centres; 22 mm bar diameter; 90 mm projection",
+      "price": "$947.00",
+      "priceNote": "500 mm rail with four S-hooks in Aged Brass (BEL); other finishes cost $1,041.70 or $1,183.80, and longer rails up to $2,638.00.",
+      "availability": "in-production",
+      "availabilityNote": "Listed as available. The page says many products are made to order and ship within 2–4 weeks, without saying which applies to this set.",
+      "madeIn": "Made in England; hand-finished in its Birmingham factory",
+      "productUrl": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks",
+      "affiliate": "amazon",
+      "line": "A brass pot rail with S-hooks, from 500 mm to 1800 mm long.",
+      "why": "Armac Martin's Cotswold pot rail is made from brass and hand-finished in its Birmingham factory. It fixes to a wall or cabinet and comes with S-hooks, brackets and fixings.",
+      "facts": [
+        "The 500 mm set has four S-hooks and two end brackets; the 1500 and 1800 mm sets add a centre bracket.",
+        "The 22 mm bar stands 90 mm from the wall.",
+        "Armac Martin says it has made hardware in England since 1929."
+      ],
+      "form": "A round bar on end brackets, with loose S-hooks.",
+      "sources": [
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks",
+          "label": "Armac Martin product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks.js",
+          "label": "Armac Martin product data and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W21",
+      "replaces": "W21",
+      "name": "Estate Minneapolis Entry",
+      "maker": "Baldwin Estate",
+      "retailer": "San Diego Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid forged brass, mortise lock",
+      "materialFamily": "brass",
+      "materialBadge": "Forged brass",
+      "dimensions": "Exterior plate 20-1/4 in. high × 2-1/4 in. wide, 2-3/16 in. projection; interior plate 10 × 2-1/4 in.; doors 1-3/8 to 2-1/4 in. thick",
+      "price": "$1,897.60",
+      "priceNote": "Sale price for the active (entry) set in Lifetime Satin Brass; San Diego Hardware lists the regular price as $2,372.00, and the dummy is $1,328.00.",
+      "availability": "in-production",
+      "availabilityNote": "San Diego Hardware lists it as available with a “Stocked in San Diego” label. Baldwin still lists the 6977 Minneapolis trim.",
+      "madeIn": "Mexico",
+      "warranty": "Limited lifetime mechanical warranty (Estate)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Baldwin's Estate warranty covers mechanical defects for as long as the original buyer lives in the home where it was installed. It applies to products bought from Baldwin or an authorized reseller.",
+      "warrantyBadge": "Lifetime mechanical warranty",
+      "productUrl": "https://sandiegohardware.com/products/minneapolis-20-entry-set",
+      "affiliate": "amazon",
+      "line": "A 20-inch forged brass entry set on a mortise lock.",
+      "why": "Baldwin's Minneapolis 20-inch entry set is forged from solid brass and fitted with a mortise lock set into the edge of the door. Baldwin calls the design contemporary.",
+      "facts": [
+        "The exterior plate is 20-1/4 inches high and 2-1/4 inches wide.",
+        "Sold with the trim, an emergency-egress residential mortise lock and a cylinder.",
+        "It won't fit doors pre-drilled with 2-1/8-inch holes; San Diego Hardware recommends it for new doors.",
+        "The backset must be specified: 2-1/4 or 2-1/2 inches."
+      ],
+      "form": "A long, narrow handleset plate over a mortise lock.",
+      "sources": [
+        {
+          "url": "https://sandiegohardware.com/products/minneapolis-20-entry-set",
+          "label": "San Diego Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://sandiegohardware.com/products/minneapolis-20-entry-set.js",
+          "label": "San Diego Hardware product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/p/minneapolis-20-handleset-trim?variant=6977-minneapolis-003",
+          "label": "Baldwin Minneapolis 20\" handleset trim (6977) page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/support/warranty-information",
+          "label": "Baldwin warranty information (Estate)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W22",
+      "replaces": "W22",
+      "name": "Kensington Mortise Handleset",
+      "maker": "Baldwin Estate",
+      "retailer": "Doorware.com",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid brass, mortise lock",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Exterior top plate 12.62 × 2.5 in.; bottom plate 3.53 × 2.5 in.; grip 6.5 in. center to center; doors 1-3/8 to 1-3/4 in. thick",
+      "price": "$1,750.59",
+      "priceNote": "Single-cylinder entry: Doorware shows $1,180.99 for the base (full dummy) set and adds $569.60 for the single-cylinder entry function.",
+      "availability": "in-production",
+      "availabilityNote": "Doorware lists it “In Stock — Estimated Shipping 10–14 business days”. Baldwin still lists the 6950 Kensington trim.",
+      "warranty": "Limited lifetime mechanical warranty (Estate)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Baldwin's Estate warranty covers mechanical defects for as long as the original buyer lives in the home where it was installed. It applies to products bought from Baldwin or an authorized reseller.",
+      "warrantyBadge": "Lifetime mechanical warranty",
+      "productUrl": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950",
+      "affiliate": "amazon",
+      "line": "A solid brass mortise handleset with separate top and bottom plates.",
+      "why": "Baldwin's Kensington handleset is solid brass, with a 5108 lever inside and a mortise lock set into the edge of the door.",
+      "facts": [
+        "The exterior grip runs 6.5 inches center to center.",
+        "Doorware lists a 12.62 × 2.5-inch exterior top plate and a 3.53-inch bottom plate.",
+        "The interior trim is Baldwin's 5108 lever.",
+        "Baldwin also lists back-to-back versions for 1.75-inch doors and for doors up to 3 inches."
+      ],
+      "form": "A grip handleset on two exterior plates, over a mortise lock.",
+      "sources": [
+        {
+          "url": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950",
+          "label": "Doorware.com product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950.js",
+          "label": "Doorware.com product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/p/kensington-trim?variant=6950-kensington-003",
+          "label": "Baldwin Kensington trim (6950) page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.baldwinhardware.com/support/warranty-information",
+          "label": "Baldwin warranty information (Estate)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W23",
+      "replaces": "W23",
+      "name": "Emry French Door Set",
+      "maker": "Rejuvenation",
+      "retailer": "Rejuvenation",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid brass with crystal knobs",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Backplates 10 × 2.8 in., 5.5 in. center to center; crystal knob 2.3 in. diameter, 2.95 in. projection; doors 1-3/4 to 2-1/4 in. thick; 2-3/8 in. backset",
+      "price": "$1,667",
+      "priceNote": "Shown on the crystal-knob version of the two-set French door kit; the page did not show how the Level Bolt option changes the price.",
+      "availability": "in-production",
+      "availabilityNote": "Rejuvenation shows it as In Stock; it says most items are delivered within 4–5 business days.",
+      "flag": "Choose the traditional lock",
+      "worthKnowing": "Rejuvenation offers a Traditional Lock or a battery-powered Level Bolt smart deadbolt. Choose Traditional Lock for a set without electronics.",
+      "productUrl": "https://www.rejuvenation.com/products/emry-exterior-french-door-set/?subGroupId=emry-exterior-french-door-set-SLAV-handletype-crystalknob",
+      "affiliate": "likely",
+      "line": "Solid brass and crystal for French doors.",
+      "why": "Rejuvenation's Emry exterior French door set is solid brass, with crystal knobs and two matching sets for a pair of doors. It is designed in Rejuvenation's Portland, Oregon studio.",
+      "facts": [
+        "Sold as two door sets, for a pair of French doors.",
+        "The crystal knob is 2.3 inches across and projects 2.95 inches.",
+        "Backplates are 10 inches high and 2.8 inches wide, with 5.5 inches between centers.",
+        "Uses a 6-pin solid brass cylinder with a Schlage C keyway."
+      ],
+      "form": "A plate-and-knob set that Rejuvenation bases on turn-of-the-century designs.",
+      "sources": [
+        {
+          "url": "https://www.rejuvenation.com/products/emry-exterior-french-door-set/?subGroupId=emry-exterior-french-door-set-SLAV-handletype-crystalknob",
+          "label": "Rejuvenation product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W24",
+      "replaces": "W24",
+      "name": "Bordeaux Entry Set",
+      "maker": "Rocky Mountain Hardware",
+      "retailer": "Rocky Mountain Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Cast bronze, in silicon bronze or white bronze finishes",
+      "materialFamily": "bronze",
+      "materialBadge": "Cast silicon bronze",
+      "dimensions": "Exterior escutcheon 3 × 28 13/16 in.; interior escutcheon 2 1/2 × 16 7/16 in.",
+      "price": "$2546.00",
+      "priceNote": "Entry mortise lock with the 3 × 28 13/16-inch exterior plate (G30833) and the 2 1/2 × 16 7/16-inch interior plate (G30811).",
+      "availability": "made-to-order",
+      "availabilityNote": "Priced on the maker's site. Orders go through authorized dealers, who place the order to begin production.",
+      "madeIn": "100% made in the USA",
+      "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+      "warrantyBadge": "Lifetime guarantee",
+      "productUrl": "https://www.rockymountainhardware.com/product/bordeaux-entry-set-3-x-28-13-16/",
+      "affiliate": "none",
+      "line": "A 28 13/16-inch cast bronze thumb-latch entry plate.",
+      "why": "Rocky Mountain Hardware's Bordeaux entry set pairs a 28 13/16-inch thumb-latch exterior plate with a mortise lock. It is cast in bronze, in silicon or white bronze finishes.",
+      "facts": [
+        "With the entry mortise lock, the 3 by 28 13/16-inch exterior plate pairs with a 2 1/2 by 16 7/16-inch interior plate.",
+        "A dead bolt and spring latch version on 5 1/2-inch centers, with full-length plates on both sides, is listed at $3467.00.",
+        "The page lists 12 grip options, including the Chateau grip shown.",
+        "A Bluetooth smart mortise lock is offered at extra cost."
+      ],
+      "form": "A tall exterior plate with a grip and thumb latch, over a mortise lock.",
+      "sources": [
+        {
+          "url": "https://www.rockymountainhardware.com/product/bordeaux-entry-set-3-x-28-13-16/",
+          "label": "Rocky Mountain Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/how-to-order/",
+          "label": "Rocky Mountain Hardware, how to order",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/resources/warranty/",
+          "label": "Rocky Mountain Hardware warranty",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+          "label": "Rocky Mountain Hardware craftsmanship page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "W25",
+      "replaces": "W25",
+      "name": "Solid Bronze Arched Thumb-Latch Mortise Entry",
+      "maker": "Ashley Norton",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Solid bronze, hand-applied finish",
+      "materialFamily": "bronze",
+      "materialBadge": "Solid bronze",
+      "dimensions": "Exterior backplate 18 1/8 × 3 in. (handle 8 7/8 in. high); interior backplate 10 × 2 1/2 in.; 2 1/2 in. backset; for 1 3/4 in. doors",
+      "price": "$1,874.90",
+      "priceNote": "Same price with Chester or Churchill levers or the Newport knob inside.",
+      "availability": "in-production",
+      "availabilityNote": "House of Antique Hardware shows it as Sold Out at $1,874.90, though its page data still says in stock. Ashley Norton still links the SPSGL escutcheon on its own site.",
+      "warranty": "2-year limited product warranty (House of Antique Hardware)",
+      "warrantyStatus": "partial",
+      "warrantyReason": "House of Antique Hardware replaces items that prove defective within 2 years of purchase, for residential use.",
+      "flag": "Sold out at the retailer",
+      "worthKnowing": "House of Antique Hardware shows it as sold out, and its warranty is 2 years.",
+      "productUrl": "https://www.houseofantiquehardware.com/solid-bronze-arched-thumb-latch-mortise-entry-set",
+      "affiliate": "none",
+      "line": "A solid bronze thumb-latch entry on a mortise lock.",
+      "why": "Ashley Norton's arched thumb-latch entry set is solid bronze, with a thumb latch outside and a knob or lever inside, on a mortise lock. The retailer says it was made for vintage and non-drilled doors.",
+      "facts": [
+        "The exterior backplate is 18 1/8 inches high and 3 inches wide.",
+        "The mortise lock has egress: turning the inside knob or lever also unlocks the deadbolt.",
+        "Inside, buyers choose Chester or Churchill levers or a Newport knob at the same price."
+      ],
+      "form": "A long arched grip plate with a thumb latch, over a mortise lock.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/solid-bronze-arched-thumb-latch-mortise-entry-set",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/ProductPDFs/byitem/ashley_norton/an-mortise-entry-gripset-sgl-lgl_10.pdf",
+          "label": "Ashley Norton installation instructions (via House of Antique Hardware)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.ashleynorton.com/product-details/mortise-entrysets-spsgg-escutcheon",
+          "label": "Ashley Norton SPSGG escutcheon page (links SPSGL)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/warranty-policy",
+          "label": "House of Antique Hardware warranty policy",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    }
+  ],
+  "skipped": [],
+  "notes": [
+    "All 12 re-checked today; none 404s or is marked discontinued. No records skipped.",
+    "Stock conflicts: W17, W18 and W19 (San Diego Hardware) say 'made to order' / 'Final Sale' in the copy, but the page also shows a 'Stocked in San Diego' label beside Add to Cart. I used made-to-order and quoted both. W21 shows only the 'Stocked' label.",
+    "W25: House of Antique Hardware shows 'Sold Out' (an out-of-stock-clearance marker) beside $1,874.90, while its JSON-LD says InStock. The quality bar says sold out with no restock doesn't ship. I kept it as in-production with flag 'Sold out at the retailer'. Ashley Norton's own SPSGL page said 'products are currently unavailable in your region' to our fetcher; its SPSGG page (same 18 1/8 x 3 in. plate) still loads and links SPSGL. Consider a successor seller or retiring it from the hardware list.",
+    "W25: dropped 'sand-cast' (today's pages say solid bronze and hand-applied finish only) and dropped madeIn 'Lock made in USA' (not sourced today). The maker is identified as Ashley Norton through the installation PDF; the retailer page itself brands it as House of Antique Hardware. The lock case thickness on the page reads '8/8\" thick', so I left it out.",
+    "W22 price: Doorware shows $1,180.99 for the base (full dummy) set and '+$569.60' for single-cylinder entry; the RAW $1,750.59 is the sum, which is the entry configuration. Use $1,180.99 instead if you want only a literally displayed figure. Doorware's spec table also gives interior plate width as '25\"' (likely 2.5\"); left out. The page also has a hidden 'Notify me when back in stock' form.",
+    "W21/W22 warranty upgraded: FACTS had 'lifetime finish' only (partial). Baldwin's Estate warranty now states a mechanical warranty for as long as the original buyer occupies the home, so I set pass. Condition: bought from Baldwin or an authorized reseller; I did not verify that San Diego Hardware or Doorware are authorized. The Lifetime PVD finish terms appear under the Commercial tab on the fetched page, so I left finish cover out.",
+    "Rocky Mountain Hardware (W16, W17, W24): warranty confirmed: lifetime on bronze material and workmanship, 50 years on internal mechanisms (residential); 20/5 years commercial; patina not covered. madeIn changed from 'Hailey, Idaho, USA' to the maker's '100% made in the USA'. Hailey wasn't stated on any page opened today. Availability set to made-to-order: the maker says dealers place the order to begin production.",
+    "W24: the $2546.00 is displayed without a comma; kept as shown. In the $3467.00 rows, one row labels G30833 as the interior and G30832 as the exterior, reversing the other rows. I didn't use those plate labels.",
+    "W16: dimensions are thin (only 8 1/4 x 8 1/4 in.; the spec PDF is a drawing with no text).",
+    "Sun Valley Bronze (W18): lifetime guarantee confirmed on materials and workmanship, patina not covered (FAQ: 'Lifetime mechanical'). madeIn now from the maker: made in the USA, manufactured entirely in Idaho. The maker's own catalog page is BB-18 (18 in.); the retailer price is for the 12 in. (V741-BB-12).",
+    "Names: kept RAW names. Retailers/makers now title them: W17 'Classic Door Lever on Arched Escutcheon', W19 'Transitional Heritage Entry Set' (Emtek: 'Transitional Heritage Monolithic Tubular Entry Set'), W20 'Cotswold Pot Rail & S Hooks', W21 'Minneapolis 20\" Entry Set', W22 'Solid Brass Kensington Mortise Handleset, Baldwin 6950'. None looks like a maker rename.",
+    "W15: productUrl moved from the category page to the dedicated page (hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html), same $481.00. The rooms tag changed from interior-doors (legacy-tags) to entry, because the maker sells it as an entrance set for doors up to 3 in. thick. Revert if you want to keep legacy tags. Added period 'federal' based on the maker's c.1810 Hadlyme original; please confirm that reading. Warranty now reads '30-day return guarantee'. The ordering page says prices are 'effective as of 2/08', but the product page price is the one used.",
+    "W19: dropped RAW flag 'Weakest mid pick' (editorial comparison with no source); kept the China-materials point as worthKnowing. Emtek warranty confirmed: lifetime limited, 5-year finish on most finishes, none on unlacquered brass.",
+    "W20: the size selector offers 650 mm + 5 S-hooks ($1,084.30 in BEL), but the description and spec table omit it. No warranty is stated; madeIn now 'Made in England; hand-finished in its Birmingham factory' (was 'Birmingham, England').",
+    "W23: Rejuvenation blocks curl (403); I read it through web fetch. No made-in or warranty is stated on the product page, so both stay unknown. The page now offers 'Traditional Lock' or 'Level Bolt Smart Lock', so the RAW flag still applies.",
+    "W14: the warranty PDF linked from the product page is named 'NW3yr_warranty.pdf', but its text (April 2019) and the warranty page both say 5-year mechanical and 5-year finish. Facts avoid the 1-inch deadbolt throw and the backset choice, which D104 and D134 already state.",
+    "Sandbox rate limits: Shopify stores returned 429 to a full browser UA; plain 'Mozilla/5.0' worked. Rocky Mountain Hardware returned 403 after the first fetch; its warranty, order and about pages were read with web fetch."
+  ]
+}
