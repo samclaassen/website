@@ -727,6 +727,160 @@ const hearthstoneVsWoodstock: ComparePage = {
   updated: "2026-12-11",
 };
 
+const forgedVsCastIronAndirons: ComparePage = {
+  slug: "forged-vs-cast-iron-andirons-and-fire-tools",
+  group: "hearth",
+  title: "Forged vs. cast iron andirons and fire tools",
+  metaTitle: "Forged vs. cast iron andirons and fireplace tools",
+  shortTitle: "Forged vs. cast iron at the hearth",
+  kicker: "Compare · Fireplace",
+  description: "Compare forged and cast iron andirons by how they’re made, how they support logs, and what to check on pokers, shovels and stands.",
+  question: "Should you choose forged or cast iron for andirons and fireplace tools?",
+  answer: "Choose forged iron for a working poker or when you want a smith to make andirons to fit your fireplace. Cast iron is a traditional choice for a molded fire dog, especially when the front has a relief design. Check the depth of the log supports before buying either type. For a tool set, ask what the shafts and heads are made of, since the material of the stand tells you little about the tools.",
+  sides: [
+    "Forged iron",
+    "Cast iron"
+  ],
+  rows: [
+    {
+      label: "How it takes shape",
+      values: [
+        "Heat and pressure shape solid stock. A smith can draw out a bar with a hammer.",
+        "Molten metal takes the shape of a mold and cools in it."
+      ]
+    },
+    {
+      label: "What to measure on andirons",
+      values: [
+        "Depth from the front upright to the rear foot, plus room for the logs.",
+        "Depth of the supports behind the cast front, plus the width of each foot."
+      ]
+    },
+    {
+      label: "What to ask about tools",
+      values: [
+        "Ask how the hook or shovel head is joined to the shaft.",
+        "Ask which parts are cast. A material label for the stand may apply to the stand alone."
+      ]
+    },
+    {
+      label: "Documented examples",
+      values: [
+        "Ponderosa Forge’s Ring Andirons and Lodge Fireplace Tool Set.",
+        "The Met’s 68 cm cast-iron firedog, based on a mid-16th-century model."
+      ]
+    }
+  ],
+  choose: [
+    {
+      side: "forged iron",
+      text: "you want tool shafts shaped from bar stock or need to ask a working forge for a pair to suit an unusually shallow fireplace"
+    },
+    {
+      side: "cast iron",
+      text: "you want a patterned fire dog and can confirm the rear supports fit your hearth and are suitable for use"
+    }
+  ],
+  sections: [
+    {
+      id: "casting-and-forging",
+      heading: "Look beyond the metal named in the title",
+      blocks: [
+        {
+          type: "p",
+          text: "Casting fills a mold with molten metal. Forging shapes solid metal under pressure. Those terms describe how a part was made, so ask which part the listing is describing. The Met catalogs one Netherlandish pair as bronze and cast iron, while its 68 cm firedog is cataloged as cast iron. The museum dates the model for that firedog to the mid-16th century and allows that the object itself may have been cast in the 19th."
+        }
+      ]
+    },
+    {
+      id: "andirons",
+      heading: "Measure the part that carries the logs",
+      blocks: [
+        {
+          type: "p",
+          text: "An andiron has a front upright and a support behind it. The upright helps stop logs rolling forward while the support holds them above the hearth. Measure usable depth inside the firebox, then compare it with the maker’s full front-to-back dimension. Ask whether the bars support logs directly or whether the pair is designed to work with a separate grate. [Ponderosa Forge’s Ring Andirons](/pieces/ponderosa-forge-ring-andirons), for example, list an optional grate separately."
+        }
+      ]
+    },
+    {
+      id: "tools",
+      heading: "Check the working end of each tool",
+      blocks: [
+        {
+          type: "p",
+          text: "For a poker, check the shape of the tip and the reach from handle to tip. For a shovel, check the scoop width and the connection to the shaft. Ponderosa Forge says it draws the Lodge set’s three-quarter-inch square stock down under trip hammers and finishes the pieces under a hand hammer. A product description that names the metal of each part gives you a better basis for comparing sets than a material label for the whole assembly."
+        }
+      ]
+    }
+  ],
+  faqs: [
+    {
+      question: "Is a fire dog the same as an andiron?",
+      answer: "Yes. Both names describe the supports used to hold logs off the hearth. They are usually used in pairs."
+    },
+    {
+      question: "Can I tell if a fire dog is cast just by its appearance?",
+      answer: "Ask the maker or consult an object record. Dark finishes appear on different metals and a decorative front may use a different metal from the support."
+    },
+    {
+      question: "Is a grate included with a pair of andirons?",
+      answer: "Check the product listing. Ponderosa Forge lists a matching grate separately for its Ring Andirons."
+    },
+    {
+      question: "Can I order forged andirons for a shallow fireplace?",
+      answer: "Some smiths make them to measure. Fransham Forge offers that option. Give the smith the usable firebox depth and ask for the complete depth of the andiron, including its front and rear feet."
+    }
+  ],
+  lists: [
+    "andirons",
+    "fireplace-tools"
+  ],
+  care: [
+    "clean-forged-iron-fireplace-tools",
+    "forged-iron"
+  ],
+  examples: [
+    "D080",
+    "D202",
+    "D070"
+  ],
+  sources: [
+    {
+      name: "The Metropolitan Museum of Art, Firedog",
+      url: "https://www.metmuseum.org/art/collection/search/460876",
+      note: "Cast iron, height and dating of the model and object. Checked Dec 11, 2026."
+    },
+    {
+      name: "The Metropolitan Museum of Art, Pair of andirons",
+      url: "https://www.metmuseum.org/art/collection/search/205612",
+      note: "Cataloged as bronze and cast iron. Checked Dec 11, 2026."
+    },
+    {
+      name: "The Federal Group USA, Casting vs. forging",
+      url: "https://www.tfgusa.com/casting-vs-forging/",
+      note: "Molds, molten metal and how pressure shapes solid stock. Checked Dec 11, 2026."
+    },
+    {
+      name: "Eldvarm, Fireside companions: andirons",
+      url: "https://eldvarm.com/blogs/journal/fireside-companions-andirons",
+      note: "Andiron supports, uprights and how the pair holds logs. Checked Dec 11, 2026."
+    },
+    {
+      name: "Ponderosa Forge, Ring Andirons",
+      url: "https://ponderosaforge.com/ring-andirons/",
+      note: "The optional grate is listed separately. Checked Dec 11, 2026."
+    },
+    {
+      name: "Ponderosa Forge, Lodge Fireplace Tool Set",
+      url: "https://ponderosaforge.com/lodge-fireplace-tool-set/",
+      note: "Square stock, trip hammers and hand finishing. Checked Dec 11, 2026."
+    }
+  ],
+  motif: "forged",
+  published: "2026-12-11",
+  updated: "2026-12-11"
+};
+
 export const HOUSE_COMPARISONS: ComparePage[] = [
   brassVsBronze,
   lacqueredVsUnlacquered,
@@ -735,4 +889,5 @@ export const HOUSE_COMPARISONS: ComparePage[] = [
   morsoVsJotul,
   soapstoneVsCastIronStoves,
   hearthstoneVsWoodstock,
+  forgedVsCastIronAndirons,
 ];

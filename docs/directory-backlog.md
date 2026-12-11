@@ -24,14 +24,14 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 498 | 215 | 233 | 50 |
-| hub | 78 | 72 | 6 | 0 |
+| piece | 498 | 229 | 219 | 50 |
+| hub | 79 | 75 | 4 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 46 | 0 | 0 |
 | best-of | 29 | 28 | 0 | 1 |
-| comparison | 20 | 19 | 1 | 0 |
-| **all** | **769** | **429** | **289** | **51** |
+| comparison | 20 | 20 | 0 | 0 |
+| **all** | **770** | **447** | **272** | **51** |
 
 ## Entries
 
@@ -517,21 +517,21 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 478 | - | care-question | How do I clean a hand-forged iron hook or rail? → /care/clean-a-forged-iron-hook | live |
 | 479 | - | care-question | How do I care for hand-cut glass cabinet handles? → /care/care-for-glass-cabinet-handles | live |
 | 480 | - | best-of | Anniversary gifts in wood, iron, copper, bronze and tin → /gifts/anniversary | live |
-| 481 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
-| 482 | - | piece | Victorian door knocker, slot 2 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 483 | - | piece | Arts and Crafts interior door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 484 | - | piece | Arts and Crafts entry door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 485 | - | piece | Arts and Crafts cabinet or drawer pull, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 486 | - | piece | Arts and Crafts hinge, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 487 | - | piece | Arts and Crafts latch or bolt, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 488 | - | piece | Arts and Crafts plate or escutcheon, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 489 | - | piece | Arts and Crafts hook, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 490 | - | piece | Arts and Crafts door knocker, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 491 | - | piece | Colonial interior door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 492 | - | piece | Colonial entry door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 493 | - | piece | Colonial cabinet or drawer pull, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 494 | - | piece | Colonial hinge, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 495 | - | piece | Colonial latch or bolt, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 481 | - | comparison | Forged vs. cast-iron andirons and fire tools → /compare/forged-vs-cast-iron-andirons-and-fire-tools | live |
+| 482 | D217 | piece | Vintage Hardware & Lighting — Ribbon and Wreath Victorian Door Knocker | live |
+| 483 | D218 | piece | Vintage Hardware & Lighting — L73 Interior Mortise Privacy Door Set | live |
+| 484 | D219 | piece | Nostalgic Warehouse — Craftsman Entry Set with Brown Porcelain Knob in Antique Brass | live |
+| 485 | D220 | piece | House of Antique Hardware — 4-Inch Mission Drawer Pull | live |
+| 486 | D221 | piece | House of Antique Hardware — Classic Surface-Mounted Screen Door Hinge with Ball Tips | live |
+| 487 | D222 | piece | House of Antique Hardware — Small Cast Brass Cupboard Latch with Oval Turn Piece | live |
+| 488 | D223 | piece | House of Antique Hardware — Rectangular Mission Brass Keyhole Cover | live |
+| 489 | D224 | piece | House of Antique Hardware — Small Arts and Crafts Cast-Iron Hook | live |
+| 490 | D225 | piece | Vintage Hardware & Lighting — Picket Design Arts and Crafts Door Knocker | live |
+| 491 | D226 | piece | Historic Housefitters — Curved-Handle Suffolk Heart Latch Set | live |
+| 492 | D227 | piece | Historic Housefitters — Arrow-Head Entrance Thumblatch Set | live |
+| 493 | D228 | piece | Historic Housefitters — Hand-Forged Bean Cabinet Door Pull | live |
+| 494 | D229 | piece | Historic Housefitters — Flag Rat-Tail Cabinet Hinge | live |
+| 495 | D230 | piece | Historic Housefitters — 3-Inch Rat-Tail Cabinet Latch | live |
 | 496 | - | piece | Colonial plate or escutcheon, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
 | 497 | - | piece | Colonial hook, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
 | 498 | - | piece | Colonial door knocker, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
@@ -801,8 +801,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 762 | - | maker | Kayne & Son: who they are, where they make, what we've checked | planned |
 | 763 | - | maker | Ball and Ball: who they are, where they make, what we've checked | planned |
 | 764 | - | hub | /types/towel-bars (opens at the minimum member count) | planned |
-| 765 | - | hub | /periods/arts-and-crafts/interior-door-sets (opens at the minimum member count) | planned |
-| 766 | - | hub | /periods/colonial/hinges (opens at the minimum member count) | planned |
+| 765 | - | hub | /periods/arts-and-crafts/interior-door-sets | live |
+| 766 | - | hub | /periods/colonial/hinges | live |
 | 767 | - | hub | /periods/victorian/entry-door-sets (opens at the minimum member count) | planned |
 | 768 | - | hub | /periods/victorian/hinges (opens at the minimum member count) | planned |
 | 769 | - | hub | /materials/other (opens at the minimum member count) | planned |
+| 770 | - | hub | /periods/arts-and-crafts/cabinet-and-drawer-pulls | live |
