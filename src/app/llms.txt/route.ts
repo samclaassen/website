@@ -1,7 +1,6 @@
 import { SITE_DESCRIPTION, SITE_DISAMBIGUATION, SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/constants";
 import { CATEGORIES, PIECES, fullName, piecesIn, verifiedSummary } from "@/lib/pieces";
 import { CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER } from "@/lib/piece-types";
-import { PRICE_CHECKED } from "@/data/pieces";
 import { GUIDES, GUIDES_PATH, allHubs } from "@/lib/directory";
 import { COMPARE_PATH, COMPARISONS, comparePath } from "@/lib/compare";
 import { FRONT_DOOR_HARDWARE } from "@/data/front-door-hardware";
@@ -90,7 +89,7 @@ export function GET() {
     "",
     ...allHubs().map((h) => `- [${h.title}](${SITE_URL}${h.path}): ${h.members.length} pieces`),
     "",
-    `## Pieces (each with the date its price was checked; pieces not re-checked since the first wave show ${PRICE_CHECKED}; check the retailer for current prices)`,
+    `## Pieces (each with the date its price was checked; check the retailer for current prices)`,
   ];
   for (const c of CATEGORIES) {
     lines.push("", `### ${CATEGORY_LABEL[c]}`, "");

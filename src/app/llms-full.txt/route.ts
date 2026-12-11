@@ -97,7 +97,7 @@ export function GET() {
     `**${GIFT_HUB.question}** ${stripLinks(GIFT_HUB.answer)}`,
     "",
     ...GIFT_GUIDES.map((l) => listMarkdown(l, SITE_URL)),
-    `# Pieces (each with the date its price was checked; pieces not re-checked since the first wave show ${PRICE_CHECKED}; check the retailer for current prices)`,
+    `# Pieces (each with the date its price was checked; check the retailer for current prices)`,
     "",
     `${SITE_URL}/pieces`,
     "",

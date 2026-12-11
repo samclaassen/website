@@ -101,8 +101,9 @@ export default function AboutPage() {
         </p>
         <h2>Where we are now</h2>
         <p>
-          This is Wave 1: {PIECES.length} pieces across Hearth &amp; Heat, Hardware and Kitchen. Lighting and
-          Tableware come next, then Textiles and Furniture &amp; Wood.
+          The directory holds {PIECES.length} pieces across Hearth &amp; Heat, Hardware and Kitchen, with ranked
+          lists, comparisons and care guides built on them. Lighting and Tableware come next, then Textiles and
+          Furniture &amp; Wood.
         </p>
         <h2 id="questions">Questions about Legacy Homeware</h2>
         {BRAND_FAQS.map((f) => (

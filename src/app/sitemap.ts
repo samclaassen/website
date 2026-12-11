@@ -9,7 +9,7 @@ import { GUIDES, GUIDES_PATH, HUB_INDEX, allHubs } from "@/lib/directory";
 import { COMPARE_PATH, COMPARISONS, comparePath } from "@/lib/compare";
 
 const PIECES_UPDATED = new Date(PRICE_CHECKED);
-/** A piece's own check date (directory pieces) or the Wave 1 price check. */
+/** A piece's own check date, or the first price check for any record without one. */
 const pieceUpdated = (checkedAt?: string) => new Date(checkedAt ?? PRICE_CHECKED);
 const newest = (dates: (string | undefined)[]) =>
   new Date(Math.max(...dates.map((d) => pieceUpdated(d).getTime())));
@@ -45,7 +45,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     page("", 1, "weekly", SITE_UPDATED),
     page("/pieces", 0.9, "weekly", newest(PIECES.map((p) => p.checkedAt))),
-    page("/standard", 0.9),
+    page("/standard", 0.9, "monthly", new Date("2026-12-11")),
     page("/care", 0.9, "weekly", CARE_UPDATED),
     page(FRONT_DOOR_HARDWARE.path, 0.8, "monthly", FRONT_DOOR_HARDWARE_UPDATED),
     ...CARE_GUIDES.map((g) => page(`/care/${g.slug}`, 0.8, "monthly", new Date(g.updated))),
@@ -62,8 +62,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...allHubs().map((h) => page(h.path, 0.7, "weekly", newest(h.members.map((p) => p.checkedAt)))),
     ...(GUIDES.length ? [page(GUIDES_PATH, 0.6, "weekly", newest(GUIDES.map((g) => g.checkedAt)))] : []),
     ...GUIDES.map((g) => page(`${GUIDES_PATH}/${g.slug}`, 0.8, "monthly", new Date(g.checkedAt))),
-    page("/about", 0.5),
-    page("/credits", 0.3),
+    page("/about", 0.5, "monthly", new Date("2026-12-11")),
+    // Credits list every library photo the pages show, so they change whenever the content does.
+    page("/credits", 0.3, "monthly", SITE_UPDATED),
     page("/privacy", 0.2, "monthly", new Date("2026-10-24")),
     ...PIECES.map((p) => page(`/pieces/${p.slug}`, 0.8, "monthly", pieceUpdated(p.checkedAt))),
   ];

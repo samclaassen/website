@@ -130,7 +130,10 @@ function hub(kind: HubKind, slug: string, label: string, title: string, intro: s
     title,
     intro,
     members,
-    description: `${title}: ${count(members.length, "piece")} checked against the maker's own pages, with prices, dimensions and sources.`,
+    description:
+      kind === "maker"
+        ? `${label}: ${count(members.length, "piece")} checked against the maker's own pages, with prices, dimensions and sources.`
+        : `${title}: ${count(members.length, "piece")} checked against the makers' and sellers' own pages, with prices, dimensions and sources.`,
   };
 }
 

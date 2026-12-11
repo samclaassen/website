@@ -6,7 +6,7 @@ import { CATEGORIES, MATERIAL_FAMILIES, PIECES, TIERS, browseOrder, fullName } f
 
 export const metadata = generatePageMetadata({
   title: "Pieces",
-  description: `All ${PIECES.length} Wave 1 pieces for the hearth, the door and the table: forged-iron andirons and latches, solid brass and bronze hardware, stoves, hardwood and copper. Filter by category, price band and material.`,
+  description: `All ${PIECES.length} pieces we've checked for the hearth, the door and the kitchen: forged iron, solid brass and bronze, cast iron, copper and stoves, each sourced and dated.`,
   path: "/pieces",
 });
 
@@ -23,7 +23,7 @@ export default function PiecesPage() {
       />
       <JsonLd data={breadcrumbJsonLd([{ name: "Home", href: "/" }, { name: "Pieces", href: "/pieces" }])} />
       <header className="text-center py-16 sm:py-20">
-        <p className="lab">The collection · Wave 1</p>
+        <p className="lab">The collection</p>
         <h1 className="display font-light text-[46px] sm:text-[60px] leading-[1.05] mt-4">Pieces</h1>
         <p className="mt-5 max-w-[620px] mx-auto text-[19px] text-caption">
           {PIECES.length} new pieces for the hearth, the door and the table, each checked against the Heirloom

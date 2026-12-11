@@ -10,7 +10,7 @@ import { CreditedImage } from "@/components/media/CreditedImage";
 import { SITE_IMAGES, sitePhoto } from "@/lib/site-images";
 
 const DESCRIPTION =
-  "The five tests every Legacy Homeware piece must pass: solid materials, built to be repaired, ages well, lasting design, and a maker that stands behind it. Plus what we reject, how we evaluate, and our affiliate policy.";
+  "The five tests every piece on Legacy Homeware must pass: solid materials, built to be repaired, ages well, lasting design and a maker that stands behind it.";
 
 export const metadata = generatePageMetadata({
   title: "The Heirloom Standard",
@@ -19,7 +19,6 @@ export const metadata = generatePageMetadata({
 });
 
 export default function StandardPage() {
-  const affiliateNone = PIECES.filter((p) => p.affiliate.status === "none").length;
   return (
     <>
       <JsonLd
@@ -100,8 +99,10 @@ export default function StandardPage() {
           given. Where the made-in country is known we show it, but it isn&apos;t one of the five tests.
         </p>
         <p>
-          This is Wave 1: {PIECES.length} pieces across Hearth &amp; Heat, Hardware and Kitchen. Prices were checked
-          on October 18, 2026 and change often, so always confirm on the retailer&apos;s site.
+          The directory holds {PIECES.length} pieces across Hearth &amp; Heat, Hardware and Kitchen. Each piece page
+          shows the date we last checked its price and availability on the maker&apos;s or retailer&apos;s own page,
+          and we re-check the pieces on our rankings and gift guides first. Prices change often, so always confirm
+          on the retailer&apos;s site.
         </p>
 
         <h2 id="affiliate-policy">Our affiliate policy</h2>
@@ -111,9 +112,8 @@ export default function StandardPage() {
         </p>
         <p>
           <b>We include pieces whether or not they pay a commission.</b> Many of the best makers, including small
-          blacksmiths, bronze foundries and stove makers, don&apos;t run affiliate programs. {affiliateNone} of our{" "}
-          {PIECES.length} Wave 1 pieces have no program we could find, and they&apos;re here anyway because they meet
-          the Standard. Each piece page says whether the link may earn us a commission.
+          blacksmiths, bronze foundries and stove makers, don&apos;t run affiliate programs, and their pieces are here
+          because they meet the Standard. Each piece page says whether its link may earn us a commission.
         </p>
 
         <h2 id="images">Photos</h2>

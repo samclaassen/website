@@ -39,6 +39,10 @@ import { cabinetPullSize } from "./cabinet-pull-size";
 import { fixStrippedScrewHoles } from "./fix-stripped-screw-holes";
 import { forgedCastOrStampedBrass } from "./forged-cast-or-stamped-brass";
 import { keepOutdoorIronFromRusting } from "./keep-outdoor-iron-from-rusting";
+import { keepWoodenSpoonsFromCracking } from "./keep-wooden-spoons-from-cracking";
+import { cleanABrassBed } from "./clean-a-brass-bed";
+import { careForALeatherAndCanvasLogCarrier } from "./care-for-a-leather-and-canvas-log-carrier";
+import { matchNewHardwareToAnOldFinish } from "./match-new-hardware-to-an-old-finish";
 
 /**
  * The material guides: how to keep each material for good. Care guides come first and the
@@ -71,6 +75,7 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       seasonCarbonSteelPan,
       oilACuttingBoard,
       fixACrackedCuttingBoard,
+      keepWoodenSpoonsFromCracking,
       cleanCopperPans,
       careForCarbonSteelKnife,
       sharpenACarbonSteelKnife,
@@ -85,6 +90,7 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       replaceWoodStoveGasket,
       dryFirewood,
       cleanForgedIronFireplaceTools,
+      careForALeatherAndCanvasLogCarrier,
       cleanSoapstoneStove,
       restoreCastIronStoveFinish,
     ],
@@ -95,6 +101,7 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
     guides: [
       cleanBrassDoorHardware,
       removeLacquerFromBrass,
+      cleanABrassBed,
       cleanBronzeHardware,
       cleanPorcelainDoorKnobs,
       cleanGlassDoorKnobs,
@@ -104,6 +111,7 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       measureDoorForHardware,
       cabinetPullSize,
       forgedCastOrStampedBrass,
+      matchNewHardwareToAnOldFinish,
       keepOutdoorIronFromRusting,
     ],
   },
