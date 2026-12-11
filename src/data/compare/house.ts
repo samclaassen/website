@@ -297,4 +297,185 @@ const morsoVsJotul: ComparePage = {
   updated: "2026-12-11",
 };
 
-export const HOUSE_COMPARISONS: ComparePage[] = [brassVsBronze, lacqueredVsUnlacquered, morsoVsJotul];
+
+const emtekVsBaldwin: ComparePage = {
+  slug: "emtek-vs-baldwin",
+  group: "hardware",
+  title: "Emtek vs. Baldwin: which door hardware lasts longer?",
+  metaTitle: "Emtek vs. Baldwin door hardware (2026)",
+  shortTitle: "Emtek vs. Baldwin",
+  kicker: "Compare · Door hardware",
+  description:
+    "Emtek vs. Baldwin Estate door hardware compared: solid brass, warranties on the mechanism and the finish, where it's made, and prices for knobs and entry sets.",
+  question: "Emtek or Baldwin: which door hardware is better?",
+  answer:
+    "Both back their solid brass with lifetime mechanical cover, so the hardware will outlast most doors either way. Baldwin's Estate line covers the mechanism for as long as the original buyer lives in the home, and offers Lifetime PVD finishes; Emtek's lifetime limited warranty covers the original residential user, with 5 years on most finishes. Emtek costs less: its solid brass egg knob is $156.80 and its Heritage entry set $480.80, against $393.19 for Baldwin's rope knob as a working set and $1,750.59 for its Kensington mortise handleset.",
+  ids: ["D157", "D165", "D171", "D174"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "What it is", values: ["Interior knob", "Interior knob", "Front-door entry set", "Front-door handleset"] },
+    { label: "Lock", values: ["Latch and strike included", "Adjustable latch, 2 3/8 to 2 3/4 in. backset", "Fits a standard pre-drilled door", "Mortise lock"] },
+    { label: "Finish cover", values: ["Lifetime to none, by finish", "Lifetime on PVD finishes; none on living finishes", "5 years on most finishes; none on unlacquered", "Lifetime on PVD finishes; none on living finishes"] },
+  ],
+  choose: [
+    { side: "Emtek", text: "you have a lot of doors to do, they're already drilled for standard latches, and you want lifetime mechanical cover for less" },
+    { side: "Baldwin Estate", text: "you want a mortise lock on the front door, or a Lifetime PVD finish that's covered too" },
+  ],
+  sections: [
+    {
+      id: "warranties",
+      heading: "The warranties are the real comparison",
+      blocks: [
+        {
+          type: "p",
+          text: "In door hardware the metal outlasts everything; what wears is the latch and the lock. Both makers now cover the mechanism for life, with conditions. Baldwin's Estate warranty covers mechanical defects for as long as the original buyer lives in the home where it was installed, for products bought from Baldwin or an authorized reseller. Emtek's lifetime limited warranty covers defects in material and workmanship for the original residential user. On finishes they differ more: Baldwin's Lifetime PVD finishes are covered for life and its living finishes not at all; Emtek's cover runs from none on unlacquered brass to five years or lifetime, depending on the finish.",
+        },
+      ],
+    },
+    {
+      id: "made",
+      heading: "Where it's made",
+      blocks: [
+        {
+          type: "p",
+          text: "Emtek's Heritage entry set is assembled in the USA from materials made in China, per its seller. Baldwin's Minneapolis entry set is made in Mexico. For the egg knob, the rope knob and the Kensington handleset, the pages we checked don't say. If origin matters to you, ask the seller for the exact piece.",
+        },
+      ],
+    },
+    {
+      id: "fit",
+      heading: "Fit decides more than brand",
+      blocks: [
+        {
+          type: "p",
+          text: "A door already drilled with a 2 1/8-inch hole takes a tubular set, like Emtek's Heritage; a mortise lock, like Baldwin's Kensington, needs a pocket cut in the edge of the door. Measure first: [how to measure a door for new hardware](/care/measure-door-for-hardware). Our [door hardware rankings](/buy-it-for-life/solid-brass-door-hardware) put both makers in order with Rocky Mountain, Ashley Norton and Nostalgic Warehouse.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is Emtek as good as Baldwin?",
+      answer:
+        "On what we can verify, yes for the pieces we've checked: both are solid brass with lifetime mechanical cover and pass all five of our tests. Baldwin's Estate line adds mortise-lock entry sets and Lifetime PVD finishes; Emtek costs less.",
+    },
+    {
+      question: "Is Baldwin Estate solid brass?",
+      answer:
+        "The Estate pieces we've checked are: the rope knobset and Kensington handleset are solid brass, and the Minneapolis entry set is forged from solid brass.",
+    },
+    {
+      question: "Is Emtek made in China?",
+      answer:
+        "Emtek's Heritage entry set is assembled in the USA from materials made in China, per its seller. We haven't seen an origin stated for its egg knob.",
+    },
+    {
+      question: "Which has the better finish warranty?",
+      answer:
+        "Baldwin, if you choose a Lifetime PVD finish: it's covered for life. Emtek covers most finishes for 5 years. Neither covers unlacquered or living finishes, which are meant to change.",
+    },
+  ],
+  lists: ["solid-brass-door-hardware"],
+  care: ["clean-brass-door-hardware", "measure-door-for-hardware", "brass-and-bronze"],
+  motif: "brass",
+  image: "mat-brass-shell-knobs",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const soapstoneVsCastIronStoves: ComparePage = {
+  slug: "soapstone-vs-cast-iron-wood-stove",
+  group: "hearth",
+  title: "Soapstone vs. cast-iron wood stoves: which is right for you?",
+  metaTitle: "Soapstone vs. cast-iron wood stoves (2026)",
+  shortTitle: "Soapstone vs. cast iron",
+  kicker: "Compare · Wood stoves",
+  description:
+    "Soapstone vs. cast-iron wood stoves: how each heats, warm-up time, care, price and the stoves on our list from Woodstock, HearthStone, Morsø and Jøtul.",
+  question: "Soapstone or cast iron: which wood stove is better?",
+  answer:
+    "Both last for decades with care. Cast iron heats up fast and gives off strong heat while the fire burns: right for a room you heat in the evening. Soapstone takes longer to warm, 30 to 45 minutes for Woodstock's Fireview, then gives the heat back gently for hours after the fire dies down: right for a house heated all day. Soapstone stoves cost more; on our list they're $4,250.00 and $4,999.00, against $1,900.00 and $2,045.00 for small cast-iron stoves.",
+  sides: ["Soapstone", "Cast iron"],
+  rows: [
+    { label: "Warm-up", values: ["Slow: Woodstock says 30 to 45 minutes for the Fireview", "Fast"] },
+    { label: "Heat", values: ["Even and gentle, for hours after the fire dies down", "Strong while the fire burns, cooling sooner"] },
+    { label: "Best for", values: ["A house heated all day", "Evening fires and quick heat"] },
+    { label: "Care", values: ["Break-in fires; dust; sand out scratches", "Gaskets, ash and an occasional coat of stove polish"] },
+    { label: "Weakness", values: ["Hurried, very hot fires can crack stone or iron", "Overfiring warps and cracks it too"] },
+    { label: "On our list", values: ["$4,250.00 to $4,999.00", "$1,900.00 to $2,045.00"] },
+  ],
+  choose: [
+    { side: "soapstone", text: "the stove heats the house through the day and you want steady warmth after the fire dies down" },
+    { side: "cast iron", text: "you light it in the evening for a room and want heat quickly, or the budget is under $2,500" },
+  ],
+  sections: [
+    {
+      id: "heat",
+      heading: "How each one heats",
+      blocks: [
+        {
+          type: "p",
+          text: "Cast iron conducts heat quickly, so a cast-iron stove warms the room soon after it's lit and cools fairly soon after the fire dies. Soapstone stores heat. A soapstone stove, which pairs soapstone with cast iron, takes longer to warm; Woodstock Soapstone says its Fireview takes 30 to 45 minutes, and that hurrying it with a very hot fire can damage the iron or the stone. In return it gives the heat back slowly for hours.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "Living with each",
+      blocks: [
+        {
+          type: "p",
+          text: "Soapstone stoves need a few slow break-in fires when new, which HearthStone's manual calls imperative, and the stone can be sanded to take out a scratch or a stain. Cast-iron stoves need their gaskets replaced as they flatten and, now and then, a touch of stove polish or paint. Both need dry wood and a yearly sweep more than anything. The how-tos cover each job: [soapstone stove care](/care/clean-soapstone-stove), [restoring a cast-iron stove's finish](/care/restore-cast-iron-stove-finish), [replacing a door gasket](/care/replace-wood-stove-gasket) and [drying firewood](/care/dry-firewood).",
+        },
+      ],
+    },
+    {
+      id: "stoves",
+      heading: "The stoves on our list",
+      blocks: [
+        {
+          type: "p",
+          text: "In soapstone: Woodstock Soapstone's Fireview ($4,250.00) and HearthStone's Heritage ($4,999.00 at Lehman's, which showed it out of stock on Dec 11). In cast iron: the Morsø 1410 ($1,900.00), with a 10-year guarantee on its castings, and the Jøtul F 602 V3 ($2,045.00). [Wood stoves built to last](/buy-it-for-life/wood-stoves) ranks them, and [Morsø vs. Jøtul](/compare/morso-vs-jotul) compares the two cast-iron stoves.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is a soapstone stove worth the extra cost?",
+      answer:
+        "If you heat with wood all day, yes: soapstone gives steady heat for hours after the fire dies down. For evening fires in one room, a cast-iron stove heats faster for about half the price.",
+    },
+    {
+      question: "Does soapstone crack?",
+      answer:
+        "It can, from a very hot fire on a cold stove, which is why makers ask for slow break-in fires and a gradual warm-up. Hairline marks in the stone are common; follow the maker's manual on what's normal.",
+    },
+    {
+      question: "Which lasts longer, soapstone or cast iron?",
+      answer:
+        "Both last for decades if they're not overfired and their gaskets, bricks and glass are replaced as they wear. The maker's parts support matters more than the material.",
+    },
+  ],
+  lists: ["wood-stoves"],
+  care: ["clean-soapstone-stove", "restore-cast-iron-stove-finish", "wood-stoves", "dry-firewood"],
+  examples: ["D079", "D146", "D083", "D084"],
+  sources: [
+    {
+      name: "Woodstock Soapstone: Fireview 205 owner's manual",
+      url: "https://www.woodstove.com/image/catalog/205%20Fireview%20/Fireview-205-Manual/205-Full-Manual.pdf",
+      note: "warm-up time; damage from hurried, very hot fires",
+    },
+    {
+      name: "HearthStone: Heritage 8020 owner's manual",
+      url: "https://hearthstonetech.com/wp-content/uploads/2020/12/hearthstone-heritage-8020-manual.pdf",
+      note: "break-in fires",
+    },
+  ],
+  motif: "soapstone",
+  image: "hero-hearth-room",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const HOUSE_COMPARISONS: ComparePage[] = [brassVsBronze, lacqueredVsUnlacquered, emtekVsBaldwin, morsoVsJotul, soapstoneVsCastIronStoves];

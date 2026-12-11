@@ -29,9 +29,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 20 | 26 | 0 |
-| best-of | 26 | 12 | 13 | 1 |
-| comparison | 15 | 9 | 6 | 0 |
-| **all** | **741** | **356** | **334** | **51** |
+| best-of | 26 | 13 | 12 | 1 |
+| comparison | 15 | 12 | 3 | 0 |
+| **all** | **741** | **360** | **330** | **51** |
 
 ## Entries
 
@@ -445,7 +445,7 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 406 | - | care-question | How do you remove lacquer from brass? → /care/remove-lacquer-from-brass | live |
 | 407 | - | best-of | Best lightweight cast-iron skillets | planned |
 | 408 | - | best-of | Best cast-iron braisers | planned |
-| 409 | - | best-of | Best Victorian interior door sets still made | planned |
+| 409 | - | best-of | Best Victorian interior door sets still made → /buy-it-for-life/victorian-door-hardware | live |
 | 410 | - | best-of | Best Craftsman front-door entry sets | planned |
 | 411 | - | best-of | Best reproduction mortise-lock sets | planned |
 | 412 | - | best-of | Best period drawer pulls for antique furniture | planned |
@@ -457,10 +457,10 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 418 | - | best-of | Best kettles to buy for life (cast iron, enameled, copper) | planned |
 | 419 | - | best-of | Best Dutch ovens for bread | planned |
 | 420 | - | best-of | Best gifts for someone with a fireplace | planned |
-| 421 | - | comparison | Lodge vs. Le Creuset Dutch ovens (Lodge Luxe vs. Le Creuset Signature; add Lodge Essential Enamel if verified) | planned |
-| 422 | - | comparison | Emtek vs. Baldwin door hardware (Emtek Heritage and egg knob vs. Baldwin Estate) | planned |
+| 421 | - | comparison | Lodge vs. Le Creuset Dutch ovens (Lodge Luxe vs. Le Creuset Signature; add Lodge Essential Enamel if verified) → /compare/lodge-vs-le-creuset | live |
+| 422 | - | comparison | Emtek vs. Baldwin door hardware (Emtek Heritage and egg knob vs. Baldwin Estate) → /compare/emtek-vs-baldwin | live |
 | 423 | - | comparison | Duparquet vs. Mauviel copper | planned |
-| 424 | - | comparison | Soapstone vs. cast-iron wood stoves (Woodstock Fireview, HearthStone Heritage vs. Morsø, Jøtul) | planned |
+| 424 | - | comparison | Soapstone vs. cast-iron wood stoves (Woodstock Fireview, HearthStone Heritage vs. Morsø, Jøtul) → /compare/soapstone-vs-cast-iron-wood-stove | live |
 | 425 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
 | 426 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
 | 427 | - | care-question | How do I clean porcelain door knobs? | planned |
