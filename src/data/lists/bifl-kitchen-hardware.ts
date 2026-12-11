@@ -297,7 +297,7 @@ const chefKnives: PieceListPage = {
     {
       question: "Wüsthof or a Japanese knife?",
       answer:
-        "Different shapes and steels. Wüsthof's Classic is a sturdy German chef's knife in stainless steel at 58 HRC; a Japanese gyuto, like Blenheim Forge's, has a flatter heel for chopping and an edge that curves up toward the tip. Both last for life with sharpening.",
+        "Different shapes and steels. Wüsthof's Classic is a sturdy German chef's knife in stainless steel at 58 HRC; a Japanese gyuto, like Blenheim Forge's, has a flatter heel for chopping and an edge that curves up toward the tip. Both last for life with sharpening. [Wüsthof vs. a gyuto](/compare/wusthof-vs-gyuto) compares the two.",
     },
     {
       question: "How often should a chef's knife be sharpened?",
