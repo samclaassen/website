@@ -26,7 +26,9 @@ export function metaDescription(text: string, max = 158) {
     if (next.length > max) break;
     out = next;
   }
-  return out || `${t.slice(0, max - 3).replace(/\s+\S*$/, "")}…`;
+  // A lone short sentence makes a thin snippet; cut the full text at a word instead.
+  if (out.length >= 70) return out;
+  return `${t.slice(0, max - 1).replace(/\s+\S*$/, "").replace(/[,;:]$/, "")}…`;
 }
 
 /**
