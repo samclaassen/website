@@ -109,7 +109,7 @@ const underFifty: PieceListPage = {
     },
     PRICES_FAQ,
   ],
-  care: ["cast-iron", "forged-iron", "brass-and-bronze"],
+  care: ["cast-iron", "forged-iron", "brass-and-bronze", "clean-a-forged-iron-hook"],
   image: "hero-cast-iron-skillet",
   motif: "cast-iron",
   budget: { max: 50 },
@@ -946,9 +946,220 @@ const forAnOldHouse: PieceListPage = {
     },
     PRICES_FAQ,
   ],
-  care: ["strip-paint-from-old-hardware", "clean-brass-door-hardware", "forged-iron", "measure-door-for-hardware", "fix-stripped-screw-holes", "match-new-hardware-to-an-old-finish"],
+  care: ["strip-paint-from-old-hardware", "clean-brass-door-hardware", "forged-iron", "measure-door-for-hardware", "fix-stripped-screw-holes", "match-new-hardware-to-an-old-finish", "clean-a-forged-iron-hook"],
   image: "hist-open-doors",
   motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const anniversary: PieceListPage = {
+  slug: "anniversary",
+  type: "gift",
+  title: "Anniversary gifts by year: wood, iron, copper, bronze and tin",
+  metaTitle: "Anniversary gifts in wood, iron, copper, bronze and tin (2026)",
+  shortTitle: "Anniversary gifts",
+  kicker: "Gift guide · Anniversaries",
+  description:
+    "Traditional anniversary gifts built to last: wood for the 5th, iron for the 6th, copper for the 7th, bronze for the 8th and tin for the 10th.",
+  question: "What's a good traditional anniversary gift in wood, iron, copper, bronze or tin?",
+  answer:
+    "Give the year's traditional material in a piece built to last. 5th, wood: J.K. Adams's end-grain maple board ($155.00). 6th, iron: Smithey's polished No. 10 skillet ($180), or Lodge's 12-inch ($29.90). 7th, copper: Newey & Bloomer's hand-spun copper kettle ($329.95). 8th, bronze: Sun Valley Bronze's sand-cast hook ($224.00). 10th, tin: tin-lined copper, such as Mauviel's M'Tradition saucepan ($395.00).",
+  method:
+    "Every piece here verifies at least four of our five tests; where one is still open, the entry says so. The years follow the classic anniversary list published by the Emily Post Institute: wood for the 5th, iron for the 6th, copper or wool for the 7th, bronze for the 8th, and aluminum or tin for the 10th. Several pieces are made to order, and their entries say so.",
+  sections: [
+    {
+      id: "wood",
+      heading: "5th anniversary: wood",
+      intro: "Wood is the classic gift for the 5th. On the Emily Post Institute's modern list, wood objects are the gift for the 6th.",
+      picks: [
+        {
+          id: "D187",
+          label: "The cutting board",
+          verdict:
+            "End-grain maple, 12 inches square and 2 inches thick, made in Dorset, Vermont, and finished in J.K. Adams's own mineral oil and beeswax. 8.5 pounds, with a lifetime warranty. $155.00.",
+          chooseIf: "they cook every day",
+        },
+        {
+          id: "D100",
+          label: "For the stove",
+          verdict:
+            "Four cherry utensils from Jonathan's Spoons: an 11-inch spatula and three 12-inch pieces, a flat stirring spoon, folding tongs and a serving spoon. Sets come right- or left-handed; the storage box is extra. $122.00.",
+        },
+        {
+          id: "D140",
+          label: "The big one",
+          verdict:
+            "A John Boos block of American black walnut end grain, 20 by 15 inches and 2¼ inches thick, 18 pounds, with an oil finish and finger grips cut into the sides. It can be used on either face. A one-year warranty against defects. $541.95.",
+        },
+      ],
+    },
+    {
+      id: "iron",
+      heading: "6th anniversary: iron",
+      intro: "Iron is the classic gift for the 6th: cast iron for the kitchen, or forged iron for the house.",
+      picks: [
+        {
+          id: "D086",
+          label: "The skillet",
+          verdict:
+            "Smithey's No. 10: polished cast iron with a 9-inch cooking surface, made in the USA and pre-seasoned with grapeseed oil. About 6.7 pounds, with a lifetime guarantee. $180.",
+          chooseIf: "they'll cook in it more than once a week",
+        },
+        {
+          id: "D085",
+          label: "The classic",
+          verdict:
+            "Lodge's 12-inch cast-iron skillet, made in the USA and seasoned with vegetable oil, 7.69 pounds, with Lodge's limited lifetime warranty. $29.90 on sale (regular $36.95).",
+        },
+        {
+          id: "D049",
+          label: "For tea",
+          verdict:
+            "A 650 ml Nambu kettle of bare cast iron from Iwachu in Japan, with a raised turtle-shell pattern. Listings differ on the item number and weight, so confirm the pattern with the seller before you order. $157.95.",
+        },
+        {
+          id: "D022",
+          label: "Forged by hand",
+          verdict:
+            "A 7-inch wall hook forged from recycled iron by Urban Forge's blacksmiths in Arkansas, with a hammered, bark-like texture and a curled end. The iron is guaranteed forever, and the maker says it ships in 1 to 5 days. $43.68 on sale (regular $54.60).",
+        },
+      ],
+    },
+    {
+      id: "copper",
+      heading: "7th anniversary: copper",
+      intro: "The classic list gives copper or wool for the 7th.",
+      picks: [
+        {
+          id: "D197",
+          label: "The kettle",
+          verdict:
+            "Newey & Bloomer first made the Kensington Simplex in 1903 and still hand-spins each one in Birmingham, England: solid copper, tin-lined, 1.7 liters, with the whistle in the lid. Made to order: allow 3 to 4 weeks for dispatch, and the maker warns US buyers to expect about 45% in duties and taxes on delivery. A 12-month warranty. $329.95.",
+          chooseIf: "they make tea or coffee every morning on a gas or electric stove",
+        },
+        {
+          id: "D122",
+          label: "For sauces",
+          verdict:
+            "Duparquet's 8.5-inch Fait Tout, a Windsor pan for sauces: 1/8-inch copper, tinned by hand in the USA, with a cast-iron handle. 5.4 pounds, with a lifetime warranty. From $570.00.",
+        },
+        {
+          id: "D120",
+          label: "Lined in stainless",
+          verdict:
+            "Mauviel's 1.8-quart M'Heritage saucepan: 2.5 mm copper with a stainless lining, which Mauviel puts at 90 percent copper and 10 percent stainless steel, with a brass handle and a lid. A limited lifetime warranty. $500.00.",
+        },
+      ],
+    },
+    {
+      id: "bronze",
+      heading: "8th anniversary: bronze",
+      intro: "Bronze is the classic gift for the 8th. Solid bronze hardware suits a house they own.",
+      picks: [
+        {
+          id: "D160",
+          label: "The hook",
+          verdict:
+            "A single-prong hook of solid bronze with a sand-cast texture, from Sun Valley Bronze's barn and equestrian line, made in the USA with a lifetime guarantee. Made to order and final sale at the retailer. $224.00 in raw silicon bronze.",
+          chooseIf: "you want something for the hall they'll touch every day",
+        },
+        {
+          id: "D168",
+          label: "For the front door",
+          verdict:
+            "Rocky Mountain Hardware's round knocker, 8¼ inches across, cast in bronze with a hand-applied patina and made in the USA, with a lifetime guarantee on the bronze. Ordered through dealers, who place the order to start production. $660.00 in the standard finishes.",
+        },
+        {
+          id: "D159",
+          label: "The small one",
+          verdict:
+            "A 4½-inch solid bronze sash pull, handcrafted in Idaho, in 12 finishes, with a lifetime guarantee. Made to order: the retailer quotes Feb 19 to Feb 26. $73.00.",
+        },
+      ],
+    },
+    {
+      id: "tin",
+      heading: "10th anniversary: tin",
+      intro:
+        "The classic list gives aluminum or tin for the 10th, and tin was on Emily Post's original 1922 list. Tin-lined copper is the lasting version: the tin is the surface you cook on, and it can be renewed when it wears.",
+      picks: [
+        {
+          id: "D195",
+          label: "The saucepan",
+          verdict:
+            "Mauviel's M'Tradition: hammered, polished copper with a tin lining and a brass handle, made in France. The 1.9-quart size is 6.3 inches across. Mauviel's limited lifetime warranty excludes retinning, which it treats as normal maintenance. $395.00.",
+          chooseIf: "they already cook with good pans",
+        },
+        {
+          id: "D194",
+          label: "The small one",
+          verdict:
+            "Duparquet's 1-quart \"Townsman\" saucepan with a pouring lip: 1.7 mm copper, tin-lined by hand in America, 2.3 pounds, with a lifetime warranty. From $340.00.",
+        },
+        {
+          id: "D196",
+          label: "Hammered by hand",
+          verdict:
+            "Ruffoni's Historia saucepan, made in Italy: hand-hammered solid copper, tin-lined by hand over a fire, with a cast-brass handle and an acorn-and-leaves lid knob. 3.2 quarts, with a lifetime warranty. Ruffoni recommends it for gas and says it doesn't work on induction. $550.",
+        },
+      ],
+    },
+  ],
+  guide: [
+    {
+      id: "the-list",
+      heading: "Where the list comes from",
+      blocks: [
+        {
+          type: "p",
+          text: "The Emily Post Institute says Emily Post's 1922 Etiquette named gifts for a handful of anniversaries, among them paper for the 1st, wood for the 5th and tin for the 10th, and that the American National Retail Jeweler Association filled out most of the rest of the list in 1937. The Institute now publishes a classic and a modern list side by side. The metals are on the classic list; the modern one gives wood objects for the 6th and desk sets for the 7th.",
+        },
+      ],
+    },
+    {
+      id: "made-to-order",
+      heading: "Made to order",
+      blocks: [
+        {
+          type: "p",
+          text: "Several of these pieces are made after you order. Newey & Bloomer asks for 3 to 4 weeks before it dispatches a kettle, and the bronze pieces are made to order through their retailers or dealers. Check the lead time on each piece's page against the date. If it won't arrive in time, a printed page with the piece and its care guide makes a good card.",
+        },
+      ],
+    },
+    GIVE_WITH_CARE,
+  ],
+  faqs: [
+    {
+      question: "What is the traditional gift for a 6th anniversary?",
+      answer:
+        "Iron, on the classic list published by the Emily Post Institute. A cast-iron skillet is the everyday choice: Lodge's 12-inch ($29.90) or Smithey's polished No. 10 ($180).",
+    },
+    {
+      question: "What is the 7th anniversary gift?",
+      answer:
+        "Copper or wool on the classic list. A copper kettle or a tin-lined copper pan is used daily, and the tin can be renewed when it wears; [caring for copper](/care/copper) explains how.",
+    },
+    {
+      question: "What is the 8th anniversary gift?",
+      answer:
+        "Bronze. Sun Valley Bronze's sand-cast hook ($224.00) and Rocky Mountain Hardware's round knocker ($660.00) are solid bronze with lifetime guarantees, and both are made to order.",
+    },
+    {
+      question: "What is the 10th anniversary gift?",
+      answer:
+        "Aluminum or tin on the classic list. Tin-lined copper is tin you cook on: Duparquet's 1-quart saucepan (from $340.00) or Mauviel's M'Tradition ($395.00). [Tin-lined vs. stainless-lined copper](/compare/tin-vs-stainless-lined-copper) explains the lining.",
+    },
+    {
+      question: "What is the 5th anniversary gift?",
+      answer:
+        "Wood. J.K. Adams's end-grain maple board from Vermont ($155.00) and Jonathan's Spoons' cherry utensils ($122.00) are both used every day.",
+    },
+    PRICES_FAQ,
+  ],
+  care: ["wood", "cast-iron", "copper", "brass-and-bronze", "forged-iron", "oil-a-cutting-board"],
+  image: "mat-copper-saucepans",
+  motif: "copper",
   published: "2026-12-11",
   updated: "2026-12-11",
 };
@@ -961,5 +1172,6 @@ export const GIFT_GUIDES: PieceListPage[] = [
   forTheFireplace,
   forAnOldHouse,
   newHome,
+  anniversary,
   splurge,
 ];

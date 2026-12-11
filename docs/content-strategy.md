@@ -53,8 +53,8 @@ Google autocomplete (suggestions, not volume; sampled Dec 11) shows steady phras
 | --- | --- | --- | --- |
 | Ranked lists | `/buy-it-for-life/<slug>` | 27 | The main earners. One buying question, the answer first, ranked picks, a comparison table, a guide and FAQs. |
 | Comparisons | `/compare/<slug>` | 20 | Either-or questions. The verdict first, the sides in a table, who should choose which. |
-| Care guides | `/care/<slug>` | 8 material guides + 35 how-tos | How to keep each material, and one job each, step by step. |
-| Gift guides | `/gifts/<slug>` | 8 | Seasonal. By budget and by who it's for. |
+| Care guides | `/care/<slug>` | 8 material guides + 38 how-tos | How to keep each material, and one job each, step by step. |
+| Gift guides | `/gifts/<slug>` | 9 | Seasonal. By budget and by who it's for. |
 | Pieces | `/pieces/<slug>` | 215 | The evidence: every fact sourced and dated. |
 | Period guides and hubs | `/guides`, `/periods`, `/types`, `/materials`, `/rooms`, `/makers` | 48 guides, ~80 hubs | Old-house authority and internal links. |
 
@@ -71,7 +71,8 @@ the site now carries its own check date. Ranked lists show the range of check da
    the directory gains pieces for them.
 3. **More comparisons** where both sides are already in the directory: forged vs. cast-iron andirons (needs
    sourced research on cast-iron andirons first).
-4. **More how-tos** for the open care questions in the backlog.
+4. **More how-tos**: every care question in the backlog is now live (46 of 46); add new questions as Search Console
+   queries and AI answers show them.
 5. **Pieces** only when a planned list or comparison needs them, then research slots.
 
 Measure each new page 28 days after it ships, against an unchanged comparison page, and record the result in
