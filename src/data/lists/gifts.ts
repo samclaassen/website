@@ -946,7 +946,7 @@ const forAnOldHouse: PieceListPage = {
     },
     PRICES_FAQ,
   ],
-  care: ["strip-paint-from-old-hardware", "clean-brass-door-hardware", "forged-iron", "measure-door-for-hardware"],
+  care: ["strip-paint-from-old-hardware", "clean-brass-door-hardware", "forged-iron", "measure-door-for-hardware", "fix-stripped-screw-holes"],
   image: "hist-open-doors",
   motif: "brass",
   published: "2026-12-11",

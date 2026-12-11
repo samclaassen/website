@@ -606,7 +606,7 @@ const cabinetHardware: PieceListPage = {
         "A magnet won't stick to brass, so a firm pull means steel underneath; solid brass is heavy for its size; and a scratch on the back shows yellow metal, not grey. [Solid brass vs. brass-plated](/care/solid-brass-or-plated) has the full method.",
     },
   ],
-  care: ["brass-and-bronze", "solid-brass-or-plated", "remove-lacquer-from-brass", "strip-paint-from-old-hardware"],
+  care: ["brass-and-bronze", "solid-brass-or-plated", "remove-lacquer-from-brass", "strip-paint-from-old-hardware", "cabinet-pull-size"],
   image: "detail-brass-pulls",
   motif: "brass",
   published: "2026-12-11",
@@ -950,4 +950,292 @@ const lightweightCastIron: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const MORE_BIFL_LISTS: PieceListPage[] = [dutchOvens, castIronMadeInUsa, lightweightCastIron, cabinetHardware, coatHooks];
+const braisers: PieceListPage = {
+  slug: "braisers",
+  type: "bifl",
+  group: "kitchen",
+  title: "Cast-iron braisers that last, ranked",
+  metaTitle: "Cast-iron braisers, ranked (2026)",
+  shortTitle: "Braisers",
+  kicker: "Buy it for life · Kitchen",
+  description:
+    "Cast-iron and enameled braisers ranked: Lodge Blacklock and Luxe, Staub, Le Creuset and Stargazer's 13.5-inch, compared on size, weight, lid and price.",
+  question: "What is the best braiser to buy for life?",
+  answer:
+    "All five here pass all five of our tests, so choose by finish and size. Lodge's Blacklock 4-quart ($150) is lightweight bare cast iron, made in the USA, and comes with its lid. For enamel, Staub's 3.5-quart ($369.99) and Le Creuset's 3.5-quart ($400.00) are made in France, oven safe to 500°F, with limited lifetime warranties. Lodge's enameled Luxe braiser, made in China, is $129.90 on sale.",
+  method:
+    "All five pass all five of our tests and carry lifetime cover, so the order is our judgement of value: a lidded bare-iron braiser first, then the French enamel, then Lodge's enamel. Sizes differ, so compare the cooking surface as well as the quarts.",
+  sections: [
+    {
+      id: "bare",
+      heading: "Bare cast iron",
+      picks: [
+        {
+          id: "D021",
+          label: "The one to buy",
+          verdict:
+            "A shallow 4-quart braiser with its lid, in Lodge's lightweight, triple-seasoned Blacklock iron: 11.52 pounds with the lid and 14.38 by 12.06 inches across the handles. Made in the USA, with Lodge's Made Right warranty. $150.",
+          chooseIf: "you want one lidded pan for searing and braising, for the least money",
+        },
+        {
+          id: "D016",
+          label: "The widest surface",
+          verdict:
+            "A 10.8-inch cooking surface inside a 13.5-inch rim, 2.5 inches deep and 7.3 pounds, sold seasoned or bare. The matching lid is sold separately. Made in the USA, with a lifetime warranty. $195.",
+        },
+      ],
+    },
+    {
+      id: "enameled",
+      heading: "Enameled cast iron",
+      picks: [
+        {
+          id: "D209",
+          label: "The spiked lid",
+          verdict:
+            "3.5 quarts with a cooking surface of about 10 inches, a textured black matte enamel interior and a heavy lid spiked underneath to drip condensation back onto the food. Oven safe to 500°F. Made in France, with a limited lifetime warranty. $369.99.",
+          chooseIf: "you braise often and want enamel that needs no seasoning",
+        },
+        {
+          id: "D208",
+          label: "The light interior",
+          verdict:
+            "3.5 quarts, 11.8 inches across and 2.2 inches deep inside, with a light enamel interior; Le Creuset's care notes give 500°F as its oven limit. Made in France, with a limited lifetime warranty. $400.00.",
+        },
+        {
+          id: "D059",
+          label: "Enamel for less",
+          verdict:
+            "Porcelain-enameled cast iron, 3.6 quarts, 5.25 inches high and 14.4 pounds. Made in China, with Lodge's limited lifetime warranty. $129.90 on sale (regular $159.95).",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "sizes",
+    heading: "Size and weight, as listed",
+    intro: "Each maker's published figures. Blank means not published.",
+    columns: ["Braiser", "Holds", "Size", "Weight"],
+    rows: [
+      ["[Lodge Blacklock](/pieces/lodge-blacklock-4-quart-braiser)", "4 qt", "14.38 × 12.06 in. with handles", "11.52 lb with lid"],
+      ["[Stargazer 13.5-inch](/pieces/stargazer-cast-iron-13-5-inch-cast-iron-braiser)", "—", "10.8 in. cooking surface", "7.3 lb, no lid"],
+      ["[Staub 3.5 qt](/pieces/staub-3-5-qt-braiser)", "3.5 qt", "About 10 in. cooking surface", "—"],
+      ["[Le Creuset 3.5 qt](/pieces/le-creuset-signature-round-braiser-3-5-qt)", "3.5 qt", "11.8 in. across inside", "—"],
+      ["[Lodge Luxe](/pieces/lodge-luxe-3-6-quart-enameled-cast-iron-braiser)", "3.6 qt", "15.43 × 11.68 in.", "14.4 lb"],
+    ],
+    note: "Prices, sizes and weights are on each piece page with the date we checked them.",
+  },
+  guide: [
+    {
+      id: "what",
+      heading: "What a braiser is for",
+      blocks: [
+        {
+          type: "p",
+          text: "A braiser is a wide, shallow pot with a lid: room to brown meat or vegetables in one layer, then a little liquid and the lid for a slow finish on the stove or in the oven. Le Creuset's is 2.2 inches deep inside and Stargazer's 2.5, against 4.4 inches for Le Creuset's 5.5-quart Dutch oven. For soups, stews and bread, a Dutch oven is the deeper choice: see our [Dutch ovens ranking](/buy-it-for-life/dutch-ovens).",
+        },
+      ],
+    },
+    {
+      id: "finish",
+      heading: "Bare or enameled",
+      blocks: [
+        {
+          type: "p",
+          text: "Bare iron seasons with use, and Lodge's bare Blacklock is the lighter of its two braisers: 11.52 pounds for 4 quarts with the lid, against 14.4 for the 3.6-quart enameled Luxe. Enamel needs no seasoning and is the easier choice for long, acidic braises. [Enameled vs. bare cast iron](/compare/enameled-vs-bare-cast-iron) weighs the two, and [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) covers the two French makers.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "Keeping it",
+      blocks: [
+        {
+          type: "p",
+          text: "For enamel, [how to remove stains from enameled cast iron](/care/remove-stains-from-enameled-cast-iron) covers what Le Creuset, Staub and Lodge allow. For bare iron, [can you use soap on cast iron](/care/can-you-use-soap-on-cast-iron) and [how to store cast iron](/care/store-cast-iron) cover the rest.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Braiser or Dutch oven?",
+      answer:
+        "A braiser is wider and shallower, for browning in one layer and braising with a little liquid; a Dutch oven is deeper, for soups, stews and bread. If you can have only one, a 5.5-quart Dutch oven does more.",
+    },
+    {
+      question: "Is Staub or Le Creuset better for a braiser?",
+      answer:
+        "Both are 3.5 quarts, made in France, oven safe to 500°F, with limited lifetime warranties. Staub's interior is black matte and its lid is spiked underneath; Le Creuset's interior is light. Staub is $369.99 and Le Creuset $400.00.",
+    },
+    {
+      question: "Does Lodge's braiser come with a lid?",
+      answer: "The Blacklock 4-quart does: Lodge lists it at 11.52 pounds with the lid. Stargazer sells the lid for its 13.5-inch braiser separately.",
+    },
+    {
+      question: "Where can I buy these braisers?",
+      answer:
+        "Every braiser here links to its maker: Lodge, Stargazer, Staub and Le Creuset. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["enameled-cast-iron", "remove-stains-from-enameled-cast-iron", "cast-iron", "store-cast-iron"],
+  image: "mat-enameled-pot",
+  motif: "enameled-cast-iron",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const breadOvens: PieceListPage = {
+  slug: "dutch-ovens-for-bread",
+  type: "bifl",
+  group: "kitchen",
+  title: "Dutch ovens and bread pans for baking bread, ranked",
+  metaTitle: "Dutch ovens for baking bread, ranked (2026)",
+  shortTitle: "Dutch ovens for bread",
+  kicker: "Buy it for life · Kitchen",
+  description:
+    "Cast-iron bread pans and Dutch ovens for baking bread, ranked: Lodge's Combo Cooker, Le Creuset's bread oven, round Dutch ovens and the Challenger Bread Pan.",
+  question: "What is the best Dutch oven for baking bread?",
+  answer:
+    "Lodge's 3.2-quart Combo Cooker, $59.90 on sale: a pot with a skillet that doubles as its lid, which Lodge sells as a sourdough bread pan, made in the USA with a limited lifetime warranty. Le Creuset's bread oven ($325.00) puts a low base under a domed lid that traps steam, oven-safe to 500°F with its knob. The Challenger Bread Pan (US$299.00) is made for bread too, but weighs 20 pounds and comes with no published warranty.",
+  method:
+    "Ranked by our five tests, then the maker's guarantee, then how well each suits a loaf: pans made for bread first, then the round Dutch ovens many bakers use. We haven't baked in them; oven limits and sizes are the makers' own figures.",
+  sections: [
+    {
+      id: "made-for-bread",
+      heading: "Made for bread",
+      picks: [
+        {
+          id: "D210",
+          label: "The one to buy",
+          verdict:
+            "A 3.2-quart pot with a skillet that doubles as its lid, which Lodge sells as a sourdough bread pan; Lodge lists it for any stovetop, the oven, a grill or a campfire. 12.85 pounds for both pieces. Made in the USA, with Lodge's Made Right limited lifetime warranty. $59.90 on sale (regular $69.95).",
+          chooseIf: "you're starting to bake bread, or want one pan that also fries",
+        },
+        {
+          id: "D212",
+          label: "The bread oven",
+          verdict:
+            "A low base 9.4 inches across under a domed lid that traps steam, with ridges that mark the crust with Le Creuset's three rings. Le Creuset rates the bread oven and its knob to 500°F. Made in France, with a limited lifetime warranty. $325.00.",
+        },
+      ],
+    },
+    {
+      id: "round",
+      heading: "Round Dutch ovens",
+      intro: "A round 5.5-quart Dutch oven bakes a round loaf and does everything else a Dutch oven does.",
+      picks: [
+        {
+          id: "D057",
+          label: "Light bare iron",
+          verdict:
+            "Lodge's 5.5-quart Blacklock in lightweight cast iron, 11.29 pounds, with a high-heat aluminum knob on the lid. Made in the USA, with Lodge's limited lifetime warranty. $150.00.",
+        },
+        {
+          id: "D119",
+          label: "Polished bare iron",
+          verdict:
+            "Smithey's 5.5-quart oven in polished bare cast iron, about 8.2 inches high with its domed lid, which also fits Smithey's No. 10 skillet. Made in the USA, with a lifetime guarantee. $300.",
+        },
+      ],
+    },
+    {
+      id: "specialist",
+      heading: "The 20-pound specialist",
+      picks: [
+        {
+          id: "D211",
+          label: "For oval loaves",
+          verdict:
+            "Made for bread: shaped dough goes onto a shallow base, which Challenger says eases the transfer, and a domed lid holds steam against it. Inside it's 11.5 by 9 by 5 inches, and it's rated to 500°F. It weighs 20 pounds, 11.3 of them in the lid. Made in the USA; Challenger publishes no warranty. US$299.00 on sale (regular US$324.00).",
+          chooseIf: "you bake long loaves often and can lift 20 pounds into a hot oven",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "bread",
+    heading: "Oven limit, size and weight",
+    intro: "As each maker lists them. Blank means not published.",
+    columns: ["Pan", "Oven limit", "Inside", "Weight"],
+    rows: [
+      ["[Lodge Combo Cooker](/pieces/lodge-3-2-quart-seasoned-cast-iron-combo-cooker)", "—", "3.2 qt", "12.85 lb"],
+      ["[Le Creuset bread oven](/pieces/le-creuset-signature-round-bread-oven)", "500°F, knob included", "Base 9.4 in. across, 1.6 in. deep", "—"],
+      ["[Lodge Blacklock 5.5 qt](/pieces/lodge-blacklock-5-5-quart-lightweight-cast-iron-dutch-oven)", "—; high-heat aluminum knob", "5.5 qt", "11.29 lb"],
+      ["[Smithey 5.5 qt](/pieces/smithey-5-5-qt-dutch-oven)", "—", "5.5 qt", "—"],
+      ["[Challenger Bread Pan](/pieces/challenger-breadware-challenger-bread-pan)", "500°F", "11.5 × 9 × 5 in.", "20.0 lb"],
+    ],
+    note: "Check the maker's oven limit for the lid knob before you preheat a pot empty and hot.",
+  },
+  guide: [
+    {
+      id: "why",
+      heading: "Why bake bread in a pot",
+      blocks: [
+        {
+          type: "p",
+          text: "A heavy lidded pot holds the loaf's own steam against it early in the bake, which is the point of the domed lids Le Creuset and Challenger make for bread. Loading shaped dough into a deep, hot pot is the awkward part: Challenger says its shallow base eases the transfer, and Lodge's Combo Cooker gives you a skillet as one half.",
+        },
+      ],
+    },
+    {
+      id: "heat",
+      heading: "Check the knob",
+      blocks: [
+        {
+          type: "p",
+          text: "Bread bakes hot, so check the oven limit for every part. Challenger rates its pan to 500°F, and Le Creuset rates its bread oven, knob included, to 500°F. Lodge gives no figure for the Combo Cooker; the Blacklock's knob is aluminum, which Lodge calls high-heat. For any other pot, look up the knob's limit before you preheat it.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "Keeping bare iron",
+      blocks: [
+        {
+          type: "p",
+          text: "Most pans here are bare cast iron, which seasons with use. [How to season cast iron in the oven](/care/season-cast-iron-in-the-oven) and [how to store cast iron](/care/store-cast-iron) cover what they need. Our [Dutch ovens ranking](/buy-it-for-life/dutch-ovens) compares enameled pots too.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Do you need a Dutch oven to bake bread?",
+      answer:
+        "No, but a heavy lidded pot holds steam against the loaf, which is why Lodge, Le Creuset and Challenger make pans for bread.",
+    },
+    {
+      question: "What size Dutch oven is best for bread?",
+      answer:
+        "The round ovens here are 5.5 quarts. Lodge's Combo Cooker is 3.2 quarts, and Challenger's pan is 11.5 by 9 inches inside, for an oval loaf.",
+    },
+    {
+      question: "Is the Challenger Bread Pan worth it?",
+      answer:
+        "If you bake long loaves often and can lift 20 pounds: it's made for bread, made in the USA and rated to 500°F. It comes with no published warranty, so it ranks below pans that pass all five of our tests.",
+    },
+    {
+      question: "Can I bake bread in enameled cast iron?",
+      answer:
+        "Le Creuset makes its bread oven in enameled cast iron and rates it, knob included, to 500°F. For any enameled pot, check the maker's limit for the knob first.",
+    },
+  ],
+  care: ["season-cast-iron-in-the-oven", "store-cast-iron", "cast-iron", "enameled-cast-iron"],
+  image: "mat-dutch-oven-bread",
+  motif: "cast-iron",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const MORE_BIFL_LISTS: PieceListPage[] = [
+  dutchOvens,
+  breadOvens,
+  braisers,
+  castIronMadeInUsa,
+  lightweightCastIron,
+  cabinetHardware,
+  coatHooks,
+];

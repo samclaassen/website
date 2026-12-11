@@ -35,6 +35,10 @@ import { sharpenACarbonSteelKnife } from "./sharpen-a-carbon-steel-knife";
 import { fixACrackedCuttingBoard } from "./fix-a-cracked-cutting-board";
 import { careForACastIronTetsubin } from "./care-for-a-cast-iron-tetsubin";
 import { cookWithADutchOvenOverCoals } from "./cook-with-a-dutch-oven-over-coals";
+import { cabinetPullSize } from "./cabinet-pull-size";
+import { fixStrippedScrewHoles } from "./fix-stripped-screw-holes";
+import { forgedCastOrStampedBrass } from "./forged-cast-or-stamped-brass";
+import { keepOutdoorIronFromRusting } from "./keep-outdoor-iron-from-rusting";
 
 /**
  * The material guides: how to keep each material for good. Care guides come first and the
@@ -95,8 +99,12 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
       cleanPorcelainDoorKnobs,
       cleanGlassDoorKnobs,
       fixAStickingMortiseLock,
+      fixStrippedScrewHoles,
       stripPaintFromOldHardware,
       measureDoorForHardware,
+      cabinetPullSize,
+      forgedCastOrStampedBrass,
+      keepOutdoorIronFromRusting,
     ],
   },
 ];
