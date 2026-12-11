@@ -1,0 +1,880 @@
+{
+  "slice": "recheck-gifts",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "D022",
+      "name": "Huntington Iron Hook",
+      "maker": "Urban Forge",
+      "makerBase": "USA",
+      "retailer": "Urban Forge",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "entry",
+        "bath"
+      ],
+      "material": "Hand-forged recycled iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "7 in. long; 3/4 in. wide",
+      "price": "$43.68",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock; the maker says it ships in 1–5 days and is forged and finished in Arkansas.",
+      "madeIn": "Arkansas, USA",
+      "warranty": "Iron \"Guaranteed Forever\"",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Urban Forge guarantees its iron forever.",
+      "productUrl": "https://urbanforge.com/products/huntington-iron-hook",
+      "line": "A single hammered hook forged in the Ozarks.",
+      "why": "A single wall hook forged by hand from recycled iron by Urban Forge's blacksmiths in the Ozark Mountains, with a hammered, bark-like texture and a curled end.",
+      "facts": [
+        "Forged and finished in Arkansas from recycled iron.",
+        "7 inches long and 3/4 inch wide.",
+        "Ships with one black 1 1/2-inch screw."
+      ],
+      "form": "The single forged wall hook.",
+      "sources": [
+        {
+          "url": "https://urbanforge.com/products/huntington-iron-hook",
+          "label": "Urban Forge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://urbanforge.com/products/huntington-iron-hook.json",
+          "label": "Urban Forge product data (price)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02",
+      "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $54.60."
+    },
+    {
+      "id": "D024",
+      "name": "3-Inch Brass Gun Hook",
+      "maker": "Horton Brasses",
+      "makerBase": "Connecticut, USA",
+      "retailer": "Horton Brasses",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "kitchen",
+        "entry"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "3 in. tall; 5/8 in. wide; projects 1 7/8 in.; 2.1 oz",
+      "price": "$18.96",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock.",
+      "madeIn": "Finished by hand in Horton's Connecticut factory",
+      "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/3-brass-gun-hook/",
+      "line": "A small solid-brass utility hook, finished in Connecticut.",
+      "why": "A small solid-brass utility hook, hand-finished in Horton Brasses' Connecticut factory and supplied with matching solid-brass screws.",
+      "facts": [
+        "Supplied with color-matched solid-brass screws.",
+        "Projects 1 7/8 inches from the wall.",
+        "3 inches tall and 5/8 inch wide; it weighs 2.1 oz."
+      ],
+      "form": "The gun hook, a simple projecting utility hook.",
+      "sources": [
+        {
+          "url": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/3-brass-gun-hook/",
+          "label": "Horton Brasses product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=3-brass-gun-hook",
+          "label": "Horton Brasses store data (price and stock)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D050",
+      "name": "Cast Iron Trivet",
+      "maker": "Iwachu",
+      "makerBase": "Japan",
+      "retailer": "Akazuki",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "kitchen",
+        "fireside"
+      ],
+      "material": "Cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "13.5 cm diameter",
+      "price": "$36.95",
+      "availability": "in-production",
+      "availabilityNote": "Available to order from Iwachu's Japanese store and listed for sale in US dollars by Akazuki.",
+      "madeIn": "Japan",
+      "productUrl": "https://www.akazuki.com/products/cast-iron-trivet",
+      "affiliate": "amazon",
+      "line": "A 13.5 cm cast-iron kettle stand with a raised dot pattern.",
+      "why": "This round Iwachu trivet supports a small kettle on a 13.5 cm cast-iron ring with a raised arare dot pattern.",
+      "facts": [
+        "Iwachu lists this black round arare trivet as item 17002.",
+        "The base uses a circular opening and a raised ring patterned with rows of dots."
+      ],
+      "form": "A circular kettle stand with an open center and arare texture.",
+      "sources": [
+        {
+          "url": "https://www.akazuki.com/products/cast-iron-trivet",
+          "label": "Akazuki product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://iwachu.co.jp/products/17002",
+          "label": "Iwachu official product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.akazuki.com/products/cast-iron-trivet.js",
+          "label": "Akazuki product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "D057",
+      "name": "Blacklock 5.5 Quart Lightweight Cast Iron Dutch Oven",
+      "maker": "Lodge",
+      "retailer": "Lodge",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron with an aluminum lid knob",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "12.63 in. long × 10.38 in. wide × 7.15 in. high; 11.29 lb",
+      "price": "$150.00",
+      "availability": "in-production",
+      "availabilityNote": "The maker lists it for online purchase. Its sole variant is available.",
+      "madeIn": "USA",
+      "productUrl": "https://www.lodgecastiron.com/products/blacklock-dutch-oven",
+      "line": "A 5.5-quart Dutch oven with a raised aluminum lid knob.",
+      "why": "Lodge's 5.5-quart Blacklock Dutch oven weighs 11.29 pounds and has raised carrying handles and a high-heat aluminum knob on the lid.",
+      "facts": [
+        "The outer measurements are 12.63 inches long and 10.38 inches wide.",
+        "A raised, high-heat aluminum knob gives a grip on the lid."
+      ],
+      "form": "A covered cast iron pot with handles on both sides.",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-dutch-oven",
+          "label": "Lodge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/blacklock-dutch-oven.js",
+          "label": "Lodge variant price and stock",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-04",
+      "warranty": "Made Right limited lifetime warranty",
+      "warrantyStatus": "pass"
+    },
+    {
+      "id": "D085",
+      "name": "12\" Classic Skillet",
+      "maker": "Lodge",
+      "retailer": "Lodge Cast Iron",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Cast iron",
+      "dimensions": "18 in. long × 12.56 in. wide × 2.25 in. high",
+      "price": "$29.90",
+      "availability": "in-production",
+      "availabilityNote": "The 12-inch L10SK3 was available to order on the maker’s US store.",
+      "productUrl": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+      "line": "The L10SK3, Lodge’s 12-inch seasoned skillet.",
+      "why": "Lodge’s 12-inch Classic Skillet weighs 7.69 pounds and comes seasoned with vegetable oil. The 18-inch overall length includes the handle.",
+      "facts": [
+        "The 12-inch L10SK3 weighs 7.69 pounds.",
+        "Lodge lists the overall height as 2.25 inches and the overall width as 12.56 inches."
+      ],
+      "form": "A round seasoned-iron skillet with an integral handle.",
+      "makerBase": "USA",
+      "madeIn": "USA",
+      "priceNote": "Sale price for L10SK3. Lodge lists the regular price as $36.95.",
+      "affiliate": "confirmed",
+      "warranty": "Lodge Made Right limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "sources": [
+        {
+          "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet?variant=51685752242548",
+          "label": "Lodge product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/products/round-cast-iron-classic-skillet.js",
+          "label": "Lodge product data and availability",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+          "label": "Lodge Made Right warranty terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "D086",
+      "name": "No. 10 Skillet",
+      "maker": "Smithey",
+      "retailer": "Smithey",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Polished cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Polished cast iron",
+      "dimensions": "10 in. at top, 9 in. cooking surface, 2 in. deep",
+      "price": "$180",
+      "availability": "in-production",
+      "availabilityNote": "The standard skillet was available to order directly from Smithey.",
+      "productUrl": "https://smithey.com/products/no-10-cast-iron-skillet",
+      "line": "A 10-inch skillet with a 9-inch polished cooking surface.",
+      "why": "Smithey’s No. 10 Skillet has a 9-inch cooking surface and a 2-inch depth. It ships pre-seasoned with grapeseed oil.",
+      "facts": [
+        "The No. 10 measures 16.5 inches from handle to handle.",
+        "Smithey lists the pan at approximately 6.7 pounds."
+      ],
+      "form": "A round polished cast-iron skillet with a helper handle.",
+      "makerBase": "USA",
+      "madeIn": "USA",
+      "affiliate": "likely",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "sources": [
+        {
+          "url": "https://smithey.com/products/no-10-cast-iron-skillet",
+          "label": "Smithey product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://smithey.com/products/no-10-cast-iron-skillet.js",
+          "label": "Smithey product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "D087",
+      "name": "No. 10 Skillet",
+      "maker": "Field Company",
+      "retailer": "Field Company",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Seasoned cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Machined cast iron",
+      "dimensions": "11 5/8 in. top diameter, 9 3/4 in. cooking surface",
+      "price": "$215",
+      "availability": "in-production",
+      "availabilityNote": "The single No. 10 skillet was available to order directly from Field Company.",
+      "productUrl": "https://fieldcompany.com/products/no-10-cast-iron-skillet",
+      "line": "A six-pound No. 10 with an 11 5/8-inch rim.",
+      "why": "Field Company’s No. 10 skillet weighs 6 pounds and measures 11 5/8 inches across the rim. Its cooking surface is 9 3/4 inches across.",
+      "facts": [
+        "The No. 10 is 11 5/8 inches wide at the rim and 9 3/4 inches across the cooking surface.",
+        "Field casts the skillet from recycled iron in green-sand molds."
+      ],
+      "form": "A vintage-numbered cast-iron skillet with a continuous pouring rim.",
+      "makerBase": "USA",
+      "madeIn": "USA",
+      "affiliate": "confirmed",
+      "warranty": "Lifetime warranty",
+      "warrantyStatus": "pass",
+      "sources": [
+        {
+          "url": "https://fieldcompany.com/products/no-10-cast-iron-skillet",
+          "label": "Field Company product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://fieldcompany.com/products/no-10-cast-iron-skillet.js",
+          "label": "Field Company product data (price and availability)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "D088",
+      "name": "Mineral B Fry Pan",
+      "maker": "de Buyer",
+      "retailer": "de Buyer USA",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Carbon steel",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Carbon steel",
+      "dimensions": "10.25 in. nominal diameter for the checked variant",
+      "price": "$105.00",
+      "availability": "in-production",
+      "availabilityNote": "The 10.25-inch size was available to order on de Buyer’s US store.",
+      "productUrl": "https://www.debuyer-usa.com/products/mineral-b-fry-pan?variant=44550751977730",
+      "line": "The 10.25-inch size of de Buyer’s bare-steel fry pan.",
+      "why": "De Buyer’s 10.25-inch MINERAL B skillet combines a bare carbon-steel cooking surface with a beeswax finish for shipment. The cooking surface develops seasoning during use.",
+      "facts": [
+        "The checked 10.25-inch pan is maker reference 5610.26.",
+        "De Buyer specifies a steel composition of 99 percent iron and 1 percent carbon for this pan."
+      ],
+      "form": "A round, bare carbon-steel frying pan in the French style.",
+      "makerBase": "France",
+      "madeIn": "France",
+      "affiliate": "confirmed",
+      "warranty": "Lifetime warranty",
+      "warrantyStatus": "pass",
+      "warrantyReason": "The maker lists a lifetime warranty for this product in its product data.",
+      "sources": [
+        {
+          "url": "https://www.debuyer-usa.com/products/mineral-b-fry-pan?variant=44550751977730",
+          "label": "de Buyer product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.debuyer-usa.com/products/mineral-b-fry-pan.js",
+          "label": "de Buyer product data and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "id": "D089",
+      "name": "26cm Iron Frypan",
+      "maker": "Solidteknics",
+      "retailer": "Solidteknics",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "skillets",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "One-piece wrought iron",
+      "materialFamily": "carbon-steel",
+      "materialBadge": "Wrought iron",
+      "dimensions": "26 cm inner rim, 21 cm stove contact surface, 52.2 cm overall",
+      "price": "$227.23",
+      "availability": "in-production",
+      "availabilityNote": "The maker’s US storefront and variant data listed the 26 cm pan as available to order.",
+      "productUrl": "https://solidteknics.com/en-us/products/26cm-iron-frypan",
+      "line": "A seamless 26 cm wrought-iron pan from Sydney.",
+      "why": "Solidteknics forms the 26 cm AUS-ION frypan from one 3 mm sheet of wrought iron. The pan has a 21 cm stove contact area and weighs 1.6 kg.",
+      "facts": [
+        "The bowl is 4 cm high and holds 1.75 litres.",
+        "The 26 cm measurement is taken at the inner top rim. The pan spans 52.2 cm including its handle."
+      ],
+      "form": "A round frying pan formed with its handle from one sheet of iron.",
+      "makerBase": "Australia",
+      "madeIn": "Sydney, Australia",
+      "affiliate": "confirmed",
+      "warranty": "Multi-century warranty",
+      "warrantyStatus": "pass",
+      "sources": [
+        {
+          "url": "https://solidteknics.com/en-us/products/26cm-iron-frypan",
+          "label": "Solidteknics product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://solidteknics.com/en-us/products/26cm-iron-frypan.js",
+          "label": "Solidteknics US product data and availability",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-07"
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "availability": "in-production",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "name": "Maple Board R-Series",
+      "maker": "John Boos",
+      "retailer": "John Boos",
+      "kind": "board",
+      "objectType": "cutting-boards",
+      "material": "Northern hard rock maple",
+      "materialFamily": "hardwood",
+      "materialBadge": "Hard rock maple",
+      "dimensions": "18 × 12, 20 × 15, or 24 × 18 in. All sizes are 1½ in. thick.",
+      "price": "$94.95",
+      "priceNote": "Price checked for the 18 × 12-inch board.",
+      "availabilityNote": "The 18 × 12-inch option was selectable with an enabled add-to-cart button.",
+      "productUrl": "https://www.johnboos.com/products/maple-cutting-boards-1-1-2-thick-r-board-series",
+      "line": "Reversible 1½-inch maple with recessed grips.",
+      "why": "The John Boos R-Series is a reversible 1½-inch hard maple cutting board with recessed grips for lifting and turning it. The 18-by-12-inch version is the size priced here.",
+      "facts": [
+        "The three listed footprints are 18 by 12, 20 by 15 and 24 by 18 inches.",
+        "Each board has recessed finger grips on the sides and can be used on either face.",
+        "Boos specifies domestic and imported materials for this US-made series."
+      ],
+      "form": "A two-sided flat board with grips recessed into the edges.",
+      "madeIn": "USA, with domestic and imported materials",
+      "warranty": "One-year warranty against manufacturing defects",
+      "warrantyStatus": "partial",
+      "affiliate": "likely",
+      "sources": [
+        {
+          "url": "https://www.johnboos.com/products/maple-cutting-boards-1-1-2-thick-r-board-series",
+          "label": "John Boos R-Series product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.johnboos.com/warranty-policy",
+          "label": "John Boos warranty policy",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "id": "D099"
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "availability": "in-production",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "name": "Essentials Spoon Set",
+      "maker": "Jonathan's Spoons",
+      "retailer": "Jonathan's Spoons",
+      "makerBase": "Pennsylvania, USA",
+      "kind": "board",
+      "objectType": "kitchen-tools",
+      "material": "Cherry hardwood",
+      "materialFamily": "hardwood",
+      "materialBadge": "Cherry hardwood",
+      "dimensions": "11 in. spatula and three 12 in. pieces. Serving spoon approx. 12 × 2½ × ½ in.",
+      "price": "$122.00",
+      "availabilityNote": "The maker lists the Essentials Set Small in stock and offers right- and left-handed selections.",
+      "productUrl": "https://woodspoon.com/product/essentials-set-small/",
+      "line": "Four cherry utensils with a handed option.",
+      "why": "Jonathan’s four-piece Essentials Set Small pairs a cherry spatula and stirring spoon with folding tongs and a serving spoon. The utensils are sold as a set and the storage box is priced separately.",
+      "facts": [
+        "The standard configuration combines an 11-inch spatula with three 12-inch utensils.",
+        "The flat stirring spoon has a paddle measuring roughly 2½ by 4 inches.",
+        "The forked tongs fold flat for storage."
+      ],
+      "form": "Four distinct hand-tool shapes in one wooden utensil set.",
+      "affiliate": "confirmed",
+      "sources": [
+        {
+          "url": "https://woodspoon.com/product/essentials-set-small/",
+          "label": "Jonathan’s Spoons set contents and price",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://woodspoon.com/wp-json/wc/store/v1/products?slug=essentials-set-small&_fields=name,prices,is_in_stock,dimensions",
+          "label": "Jonathan’s Spoons storefront price and inventory",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://woodspoon.com/jonathans-story/",
+          "label": "Maker’s account of working in cherry",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://woodspoon.com/product/stirring-spoon-12-inch/",
+          "label": "Stirring spoon dimensions",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://woodspoon.com/product/inside-out-tongs-w-a-fork-12-inch/",
+          "label": "Folding tongs product page",
+          "checkedAt": "2026-12-08"
+        },
+        {
+          "url": "https://woodspoon.com/product/medium-serving-spoon-12-inch/",
+          "label": "Serving spoon dimensions",
+          "checkedAt": "2026-12-08"
+        }
+      ],
+      "id": "D100"
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "availability": "in-production",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "name": "Signature Dutch Oven 5.5 qt",
+      "maker": "Le Creuset",
+      "retailer": "Le Creuset",
+      "makerBase": "France",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "material": "Enameled cast iron",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "5.5 qt. Exterior 13.9 × 10.8 × 6.7 in. Interior height 4.4 in.",
+      "price": "$455.00",
+      "priceNote": "Price checked for Cerise in the 5.5 qt. size.",
+      "availabilityNote": "The 5.5 qt. Cerise variant is listed in stock.",
+      "productUrl": "https://www.lecreuset.com/round-dutch-oven/21177US.html?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.",
+      "line": "A 5.5-quart French oven with light interior enamel.",
+      "why": "Le Creuset’s 5.5-quart Cerise Dutch oven is enameled cast iron with a light-colored cooking surface. It measures 13.9 inches long across the handles.",
+      "facts": [
+        "The Cerise 5.5-quart model is SKU 21177026060511.",
+        "The exterior height is 6.7 inches and the listed interior height is 4.4 inches.",
+        "Le Creuset lists this Cerise variant for five to six servings."
+      ],
+      "form": "The round enameled Dutch oven with a fitted lid and two loop handles.",
+      "madeIn": "France",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "affiliate": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.lecreuset.com/round-dutch-oven/21177US.html?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.",
+          "label": "Le Creuset 5.5 qt. Cerise product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.lecreuset.com/on/demandware.store/Sites-LeCreuset-Site/en_US/Product-Variation?dwvar_21177US_color=Cerise&dwvar_21177US_size=5%201%2F2%20qt.&pid=21177US&quantity=1",
+          "label": "Le Creuset variant specifications, price and stock",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "id": "D102"
+    },
+    {
+      "category": "kitchen",
+      "rooms": [
+        "kitchen"
+      ],
+      "availability": "in-production",
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "name": "La Cocotte 5.5 qt",
+      "maker": "Staub",
+      "retailer": "Staub",
+      "makerBase": "France",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "material": "Enameled cast iron",
+      "materialFamily": "enameled-cast-iron",
+      "materialBadge": "Enameled cast iron",
+      "dimensions": "5½ qt. Length 32.7 cm, width 26 cm, height 16.7 cm with lid and 11.8 cm without lid.",
+      "price": "$429.99",
+      "priceNote": "Price checked for Matte Black.",
+      "availabilityNote": "The maker lists the 5.5 qt. Matte Black model in stock.",
+      "productUrl": "https://www.staub.com/us/product/cast-iron-5.5-qt-round-dutch-oven-matte-black/40509-310-0.html",
+      "line": "Matte black enamel under a spiked self-basting lid.",
+      "why": "Staub’s 5.5-quart Matte Black La Cocotte has a dark enamel interior and a spiked lid designed to return condensed moisture to the pot. The model is made in France.",
+      "facts": [
+        "Staub dates the original La Cocotte design to 1974.",
+        "The 5.5-quart Matte Black model is SKU 40509-310-0.",
+        "The pot measures 26 cm across at the top and 21.7 cm across the base."
+      ],
+      "form": "A round French cocotte with a heavy, close-fitting spiked lid.",
+      "madeIn": "France",
+      "warranty": "Limited lifetime warranty",
+      "warrantyStatus": "pass",
+      "affiliate": "confirmed",
+      "sources": [
+        {
+          "url": "https://www.staub.com/us/product/cast-iron-5.5-qt-round-dutch-oven-matte-black/40509-310-0.html",
+          "label": "Staub Matte Black product page, stock and specifications",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "id": "D103"
+    },
+    {
+      "id": "D115",
+      "name": "1 1/2-Inch Forged-Iron Colonial Heart Hook",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker names it a Colonial heart hook and includes it in its early New England collection.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart"
+        }
+      ],
+      "material": "Hand-forged iron, phosphate-treated and lacquered",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "1 1/2 in. high × 7/8 in. wide; 3/4 in. projection",
+      "price": "$10.59",
+      "availability": "in-production",
+      "availabilityNote": "The maker lists this piece for sale.",
+      "productUrl": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart",
+      "line": "A small heart hook for keys or a hand towel.",
+      "why": "This small Colonial heart hook projects 3/4 inch and is sized for keys, a hand towel or a pot holder.",
+      "facts": [
+        "The heart hook measures 7/8 inch across.",
+        "The maker identifies it as hand-forged in the United States."
+      ],
+      "form": "A heart-shaped mounting end sits above a short hook.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/forged-iron-hooks-1-1-2-colonial-heart",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09",
+      "madeIn": "USA"
+    },
+    {
+      "id": "D119",
+      "name": "5.5 qt Dutch Oven",
+      "maker": "Smithey",
+      "makerBase": "USA",
+      "retailer": "Smithey",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "dutch-ovens-and-braisers",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Polished bare cast iron",
+      "materialFamily": "cast-iron",
+      "materialBadge": "Bare cast iron",
+      "dimensions": "5.5 qt capacity; about 8.2 in. high with lid",
+      "price": "$300",
+      "availability": "in-production",
+      "availabilityNote": "Smithey offers it to order at $300, and its product feed lists the oven as available.",
+      "madeIn": "USA",
+      "warranty": "Lifetime guarantee",
+      "warrantyStatus": "pass",
+      "productUrl": "https://smithey.com/products/5-5-qt-dutch-oven",
+      "line": "A polished-iron oven with a lid that also fits Smithey’s No. 10 skillet.",
+      "why": "Smithey’s 5.5-quart Dutch oven has a polished cast-iron interior and a domed lid sized to fit its No. 10 Traditional Cast Iron Skillet.",
+      "facts": [
+        "The domed lid has channels to recirculate moisture into the pot.",
+        "The oven stands about 8.2 inches high with the lid in place."
+      ],
+      "form": "A deep lidded pot with a domed, interchangeable cover.",
+      "affiliate": "likely",
+      "sources": [
+        {
+          "url": "https://smithey.com/products/5-5-qt-dutch-oven",
+          "label": "Smithey product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://smithey.com/products/5-5-qt-dutch-oven.js",
+          "label": "Smithey product availability feed",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "D121",
+      "name": "11.25\" Sauté",
+      "maker": "Duparquet",
+      "makerBase": "USA",
+      "retailer": "Duparquet",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "saucepans-and-saute-pans",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "1/8 in. copper, hand-applied tin lining and cast-iron handle",
+      "materialFamily": "copper",
+      "materialBadge": "1/8-inch tinned copper",
+      "tinned": true,
+      "dimensions": "11.25 in. diameter × 2 7/8 in. tall; 4.5 qt",
+      "price": "from $650.00",
+      "availability": "in-production",
+      "availabilityNote": "Duparquet lists the sauté pan for direct order and offers a silver lining as an option.",
+      "madeIn": "USA",
+      "warranty": "Lifetime warranty",
+      "warrantyStatus": "pass",
+      "productUrl": "https://duparquet.com/products/1125-saut",
+      "line": "A shallow 4.5-quart sauté pan with 1/8-inch copper walls.",
+      "why": "Duparquet’s 11.25-inch straight-sided sauté pan holds 4.5 quarts while standing just 2 7/8 inches high.",
+      "facts": [
+        "The maker specifies a nine-pound pan with a cast-iron handle.",
+        "Hand-set 3/8-inch copper rivets secure the handle."
+      ],
+      "form": "Low straight sides define this copper sauté pan.",
+      "sources": [
+        {
+          "url": "https://duparquet.com/products/1125-saut",
+          "label": "Duparquet product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "D122",
+      "name": "8.5\" Fait Tout",
+      "maker": "Duparquet",
+      "makerBase": "USA",
+      "retailer": "Duparquet",
+      "category": "kitchen",
+      "kind": "cookware",
+      "objectType": "saucepans-and-saute-pans",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "1/8 in. copper, hand-applied tin lining and cast-iron handle",
+      "materialFamily": "copper",
+      "materialBadge": "1/8-inch tinned copper",
+      "tinned": true,
+      "dimensions": "8.5 in. diameter × 3 in. high",
+      "price": "from $570.00",
+      "availability": "in-production",
+      "availabilityNote": "Duparquet offers the pan to order, with a silver-lined version also listed.",
+      "madeIn": "USA",
+      "warranty": "Lifetime warranty",
+      "warrantyStatus": "pass",
+      "productUrl": "https://duparquet.com/products/85-fait-tout",
+      "line": "An 8.5-inch copper Windsor pan for sauces.",
+      "why": "Duparquet’s Fait Tout is an 8.5-inch Windsor pan for sauces, with a hand-tinned copper body and a cast-iron handle.",
+      "facts": [
+        "The pan weighs 5.4 pounds.",
+        "The Windsor body stands three inches high at an 8.5-inch diameter."
+      ],
+      "form": "A Windsor pan with sloping sides.",
+      "sources": [
+        {
+          "url": "https://duparquet.com/products/85-fait-tout",
+          "label": "Duparquet product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18"
+    },
+    {
+      "id": "D123",
+      "name": "Gyuto 230mm",
+      "maker": "Blenheim Forge",
+      "makerBase": "London, UK",
+      "retailer": "Blenheim Forge",
+      "category": "kitchen",
+      "kind": "blade",
+      "objectType": "knives",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Hand-forged carbon steel with folded-iron or stainless-steel cladding",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged laminated steel",
+      "dimensions": "230 mm blade; 375 mm overall; 3 mm thick at the handle",
+      "price": "US$440.00–US$480.00",
+      "priceNote": "The maker's US-dollar price range for the two cladding options. On Dec 11, 2026 the option list and add-to-basket box showed pounds instead: £320.00 folded iron, £350.00 stainless.",
+      "availability": "in-production",
+      "availabilityNote": "Blenheim Forge’s store lists the Gyuto in stock. Choose folded-iron or stainless cladding.",
+      "madeIn": "Peckham, London",
+      "productUrl": "https://blenheimforge.co.uk/product/gyuto/",
+      "line": "A 230 mm gyuto with a flatter heel and a curved tip.",
+      "why": "Blenheim Forge’s 230 mm gyuto has a flatter heel for chopping and an edge that curves toward the tip for rocking cuts.",
+      "facts": [
+        "It measures 375 mm overall, and the blade is 3 mm thick at the handle.",
+        "The maker offers a choice of folded-iron or stainless-steel cladding on the laminated blade."
+      ],
+      "form": "A long Japanese-style chef’s knife with a pointed tip.",
+      "sources": [
+        {
+          "url": "https://blenheimforge.co.uk/product/gyuto/",
+          "label": "Blenheim Forge product listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://blenheimforge.co.uk/wp-json/wc/store/v1/products?slug=gyuto&_fields=name,prices,is_in_stock",
+          "label": "Blenheim Forge store inventory and U.S. prices",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://blenheimforge.co.uk/sharpening-service/",
+          "label": "Blenheim Forge lifetime sharpening and repair",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-10-18",
+      "warranty": "Free sharpening, service and repair for life",
+      "warrantyStatus": "pass",
+      "warrantyBadge": "Lifetime service & repair"
+    }
+  ],
+  "changes": [
+    {
+      "id": "D022",
+      "what": "price $43.68 unchanged, but it is now shown as a sale price (regular $54.60); priceNote added. availabilityNote now 'Listed in stock; ships in 1–5 days'."
+    }
+  ],
+  "notes": [
+    "All 18 product pages loaded (HTTP 200) on Dec 11, 2026. None is gone, moved or discontinued. All 18 are still for sale, and 17 of 18 prices and stock states match the last check.",
+    "Re-opened sources (checkedAt 2026-12-11): every listed source for D022, D024, D050, D057, D085, D086, D087, D088, D089, D099, D102, D103, D115, D119, D121, D122 and D123, including the Lodge Made Right, John Boos and Blenheim Forge warranty or sharpening pages, which still support each record's warranty claim. D100: only the product page and the store API; the component-spoon pages and jonathans-story were not re-opened, so their dates are unchanged.",
+    "Added the Shopify .js data URL as a source for D050 (Akazuki), D086 and D087 (Smithey, Field Company). It was used today for price and availability.",
+    "D022 Urban Forge: the theme prints a hidden 'Sold out' label, but the add-to-cart button is live, the page says 'In Stock – Ships in 1–5 Days', and .js shows available: true. Price $43.68, compare-at $54.60 ('You save $10.92').",
+    "D088 de Buyer and D089 Solidteknics: the themes print 'Sold out' / 'Variant sold out or unavailable' strings for every variant, but .js shows all variants available: true and add-to-cart is live. Treated as in stock.",
+    "D085 Lodge 12\" skillet: still $29.90 on sale (regular $36.95), available per .js. The fetched page was cut off before Lodge's spec block, so the 2.25 in. height and 12.56 in. width weren't re-confirmed today. Nothing contradicts them. The .js variant weight (3488 g) matches the 7.69 lb fact.",
+    "D123 Blenheim Forge: price conflict. The headline price and the store API (USD) show US$440.00–US$480.00, which I kept. The cladding option list and the 'Item Price' box next to Add to basket show £320.00 and £350.00 (pounds), apparently not currency-converted. priceNote now says so. Store API: is_in_stock true.",
+    "D050 Iwachu: Akazuki $36.95 (no compare-at; its theme labels every price 'Sale price'). Iwachu's own store lists item 17002 at ¥3,080 with a live add-to-cart button. Weight conflicts between sources (Akazuki says 400 g, Iwachu about 350 g), but the record states no weight, so nothing changed. The record's second fact (circular opening, raised dot ring) describes the photos. Iwachu's text says only 'traditional arare pattern', 13.5 × H1.5 cm; I kept the fact, so the integrator may want to tighten it.",
+    "D103 Staub: $429.99, ld+json InStock, inventory orderable with ats 389. The 'Not orderable' labels on the page are other colour swatches. Specs (32.7 / 26 / 16.7 / 11.8 cm, 21.7 cm base, 1974, Made in France, lifetime warranty) are unchanged.",
+    "No list or gift-guide copy needs a price change from this slice, but npm run check:prices should still be run after integration."
+  ]
+}
