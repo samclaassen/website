@@ -945,7 +945,7 @@ const victorianDoorHardware: PieceListPage = {
         "Every piece on this list links to its maker or seller: House of Antique Hardware, Nostalgic Warehouse and Vintage Hardware & Lighting. Each piece page lists its sources and the date we checked the price.",
     },
   ],
-  care: ["strip-paint-from-old-hardware", "measure-door-for-hardware", "clean-brass-door-hardware", "brass-and-bronze"],
+  care: ["strip-paint-from-old-hardware", "measure-door-for-hardware", "clean-brass-door-hardware", "brass-and-bronze", "clean-porcelain-door-knobs", "clean-glass-door-knobs", "fix-a-sticking-mortise-lock"],
   image: "mat-brass-doorknob",
   motif: "brass",
   published: "2026-12-11",

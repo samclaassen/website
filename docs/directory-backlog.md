@@ -28,10 +28,10 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | hub | 78 | 71 | 7 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
-| care-question | 46 | 20 | 26 | 0 |
-| best-of | 26 | 13 | 12 | 1 |
-| comparison | 15 | 12 | 3 | 0 |
-| **all** | **741** | **360** | **330** | **51** |
+| care-question | 46 | 31 | 15 | 0 |
+| best-of | 27 | 17 | 9 | 1 |
+| comparison | 19 | 14 | 5 | 0 |
+| **all** | **746** | **377** | **318** | **51** |
 
 ## Entries
 
@@ -443,338 +443,343 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 404 | - | care-question | How dry should firewood be, and how do you check it? → /care/dry-firewood | live |
 | 405 | - | care-question | How do you care for a carbon-steel kitchen knife? → /care/care-for-carbon-steel-knife | live |
 | 406 | - | care-question | How do you remove lacquer from brass? → /care/remove-lacquer-from-brass | live |
-| 407 | - | best-of | Best lightweight cast-iron skillets | planned |
-| 408 | - | best-of | Best cast-iron braisers | planned |
-| 409 | - | best-of | Best Victorian interior door sets still made → /buy-it-for-life/victorian-door-hardware | live |
-| 410 | - | best-of | Best Craftsman front-door entry sets | planned |
-| 411 | - | best-of | Best reproduction mortise-lock sets | planned |
-| 412 | - | best-of | Best period drawer pulls for antique furniture | planned |
-| 413 | - | best-of | Best soapstone wood stoves | planned |
-| 414 | - | best-of | Best andirons for an open fire | planned |
-| 415 | - | best-of | Best door hardware with a lifetime mechanical warranty | skipped: covered by /buy-it-for-life/solid-brass-door-hardware, which ranks by the guarantee on the mechanism since Dec 11, 2026 |
-| 416 | - | best-of | Best hardware for a Colonial cupboard | planned |
-| 417 | - | best-of | Best fireplace screens | planned |
-| 418 | - | best-of | Best kettles to buy for life (cast iron, enameled, copper) | planned |
-| 419 | - | best-of | Best Dutch ovens for bread | planned |
-| 420 | - | best-of | Best gifts for someone with a fireplace | planned |
-| 421 | - | comparison | Lodge vs. Le Creuset Dutch ovens (Lodge Luxe vs. Le Creuset Signature; add Lodge Essential Enamel if verified) → /compare/lodge-vs-le-creuset | live |
-| 422 | - | comparison | Emtek vs. Baldwin door hardware (Emtek Heritage and egg knob vs. Baldwin Estate) → /compare/emtek-vs-baldwin | live |
-| 423 | - | comparison | Duparquet vs. Mauviel copper | planned |
-| 424 | - | comparison | Soapstone vs. cast-iron wood stoves (Woodstock Fireview, HearthStone Heritage vs. Morsø, Jøtul) → /compare/soapstone-vs-cast-iron-wood-stove | live |
-| 425 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
-| 426 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
-| 427 | - | care-question | How do I clean porcelain door knobs? | planned |
-| 428 | - | care-question | How do I clean crystal and glass door knobs? | planned |
-| 429 | - | care-question | How do I fix a sticking mortise lock? | planned |
-| 430 | - | care-question | Can you use soap on cast iron? | planned |
-| 431 | - | care-question | Can enameled cast iron go on high heat? | planned |
-| 432 | - | care-question | How do I remove stains from enameled cast iron? | planned |
-| 433 | - | care-question | How do I fix a cracked cutting board? | planned |
-| 434 | - | care-question | How do I sharpen a carbon-steel kitchen knife? | planned |
-| 435 | - | care-question | How do I clean forged-iron fireplace tools? | planned |
-| 436 | - | care-question | How do I rust-proof outdoor iron hardware? | planned |
-| 437 | - | care-question | How do I clean a cast-iron tetsubin kettle? | planned |
-| 438 | - | care-question | How do I care for a leather log carrier? | planned |
-| 439 | - | care-question | What is the difference between a rim lock and a mortise lock? | planned |
-| 440 | - | care-question | What is the difference between forged, cast and stamped brass? | planned |
-| 441 | - | care-question | How do I match new hardware to an old finish? | planned |
-| 442 | - | care-question | How do I re-use old screw holes when changing hardware? | planned |
-| 443 | - | care-question | What size cabinet pull do I need? | planned |
-| 444 | - | care-question | How do I fit a drop-leaf table hinge to a rule joint? | planned |
-| 445 | - | care-question | How do I clean a hand-forged iron hook or rail? | planned |
-| 446 | - | care-question | How do I care for a cast-iron Dutch oven used over coals? | planned |
-| 447 | - | care-question | How do I store cast iron so it doesn't rust? | planned |
-| 448 | - | care-question | How do I keep a wooden spoon from cracking? | planned |
-| 449 | - | care-question | How do I clean brass bed hardware? | planned |
-| 450 | - | care-question | How do I care for hand-cut glass cabinet handles? | planned |
-| 451 | - | care-question | How do you season a cast-iron skillet in the oven? | planned |
-| 452 | - | care-question | How do you clean enameled cast iron stains (Le Creuset, Staub)? | planned |
-| 453 | - | piece | Victorian door knocker, slot 2 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 454 | - | piece | Arts and Crafts interior door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 455 | - | piece | Arts and Crafts entry door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 456 | - | piece | Arts and Crafts cabinet or drawer pull, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 457 | - | piece | Arts and Crafts hinge, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 458 | - | piece | Arts and Crafts latch or bolt, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 459 | - | piece | Arts and Crafts plate or escutcheon, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 460 | - | piece | Arts and Crafts hook, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 461 | - | piece | Arts and Crafts door knocker, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 462 | - | piece | Colonial interior door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 463 | - | piece | Colonial entry door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 464 | - | piece | Colonial cabinet or drawer pull, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 465 | - | piece | Colonial hinge, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 466 | - | piece | Colonial latch or bolt, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 467 | - | piece | Colonial plate or escutcheon, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 468 | - | piece | Colonial hook, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 469 | - | piece | Colonial door knocker, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 470 | - | piece | Federal interior door set, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 471 | - | piece | Federal entry door set, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 472 | - | piece | Federal cabinet or drawer pull, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 473 | - | piece | Federal hinge, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 474 | - | piece | Federal latch or bolt, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 475 | - | piece | Federal plate or escutcheon, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 476 | - | piece | Federal hook, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 477 | - | piece | Federal door knocker, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 478 | - | piece | Colonial Revival interior door set, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 479 | - | piece | Colonial Revival entry door set, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 480 | - | piece | Colonial Revival cabinet or drawer pull, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 481 | - | piece | Colonial Revival hinge, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 482 | - | piece | Colonial Revival latch or bolt, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 483 | - | piece | Colonial Revival plate or escutcheon, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 484 | - | piece | Colonial Revival hook, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 485 | - | piece | Colonial Revival door knocker, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 486 | - | piece | Art Deco interior door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 487 | - | piece | Art Deco entry door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 488 | - | piece | Art Deco cabinet or drawer pull, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 489 | - | piece | Art Deco hinge, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 490 | - | piece | Art Deco latch or bolt, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 491 | - | piece | Art Deco plate or escutcheon, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 492 | - | piece | Art Deco hook, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 493 | - | piece | Art Deco door knocker, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 494 | - | piece | Victorian interior door set, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 495 | - | piece | Victorian entry door set, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 496 | - | piece | Victorian cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 497 | - | piece | Victorian hinge, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 498 | - | piece | Victorian latch or bolt, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 499 | - | piece | Victorian plate or escutcheon, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 500 | - | piece | Victorian hook, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 501 | - | piece | Victorian door knocker, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 502 | - | piece | Arts and Crafts interior door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 503 | - | piece | Arts and Crafts entry door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 504 | - | piece | Arts and Crafts cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 505 | - | piece | Arts and Crafts hinge, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 506 | - | piece | Arts and Crafts latch or bolt, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 507 | - | piece | Arts and Crafts plate or escutcheon, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 508 | - | piece | Arts and Crafts hook, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 509 | - | piece | Arts and Crafts door knocker, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 510 | - | piece | Colonial interior door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 511 | - | piece | Colonial entry door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 512 | - | piece | Colonial cabinet or drawer pull, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 513 | - | piece | Colonial hinge, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 514 | - | piece | Colonial latch or bolt, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 515 | - | piece | Colonial plate or escutcheon, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 516 | - | piece | Colonial hook, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 517 | - | piece | Colonial door knocker, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 518 | - | piece | Federal interior door set, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 519 | - | piece | Federal entry door set, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 520 | - | piece | Federal cabinet or drawer pull, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 521 | - | piece | Federal hinge, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 522 | - | piece | Federal latch or bolt, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 523 | - | piece | Federal plate or escutcheon, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 524 | - | piece | Federal hook, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 525 | - | piece | Federal door knocker, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 526 | - | piece | Colonial Revival interior door set, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 527 | - | piece | Colonial Revival entry door set, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 528 | - | piece | Colonial Revival cabinet or drawer pull, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 529 | - | piece | Colonial Revival hinge, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 530 | - | piece | Colonial Revival latch or bolt, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 531 | - | piece | Colonial Revival plate or escutcheon, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 532 | - | piece | Colonial Revival hook, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 533 | - | piece | Colonial Revival door knocker, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 534 | - | piece | Art Deco interior door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 535 | - | piece | Art Deco entry door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 536 | - | piece | Art Deco cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 537 | - | piece | Art Deco hinge, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 538 | - | piece | Art Deco latch or bolt, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 539 | - | piece | Art Deco plate or escutcheon, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 540 | - | piece | Art Deco hook, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 541 | - | piece | Art Deco door knocker, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 542 | - | piece | Victorian interior door set, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 543 | - | piece | Victorian entry door set, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 544 | - | piece | Victorian cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 545 | - | piece | Victorian hinge, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 546 | - | piece | Victorian latch or bolt, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 547 | - | piece | Victorian plate or escutcheon, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 548 | - | piece | Victorian hook, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 549 | - | piece | Victorian door knocker, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 550 | - | piece | Arts and Crafts interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 551 | - | piece | Arts and Crafts entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 552 | - | piece | Arts and Crafts cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 553 | - | piece | Arts and Crafts hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 554 | - | piece | Arts and Crafts latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 555 | - | piece | Arts and Crafts plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 556 | - | piece | Arts and Crafts hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 557 | - | piece | Arts and Crafts door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 558 | - | piece | Colonial interior door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 559 | - | piece | Colonial entry door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 560 | - | piece | Colonial cabinet or drawer pull, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 561 | - | piece | Colonial hinge, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 562 | - | piece | Colonial latch or bolt, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 563 | - | piece | Colonial plate or escutcheon, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 564 | - | piece | Colonial hook, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 565 | - | piece | Colonial door knocker, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 566 | - | piece | Federal interior door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 567 | - | piece | Federal entry door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 568 | - | piece | Federal cabinet or drawer pull, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 569 | - | piece | Federal hinge, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 570 | - | piece | Federal latch or bolt, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 571 | - | piece | Federal plate or escutcheon, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 572 | - | piece | Federal hook, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 573 | - | piece | Federal door knocker, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 574 | - | piece | Colonial Revival interior door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 575 | - | piece | Colonial Revival entry door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 576 | - | piece | Colonial Revival cabinet or drawer pull, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 577 | - | piece | Colonial Revival hinge, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 578 | - | piece | Colonial Revival latch or bolt, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 579 | - | piece | Colonial Revival plate or escutcheon, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 580 | - | piece | Colonial Revival hook, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 581 | - | piece | Colonial Revival door knocker, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 582 | - | piece | Art Deco interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 583 | - | piece | Art Deco entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 584 | - | piece | Art Deco cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 585 | - | piece | Art Deco hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 586 | - | piece | Art Deco latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 587 | - | piece | Art Deco plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 588 | - | piece | Art Deco hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 589 | - | piece | Art Deco door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 590 | - | piece | Skillet, slot 1 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 591 | - | piece | Dutch oven or braiser, slot 1 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 592 | - | piece | Saucepan or copper pan, slot 1 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 593 | - | piece | Cutting board, slot 1 — research from John Boos and other US board makers | planned |
-| 594 | - | piece | Forged knife, slot 1 — research from Blenheim Forge and other forged-knife makers | planned |
-| 595 | - | piece | Kitchen hand tool, slot 1 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 596 | - | piece | Kettle, slot 1 — research from Iwachu and other Nambu ironworks | planned |
-| 597 | - | piece | Wood stove or range cooker, slot 1 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 598 | - | piece | Andirons, slot 1 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 599 | - | piece | Fire tool set, slot 1 — research from Ponderosa Forge, Urban Forge | planned |
-| 600 | - | piece | Hearth accessory, slot 1 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 601 | - | piece | Towel bar or bath hook, slot 1 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 602 | - | piece | Skillet, slot 2 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 603 | - | piece | Dutch oven or braiser, slot 2 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 604 | - | piece | Saucepan or copper pan, slot 2 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 605 | - | piece | Cutting board, slot 2 — research from John Boos and other US board makers | planned |
-| 606 | - | piece | Forged knife, slot 2 — research from Blenheim Forge and other forged-knife makers | planned |
-| 607 | - | piece | Kitchen hand tool, slot 2 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 608 | - | piece | Kettle, slot 2 — research from Iwachu and other Nambu ironworks | planned |
-| 609 | - | piece | Wood stove or range cooker, slot 2 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 610 | - | piece | Andirons, slot 2 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 611 | - | piece | Fire tool set, slot 2 — research from Ponderosa Forge, Urban Forge | planned |
-| 612 | - | piece | Hearth accessory, slot 2 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 613 | - | piece | Towel bar or bath hook, slot 2 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 614 | - | piece | Skillet, slot 3 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 615 | - | piece | Dutch oven or braiser, slot 3 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 616 | - | piece | Saucepan or copper pan, slot 3 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 617 | - | piece | Cutting board, slot 3 — research from John Boos and other US board makers | planned |
-| 618 | - | piece | Forged knife, slot 3 — research from Blenheim Forge and other forged-knife makers | planned |
-| 619 | - | piece | Kitchen hand tool, slot 3 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 620 | - | piece | Kettle, slot 3 — research from Iwachu and other Nambu ironworks | planned |
-| 621 | - | piece | Wood stove or range cooker, slot 3 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 622 | - | piece | Andirons, slot 3 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 623 | - | piece | Fire tool set, slot 3 — research from Ponderosa Forge, Urban Forge | planned |
-| 624 | - | piece | Hearth accessory, slot 3 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 625 | - | piece | Towel bar or bath hook, slot 3 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 626 | - | piece | Skillet, slot 4 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 627 | - | piece | Dutch oven or braiser, slot 4 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 628 | - | piece | Saucepan or copper pan, slot 4 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 629 | - | piece | Cutting board, slot 4 — research from John Boos and other US board makers | planned |
-| 630 | - | piece | Forged knife, slot 4 — research from Blenheim Forge and other forged-knife makers | planned |
-| 631 | - | piece | Kitchen hand tool, slot 4 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 632 | - | piece | Kettle, slot 4 — research from Iwachu and other Nambu ironworks | planned |
-| 633 | - | piece | Wood stove or range cooker, slot 4 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 634 | - | piece | Andirons, slot 4 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 635 | - | piece | Fire tool set, slot 4 — research from Ponderosa Forge, Urban Forge | planned |
-| 636 | - | piece | Hearth accessory, slot 4 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 637 | - | piece | Towel bar or bath hook, slot 4 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 638 | - | piece | Skillet, slot 5 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 639 | - | piece | Dutch oven or braiser, slot 5 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 640 | - | piece | Saucepan or copper pan, slot 5 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 641 | - | piece | Cutting board, slot 5 — research from John Boos and other US board makers | planned |
-| 642 | - | piece | Forged knife, slot 5 — research from Blenheim Forge and other forged-knife makers | planned |
-| 643 | - | piece | Kitchen hand tool, slot 5 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 644 | - | piece | Kettle, slot 5 — research from Iwachu and other Nambu ironworks | planned |
-| 645 | - | piece | Wood stove or range cooker, slot 5 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 646 | - | piece | Andirons, slot 5 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 647 | - | piece | Fire tool set, slot 5 — research from Ponderosa Forge, Urban Forge | planned |
-| 648 | - | piece | Hearth accessory, slot 5 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 649 | - | piece | Towel bar or bath hook, slot 5 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 650 | - | piece | Skillet, slot 6 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 651 | - | piece | Dutch oven or braiser, slot 6 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 652 | - | piece | Saucepan or copper pan, slot 6 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 653 | - | piece | Cutting board, slot 6 — research from John Boos and other US board makers | planned |
-| 654 | - | piece | Forged knife, slot 6 — research from Blenheim Forge and other forged-knife makers | planned |
-| 655 | - | piece | Kitchen hand tool, slot 6 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 656 | - | piece | Kettle, slot 6 — research from Iwachu and other Nambu ironworks | planned |
-| 657 | - | piece | Wood stove or range cooker, slot 6 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 658 | - | piece | Andirons, slot 6 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 659 | - | piece | Fire tool set, slot 6 — research from Ponderosa Forge, Urban Forge | planned |
-| 660 | - | piece | Hearth accessory, slot 6 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 661 | - | piece | Towel bar or bath hook, slot 6 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 662 | - | piece | Skillet, slot 7 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 663 | - | piece | Dutch oven or braiser, slot 7 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 664 | - | piece | Saucepan or copper pan, slot 7 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 665 | - | piece | Cutting board, slot 7 — research from John Boos and other US board makers | planned |
-| 666 | - | piece | Forged knife, slot 7 — research from Blenheim Forge and other forged-knife makers | planned |
-| 667 | - | piece | Kitchen hand tool, slot 7 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 668 | - | piece | Kettle, slot 7 — research from Iwachu and other Nambu ironworks | planned |
-| 669 | - | piece | Wood stove or range cooker, slot 7 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 670 | - | piece | Andirons, slot 7 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 671 | - | piece | Fire tool set, slot 7 — research from Ponderosa Forge, Urban Forge | planned |
-| 672 | - | piece | Hearth accessory, slot 7 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 673 | - | piece | Towel bar or bath hook, slot 7 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 674 | - | piece | Skillet, slot 8 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 675 | - | piece | Dutch oven or braiser, slot 8 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 676 | - | piece | Saucepan or copper pan, slot 8 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 677 | - | piece | Cutting board, slot 8 — research from John Boos and other US board makers | planned |
-| 678 | - | piece | Forged knife, slot 8 — research from Blenheim Forge and other forged-knife makers | planned |
-| 679 | - | piece | Kitchen hand tool, slot 8 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 680 | - | piece | Kettle, slot 8 — research from Iwachu and other Nambu ironworks | planned |
-| 681 | - | piece | Wood stove or range cooker, slot 8 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 682 | - | piece | Andirons, slot 8 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 683 | - | piece | Fire tool set, slot 8 — research from Ponderosa Forge, Urban Forge | planned |
-| 684 | - | piece | Hearth accessory, slot 8 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
-| 685 | - | piece | Towel bar or bath hook, slot 8 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
-| 686 | - | maker | House of Antique Hardware: who they are, where they make, what we've checked | planned |
-| 687 | - | maker | Stargazer Cast Iron: who they are, where they make, what we've checked | planned |
-| 688 | - | maker | Smithey: who they are, where they make, what we've checked | planned |
-| 689 | - | maker | Lodge: who they are, where they make, what we've checked | planned |
-| 690 | - | maker | Urban Forge: who they are, where they make, what we've checked | planned |
-| 691 | - | maker | Ponderosa Forge: who they are, where they make, what we've checked | planned |
-| 692 | - | maker | Rocky Mountain Hardware: who they are, where they make, what we've checked | planned |
-| 693 | - | maker | Sun Valley Bronze: who they are, where they make, what we've checked | planned |
-| 694 | - | maker | Historic Housefitters: who they are, where they make, what we've checked | planned |
-| 695 | - | maker | Acorn Manufacturing: who they are, where they make, what we've checked | planned |
-| 696 | - | maker | Armac Martin: who they are, where they make, what we've checked | planned |
-| 697 | - | maker | Ashley Norton: who they are, where they make, what we've checked | planned |
-| 698 | - | maker | Baldwin Estate: who they are, where they make, what we've checked | planned |
-| 699 | - | maker | Emtek: who they are, where they make, what we've checked | planned |
-| 700 | - | maker | Nostalgic Warehouse: who they are, where they make, what we've checked | planned |
-| 701 | - | maker | Rejuvenation: who they are, where they make, what we've checked | planned |
-| 702 | - | maker | John Boos: who they are, where they make, what we've checked | planned |
-| 703 | - | maker | Mauviel 1830: who they are, where they make, what we've checked | planned |
-| 704 | - | maker | Duparquet: who they are, where they make, what we've checked | planned |
-| 705 | - | maker | Blenheim Forge: who they are, where they make, what we've checked | planned |
-| 706 | - | maker | Le Creuset: who they are, where they make, what we've checked | planned |
-| 707 | - | maker | Staub: who they are, where they make, what we've checked | planned |
-| 708 | - | maker | Skeppshult: who they are, where they make, what we've checked | planned |
-| 709 | - | maker | Field Company: who they are, where they make, what we've checked | planned |
-| 710 | - | maker | FINEX: who they are, where they make, what we've checked | planned |
-| 711 | - | maker | de Buyer: who they are, where they make, what we've checked | planned |
-| 712 | - | maker | Solidteknics: who they are, where they make, what we've checked | planned |
-| 713 | - | maker | Netherton Foundry: who they are, where they make, what we've checked | planned |
-| 714 | - | maker | Iwachu: who they are, where they make, what we've checked | planned |
-| 715 | - | maker | Woodstock Soapstone: who they are, where they make, what we've checked | planned |
-| 716 | - | maker | HearthStone: who they are, where they make, what we've checked | planned |
-| 717 | - | maker | Jøtul: who they are, where they make, what we've checked | planned |
-| 718 | - | maker | Morsø: who they are, where they make, what we've checked | planned |
-| 719 | - | maker | Charnwood: who they are, where they make, what we've checked | planned |
-| 720 | - | maker | Dovre: who they are, where they make, what we've checked | planned |
-| 721 | - | maker | ESSE: who they are, where they make, what we've checked | planned |
-| 722 | - | maker | AGA: who they are, where they make, what we've checked | planned |
-| 723 | - | maker | Rumford: who they are, where they make, what we've checked | planned |
-| 724 | - | maker | John Wright Co.: who they are, where they make, what we've checked | planned |
-| 725 | - | maker | Duluth Pack: who they are, where they make, what we've checked | planned |
-| 726 | - | maker | Garrett Wade: who they are, where they make, what we've checked | planned |
-| 727 | - | maker | Country Living: who they are, where they make, what we've checked | planned |
-| 728 | - | maker | Jonathan's Spoons: who they are, where they make, what we've checked | planned |
-| 729 | - | maker | Fireplace Treatments: who they are, where they make, what we've checked | planned |
-| 730 | - | maker | Lancaster Cast Iron: who they are, where they make, what we've checked | planned |
-| 731 | - | maker | Vintage Hardware & Lighting: who they are, where they make, what we've checked | planned |
-| 732 | - | maker | Crown City Hardware: who they are, where they make, what we've checked | planned |
-| 733 | - | maker | Kayne & Son: who they are, where they make, what we've checked | planned |
-| 734 | - | maker | Ball and Ball: who they are, where they make, what we've checked | planned |
-| 735 | - | hub | /types/towel-bars (opens at the minimum member count) | planned |
-| 736 | - | hub | /types/kettles (opens at the minimum member count) | planned |
-| 737 | - | hub | /periods/arts-and-crafts/interior-door-sets (opens at the minimum member count) | planned |
-| 738 | - | hub | /periods/colonial/hinges (opens at the minimum member count) | planned |
-| 739 | - | hub | /periods/victorian/entry-door-sets (opens at the minimum member count) | planned |
-| 740 | - | hub | /periods/victorian/hinges (opens at the minimum member count) | planned |
-| 741 | - | hub | /materials/other (opens at the minimum member count) | planned |
+| 407 | - | best-of | Best lightweight cast-iron skillets → /buy-it-for-life/lightweight-cast-iron-skillets | live |
+| 408 | - | best-of | Best Victorian interior door sets still made → /buy-it-for-life/victorian-door-hardware | live |
+| 409 | - | best-of | Best Craftsman front-door entry sets → /buy-it-for-life/craftsman-door-hardware | live |
+| 410 | - | best-of | Best door hardware with a lifetime mechanical warranty | skipped: covered by /buy-it-for-life/solid-brass-door-hardware, which ranks by the guarantee on the mechanism since Dec 11, 2026 |
+| 411 | - | best-of | Best gifts for someone with a fireplace → /gifts/for-the-fireplace | live |
+| 412 | - | comparison | Lodge vs. Le Creuset Dutch ovens (Lodge Luxe vs. Le Creuset Signature; add Lodge Essential Enamel if verified) → /compare/lodge-vs-le-creuset | live |
+| 413 | - | comparison | Emtek vs. Baldwin door hardware (Emtek Heritage and egg knob vs. Baldwin Estate) → /compare/emtek-vs-baldwin | live |
+| 414 | - | comparison | Duparquet vs. Mauviel copper → /compare/duparquet-vs-mauviel | live |
+| 415 | - | comparison | Soapstone vs. cast-iron wood stoves (Woodstock Fireview, HearthStone Heritage vs. Morsø, Jøtul) → /compare/soapstone-vs-cast-iron-wood-stove | live |
+| 416 | - | care-question | How do I clean porcelain door knobs? → /care/clean-porcelain-door-knobs | live |
+| 417 | - | care-question | How do I clean crystal and glass door knobs? → /care/clean-glass-door-knobs | live |
+| 418 | - | care-question | How do I fix a sticking mortise lock? → /care/fix-a-sticking-mortise-lock | live |
+| 419 | - | care-question | Can you use soap on cast iron? → /care/can-you-use-soap-on-cast-iron | live |
+| 420 | - | care-question | Can enameled cast iron go on high heat? → /care/remove-stains-from-enameled-cast-iron#high-heat | live |
+| 421 | - | care-question | How do I remove stains from enameled cast iron? → /care/remove-stains-from-enameled-cast-iron | live |
+| 422 | - | care-question | How do I clean forged-iron fireplace tools? → /care/clean-forged-iron-fireplace-tools | live |
+| 423 | - | care-question | What is the difference between a rim lock and a mortise lock? → /compare/rim-lock-vs-mortise-lock | live |
+| 424 | - | care-question | How do I store cast iron so it doesn't rust? → /care/store-cast-iron | live |
+| 425 | - | care-question | How do you season a cast-iron skillet in the oven? → /care/season-cast-iron-in-the-oven | live |
+| 426 | - | care-question | How do you clean enameled cast iron stains (Le Creuset, Staub)? → /care/remove-stains-from-enameled-cast-iron | live |
+| 427 | - | best-of | Best Colonial door hardware still made (thumb latches, rim latches, strap hinges, bolts) → /buy-it-for-life/colonial-door-hardware | live |
+| 428 | - | comparison | de Buyer vs. Matfer carbon-steel pans (with Made In) → /compare/de-buyer-vs-matfer | live |
+| 429 | - | best-of | Best cast-iron braisers | planned |
+| 430 | - | best-of | Best reproduction mortise-lock sets | planned |
+| 431 | - | best-of | Best period drawer pulls for antique furniture | planned |
+| 432 | - | best-of | Best soapstone wood stoves | planned |
+| 433 | - | best-of | Best andirons for an open fire | planned |
+| 434 | - | best-of | Best hardware for a Colonial cupboard | planned |
+| 435 | - | best-of | Best fireplace screens | planned |
+| 436 | - | best-of | Best kettles to buy for life (cast iron, enameled, copper) | planned |
+| 437 | - | best-of | Best Dutch ovens for bread | planned |
+| 438 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
+| 439 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
+| 440 | - | comparison | Smithey vs. FINEX cast-iron skillets | planned |
+| 441 | - | comparison | Walnut vs. maple vs. cherry cutting boards | planned |
+| 442 | - | comparison | John Boos vs. J.K. Adams cutting boards | planned |
+| 443 | - | care-question | How do I fix a cracked cutting board? | planned |
+| 444 | - | care-question | How do I sharpen a carbon-steel kitchen knife? | planned |
+| 445 | - | care-question | How do I rust-proof outdoor iron hardware? | planned |
+| 446 | - | care-question | How do I clean a cast-iron tetsubin kettle? | planned |
+| 447 | - | care-question | How do I care for a leather log carrier? | planned |
+| 448 | - | care-question | What is the difference between forged, cast and stamped brass? | planned |
+| 449 | - | care-question | How do I match new hardware to an old finish? | planned |
+| 450 | - | care-question | How do I re-use old screw holes when changing hardware? | planned |
+| 451 | - | care-question | What size cabinet pull do I need? | planned |
+| 452 | - | care-question | How do I fit a drop-leaf table hinge to a rule joint? | planned |
+| 453 | - | care-question | How do I clean a hand-forged iron hook or rail? | planned |
+| 454 | - | care-question | How do I care for a cast-iron Dutch oven used over coals? | planned |
+| 455 | - | care-question | How do I keep a wooden spoon from cracking? | planned |
+| 456 | - | care-question | How do I clean brass bed hardware? | planned |
+| 457 | - | care-question | How do I care for hand-cut glass cabinet handles? | planned |
+| 458 | - | piece | Victorian door knocker, slot 2 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 459 | - | piece | Arts and Crafts interior door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 460 | - | piece | Arts and Crafts entry door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 461 | - | piece | Arts and Crafts cabinet or drawer pull, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 462 | - | piece | Arts and Crafts hinge, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 463 | - | piece | Arts and Crafts latch or bolt, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 464 | - | piece | Arts and Crafts plate or escutcheon, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 465 | - | piece | Arts and Crafts hook, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 466 | - | piece | Arts and Crafts door knocker, slot 2 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 467 | - | piece | Colonial interior door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 468 | - | piece | Colonial entry door set, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 469 | - | piece | Colonial cabinet or drawer pull, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 470 | - | piece | Colonial hinge, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 471 | - | piece | Colonial latch or bolt, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 472 | - | piece | Colonial plate or escutcheon, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 473 | - | piece | Colonial hook, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 474 | - | piece | Colonial door knocker, slot 2 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 475 | - | piece | Federal interior door set, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 476 | - | piece | Federal entry door set, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 477 | - | piece | Federal cabinet or drawer pull, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 478 | - | piece | Federal hinge, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 479 | - | piece | Federal latch or bolt, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 480 | - | piece | Federal plate or escutcheon, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 481 | - | piece | Federal hook, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 482 | - | piece | Federal door knocker, slot 2 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 483 | - | piece | Colonial Revival interior door set, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 484 | - | piece | Colonial Revival entry door set, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 485 | - | piece | Colonial Revival cabinet or drawer pull, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 486 | - | piece | Colonial Revival hinge, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 487 | - | piece | Colonial Revival latch or bolt, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 488 | - | piece | Colonial Revival plate or escutcheon, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 489 | - | piece | Colonial Revival hook, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 490 | - | piece | Colonial Revival door knocker, slot 2 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 491 | - | piece | Art Deco interior door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 492 | - | piece | Art Deco entry door set, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 493 | - | piece | Art Deco cabinet or drawer pull, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 494 | - | piece | Art Deco hinge, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 495 | - | piece | Art Deco latch or bolt, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 496 | - | piece | Art Deco plate or escutcheon, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 497 | - | piece | Art Deco hook, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 498 | - | piece | Art Deco door knocker, slot 2 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 499 | - | piece | Victorian interior door set, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 500 | - | piece | Victorian entry door set, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 501 | - | piece | Victorian cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 502 | - | piece | Victorian hinge, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 503 | - | piece | Victorian latch or bolt, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 504 | - | piece | Victorian plate or escutcheon, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 505 | - | piece | Victorian hook, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 506 | - | piece | Victorian door knocker, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 507 | - | piece | Arts and Crafts interior door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 508 | - | piece | Arts and Crafts entry door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 509 | - | piece | Arts and Crafts cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 510 | - | piece | Arts and Crafts hinge, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 511 | - | piece | Arts and Crafts latch or bolt, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 512 | - | piece | Arts and Crafts plate or escutcheon, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 513 | - | piece | Arts and Crafts hook, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 514 | - | piece | Arts and Crafts door knocker, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 515 | - | piece | Colonial interior door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 516 | - | piece | Colonial entry door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 517 | - | piece | Colonial cabinet or drawer pull, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 518 | - | piece | Colonial hinge, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 519 | - | piece | Colonial latch or bolt, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 520 | - | piece | Colonial plate or escutcheon, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 521 | - | piece | Colonial hook, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 522 | - | piece | Colonial door knocker, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 523 | - | piece | Federal interior door set, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 524 | - | piece | Federal entry door set, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 525 | - | piece | Federal cabinet or drawer pull, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 526 | - | piece | Federal hinge, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 527 | - | piece | Federal latch or bolt, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 528 | - | piece | Federal plate or escutcheon, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 529 | - | piece | Federal hook, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 530 | - | piece | Federal door knocker, slot 3 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 531 | - | piece | Colonial Revival interior door set, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 532 | - | piece | Colonial Revival entry door set, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 533 | - | piece | Colonial Revival cabinet or drawer pull, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 534 | - | piece | Colonial Revival hinge, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 535 | - | piece | Colonial Revival latch or bolt, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 536 | - | piece | Colonial Revival plate or escutcheon, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 537 | - | piece | Colonial Revival hook, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 538 | - | piece | Colonial Revival door knocker, slot 3 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 539 | - | piece | Art Deco interior door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 540 | - | piece | Art Deco entry door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 541 | - | piece | Art Deco cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 542 | - | piece | Art Deco hinge, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 543 | - | piece | Art Deco latch or bolt, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 544 | - | piece | Art Deco plate or escutcheon, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 545 | - | piece | Art Deco hook, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 546 | - | piece | Art Deco door knocker, slot 3 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 547 | - | piece | Victorian interior door set, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 548 | - | piece | Victorian entry door set, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 549 | - | piece | Victorian cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 550 | - | piece | Victorian hinge, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 551 | - | piece | Victorian latch or bolt, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 552 | - | piece | Victorian plate or escutcheon, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 553 | - | piece | Victorian hook, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 554 | - | piece | Victorian door knocker, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
+| 555 | - | piece | Arts and Crafts interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 556 | - | piece | Arts and Crafts entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 557 | - | piece | Arts and Crafts cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 558 | - | piece | Arts and Crafts hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 559 | - | piece | Arts and Crafts latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 560 | - | piece | Arts and Crafts plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 561 | - | piece | Arts and Crafts hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 562 | - | piece | Arts and Crafts door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
+| 563 | - | piece | Colonial interior door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 564 | - | piece | Colonial entry door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 565 | - | piece | Colonial cabinet or drawer pull, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 566 | - | piece | Colonial hinge, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 567 | - | piece | Colonial latch or bolt, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 568 | - | piece | Colonial plate or escutcheon, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 569 | - | piece | Colonial hook, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 570 | - | piece | Colonial door knocker, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 571 | - | piece | Federal interior door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 572 | - | piece | Federal entry door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 573 | - | piece | Federal cabinet or drawer pull, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 574 | - | piece | Federal hinge, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 575 | - | piece | Federal latch or bolt, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 576 | - | piece | Federal plate or escutcheon, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 577 | - | piece | Federal hook, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 578 | - | piece | Federal door knocker, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
+| 579 | - | piece | Colonial Revival interior door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 580 | - | piece | Colonial Revival entry door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 581 | - | piece | Colonial Revival cabinet or drawer pull, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 582 | - | piece | Colonial Revival hinge, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 583 | - | piece | Colonial Revival latch or bolt, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 584 | - | piece | Colonial Revival plate or escutcheon, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 585 | - | piece | Colonial Revival hook, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 586 | - | piece | Colonial Revival door knocker, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
+| 587 | - | piece | Art Deco interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 588 | - | piece | Art Deco entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 589 | - | piece | Art Deco cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 590 | - | piece | Art Deco hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 591 | - | piece | Art Deco latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 592 | - | piece | Art Deco plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 593 | - | piece | Art Deco hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 594 | - | piece | Art Deco door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 595 | - | piece | Skillet, slot 1 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 596 | - | piece | Dutch oven or braiser, slot 1 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 597 | - | piece | Saucepan or copper pan, slot 1 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 598 | - | piece | Cutting board, slot 1 — research from John Boos and other US board makers | planned |
+| 599 | - | piece | Forged knife, slot 1 — research from Blenheim Forge and other forged-knife makers | planned |
+| 600 | - | piece | Kitchen hand tool, slot 1 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 601 | - | piece | Kettle, slot 1 — research from Iwachu and other Nambu ironworks | planned |
+| 602 | - | piece | Wood stove or range cooker, slot 1 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 603 | - | piece | Andirons, slot 1 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 604 | - | piece | Fire tool set, slot 1 — research from Ponderosa Forge, Urban Forge | planned |
+| 605 | - | piece | Hearth accessory, slot 1 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 606 | - | piece | Towel bar or bath hook, slot 1 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 607 | - | piece | Skillet, slot 2 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 608 | - | piece | Dutch oven or braiser, slot 2 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 609 | - | piece | Saucepan or copper pan, slot 2 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 610 | - | piece | Cutting board, slot 2 — research from John Boos and other US board makers | planned |
+| 611 | - | piece | Forged knife, slot 2 — research from Blenheim Forge and other forged-knife makers | planned |
+| 612 | - | piece | Kitchen hand tool, slot 2 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 613 | - | piece | Kettle, slot 2 — research from Iwachu and other Nambu ironworks | planned |
+| 614 | - | piece | Wood stove or range cooker, slot 2 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 615 | - | piece | Andirons, slot 2 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 616 | - | piece | Fire tool set, slot 2 — research from Ponderosa Forge, Urban Forge | planned |
+| 617 | - | piece | Hearth accessory, slot 2 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 618 | - | piece | Towel bar or bath hook, slot 2 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 619 | - | piece | Skillet, slot 3 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 620 | - | piece | Dutch oven or braiser, slot 3 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 621 | - | piece | Saucepan or copper pan, slot 3 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 622 | - | piece | Cutting board, slot 3 — research from John Boos and other US board makers | planned |
+| 623 | - | piece | Forged knife, slot 3 — research from Blenheim Forge and other forged-knife makers | planned |
+| 624 | - | piece | Kitchen hand tool, slot 3 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 625 | - | piece | Kettle, slot 3 — research from Iwachu and other Nambu ironworks | planned |
+| 626 | - | piece | Wood stove or range cooker, slot 3 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 627 | - | piece | Andirons, slot 3 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 628 | - | piece | Fire tool set, slot 3 — research from Ponderosa Forge, Urban Forge | planned |
+| 629 | - | piece | Hearth accessory, slot 3 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 630 | - | piece | Towel bar or bath hook, slot 3 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 631 | - | piece | Skillet, slot 4 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 632 | - | piece | Dutch oven or braiser, slot 4 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 633 | - | piece | Saucepan or copper pan, slot 4 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 634 | - | piece | Cutting board, slot 4 — research from John Boos and other US board makers | planned |
+| 635 | - | piece | Forged knife, slot 4 — research from Blenheim Forge and other forged-knife makers | planned |
+| 636 | - | piece | Kitchen hand tool, slot 4 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 637 | - | piece | Kettle, slot 4 — research from Iwachu and other Nambu ironworks | planned |
+| 638 | - | piece | Wood stove or range cooker, slot 4 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 639 | - | piece | Andirons, slot 4 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 640 | - | piece | Fire tool set, slot 4 — research from Ponderosa Forge, Urban Forge | planned |
+| 641 | - | piece | Hearth accessory, slot 4 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 642 | - | piece | Towel bar or bath hook, slot 4 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 643 | - | piece | Skillet, slot 5 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 644 | - | piece | Dutch oven or braiser, slot 5 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 645 | - | piece | Saucepan or copper pan, slot 5 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 646 | - | piece | Cutting board, slot 5 — research from John Boos and other US board makers | planned |
+| 647 | - | piece | Forged knife, slot 5 — research from Blenheim Forge and other forged-knife makers | planned |
+| 648 | - | piece | Kitchen hand tool, slot 5 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 649 | - | piece | Kettle, slot 5 — research from Iwachu and other Nambu ironworks | planned |
+| 650 | - | piece | Wood stove or range cooker, slot 5 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 651 | - | piece | Andirons, slot 5 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 652 | - | piece | Fire tool set, slot 5 — research from Ponderosa Forge, Urban Forge | planned |
+| 653 | - | piece | Hearth accessory, slot 5 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 654 | - | piece | Towel bar or bath hook, slot 5 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 655 | - | piece | Skillet, slot 6 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 656 | - | piece | Dutch oven or braiser, slot 6 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 657 | - | piece | Saucepan or copper pan, slot 6 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 658 | - | piece | Cutting board, slot 6 — research from John Boos and other US board makers | planned |
+| 659 | - | piece | Forged knife, slot 6 — research from Blenheim Forge and other forged-knife makers | planned |
+| 660 | - | piece | Kitchen hand tool, slot 6 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 661 | - | piece | Kettle, slot 6 — research from Iwachu and other Nambu ironworks | planned |
+| 662 | - | piece | Wood stove or range cooker, slot 6 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 663 | - | piece | Andirons, slot 6 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 664 | - | piece | Fire tool set, slot 6 — research from Ponderosa Forge, Urban Forge | planned |
+| 665 | - | piece | Hearth accessory, slot 6 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 666 | - | piece | Towel bar or bath hook, slot 6 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 667 | - | piece | Skillet, slot 7 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 668 | - | piece | Dutch oven or braiser, slot 7 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 669 | - | piece | Saucepan or copper pan, slot 7 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 670 | - | piece | Cutting board, slot 7 — research from John Boos and other US board makers | planned |
+| 671 | - | piece | Forged knife, slot 7 — research from Blenheim Forge and other forged-knife makers | planned |
+| 672 | - | piece | Kitchen hand tool, slot 7 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 673 | - | piece | Kettle, slot 7 — research from Iwachu and other Nambu ironworks | planned |
+| 674 | - | piece | Wood stove or range cooker, slot 7 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 675 | - | piece | Andirons, slot 7 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 676 | - | piece | Fire tool set, slot 7 — research from Ponderosa Forge, Urban Forge | planned |
+| 677 | - | piece | Hearth accessory, slot 7 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 678 | - | piece | Towel bar or bath hook, slot 7 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 679 | - | piece | Skillet, slot 8 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
+| 680 | - | piece | Dutch oven or braiser, slot 8 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
+| 681 | - | piece | Saucepan or copper pan, slot 8 — research from Mauviel 1830, Duparquet, Smithey | planned |
+| 682 | - | piece | Cutting board, slot 8 — research from John Boos and other US board makers | planned |
+| 683 | - | piece | Forged knife, slot 8 — research from Blenheim Forge and other forged-knife makers | planned |
+| 684 | - | piece | Kitchen hand tool, slot 8 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
+| 685 | - | piece | Kettle, slot 8 — research from Iwachu and other Nambu ironworks | planned |
+| 686 | - | piece | Wood stove or range cooker, slot 8 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
+| 687 | - | piece | Andirons, slot 8 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
+| 688 | - | piece | Fire tool set, slot 8 — research from Ponderosa Forge, Urban Forge | planned |
+| 689 | - | piece | Hearth accessory, slot 8 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 690 | - | piece | Towel bar or bath hook, slot 8 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
+| 691 | - | maker | House of Antique Hardware: who they are, where they make, what we've checked | planned |
+| 692 | - | maker | Stargazer Cast Iron: who they are, where they make, what we've checked | planned |
+| 693 | - | maker | Smithey: who they are, where they make, what we've checked | planned |
+| 694 | - | maker | Lodge: who they are, where they make, what we've checked | planned |
+| 695 | - | maker | Urban Forge: who they are, where they make, what we've checked | planned |
+| 696 | - | maker | Ponderosa Forge: who they are, where they make, what we've checked | planned |
+| 697 | - | maker | Rocky Mountain Hardware: who they are, where they make, what we've checked | planned |
+| 698 | - | maker | Sun Valley Bronze: who they are, where they make, what we've checked | planned |
+| 699 | - | maker | Historic Housefitters: who they are, where they make, what we've checked | planned |
+| 700 | - | maker | Acorn Manufacturing: who they are, where they make, what we've checked | planned |
+| 701 | - | maker | Armac Martin: who they are, where they make, what we've checked | planned |
+| 702 | - | maker | Ashley Norton: who they are, where they make, what we've checked | planned |
+| 703 | - | maker | Baldwin Estate: who they are, where they make, what we've checked | planned |
+| 704 | - | maker | Emtek: who they are, where they make, what we've checked | planned |
+| 705 | - | maker | Nostalgic Warehouse: who they are, where they make, what we've checked | planned |
+| 706 | - | maker | Rejuvenation: who they are, where they make, what we've checked | planned |
+| 707 | - | maker | John Boos: who they are, where they make, what we've checked | planned |
+| 708 | - | maker | Mauviel 1830: who they are, where they make, what we've checked | planned |
+| 709 | - | maker | Duparquet: who they are, where they make, what we've checked | planned |
+| 710 | - | maker | Blenheim Forge: who they are, where they make, what we've checked | planned |
+| 711 | - | maker | Le Creuset: who they are, where they make, what we've checked | planned |
+| 712 | - | maker | Staub: who they are, where they make, what we've checked | planned |
+| 713 | - | maker | Skeppshult: who they are, where they make, what we've checked | planned |
+| 714 | - | maker | Field Company: who they are, where they make, what we've checked | planned |
+| 715 | - | maker | FINEX: who they are, where they make, what we've checked | planned |
+| 716 | - | maker | de Buyer: who they are, where they make, what we've checked | planned |
+| 717 | - | maker | Solidteknics: who they are, where they make, what we've checked | planned |
+| 718 | - | maker | Netherton Foundry: who they are, where they make, what we've checked | planned |
+| 719 | - | maker | Iwachu: who they are, where they make, what we've checked | planned |
+| 720 | - | maker | Woodstock Soapstone: who they are, where they make, what we've checked | planned |
+| 721 | - | maker | HearthStone: who they are, where they make, what we've checked | planned |
+| 722 | - | maker | Jøtul: who they are, where they make, what we've checked | planned |
+| 723 | - | maker | Morsø: who they are, where they make, what we've checked | planned |
+| 724 | - | maker | Charnwood: who they are, where they make, what we've checked | planned |
+| 725 | - | maker | Dovre: who they are, where they make, what we've checked | planned |
+| 726 | - | maker | ESSE: who they are, where they make, what we've checked | planned |
+| 727 | - | maker | AGA: who they are, where they make, what we've checked | planned |
+| 728 | - | maker | Rumford: who they are, where they make, what we've checked | planned |
+| 729 | - | maker | John Wright Co.: who they are, where they make, what we've checked | planned |
+| 730 | - | maker | Duluth Pack: who they are, where they make, what we've checked | planned |
+| 731 | - | maker | Garrett Wade: who they are, where they make, what we've checked | planned |
+| 732 | - | maker | Country Living: who they are, where they make, what we've checked | planned |
+| 733 | - | maker | Jonathan's Spoons: who they are, where they make, what we've checked | planned |
+| 734 | - | maker | Fireplace Treatments: who they are, where they make, what we've checked | planned |
+| 735 | - | maker | Lancaster Cast Iron: who they are, where they make, what we've checked | planned |
+| 736 | - | maker | Vintage Hardware & Lighting: who they are, where they make, what we've checked | planned |
+| 737 | - | maker | Crown City Hardware: who they are, where they make, what we've checked | planned |
+| 738 | - | maker | Kayne & Son: who they are, where they make, what we've checked | planned |
+| 739 | - | maker | Ball and Ball: who they are, where they make, what we've checked | planned |
+| 740 | - | hub | /types/towel-bars (opens at the minimum member count) | planned |
+| 741 | - | hub | /types/kettles (opens at the minimum member count) | planned |
+| 742 | - | hub | /periods/arts-and-crafts/interior-door-sets (opens at the minimum member count) | planned |
+| 743 | - | hub | /periods/colonial/hinges (opens at the minimum member count) | planned |
+| 744 | - | hub | /periods/victorian/entry-door-sets (opens at the minimum member count) | planned |
+| 745 | - | hub | /periods/victorian/hinges (opens at the minimum member count) | planned |
+| 746 | - | hub | /materials/other (opens at the minimum member count) | planned |

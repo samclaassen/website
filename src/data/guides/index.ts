@@ -23,6 +23,14 @@ import { removeLacquerFromBrass } from "./remove-lacquer-from-brass";
 import { cleanBronzeHardware } from "./clean-bronze-hardware";
 import { stripPaintFromOldHardware } from "./strip-paint-from-old-hardware";
 import { measureDoorForHardware } from "./measure-door-for-hardware";
+import { canYouUseSoapOnCastIron } from "./can-you-use-soap-on-cast-iron";
+import { seasonCastIronInTheOven } from "./season-cast-iron-in-the-oven";
+import { storeCastIron } from "./store-cast-iron";
+import { removeStainsFromEnameledCastIron } from "./remove-stains-from-enameled-cast-iron";
+import { cleanForgedIronFireplaceTools } from "./clean-forged-iron-fireplace-tools";
+import { cleanPorcelainDoorKnobs } from "./clean-porcelain-door-knobs";
+import { cleanGlassDoorKnobs } from "./clean-glass-door-knobs";
+import { fixAStickingMortiseLock } from "./fix-a-sticking-mortise-lock";
 
 /**
  * The material guides: how to keep each material for good. Care guides come first and the
@@ -45,17 +53,43 @@ export const HOW_TO_GROUPS: { id: "kitchen" | "hearth" | "hardware"; label: stri
   {
     id: "kitchen",
     label: "In the kitchen",
-    guides: [restoreRustyCastIron, seasonCarbonSteelPan, oilACuttingBoard, cleanCopperPans, careForCarbonSteelKnife],
+    guides: [
+      canYouUseSoapOnCastIron,
+      seasonCastIronInTheOven,
+      restoreRustyCastIron,
+      storeCastIron,
+      removeStainsFromEnameledCastIron,
+      seasonCarbonSteelPan,
+      oilACuttingBoard,
+      cleanCopperPans,
+      careForCarbonSteelKnife,
+    ],
   },
   {
     id: "hearth",
     label: "At the hearth",
-    guides: [cleanWoodStoveGlass, replaceWoodStoveGasket, dryFirewood, cleanSoapstoneStove, restoreCastIronStoveFinish],
+    guides: [
+      cleanWoodStoveGlass,
+      replaceWoodStoveGasket,
+      dryFirewood,
+      cleanForgedIronFireplaceTools,
+      cleanSoapstoneStove,
+      restoreCastIronStoveFinish,
+    ],
   },
   {
     id: "hardware",
     label: "On the door",
-    guides: [cleanBrassDoorHardware, removeLacquerFromBrass, cleanBronzeHardware, stripPaintFromOldHardware, measureDoorForHardware],
+    guides: [
+      cleanBrassDoorHardware,
+      removeLacquerFromBrass,
+      cleanBronzeHardware,
+      cleanPorcelainDoorKnobs,
+      cleanGlassDoorKnobs,
+      fixAStickingMortiseLock,
+      stripPaintFromOldHardware,
+      measureDoorForHardware,
+    ],
   },
 ];
 

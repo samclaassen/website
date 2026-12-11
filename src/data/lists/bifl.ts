@@ -1,6 +1,7 @@
 import type { PieceListPage } from "./types";
 import { MORE_BIFL_LISTS } from "./bifl-more";
 import { KITCHEN_HARDWARE_LISTS } from "./bifl-kitchen-hardware";
+import { PERIOD_HARDWARE_LISTS } from "./bifl-period-hardware";
 
 /**
  * Buy it for life: five ranked lists. See ./types.ts for the writing rules. Piece ids refer to
@@ -179,7 +180,7 @@ const castIronSkillets: PieceListPage = {
         "The 12-inch Classic Skillet on this list is, per Lodge. Not every Lodge product is made in the USA, so check the listing for each piece; we're still confirming where Lodge's USA Enamel Dutch oven is made.",
     },
   ],
-  care: ["cast-iron", "restore-rusty-cast-iron", "season-carbon-steel-pan"],
+  care: ["cast-iron", "restore-rusty-cast-iron", "season-carbon-steel-pan", "can-you-use-soap-on-cast-iron", "season-cast-iron-in-the-oven", "store-cast-iron"],
   image: "hero-cast-iron-skillet",
   motif: "cast-iron",
   published: "2026-10-25",
@@ -428,7 +429,7 @@ const doorHardware: PieceListPage = {
         "On what we can verify, Rocky Mountain Hardware: cast bronze, 100% made in the USA, guaranteed for life on the bronze and 50 years on the mechanism. Baldwin's Estate line and Emtek also back their solid brass with lifetime mechanical cover, for less.",
     },
   ],
-  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware"],
+  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware", "fix-a-sticking-mortise-lock", "clean-glass-door-knobs"],
   image: "cat-hardware-brass-lever",
   motif: "brass",
   published: "2026-10-25",
@@ -939,7 +940,7 @@ const fireplaceTools: PieceListPage = {
         "Keep them dry, and once or twice a year rub on a thin coat of paste wax or oil and buff it off. If rust appears, take it off with steel wool, then oil and wax. Indoors, that's all forged iron needs.",
     },
   ],
-  care: ["forged-iron", "dry-firewood"],
+  care: ["forged-iron", "dry-firewood", "clean-forged-iron-fireplace-tools"],
   motif: "forged",
   published: "2026-10-25",
   updated: "2026-12-11",
@@ -953,4 +954,5 @@ export const BIFL_LISTS: PieceListPage[] = [
   fireplaceTools,
   ...MORE_BIFL_LISTS,
   ...KITCHEN_HARDWARE_LISTS,
+  ...PERIOD_HARDWARE_LISTS,
 ];
