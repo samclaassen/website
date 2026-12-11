@@ -295,6 +295,12 @@ const underTwoFifty: PieceListPage = {
             "Cast in a lighter iron than most modern skillets, so it's easier to lift every day. Made in the USA, with a lifetime warranty.",
         },
         {
+          id: "D198",
+          label: "For any stove",
+          verdict:
+            "Staub's 1-quart enameled cast-iron kettle, with an infuser for loose tea in its lid. It works on every stovetop, induction included. Made in France, with a limited lifetime warranty.",
+        },
+        {
           id: "D160",
           label: "For a new home",
           verdict:
@@ -781,7 +787,7 @@ const forTheFireplace: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "A grate, andirons or a screen has to fit the opening. Measure its width at the front and back, its height and its depth before you choose: Ponderosa Forge's grate comes in five widths, and Urban Forge makes its screen to the size you order, with 38 by 30 inches as its standard. If you can't measure without giving the gift away, a tool or the steamer is the safer choice.",
+          text: "A grate, andirons or a screen has to fit the opening. Measure its width at the front and back, its height and its depth before you choose: Ponderosa Forge's grate comes in five widths, and Urban Forge makes its screen to the size you order, with 38 by 30 inches as its standard. If you can't measure without giving the gift away, a tool or the steamer is the safer choice. Our [andirons](/buy-it-for-life/andirons) and [fireplace screens](/buy-it-for-life/fireplace-screens) rankings compare more of each.",
         },
       ],
     },

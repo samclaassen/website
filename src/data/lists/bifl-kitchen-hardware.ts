@@ -952,4 +952,148 @@ const victorianDoorHardware: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const KITCHEN_HARDWARE_LISTS: PieceListPage[] = [carbonSteelPans, chefKnives, cuttingBoards, copperCookware, doorKnockers, victorianDoorHardware];
+const kettles: PieceListPage = {
+  slug: "kettles",
+  type: "bifl",
+  group: "kitchen",
+  title: "Kettles to buy once: copper, cast iron and enamel, ranked",
+  metaTitle: "Buy-it-for-life kettles, ranked (2026)",
+  shortTitle: "Kettles",
+  kicker: "Buy it for life · Kitchen",
+  description:
+    "Stovetop kettles to buy once: Staub's enameled cast iron, the copper Simplex made since 1903, an Iwachu tetsubin, Kaico enamel and Alessi's 9093, ranked.",
+  question: "What is the best kettle to buy for life?",
+  answer:
+    "By our tests, Staub's 1-quart enameled cast-iron kettle ($249.99): made in France, it works on every stovetop including induction, with a limited lifetime warranty. The classic answer is the Simplex Kensington ($329.95), tin-lined solid copper made in Birmingham, England, since 1903, though its warranty is 12 months and its maker warns US buyers of about 45% in duties and taxes. For tea, Iwachu's bare cast-iron tetsubin is $157.95.",
+  method:
+    "Ranked by our five tests, then by the maker's guarantee. Stovetop kettles only. Stainless and enamel-on-steel kettles verify fewer of our tests because we can't confirm they can be repaired or that they age well, so they rank below copper and cast iron; the entries say why each is still worth a look.",
+  sections: [
+    {
+      id: "copper-iron",
+      heading: "Copper and cast iron",
+      picks: [
+        {
+          id: "D198",
+          label: "The one to buy",
+          verdict:
+            "Enameled cast iron with a black matte interior and stainless-steel handles, 1 quart, with an infuser for loose-leaf tea built into its heavy lid. The smooth enamel base works on every stovetop, induction included, and Staub lists it as dishwasher safe. Made in France, with a limited lifetime warranty. $249.99.",
+          chooseIf: "you want a kettle with nothing to wear out, on any stove",
+        },
+        {
+          id: "D197",
+          label: "The copper classic",
+          verdict:
+            "Solid copper with a tin lining, hand-spun in Birmingham, England, where Newey & Bloomer first made it in 1903; 1.7 liters, with the whistle in the lid. Made to order in 3 to 4 weeks, and it needs an adapter on induction. The warranty is 12 months, and the maker warns US buyers to expect about 45% in duties and taxes. $329.95.",
+          chooseIf: "you want the kettle people mean by \"buy it for life\", and a tin lining that can be renewed",
+        },
+        {
+          id: "D049",
+          label: "The tetsubin",
+          verdict:
+            "Iwachu's 650 ml Nambu kettle, cast iron with an unenamelled interior, made in Japan. $157.95 from Akazuki; its listing doesn't name the pattern, so check it with the seller before you order.",
+        },
+      ],
+    },
+    {
+      id: "enamel-steel",
+      heading: "Enamel on steel and stainless",
+      picks: [
+        {
+          id: "D200",
+          label: "The enamel kettle",
+          verdict:
+            "Enamel on 1 mm steel with a wide base, designed by Makoto Koizumi, with a maple and beech handle around stainless steel; 1.45 liters, for flame or induction. Kaico now repairs scorched or damaged handles at the owner's cost. Made in Japan. $190 from Nalata Nalata.",
+        },
+        {
+          id: "D199",
+          label: "The bird whistle",
+          verdict:
+            "Michael Graves's design, made since 1985: mirror-polished 18/10 stainless steel with a magnetic base for induction, and a handle and bird whistle in polyamide. Holds 2 liters. Made in Italy. Alessi publishes no warranty on the pages we checked. $350.00.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "kettles",
+    heading: "Material, size and stovetops",
+    intro: "As each maker lists them.",
+    columns: ["Kettle", "Material", "Holds", "Induction"],
+    rows: [
+      ["[Staub tea kettle](/pieces/staub-1-qt-round-tea-kettle)", "Enameled cast iron", "1 qt", "Yes"],
+      ["[Simplex Kensington No.1](/pieces/newey-and-bloomer-simplex-kensington-no-1)", "Tin-lined solid copper", "1.7 L (1.9 qt)", "With an adapter"],
+      ["[Iwachu tetsubin](/pieces/iwachu-nambu-tetsubin-kettle)", "Bare cast iron", "650 ml", "Not stated by Iwachu"],
+      ["[Kaico K-008](/pieces/kaico-kettle-k-008)", "Enamel on 1 mm steel", "1.45 L", "Yes"],
+      ["[Alessi 9093](/pieces/alessi-9093-kettle)", "18/10 stainless steel", "2 L", "Yes"],
+    ],
+    note: "Each maker's published figures, on the date shown on each piece page.",
+  },
+  guide: [
+    {
+      id: "stove",
+      heading: "Start with your stove",
+      blocks: [
+        {
+          type: "p",
+          text: "Staub, Kaico and Alessi list their kettles for induction. Newey & Bloomer lists the Simplex for gas and electric stoves and says it needs an adapter on an induction hob. Iwachu doesn't say either way for this tetsubin.",
+        },
+      ],
+    },
+    {
+      id: "repair",
+      heading: "What can be renewed",
+      blocks: [
+        {
+          type: "p",
+          text: "A tin lining wears with use and can be renewed by a specialist, which is why tin-lined copper passes our repair test; [our copper guide](/care/copper) explains when. Enameled cast iron has nothing to renew, and Staub backs it for life. Kaico now replaces damaged handles at the owner's cost. Newey & Bloomer's care notes ask you to fill the Simplex only to just below its centre seam.",
+        },
+      ],
+    },
+    {
+      id: "import",
+      heading: "Buying from abroad",
+      blocks: [
+        {
+          type: "p",
+          text: "Three of these come from overseas sellers. Newey & Bloomer warns US buyers of about 45% in duties and taxes on its copper kettles, Iwachu's tetsubin comes through Akazuki, and Kaico's through Nalata Nalata. Check the delivered price before you order.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is the Simplex kettle worth it?",
+      answer:
+        "If you want a copper kettle to keep for decades: it's solid copper, tin-lined and made in England, a design first made in 1903. Know the costs first: $329.95, about 45% in US duties and taxes per the maker, and a 12-month warranty.",
+    },
+    {
+      question: "Which kettles work on induction?",
+      answer: "Staub's, Kaico's and Alessi's 9093, per their makers. The Simplex needs an adapter on an induction hob.",
+    },
+    {
+      question: "Is an enameled cast-iron kettle a good idea?",
+      answer:
+        "Staub's passes all five of our tests: enameled cast iron, made in France, with a limited lifetime warranty, and it works on every stovetop. It holds 1 quart, less than the others here.",
+    },
+    {
+      question: "Where can I buy these kettles?",
+      answer:
+        "Every kettle links to its maker or seller: Staub, Newey & Bloomer, Alessi, Kaico through Nalata Nalata, and Iwachu through Akazuki. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["copper", "enameled-cast-iron", "cast-iron"],
+  image: "hero-antique-range",
+  motif: "copper",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const KITCHEN_HARDWARE_LISTS: PieceListPage[] = [
+  carbonSteelPans,
+  chefKnives,
+  cuttingBoards,
+  copperCookware,
+  kettles,
+  doorKnockers,
+  victorianDoorHardware,
+];

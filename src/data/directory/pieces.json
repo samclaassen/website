@@ -2165,16 +2165,17 @@
       {
         "url": "https://www.akazuki.com/products/nanbu-kettle-yakitsuke",
         "label": "Akazuki product listing",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://iwachu.co.jp/products/12804",
         "label": "Iwachu official product listing",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-03",
-    "addedAt": "2026-10-18"
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Akazuki's listing (SKU 12802) gives 1.75 kg and doesn't name the pattern; Iwachu's own page for item 12804 gives about 1.2 kg. Check the pattern with the seller before you order."
   },
   {
     "id": "D050",
@@ -9263,5 +9264,552 @@
     "makerBase": "Italy",
     "tinned": true,
     "madeIn": "Made in Italy"
+  },
+  {
+    "id": "D197",
+    "name": "Simplex Kensington No.1",
+    "maker": "Newey & Bloomer",
+    "retailer": "Newey & Bloomer",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "kettles",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Solid copper body with a tin-lined interior, solid brass nuts and handle brackets, and a hand-turned beechwood handle",
+    "materialFamily": "copper",
+    "materialBadge": "Tin-lined solid copper",
+    "dimensions": "1.7 liters (1.9 quarts); 10 in. wide × 8 in. deep × 9 in. high",
+    "price": "$329.95",
+    "availability": "made-to-order",
+    "availabilityNote": "Made to order; Newey & Bloomer asks buyers to allow 3–4 weeks for dispatch.",
+    "warranty": "12-month warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://neweybloomer.com/products/the-kensington-no-1",
+    "line": "A tin-lined copper kettle that whistles through its lid.",
+    "why": "Newey & Bloomer first made the Kensington Simplex kettle in 1903 and still hand-spins each one in Birmingham, England. The body is solid copper with a tin lining, and the whistle sits in the lid.",
+    "facts": [
+      "Newey & Bloomer says each Kensington kettle takes over a month to make.",
+      "The maker lists it for gas and electric stoves; it needs an adapter on an induction hob.",
+      "The maker's care notes say to keep the water level just below the centre seam.",
+      "Holds 1.7 liters (1.9 quarts)."
+    ],
+    "form": "A flat-bottomed, seamed copper kettle with a bird's-mouth spout and a whistle in the lid.",
+    "sources": [
+      {
+        "url": "https://neweybloomer.com/products/the-kensington-no-1",
+        "label": "Newey & Bloomer product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://neweybloomer.com/products/the-kensington-no-1.js",
+        "label": "Newey & Bloomer price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://neweybloomer.com/pages/delivery",
+        "label": "Newey & Bloomer delivery page (US duties notice)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://neweybloomer.com/cart.js",
+        "label": "Newey & Bloomer cart data (store currency USD)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "England",
+    "tinned": true,
+    "priceNote": "Price shown on Newey & Bloomer's store. The maker warns US buyers to expect about 45% in duties and taxes on delivery, after a 50% US tariff on copper products.",
+    "madeIn": "Made in England"
+  },
+  {
+    "id": "D198",
+    "name": "1 qt Round Tea Kettle",
+    "maker": "Staub",
+    "retailer": "Staub",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "kettles",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron with a black matte enamel interior and stainless-steel handles",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "1 qt capacity",
+    "price": "$249.99",
+    "availability": "in-production",
+    "availabilityNote": "Staub lists the Dark Blue kettle in stock at $249.99; some other colors show as out of stock or not orderable.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.staub.com/us/product/cast-iron-1-qt-round-tea-kettle-dark-blue/40510-618-0.html",
+    "line": "An enameled cast-iron kettle with a tea infuser in the lid.",
+    "why": "Staub's 1-quart tea kettle is enameled cast iron with a textured black matte interior. Its heavy lid holds an infuser for loose-leaf tea.",
+    "facts": [
+      "The heavyweight lid has an integrated infuser for loose-leaf tea.",
+      "The smooth enamel bottom works on all stovetops, including induction.",
+      "Staub lists the tea kettle as dishwasher safe."
+    ],
+    "form": "A round, lidded cast-iron kettle with stainless-steel handles.",
+    "sources": [
+      {
+        "url": "https://www.staub.com/us/product/cast-iron-1-qt-round-tea-kettle-dark-blue/40510-618-0.html",
+        "label": "Staub Dark Blue product page, price and stock",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.zwilling.com/us/staub/cast-iron/tea-kettles/",
+        "label": "Staub US tea kettle listing (stock by color)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.staub.com/us/warranty-information.html",
+        "label": "Staub limited lifetime warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "madeIn": "Made in France"
+  },
+  {
+    "id": "D199",
+    "name": "9093 Kettle",
+    "maker": "Alessi",
+    "retailer": "Alessi",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "kettles",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Mirror-polished 18/10 stainless steel with a magnetic steel bottom; handle and bird-shaped whistle in PA (polyamide)",
+    "materialFamily": "other",
+    "materialBadge": "18/10 stainless steel",
+    "dimensions": "200 cl (67.6 fl oz) capacity; 8.86 in. high × 8.66 in. diameter",
+    "price": "$350.00",
+    "availability": "in-production",
+    "availabilityNote": "Alessi's US store lists the 9093 at $350.00, and its product data shows light blue, white and black as available.",
+    "productUrl": "https://us.alessi.com/products/9093-kettle",
+    "line": "Michael Graves's 1985 stainless kettle with a bird whistle.",
+    "why": "Michael Graves designed the 9093 for Alessi, which lists 1985 as its first year of production. It is mirror-polished 18/10 stainless steel, and a small bird whistle sings when the water boils.",
+    "facts": [
+      "Alessi lists 1985 as the year production of the 9093 started.",
+      "The magnetic steel bottom makes it suitable for induction cooking.",
+      "A smaller version, the 9093/1, holds 100 cl (33.8 fl oz) and is listed at $300.00."
+    ],
+    "form": "A mirror-polished kettle with a bird-shaped whistle, made since 1985.",
+    "sources": [
+      {
+        "url": "https://us.alessi.com/products/9093-kettle",
+        "label": "Alessi US product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://us.alessi.com/products/9093-kettle.js",
+        "label": "Alessi price, colors and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://us.alessi.com/products/9093-1-kettle.js",
+        "label": "Alessi 9093/1 price and capacity data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Italy",
+    "solidReason": "The body is 18/10 stainless steel with a magnetic steel base; the handle and bird whistle are PA plastic.",
+    "madeIn": "Made in Italy"
+  },
+  {
+    "id": "D200",
+    "name": "Kettle K-008",
+    "maker": "Kaico",
+    "retailer": "Nalata Nalata",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "kettles",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Porcelain enamel on steel, with a maple and beech handle and lid knob and 18-8 stainless-steel parts",
+    "materialFamily": "other",
+    "materialBadge": "Enamel on steel",
+    "dimensions": "1.45 L full capacity; 220 × 155 × 195 mm (Kaico's figures)",
+    "price": "$190",
+    "availability": "in-production",
+    "availabilityNote": "Nalata Nalata's product data lists it as available; Kaico's site lists the K-008 as a current model.",
+    "productUrl": "https://shop.nalatanalata.com/products/kaico-tea-kettle",
+    "line": "A wide-based enamel kettle from Japan with a wooden handle.",
+    "why": "Kaico's kettle, designed by Makoto Koizumi, is enamel on 1 mm steel with a wide base to take heat. Its handle is natural wood around stainless steel, so it stays cooler to the touch.",
+    "facts": [
+      "Kaico lists the steel body as 1 mm thick.",
+      "Kaico lists it for direct flame and induction (IH).",
+      "Kaico's manual says the handle can't be replaced, but the maker now takes handle-replacement repairs for scorched or damaged handles, at the owner's cost."
+    ],
+    "form": "A wide-based enamel kettle with a wooden handle and knob.",
+    "sources": [
+      {
+        "url": "https://shop.nalatanalata.com/products/kaico-tea-kettle",
+        "label": "Nalata Nalata product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://shop.nalatanalata.com/products/kaico-tea-kettle.js",
+        "label": "Nalata Nalata price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://kaico.jp/%E3%82%B1%E3%83%88%E3%83%AB/?lang=ja",
+        "label": "Kaico kettle page (model, price, dimensions, materials, handle repair)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://kaico.jp/",
+        "label": "Kaico home page (designer)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Japan",
+    "solidReason": "The body is enamel on 1 mm steel; the handle and knob are maple and beech with 18-8 stainless steel.",
+    "priceNote": "Nalata Nalata's price. Kaico's own site lists the K-008 at ¥15,400 including tax but has no online checkout.",
+    "madeIn": "Made in Japan"
+  },
+  {
+    "id": "D201",
+    "name": "Globe Top Andirons",
+    "maker": "Ponderosa Forge",
+    "retailer": "Ponderosa Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "18 in. high × 11 1/2 in. wide × 20 in. deep",
+    "price": "$1,075.00",
+    "availability": "in-production",
+    "availabilityNote": "The forge lists the pair for sale with an Add to Cart button. Its terms say in-stock items usually ship in 1 to 3 days, and it emails a ship date if an item is out of stock.",
+    "productUrl": "https://ponderosaforge.com/globe-top-andirons/",
+    "line": "Forged andirons topped with a solid 3-inch globe.",
+    "why": "Ponderosa Forge's Globe Top Andirons carry a solid 3-inch globe on a post forged from square bar. The base and its grate bar are joined with mortise and tenon joints.",
+    "facts": [
+      "Each globe finial is solid and 3 inches in diameter.",
+      "The upright post is forged from 1-inch square stock.",
+      "The base and grate bar are assembled with traditional mortise and tenon joinery.",
+      "The forge lists the pair at 18 inches high, 11 1/2 inches wide and 20 inches deep."
+    ],
+    "form": "A plain post andiron with a ball finial and a joined base, an old forged pattern.",
+    "sources": [
+      {
+        "url": "https://ponderosaforge.com/globe-top-andirons/",
+        "label": "Ponderosa Forge product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://ponderosaforge.com/about/",
+        "label": "Ponderosa Forge about page (hand-forged iron, Sisters, Oregon)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://ponderosaforge.com/terms-conditions/",
+        "label": "Ponderosa Forge ordering and shipping terms",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Oregon, USA"
+  },
+  {
+    "id": "D202",
+    "name": "Hand Forged Fire Dogs, 21 in. High",
+    "maker": "Fransham Forge",
+    "retailer": "Fransham Forge (Forged Ironmongery)",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron, UK-sourced",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "21 in. high × 17 in. deep. Listed weight 10 kg.",
+    "price": "£348.00",
+    "availability": "in-production",
+    "availabilityNote": "The forge's shop lists the fire dogs with an Add to basket button. It also makes them to measure on request.",
+    "productUrl": "https://forged-ironmongery.co.uk/product/hand-forged-fire-dog-21-in-high-17in-deep/",
+    "line": "Norfolk-forged fire dogs from a working blacksmith's shop.",
+    "why": "Blacksmith Nigel Barnett's Fransham Forge in Norfolk makes these fire dogs by hand from UK-sourced iron. The forge sells them through its own shop and will make them to other sizes.",
+    "facts": [
+      "The forge lists the pair at 21 inches high and 17 inches deep, with a weight of 10 kg.",
+      "They are forged from iron sourced in the UK.",
+      "Fransham Forge is blacksmith Nigel Barnett's forge, on an eight-acre site in Norfolk with a museum, showroom and workshop.",
+      "The forge offers the fire dogs made to measure on request."
+    ],
+    "form": "A pair of traditional fire dogs, sold without the fire basket.",
+    "sources": [
+      {
+        "url": "https://forged-ironmongery.co.uk/product/hand-forged-fire-dog-21-in-high-17in-deep/",
+        "label": "Fransham Forge (Forged Ironmongery) product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://forged-ironmongery.co.uk/product-category/fireplaces/",
+        "label": "Forged Ironmongery fireplaces category",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://forged-ironmongery.co.uk/",
+        "label": "Forged Ironmongery home page (Fransham Forge, Nigel Barnett)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Norfolk, UK",
+    "priceNote": "Including VAT. Fire dogs only; the forge sells fire baskets separately.",
+    "madeIn": "Hand forged at Fransham Forge in Norfolk"
+  },
+  {
+    "id": "D203",
+    "name": "Aristocrata Andirons",
+    "maker": "Jan Barboglio",
+    "retailer": "Jan Barboglio",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "12 in. × 17 in. × 20 in. (axes not labelled; the maker rounds up to the nearest inch)",
+    "price": "$1,930.00",
+    "availability": "in-production",
+    "availabilityNote": "Jan Barboglio's page shows an Add to cart button and the line \"More stock coming soon\". The store data lists the pair as available. Ships by freight.",
+    "productUrl": "https://janbarboglio.com/products/aristocrata-andirons",
+    "line": "A forged iron pair, style number 8039.",
+    "why": "Jan Barboglio sells the Aristocrata pair as hand-forged iron andirons. The company says blacksmiths shape and forge the metal for its pieces by hammering and heating.",
+    "facts": [
+      "Jan Barboglio lists the pair as style number 8039.",
+      "The maker rounds its listed dimensions up to the nearest inch because each piece is handmade.",
+      "The pair ships by freight."
+    ],
+    "form": "A pair of forged iron andirons sold as a set.",
+    "sources": [
+      {
+        "url": "https://janbarboglio.com/products/aristocrata-andirons",
+        "label": "Jan Barboglio product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://janbarboglio.com/products/aristocrata-andirons.js",
+        "label": "Jan Barboglio Aristocrata product data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://janbarboglio.com/pages/artisans-of-mexico",
+        "label": "Jan Barboglio, Artisans of Mexico page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "D204",
+    "name": "Iron Fire Screen, Full Faced Triple Panel",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron panels with tensioned iron mesh",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "Front panel 28 in. wide; two side panels 12 in. wide; 30 in. high",
+    "price": "$1,084.55",
+    "availability": "made-to-order",
+    "availabilityNote": "Urban Forge lists it as made to order and quotes 13 weeks to ship.",
+    "warranty": "Lifetime guarantee on iron components",
+    "warrantyStatus": "pass",
+    "productUrl": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel",
+    "line": "A three-panel iron screen that folds around the hearth.",
+    "why": "Urban Forge's triple-panel screen joins three hand-forged iron panels faced with iron mesh. It is forged to order in Mountain View, Arkansas.",
+    "facts": [
+      "The front panel is 28 inches wide and each of the two side panels is 12 inches wide; the screen is 30 inches high.",
+      "The maker names the mesh as iron and tensions it to hold its shape under heat.",
+      "Urban Forge allows up to 1 inch of variation in the listed measurements."
+    ],
+    "form": "A folding three-panel fire screen, a standard hearth form.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel",
+        "label": "Urban Forge product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel.js",
+        "label": "Urban Forge triple-panel product data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://urbanforge.com/pages/shipping-returns",
+        "label": "Urban Forge guarantee and returns policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "USA",
+    "priceNote": "Coal Black, the only finish listed.",
+    "madeIn": "Forged to order in Mountain View, Arkansas",
+    "warrantyReason": "Urban Forge guarantees the material and workmanship of iron components forever; the guarantee is non-transferable."
+  },
+  {
+    "id": "D205",
+    "name": "Argolla Fire Screen, Single Panel",
+    "maker": "Jan Barboglio",
+    "retailer": "Jan Barboglio",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged screen with a heavy iron frame; screen infill not named",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron frame",
+    "dimensions": "39 in. × 6 in. × 29 in. (axes not labelled)",
+    "price": "$2,010.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Jan Barboglio says the screen is made to order with a deposit and asks buyers to allow 8 to 12 weeks. The page also shows \"More stock coming soon\". Ships by freight.",
+    "productUrl": "https://janbarboglio.com/products/argolla-single-panel",
+    "line": "A single-panel forged screen with a heavy iron frame.",
+    "why": "Jan Barboglio's Argolla is a single-panel fire screen, hand forged with a heavy iron frame. Each one is made to order.",
+    "facts": [
+      "Jan Barboglio lists the screen as style number 8194.",
+      "Orders need a deposit, and the maker asks buyers to allow 8 to 12 weeks."
+    ],
+    "form": "A flat single-panel screen that stands in front of the fireplace opening.",
+    "sources": [
+      {
+        "url": "https://janbarboglio.com/products/argolla-single-panel",
+        "label": "Jan Barboglio product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://janbarboglio.com/products/argolla-single-panel.js",
+        "label": "Jan Barboglio Argolla product data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://janbarboglio.com/pages/artisans-of-mexico",
+        "label": "Jan Barboglio, Artisans of Mexico page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "solidStatus": "unverified",
+    "solidReason": "The frame is iron. The maker does not name the metal of the screen infill."
+  },
+  {
+    "id": "D206",
+    "name": "Traditionally Hand Forged Fireplace Screen",
+    "maker": "Zenforge",
+    "retailer": "Zenforge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged metal with forged leaf and berry details; optional closely woven wire mesh",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged metal",
+    "dimensions": "Small 39 in. wide × 30 in. high × 8 in. deep; large 45 in. wide × 35 in. high × 8 in. deep (approximate)",
+    "price": "from £750.00",
+    "availability": "made-to-order",
+    "availabilityNote": "The listing says the screen is not in stock and is made to order; the shop quotes 8 to 10 business days to process orders, longer for made-to-order items.",
+    "productUrl": "https://www.zenforge.uk/product-page/traditionally-hand-forged-fireplace-screen",
+    "line": "A UK-forged screen with leaf and berry work, in two sizes.",
+    "why": "Zenforge forges this fireplace screen by hand in the UK, with forged leaf and berry details. It comes in two sizes, with or without a closely woven wire mesh backing.",
+    "facts": [
+      "The screen has forged leaf and berry details.",
+      "It comes in two sizes, 39 by 30 inches and 45 by 35 inches, both 8 inches deep.",
+      "A closely woven wire mesh backing is optional and adds £20.00 to either size.",
+      "The maker will make it to custom dimensions on request."
+    ],
+    "form": "A freestanding forged screen with decorative leafwork.",
+    "sources": [
+      {
+        "url": "https://www.zenforge.uk/product-page/traditionally-hand-forged-fireplace-screen",
+        "label": "Zenforge product page, with delivery, care and returns notes",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "UK",
+    "solidStatus": "unverified",
+    "solidReason": "The listing says hand-forged metal. The shop's general notes refer to traditionally forged steel but the listing does not name the metal.",
+    "priceNote": "£750.00 for 39 × 30 in. without mesh, £770.00 with mesh; £790.00 for 45 × 35 in. without mesh, £810.00 with mesh.",
+    "madeIn": "Produced and shipped from the UK"
+  },
+  {
+    "id": "D207",
+    "name": "Hand-Forged Steel Fireplace Screen",
+    "maker": "Old Plank Collection",
+    "retailer": "Old Plank Collection",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged steel; 1.5-inch-thick frame",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged steel",
+    "dimensions": "40.13 in. wide × 34.63 in. high × 11.63 in. deep (depth at the feet)",
+    "price": "$4,800.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Old Plank says it takes 8 to 12 weeks to make and is custom made to the buyer's specifications.",
+    "productUrl": "https://oldplank.com/hand-forged-steel-fireplace-screen/",
+    "line": "A scrolled steel screen made to size in Chicago.",
+    "why": "Old Plank Collection makes this scrolled steel fireplace screen by hand in Chicago, to the buyer's size and finish. The maker describes the style as between 1940s French and mid-century modern.",
+    "facts": [
+      "The frame is 1.5 inches thick.",
+      "The listed screen is 40.13 inches wide and 34.63 inches high, and its feet are 11.63 inches deep.",
+      "Old Plank lists SKU OPC97S and quotes 8 to 12 weeks to make each screen."
+    ],
+    "form": "A scrolled single-panel screen standing on feet.",
+    "sources": [
+      {
+        "url": "https://oldplank.com/hand-forged-steel-fireplace-screen/",
+        "label": "Old Plank Collection product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Chicago, USA",
+    "priceNote": "For the listed 40.13 × 34.63 in. size; other sizes and finishes are custom.",
+    "madeIn": "Custom hand-made in Chicago"
   }
 ]
