@@ -19,12 +19,17 @@ export const SOCIAL = {
   pinterest: "",
 } as const;
 
-/** Main navigation. (The Journal has no articles yet; /journal redirects home until it launches.) */
+/**
+ * Main navigation, in order of what readers come for: the rankings, comparisons and care guides
+ * first. (The Journal has no articles yet; /journal redirects home until it launches.)
+ */
 export const NAV_LINKS = [
-  { label: "Pieces", href: "/pieces" },
   { label: "Buy it for life", href: "/buy-it-for-life" },
-  { label: "Gifts", href: "/gifts" },
+  { label: "Compare", href: "/compare" },
   { label: "Care", href: "/care" },
+  { label: "Gifts", href: "/gifts" },
+  { label: "Period guides", href: "/guides" },
+  { label: "Pieces", href: "/pieces" },
   { label: "Makers", href: "/makers" },
 ] as const;
 

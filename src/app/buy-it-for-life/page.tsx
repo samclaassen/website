@@ -9,6 +9,14 @@ import { BIFL_HUB } from "@/data/lists/hubs";
 import { breadcrumbJsonLd, faqJsonLd, generatePageMetadata, itemListJsonLd, webPageJsonLd } from "@/lib/seo";
 import { stripLinks } from "@/lib/guides";
 import { BIFL_LISTS, BIFL_PATH, GIFTS_PATH, listPath } from "@/lib/lists";
+import { COMPARE_PATH, COMPARISONS, comparePath } from "@/lib/compare";
+
+const GROUPS = [
+  { id: "kitchen", label: "The kitchen" },
+  { id: "hearth", label: "The hearth" },
+  { id: "hardware", label: "The door and the house" },
+  { id: "more", label: "More lists" },
+] as const;
 
 export const metadata = generatePageMetadata({
   title: "Buy it for life: home goods that last (2026)",
@@ -35,8 +43,9 @@ export default function BuyItForLifePage() {
 
       <PageHeader kicker="Buy it for life" title="Home goods worth buying once">
         <p>
-          Five ranked lists for the kitchen, the hearth and the door. Every piece on them is checked against the{" "}
-          <Link href="/standard" className="link-underline">Heirloom Standard</Link>, and ranked on what we can verify.
+          {BIFL_LISTS.length} ranked lists for the kitchen, the hearth and the door. Every piece on them is checked
+          against the <Link href="/standard" className="link-underline">Heirloom Standard</Link>, and ranked on what we
+          can verify, with the price and the date we checked it.
         </p>
       </PageHeader>
 
@@ -50,12 +59,40 @@ export default function BuyItForLifePage() {
         </section>
       </div>
 
-      <div className="wrap pb-24">
-        <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
-          {BIFL_LISTS.map((l, i) => (
-            <ListCard key={l.slug} list={l} priority={i < 3} />
+      {GROUPS.map((g, gi) => {
+        const lists = BIFL_LISTS.filter((l) => (l.group ?? "more") === g.id);
+        if (!lists.length) return null;
+        return (
+          <section key={g.id} className="wrap pb-20" aria-labelledby={`${g.id}-heading`}>
+            <h2 id={`${g.id}-heading`} className="display text-[32px] sm:text-[36px] leading-tight mb-8 border-t border-line pt-8">
+              {g.label}
+            </h2>
+            <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2 lg:grid-cols-3">
+              {lists.map((l, i) => (
+                <ListCard key={l.slug} list={l} priority={gi === 0 && i < 3} />
+              ))}
+            </div>
+          </section>
+        );
+      })}
+
+      <div className="wrap max-w-[760px] pb-20">
+        <p className="text-[18px] leading-[1.6]">
+          Down to two?{" "}
+          <Link href={COMPARE_PATH} className="link-underline">
+            The comparisons
+          </Link>{" "}
+          put the pairs people ask about side by side:{" "}
+          {COMPARISONS.slice(0, 4).map((c, i) => (
+            <span key={c.slug}>
+              {i > 0 && ", "}
+              <Link href={comparePath(c)} className="link-underline">
+                {c.shortTitle}
+              </Link>
+            </span>
           ))}
-        </div>
+          .
+        </p>
       </div>
 
       <section className="card-texture" aria-labelledby="how-heading">

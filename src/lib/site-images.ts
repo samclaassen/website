@@ -5,6 +5,7 @@ import { PIECES } from "@/data/pieces";
 import { productPhoto } from "./piece-media";
 import { CARE_GUIDES } from "@/data/guides";
 import { ALL_LISTS } from "@/data/lists";
+import { COMPARISONS } from "@/data/compare";
 
 /**
  * Every library photo the site displays, by surface. Pages read their photos from here, and
@@ -33,12 +34,13 @@ function collectIds(v: unknown, out: Set<string>) {
   else if (v && typeof v === "object") Object.values(v).forEach((x) => collectIds(x, out));
 }
 
-/** Library images shown somewhere on the site: the surfaces above plus the care guides' and lists' photos. */
+/** Library images shown somewhere on the site: the surfaces above plus the care guides', lists' and comparisons' photos. */
 export function displayedLibraryImages(): LibraryImage[] {
   const ids = new Set<string>();
   collectIds(SITE_IMAGES, ids);
   for (const g of CARE_GUIDES) if (g.image) ids.add(g.image);
   for (const l of ALL_LISTS) if (l.image) ids.add(l.image);
+  for (const c of COMPARISONS) if (c.image) ids.add(c.image);
   return IMAGE_LIBRARY.filter((img) => ids.has(img.id));
 }
 

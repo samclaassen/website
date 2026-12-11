@@ -1,6 +1,5 @@
 import Link from "next/link";
 import type { PieceListPage, ProseBlock } from "@/data/lists/types";
-import { PRICE_CHECKED_DISPLAY } from "@/data/pieces";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Inline } from "@/components/guides/Inline";
 import { SubscribeSection } from "@/components/ui/Subscribe";
@@ -12,12 +11,14 @@ import {
   BIFL_PATH,
   GIFTS_PATH,
   GIFT_GUIDES,
+  listCheckedLabel,
   listPath,
   listWordCount,
   picksFor,
   sectionsFor,
 } from "@/lib/lists";
 import { sitePhoto } from "@/lib/site-images";
+import { COMPARISONS, comparePath } from "@/lib/compare";
 import { AtAGlance } from "./AtAGlance";
 import { ComparisonTable } from "./ComparisonTable";
 import { ListEntry } from "./ListEntry";
@@ -71,6 +72,11 @@ export function ListPageView({ list }: { list: PieceListPage }) {
   const image = list.image ? sitePhoto(list.image).src : undefined;
   const guides = list.care.map((s) => getGuide(s)).filter((g) => g !== undefined);
   const others = (ranked ? BIFL_LISTS : GIFT_GUIDES).filter((l) => l.slug !== list.slug);
+  const checkedLabel = listCheckedLabel(list);
+  const pickIds = new Set(picks.map((pk) => pk.piece.id));
+  const comparisons = COMPARISONS.filter(
+    (c) => c.lists.includes(list.slug) || (c.ids ?? []).some((id) => pickIds.has(id)),
+  );
 
   return (
     <>
@@ -125,7 +131,7 @@ export function ListPageView({ list }: { list: PieceListPage }) {
           <h1 className="display font-light text-[40px] sm:text-[56px] leading-[1.05] text-balance">{list.title}</h1>
           <p className="lab mt-6">
             Updated <time dateTime={list.updated}>{longDate(list.updated)}</time> · {picks.length}{" "}
-            {ranked ? "picks, ranked" : "gifts"} · Prices as listed {PRICE_CHECKED_DISPLAY}
+            {ranked ? "picks, ranked" : "gifts"} · Prices checked {checkedLabel}
           </p>
         </header>
 
@@ -160,8 +166,8 @@ export function ListPageView({ list }: { list: PieceListPage }) {
               <Inline text={list.method} />
             </p>
             <p className="mt-3">
-              Every fact comes from the maker&apos;s or retailer&apos;s own pages, checked {PRICE_CHECKED_DISPLAY}; we
-              haven&apos;t tested these side by side.{" "}
+              Every fact comes from the maker&apos;s or retailer&apos;s own pages, checked {checkedLabel} (each
+              piece&apos;s own check date is on its page); we haven&apos;t tested these side by side.{" "}
               <Link href="/standard#how-we-evaluate" className="link-underline text-umber">
                 How we evaluate
               </Link>
@@ -240,6 +246,20 @@ export function ListPageView({ list }: { list: PieceListPage }) {
                   <li key={g.slug}>
                     <Link href={`/care/${g.slug}`} className="link-underline">
                       {g.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {comparisons.length > 0 && (
+            <div>
+              <p className="lab text-umber mb-2">Compare</p>
+              <ul className="space-y-2">
+                {comparisons.map((c) => (
+                  <li key={c.slug}>
+                    <Link href={comparePath(c)} className="link-underline">
+                      {c.shortTitle}
                     </Link>
                   </li>
                 ))}

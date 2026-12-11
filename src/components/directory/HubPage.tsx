@@ -2,7 +2,9 @@ import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { breadcrumbJsonLd, itemListJsonLd, webPageJsonLd } from "@/lib/seo";
 import type { Hub } from "@/lib/directory";
-import { HUB_INDEX, hubAnswer, makerProfile, termLabel } from "@/lib/directory";
+import { GUIDES, GUIDES_PATH, HUB_INDEX, hubAnswer, makerProfile, termLabel } from "@/lib/directory";
+import { BIFL_LISTS, listPath, picksFor } from "@/lib/lists";
+import { COMPARISONS, comparePath } from "@/lib/compare";
 import { fullName } from "@/lib/pieces";
 import { MATERIAL_LABEL } from "@/lib/piece-types";
 import { guideFor } from "@/lib/guides";
@@ -33,6 +35,12 @@ export function HubPage({ hub, related = [] }: { hub: Hub; related?: { label: st
   const latest = checkedDates.at(-1);
   const care = hub.kind === "material" ? guideFor(hub.members[0]) : undefined;
   const profile = hub.kind === "maker" ? makerProfile(hub.label) : undefined;
+  // Period hubs open with the period guides: what suits a house of that period, part by part.
+  const periodGuides = hub.kind === "period" ? GUIDES.filter((g) => g.periods?.includes(hub.slug)) : [];
+  // Rankings and comparisons that feature this hub's pieces.
+  const memberIds = new Set(hub.members.map((p) => p.id));
+  const rankings = BIFL_LISTS.filter((l) => picksFor(l).some((pk) => memberIds.has(pk.piece.id)));
+  const comparisons = COMPARISONS.filter((c) => [...(c.ids ?? []), ...(c.examples ?? [])].some((id) => memberIds.has(id)));
 
   return (
     <>
@@ -91,6 +99,27 @@ export function HubPage({ hub, related = [] }: { hub: Hub; related?: { label: st
           </section>
         )}
 
+        {periodGuides.length > 0 && (
+          <section aria-labelledby="period-guides" className="mt-10 border-t border-line pt-6">
+            <h2 id="period-guides" className="display text-[28px] sm:text-[32px] leading-tight">
+              What suits a {hub.label} house, part by part
+            </h2>
+            <p className="mt-2 text-[16px] text-caption font-label">
+              Short guides, each with documented examples and sources. <Link href={GUIDES_PATH} className="link-underline">All period guides</Link>
+            </p>
+            <dl className="mt-4">
+              {periodGuides.map((g) => (
+                <div key={g.slug} className="py-4 border-b border-line">
+                  <dt className="display text-[21px] leading-tight">
+                    <Link href={`${GUIDES_PATH}/${g.slug}`} className="link-underline">{g.question}</Link>
+                  </dt>
+                  <dd className="mt-2 text-[16.5px] leading-relaxed text-caption">{g.answer}</dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
+
         <section aria-labelledby="members" className="mt-10">
           <h2 id="members" className="lab mb-3">
             {hub.members.length} pieces
@@ -133,6 +162,24 @@ export function HubPage({ hub, related = [] }: { hub: Hub; related?: { label: st
             })}
           </ol>
         </section>
+
+        {(rankings.length > 0 || comparisons.length > 0) && (
+          <section aria-labelledby="ranked" className="mt-10 text-[16px]">
+            <h2 id="ranked" className="lab mb-3">Ranked and compared</h2>
+            <ul className="space-y-1.5">
+              {rankings.map((l) => (
+                <li key={l.slug}>
+                  <Link href={listPath(l)} className="link-underline">{l.title}</Link>
+                </li>
+              ))}
+              {comparisons.map((c) => (
+                <li key={c.slug}>
+                  <Link href={comparePath(c)} className="link-underline">{c.title}</Link>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         {(care || related.length > 0) && (
           <section aria-labelledby="see-also" className="mt-10 text-[16px]">

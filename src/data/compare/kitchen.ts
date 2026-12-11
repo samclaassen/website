@@ -1,0 +1,601 @@
+import type { ComparePage } from "./types";
+
+/**
+ * Kitchen comparisons. Piece facts render from the piece data; see ./types.ts for the rules.
+ * Claims beyond the piece data cite the makers' own pages in `sources`.
+ */
+
+const leCreusetVsStaub: ComparePage = {
+  slug: "le-creuset-vs-staub",
+  group: "kitchen",
+  title: "Le Creuset vs. Staub: which Dutch oven should you buy for life?",
+  metaTitle: "Le Creuset vs. Staub (and Lodge): Dutch ovens compared (2026)",
+  shortTitle: "Le Creuset vs. Staub",
+  kicker: "Compare · Dutch ovens",
+  description:
+    "Le Creuset vs. Staub, with Lodge's Luxe for scale: the enamel inside, the lids, where each is made, the warranty and the price, side by side.",
+  question: "Le Creuset or Staub: which Dutch oven is better?",
+  answer:
+    "Neither outlasts the other. Both are enameled cast iron made in France, oven-safe to 500°F and covered by a limited lifetime warranty, and both pass all five of our tests. Choose by the inside: Le Creuset's light enamel lets you watch food brown, while Staub's black matte enamel hides stains and its spiked lid drips condensation back onto the food. As listed, the 5.5-quart Staub is $429.99 and the Le Creuset $455.00.",
+  ids: ["D102", "D103", "D058"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Size compared", values: ["5.5 qt, round", "5.5 qt, round", "6 qt, round"] },
+    {
+      label: "The enamel inside",
+      values: ["Light and smooth, so you can see food brown", "Black and matte, so it doesn't show stains", "Not yet verified"],
+    },
+    {
+      label: "The lid",
+      values: [
+        "Tight-fitting; Le Creuset says it circulates steam back to the food",
+        "Heavy, with spikes underneath that drip condensation back onto the food",
+        "Matching enameled lid with a gold-colored knob",
+      ],
+    },
+    { label: "Oven-safe to", values: ["500°F, per Le Creuset", "500°F, per Staub", "Not yet verified"] },
+    {
+      label: "Outside size",
+      values: ["13.9 × 10.8 × 6.7 in.", "32.7 × 26 cm; 16.7 cm high with the lid", "14.18 × 10.75 × 7.5 in.; 15.43 lb"],
+    },
+    {
+      label: "History",
+      values: ["Made in France since 1925, per Le Creuset", "The La Cocotte design dates from 1974, per Staub", "Not yet verified"],
+    },
+  ],
+  choose: [
+    {
+      side: "Le Creuset",
+      text: "you like to watch the browning as you cook, and want the pot Le Creuset lists as dishwasher-safe",
+    },
+    {
+      side: "Staub",
+      text: "you braise more than you simmer, would rather the inside didn't show stains, and like a lid that bastes as it cooks",
+    },
+    {
+      side: "Lodge Luxe",
+      text: "you want enameled cast iron with a lifetime warranty for about a third of the price, and don't mind that it's made in China",
+    },
+  ],
+  sections: [
+    {
+      id: "same",
+      heading: "What they have in common",
+      blocks: [
+        {
+          type: "p",
+          text: "More than they differ. Both are a single casting of iron coated inside and out with glass enamel, so there's nothing to season and acidic food, wine and tomatoes do them no harm. Both are made in France, both makers list them as oven-safe to 500°F, and both carry a limited lifetime warranty. On our five tests they're identical: solid material, nothing to wear out but the enamel, a traditional form and a maker that stands behind it.",
+        },
+        {
+          type: "p",
+          text: "They also fail the same way. Enamel is glass: it chips if it's knocked hard and it can craze if a hot pot meets cold water. Chipped enamel isn't a home repair, so the care is the same for both, and short: medium heat, wooden or silicone tools, no metal scourers, and let it cool before you wash it. [Caring for enameled cast iron](/care/enameled-cast-iron) has the details.",
+        },
+      ],
+    },
+    {
+      id: "inside",
+      heading: "The real difference is the inside",
+      blocks: [
+        {
+          type: "p",
+          text: "Le Creuset lines its pots with a light, smooth enamel. Le Creuset says it lets you monitor cooking, and it does: you can see onions catch and a fond build on the bottom, which matters when you brown meat before a braise. The trade-off is that a light interior shows every stain, and over years it darkens. That's cosmetic, and our care guide has the method for lifting it.",
+        },
+        {
+          type: "p",
+          text: "Staub lines its pots with a black matte enamel. It doesn't show stains or the slow darkening a light interior picks up over the years, which is its main appeal. The trade-off is the reverse: on a black surface it's harder to see when the bottom is about to scorch.",
+        },
+      ],
+    },
+    {
+      id: "lids",
+      heading: "The lids",
+      blocks: [
+        {
+          type: "p",
+          text: "Staub's lid is heavy and has rows of small spikes on the underside. Steam condenses on the spikes and drips back evenly onto the food, which is why Staub calls it self-basting. Le Creuset's lid is smooth and tight-fitting, and Le Creuset says it's designed to circulate steam and return moisture too. Both keep a braise from drying out over a long, low cook; we haven't tested whether one does it better.",
+        },
+      ],
+    },
+    {
+      id: "lodge",
+      heading: "Is either worth three times a Lodge?",
+      blocks: [
+        {
+          type: "p",
+          text: "Lodge's Luxe Dutch oven is porcelain-enameled cast iron too, with the same Made Right limited lifetime warranty Lodge puts on its skillets, and it passes all five of our tests. The differences are where it's made (China, per Lodge) and the price: the 6-quart is $159.95. What the French pots add is a long record, Le Creuset since 1925 and Staub's design since 1974, not a longer life in your kitchen.",
+        },
+        {
+          type: "p",
+          text: "If chipped enamel is the worry, skip enamel altogether. A bare cast-iron Dutch oven has nothing to chip and is seasoned like a skillet. Smithey's 5.5-quart ($300) and Lodge's Blacklock 5.5-quart ($150) are both made in the USA, and they lead our [ranked list of Dutch ovens](/buy-it-for-life/dutch-ovens). [Enameled vs. bare cast iron](/compare/enameled-vs-bare-cast-iron) weighs the two.",
+        },
+      ],
+    },
+    {
+      id: "size",
+      heading: "Which size",
+      blocks: [
+        {
+          type: "p",
+          text: "Both makers say the 5.5-quart round serves five to six, and it's the size most households reach for: big enough for a whole chicken, a pot of beans or a loaf of bread, small enough to lift full. If you cook for one or two, a 3.5- or 4-quart is lighter to handle; if you batch-cook or bake large loaves, go to 7 quarts and remember the weight.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is Staub better than Le Creuset?",
+      answer:
+        "Neither is better made. Both are enameled cast iron made in France with a limited lifetime warranty, and both pass all five of our tests. Staub's black matte interior hides stains and its spiked lid bastes the food; Le Creuset's light interior lets you watch browning. As listed, the 5.5-quart Staub is $429.99 and the Le Creuset $455.00.",
+    },
+    {
+      question: "Why is Staub black inside?",
+      answer:
+        "Staub lines its pots with a black matte enamel rather than a light one. It doesn't show stains or the darkening that light enamel picks up over years. The catch is that you can't see the colour of the bottom as easily while you cook.",
+    },
+    {
+      question: "Can Le Creuset and Staub go in the dishwasher?",
+      answer:
+        "Le Creuset lists its Dutch oven as dishwasher-safe. Staub's page says to wash it with soap and water. Either way, hand-washing once the pot has cooled is the gentler habit for any enamel.",
+    },
+    {
+      question: "Do Le Creuset and Staub need seasoning?",
+      answer:
+        "No. Both makers say their enameled pots need no seasoning: the glass enamel is the cooking surface. Only bare cast iron is seasoned.",
+    },
+    {
+      question: "Is Lodge enameled cast iron as good as Le Creuset?",
+      answer:
+        "It passes the same five tests and carries a limited lifetime warranty. The differences are origin and price: Lodge's Luxe line is made in China, Le Creuset's pots in France, and the 6-quart Luxe is $159.95 against $455.00 for the 5.5-quart Le Creuset.",
+    },
+    {
+      question: "Which one lasts longer?",
+      answer:
+        "Neither, if they're looked after. Enamel is the part that fails, from a hard knock or a sudden temperature change, and the care that prevents it is the same for both.",
+    },
+  ],
+  lists: ["dutch-ovens", "kitchen"],
+  care: ["enameled-cast-iron"],
+  sources: [
+    {
+      name: "Le Creuset: Signature Round Dutch Oven, 5½ qt.",
+      url: "https://www.lecreuset.com/round-dutch-oven/21177US.html",
+      note: "interior enamel, lid, oven-safe temperature, dishwasher-safe, since 1925; checked Dec 11, 2026",
+    },
+    {
+      name: "Staub: 5.5 qt Round Dutch Oven, Matte Black",
+      url: "https://www.staub.com/us/product/cast-iron-5.5-qt-round-dutch-oven-matte-black/40509-310-0.html",
+      note: "1974 design, black matte interior, self-basting lid, oven-safe temperature; checked Dec 11, 2026",
+    },
+  ],
+  motif: "enameled-cast-iron",
+  image: "mat-enameled-pot",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const smitheyVsLodge: ComparePage = {
+  slug: "smithey-vs-lodge",
+  group: "kitchen",
+  title: "Smithey vs. Lodge: is a $180 cast-iron skillet worth it?",
+  metaTitle: "Smithey vs. Lodge vs. Field Company vs. Lancaster: skillets compared (2026)",
+  shortTitle: "Smithey vs. Lodge",
+  kicker: "Compare · Cast-iron skillets",
+  description:
+    "Smithey vs. Lodge, plus Field Company and Lancaster: four American cast-iron skillets compared on surface, weight, warranty and price.",
+  question: "Is a Smithey skillet worth it over a Lodge?",
+  answer:
+    "Only if you want what the extra money buys: a polished cooking surface from the first day, and a lighter pan. All four skillets here are one piece of American cast iron with a lifetime warranty, and all four pass all five of our tests, so none will outlast the others. The Lodge 12-inch is $29.90. Smithey's No. 10 ($180) is polished; Field Company's No. 10 ($215) and Lancaster's No. 8 ($175) are polished and lighter still.",
+  ids: ["D085", "D086", "D087", "D065"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    {
+      label: "Size compared",
+      values: ["12 in.", "No. 10: 9 in. cooking surface", "No. 10: 9 3/4 in. cooking surface", "No. 8: 9 1/4 in. cooking surface"],
+    },
+    { label: "Weight, as listed", values: ["7.69 lb", "About 6.7 lb", "6 lb", "About 4 lb"] },
+    {
+      label: "Cooking surface",
+      values: ["Left as cast, lightly textured", "Polished smooth", "Polished smooth", "Polished smooth"],
+    },
+    {
+      label: "Worth knowing",
+      values: [
+        "Ships seasoned with vegetable oil",
+        "Ships seasoned with grapeseed oil",
+        "Cast from recycled iron in green-sand molds",
+        "Two pour spouts and a helper handle",
+      ],
+    },
+  ],
+  choose: [
+    { side: "Lodge", text: "you want one skillet for life for the least money, and don't mind a textured surface that smooths as the seasoning builds" },
+    { side: "Smithey", text: "you want a polished surface from the first egg, from a maker that also forges carbon steel" },
+    { side: "Field Company", text: "you want a full-size pan that's lighter to lift: the No. 10 is listed at 6 pounds" },
+    { side: "Lancaster", text: "you want the lightest pan here, about 4 pounds for a 9 1/4-inch cooking surface, made in Lancaster, Pennsylvania" },
+  ],
+  sections: [
+    {
+      id: "what-it-buys",
+      heading: "What the extra money buys",
+      blocks: [
+        {
+          type: "p",
+          text: "Not a longer life. A cast-iron skillet has no coating to wear out and no parts to break, so a $29.90 Lodge kept dry and oiled will last as long as a $215 Field. All four here are a single casting, made in the USA, backed by a lifetime warranty and passing all five of [our tests](/standard). What the extra money buys is two things you'll notice every day: the surface and the weight.",
+        },
+      ],
+    },
+    {
+      id: "surface",
+      heading: "Polished or as cast",
+      blocks: [
+        {
+          type: "p",
+          text: "Lodge leaves its cooking surface as it comes out of the mould: lightly pebbled. Seasoning fills the texture in with use, and a well-used Lodge is smooth enough for eggs. Smithey, Field and Lancaster grind and polish the cooking surface smooth before seasoning it, the way American skillets were finished before mid-century foundries stopped doing it. A polished pan releases food more easily from the start, and it's easier to wipe clean.",
+        },
+        {
+          type: "p",
+          text: "If you like the idea of a smooth surface but not the price, a well-kept vintage skillet is another route; the [cast-iron skillet list](/buy-it-for-life/cast-iron-skillets#vintage) says what to check before you buy one.",
+        },
+      ],
+    },
+    {
+      id: "weight",
+      heading: "Weight",
+      blocks: [
+        {
+          type: "p",
+          text: "This is the difference most people feel. As the makers list them, the Lodge 12-inch weighs 7.69 pounds, Smithey's No. 10 about 6.7, Field's No. 10 six, and Lancaster's No. 8 about four. They aren't the same size, so compare like with like: Field's No. 10 has the largest cooking surface of the three 10s and 8s, at 9 3/4 inches, and is still lighter than the Smithey. If a skillet is going to come off the stove every day, weight matters more than anything on this page.",
+        },
+      ],
+    },
+    {
+      id: "one",
+      heading: "If you're buying one",
+      blocks: [
+        {
+          type: "p",
+          text: "Start with the Lodge, and spend the difference on a Dutch oven. Buy one of the others if you already know you want a smooth surface or a lighter pan, and choose between them on weight and size rather than reputation: they're all good foundry work with a lifetime warranty behind it. Our [ranked list of cast-iron skillets](/buy-it-for-life/cast-iron-skillets) puts all seven pans we've checked in order, and [American-made cast iron](/buy-it-for-life/cast-iron-made-in-usa) lists every US foundry on the site.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is Smithey better than Lodge?",
+      answer:
+        "Not longer-lasting: both are one piece of American cast iron with a lifetime warranty, and both pass all five of our tests. Smithey's No. 10 has a polished cooking surface and is about 6.7 pounds; the Lodge 12-inch is left as cast and weighs 7.69 pounds. The Smithey is $180, the Lodge $29.90.",
+    },
+    {
+      question: "Field Company or Smithey?",
+      answer:
+        "Field if weight matters most: its No. 10 is listed at 6 pounds with a 9 3/4-inch cooking surface. Smithey if you want its look and its wider range of iron and carbon steel. Both are polished, made in the USA and carry lifetime cover.",
+    },
+    {
+      question: "Is Lancaster Cast Iron any good?",
+      answer:
+        "Its No. 8 passes all five of our tests: one piece of cast iron with a polished cooking surface, made in Lancaster, Pennsylvania, with a lifetime warranty. At about four pounds it's the lightest skillet in this comparison. It's $175.00.",
+    },
+    {
+      question: "Are Lodge skillets still made in the USA?",
+      answer:
+        "Lodge's Classic 12-inch skillet is, per Lodge. Not every Lodge line is: its enameled Luxe Dutch ovens are made in China. Check the listing for each piece.",
+    },
+    {
+      question: "Does a polished skillet cook better?",
+      answer:
+        "It releases food more easily from new and is easier to clean. Once a pan is well seasoned, the difference narrows: an as-cast Lodge smooths out as seasoning fills its texture.",
+    },
+  ],
+  lists: ["cast-iron-skillets", "cast-iron-made-in-usa"],
+  care: ["cast-iron"],
+  motif: "cast-iron",
+  image: "mat-cast-iron-skillet",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const castIronVsCarbonSteel: ComparePage = {
+  slug: "cast-iron-vs-carbon-steel",
+  group: "kitchen",
+  title: "Cast iron vs. carbon steel: which pan should you buy for life?",
+  metaTitle: "Cast iron vs. carbon steel pans: which lasts, and which to buy (2026)",
+  shortTitle: "Cast iron vs. carbon steel",
+  kicker: "Compare · Iron pans",
+  description:
+    "Cast iron vs. carbon steel: how each is made, how it cooks, what it weighs and how it's cared for. Both last for life; here's how to choose.",
+  question: "Cast iron or carbon steel: which pan should you buy?",
+  answer:
+    "Both last a lifetime with the same care, so choose by how you cook and what you can lift. Cast iron is thick and heavy, slow to heat and slow to cool, which suits searing, frying and baking. Carbon steel is thinner and lighter and responds quickly, which is why it's the frying pan of professional kitchens. Lodge's 12-inch cast-iron skillet weighs 7.69 pounds; Solidteknics' 26 cm iron pan weighs 1.6 kg, about 3.5 pounds.",
+  sides: ["Cast iron", "Carbon steel"],
+  rows: [
+    { label: "How it's made", values: ["Molten iron poured into a sand mould", "Steel sheet pressed, spun or forged into shape"] },
+    { label: "Weight", values: ["Heavy: Lodge's 12-inch is 7.69 lb", "Lighter: Solidteknics' 26 cm iron pan is 1.6 kg (3.5 lb)"] },
+    { label: "Heat", values: ["Slow to heat, holds it a long time", "Heats and cools quickly"] },
+    { label: "Surface", values: ["As cast (textured) or polished", "Smooth from the start"] },
+    { label: "Seasoning", values: ["Oil, baked on; rebuilt if it's lost", "The same; new pans often ship with a protective coat to remove first"] },
+    { label: "What ends it", values: ["A crack, usually from heating empty on high or quenching it hot", "A warp, from the same abuse"] },
+    { label: "On our lists, from", values: ["$29.90 (Lodge 12-inch)", "$105.00 (de Buyer Mineral B, 10.25-inch)"] },
+  ],
+  choose: [
+    { side: "cast iron", text: "you sear, shallow-fry and bake, want one pan for stove, oven and campfire, and don't mind the weight" },
+    { side: "carbon steel", text: "you fry and sauté every day, toss food in the pan, or find cast iron too heavy to lift one-handed" },
+  ],
+  sections: [
+    {
+      id: "made",
+      heading: "How they're made",
+      blocks: [
+        {
+          type: "p",
+          text: "Cast iron is poured: molten iron goes into a sand mould and comes out as one thick piece, handle and all. Carbon steel is formed: a sheet of steel, a few millimetres thick, is pressed, spun or forged into a pan, and the handle is usually riveted on. Both are almost entirely iron. De Buyer, for example, specifies 99 percent iron and 1 percent carbon for its Mineral B pans. The difference is thickness and how the metal was shaped.",
+        },
+      ],
+    },
+    {
+      id: "cook",
+      heading: "How they cook",
+      blocks: [
+        {
+          type: "p",
+          text: "Thickness decides everything. A cast-iron pan takes a while to heat and then holds that heat, so a steak doesn't cool the pan when it goes in, and the pan can go straight into the oven for cornbread. Carbon steel heats in a minute or two and cools almost as fast, so you can turn the heat down and the pan follows. That's why restaurant kitchens fry eggs and sauté vegetables in carbon steel, and why it's easier to toss food in a pan you can lift with one hand.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "The care is the same",
+      blocks: [
+        {
+          type: "p",
+          text: "Both are bare iron, seasoned with thin layers of oil baked on until they polymerise into a slick, dark coat. Both rust if they're left wet, and both can be scrubbed back to bare metal and re-seasoned if they do, which is why they pass our test for being built to be repaired. Wash, dry at once, wipe with a little oil. [How to care for cast iron](/care/cast-iron) covers both. The one difference: new carbon-steel pans often arrive with a protective coat of wax or oil that has to come off before the first seasoning. De Buyer ships its Mineral B with a beeswax finish.",
+        },
+      ],
+    },
+    {
+      id: "lasts",
+      heading: "Which lasts longer?",
+      blocks: [
+        {
+          type: "p",
+          text: "Neither. A pan of solid iron has no coating to wear out and nothing that can't be renewed, so both outlive their owners if they're not abused. What ends a cast-iron pan is a crack; what ends a carbon-steel pan is a warp. Both usually come from the same mistakes: heating the pan empty on high for a long time, or plunging it hot into cold water.",
+        },
+      ],
+    },
+    {
+      id: "wrought",
+      heading: "Wrought iron and spun iron",
+      blocks: [
+        {
+          type: "p",
+          text: "Two pans on our list sit between the two. Solidteknics forms its pans from one 3 mm sheet of wrought iron, handle and all, so there are no rivets. Netherton Foundry spins its chef's pan from iron and pre-seasons it with flax oil. Both cook and are cared for like carbon steel. The [cast-iron skillet list](/buy-it-for-life/cast-iron-skillets) ranks them alongside the cast iron.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is carbon steel better than cast iron?",
+      answer:
+        "Not better, different. Carbon steel is lighter and quicker to respond; cast iron holds heat longer. Both last for life with the same care, so choose by how you cook and what you can comfortably lift.",
+    },
+    {
+      question: "Do chefs use cast iron or carbon steel?",
+      answer:
+        "Most restaurant kitchens fry and sauté in carbon steel because it's light, quick to heat and stands up to heavy use. Cast iron is more common at home, and for searing, baking and cooking over a fire.",
+    },
+    {
+      question: "Which is better for eggs?",
+      answer:
+        "Either, once it's well seasoned. Carbon steel's smooth surface and quick response make eggs easy from early on; an as-cast iron pan gets there as its seasoning builds, and a polished one sooner.",
+    },
+    {
+      question: "Does carbon steel rust more than cast iron?",
+      answer:
+        "Both rust if they're left wet, and both are rescued the same way: scrub the rust off, dry, oil and re-season. A new carbon-steel pan, with only a thin first seasoning, needs a little more care for its first few weeks.",
+    },
+    {
+      question: "Can you use carbon steel on induction?",
+      answer:
+        "Yes. Carbon steel and cast iron are both iron and both magnetic, so both work on induction hobs. Lift rather than slide them, to spare the glass.",
+    },
+  ],
+  lists: ["cast-iron-skillets", "kitchen"],
+  care: ["cast-iron"],
+  examples: ["D085", "D086", "D088", "D089"],
+  motif: "carbon-steel",
+  image: "mat-iron-pan-bacon",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const enameledVsBare: ComparePage = {
+  slug: "enameled-vs-bare-cast-iron",
+  group: "kitchen",
+  title: "Enameled vs. bare cast iron: which Dutch oven lasts longer?",
+  metaTitle: "Enameled vs. bare cast iron Dutch ovens: which lasts? (2026)",
+  shortTitle: "Enameled vs. bare cast iron",
+  kicker: "Compare · Dutch ovens",
+  description:
+    "Enameled cast iron vs. bare (seasoned) cast iron: acidic food, seasoning, chips, cleaning and price, and which kind of Dutch oven lasts longest.",
+  question: "Enameled or bare cast iron: which Dutch oven should you buy?",
+  answer:
+    "For the longest life, bare cast iron: it has nothing that can't be renewed, because worn seasoning or rust is scrubbed back and re-seasoned. For the easiest everyday cooking, enameled: no seasoning, and tomatoes and wine do it no harm, but its glass enamel can chip or craze, and that isn't a home repair. Every Dutch oven on our list carries a lifetime warranty, bare or enameled.",
+  sides: ["Bare cast iron", "Enameled cast iron"],
+  rows: [
+    { label: "Cooking surface", values: ["Seasoning: oil baked onto the iron", "Glass enamel fused to the iron"] },
+    { label: "Seasoning", values: ["Needed, and it improves with use", "Not needed"] },
+    { label: "Acidic food", values: ["Fine for a while; a long acidic simmer can strip the seasoning", "Fine"] },
+    { label: "What wears", values: ["The seasoning, which is rebuilt", "The enamel, if it's chipped or crazed"] },
+    { label: "Can it be renewed?", values: ["Yes, at home, always", "No: chipped enamel isn't a home repair"] },
+    { label: "Over a campfire", values: ["Yes", "Best kept to the stove and oven"] },
+    { label: "On our list, from", values: ["$150.00 (Lodge Blacklock 5.5 qt)", "$159.95 (Lodge Luxe 6 qt)"] },
+  ],
+  choose: [
+    { side: "bare cast iron", text: "you want a pot that can always be brought back, cook over fire, or already look after a skillet" },
+    { side: "enameled", text: "you cook a lot of tomato, wine and vinegar, want no seasoning, and will treat the enamel gently" },
+  ],
+  sections: [
+    {
+      id: "difference",
+      heading: "One cooking surface can be renewed, the other can't",
+      blocks: [
+        {
+          type: "p",
+          text: "Underneath, they're the same: a single casting of iron. The difference is the skin. A bare pot is seasoned, like a skillet, with oil baked on in thin layers; if the seasoning wears, flakes or rusts, you scrub it back and season it again, and the pot is as good as it was. An enameled pot is coated in glass, fused on in a kiln. Glass needs no seasoning and doesn't react with food, but if it chips, the iron beneath is exposed and the enamel can't be patched at home.",
+        },
+        {
+          type: "p",
+          text: "That's why our [Heirloom Standard](/standard) treats the two slightly differently: both pass, but only bare iron has a cooking surface you can always renew yourself.",
+        },
+      ],
+    },
+    {
+      id: "cooking",
+      heading: "In the kitchen",
+      blocks: [
+        {
+          type: "p",
+          text: "Enamel is easier to live with day to day. It goes from fridge to oven, cleans with soap and a soft sponge, and is happy with a long tomato sauce or a red-wine braise. Bare iron asks a little more: wash it, dry it at once, wipe it with oil, and keep long, acidic simmers to a pot that's well seasoned. In return it browns beautifully, goes into a campfire or a hot oven without a thought, and gets better every year.",
+        },
+      ],
+    },
+    {
+      id: "pots",
+      heading: "The pots on our list",
+      blocks: [
+        {
+          type: "p",
+          text: "In bare iron, Smithey's 5.5-quart ($300) has a polished interior and a domed lid that fits Smithey's No. 10 skillet, and Lodge's Blacklock 5.5-quart ($150) is listed at 11.29 pounds; both are made in the USA. In enamel, Le Creuset ($455.00) and Staub ($429.99) make theirs in France, and Lodge's Luxe ($159.95) is made in China. All five carry lifetime cover. [Dutch ovens to buy for life](/buy-it-for-life/dutch-ovens) ranks them, and [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) compares the enameled pair.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is enameled cast iron better than regular cast iron?",
+      answer:
+        "Easier, not better. Enamel needs no seasoning and takes acidic food, but it can chip and can't be repaired at home. Bare cast iron needs seasoning, and it can always be scrubbed back and renewed.",
+    },
+    {
+      question: "Can you season enameled cast iron?",
+      answer:
+        "The enamel itself doesn't need or take seasoning: it's glass. Some makers suggest oiling the bare iron rim of an enameled pot, where the enamel stops, to keep it from rusting.",
+    },
+    {
+      question: "Does enameled cast iron last a lifetime?",
+      answer:
+        "It can, if the enamel isn't chipped or shocked: medium heat, wooden tools, no metal scourers, and no cold water on a hot pot. The makers on our list back theirs with a limited lifetime warranty.",
+    },
+    {
+      question: "Can you cook tomato sauce in bare cast iron?",
+      answer:
+        "Yes, in a well-seasoned pot and for a reasonable time. A very long, acidic simmer can strip seasoning and give food a metallic taste, which is when enamel earns its keep.",
+    },
+  ],
+  lists: ["dutch-ovens", "kitchen"],
+  care: ["cast-iron", "enameled-cast-iron"],
+  examples: ["D119", "D057", "D102", "D103"],
+  motif: "enameled-cast-iron",
+  image: "mat-dutch-oven-bread",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const tinVsStainlessCopper: ComparePage = {
+  slug: "tin-vs-stainless-lined-copper",
+  group: "kitchen",
+  title: "Tin-lined vs. stainless-lined copper: which should you buy?",
+  metaTitle: "Tin-lined vs. stainless-lined copper cookware compared (2026)",
+  shortTitle: "Tin-lined vs. stainless copper",
+  kicker: "Compare · Copper",
+  description:
+    "Tin-lined vs. stainless-lined copper pans: heat limits, sticking, wear, re-tinning and which lining lasts longer, with the pans on our list.",
+  question: "Tin-lined or stainless-lined copper: which is better?",
+  answer:
+    "Tin is the traditional lining: slick and gentle, but soft, and it melts at about 450°F, so a tinned pan must never heat empty. When it wears thin, a specialist re-tins it and the pan goes back to work. Stainless steel lasts far longer, takes high heat and metal tools, and needs no re-tinning, but food sticks to it more, and it can't easily be renewed if it's damaged. Choose tin for sauces and a pan you'll keep forever; stainless for searing and less fuss.",
+  sides: ["Tin-lined", "Stainless-lined"],
+  rows: [
+    { label: "Heat limit", values: ["Tin melts at about 450°F; never heat empty", "High heat is fine"] },
+    { label: "Sticking", values: ["Naturally slick", "Stickier; food needs fat and a hot pan"] },
+    { label: "Utensils", values: ["Wood or silicone", "Metal is fine"] },
+    { label: "Wear", values: ["The tin wears thin over years", "Very little"] },
+    { label: "Renewal", values: ["Re-tinned by a specialist", "Not usually renewable"] },
+    {
+      label: "On our list",
+      values: ["Duparquet: 1/8 in. copper, hand-applied tin", "Mauviel M'Heritage: 2.5 mm, 90% copper and 10% stainless"],
+    },
+  ],
+  choose: [
+    { side: "tin", text: "you cook sauces, eggs and fish at moderate heat and want a pan that can be renewed for generations" },
+    { side: "stainless", text: "you want to sear, use metal tools and never think about re-tinning" },
+  ],
+  sections: [
+    {
+      id: "why-lined",
+      heading: "Why copper is lined at all",
+      blocks: [
+        {
+          type: "p",
+          text: "Bare copper reacts with acidic food, so copper pans are lined. For centuries the lining was tin: it bonds well, it's inert and it's slick. Today many makers bond stainless steel to copper instead, which lasts far longer at the cost of being stickier. [When and how to re-tin copper](/care/copper) explains the tin side in full.",
+        },
+      ],
+    },
+    {
+      id: "heat",
+      heading: "Heat is the deciding difference",
+      blocks: [
+        {
+          type: "p",
+          text: "Tin melts at about 450°F (232°C) and softens before that. A tinned pan is fine for almost everything a home cook does, as long as there's always something in it: butter, oil, liquid. Preheat it empty or leave it on a burner after the liquid has gone, and the tin can blister or run. Stainless has no such limit, which is why it suits searing and a hot oven.",
+        },
+      ],
+    },
+    {
+      id: "renewal",
+      heading: "Which lasts longer",
+      blocks: [
+        {
+          type: "p",
+          text: "Stainless lasts longer between attention, tin lasts longer in the end. A tin lining wears thin over ten or twenty years of home use, and then it's re-tinned and starts again: a tinned pan can be renewed indefinitely, which is why so many antique copper pans are still cooking. A stainless lining rarely needs anything, but if it's badly damaged or separates from the copper, there's usually no repair. Duparquet, which hand-tins its pans in Massachusetts, also re-tins them.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is tin-lined copper safe?",
+      answer:
+        "Yes. Tin is inert and has lined cookware for centuries. A darkened or spotted tin surface is normal; re-tin when bare copper shows through across a patch the size of a coin or larger.",
+    },
+    {
+      question: "How often does tin-lined copper need re-tinning?",
+      answer:
+        "For most home cooks, once every ten or twenty years, sooner if the pan is overheated. Re-tin when bare copper shows through across a patch the size of a coin or larger.",
+    },
+    {
+      question: "Can stainless-lined copper be re-lined?",
+      answer:
+        "Not usually. That's the trade: stainless rarely needs attention, but it can't be renewed the way tin can.",
+    },
+    {
+      question: "Which is better for searing?",
+      answer:
+        "Stainless-lined. Searing wants high heat, and tin melts at about 450°F. Keep tinned pans for moderate-heat cooking.",
+    },
+  ],
+  lists: ["kitchen"],
+  care: ["copper"],
+  examples: ["D122", "D121", "D120"],
+  motif: "copper",
+  image: "hero-copper-pans",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const KITCHEN_COMPARISONS: ComparePage[] = [
+  leCreusetVsStaub,
+  smitheyVsLodge,
+  castIronVsCarbonSteel,
+  enameledVsBare,
+  tinVsStainlessCopper,
+];

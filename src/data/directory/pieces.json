@@ -633,7 +633,7 @@
     "dimensions": "12 in. rim; 9.4 in. cooking surface; 2.3 in. deep; 6.5 lb",
     "price": "$175",
     "availability": "in-production",
-    "availabilityNote": "Listed as available, seasoned or bare.",
+    "availabilityNote": "Listed as available, seasoned or bare, on Dec 11, 2026.",
     "productUrl": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet",
     "line": "A 12-inch skillet sized like a vintage No. 10.",
     "why": "Stargazer's largest skillet, which the maker says is close in size to a vintage No. 10. It comes pre-seasoned or bare, for cooks who'd rather season it themselves.",
@@ -647,16 +647,24 @@
       {
         "url": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet",
         "label": "Stargazer product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://www.stargazercastiron.com/products/12-inch-cast-iron-skillet.js",
         "label": "Stargazer product data (price and availability)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.stargazercastiron.com/pages/faq",
+        "label": "Stargazer FAQ (made in the USA; lifetime warranty)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "addedAt": "2026-12-02"
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-02",
+    "madeIn": "Made in the USA",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass"
   },
   {
     "id": "D015",
@@ -676,7 +684,7 @@
     "dimensions": "10.5 in. rim; 8.1 in. cooking surface; 19.4 in. long; 2 in. deep; 5.2 lb",
     "price": "$155",
     "availability": "in-production",
-    "availabilityNote": "Listed as available, seasoned or bare; the maker quotes 3 to 5 days to ship.",
+    "availabilityNote": "Listed as available, seasoned or bare, on Dec 11, 2026; the maker quotes 3 to 5 days to ship.",
     "productUrl": "https://www.stargazercastiron.com/products/10-5-inch-cast-iron-skillet",
     "line": "A long-handled 10.5-inch skillet at 5.2 lb.",
     "why": "Stargazer's everyday skillet: 10.5 inches across the rim, 5.2 lb, with a long handle that runs the pan out to 19.4 inches overall.",
@@ -690,16 +698,24 @@
       {
         "url": "https://www.stargazercastiron.com/products/10-5-inch-cast-iron-skillet",
         "label": "Stargazer product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://www.stargazercastiron.com/products/10-5-inch-cast-iron-skillet.js",
         "label": "Stargazer product data (price and availability)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.stargazercastiron.com/pages/faq",
+        "label": "Stargazer FAQ (made in the USA; lifetime warranty)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "addedAt": "2026-12-02"
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-02",
+    "madeIn": "Made in the USA",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass"
   },
   {
     "id": "D016",
@@ -720,7 +736,7 @@
     "price": "$195",
     "priceNote": "The matching 13.5-inch lid is sold separately.",
     "availability": "in-production",
-    "availabilityNote": "Listed as available, seasoned or bare.",
+    "availabilityNote": "Listed as available, seasoned or bare, on Dec 11, 2026.",
     "productUrl": "https://www.stargazercastiron.com/products/13-5-inch-cast-iron-braiser",
     "line": "A 13.5-inch braiser for cooking for a crowd.",
     "why": "A wide, shallow cast-iron braiser, 13.5 inches across and 7.3 lb, for searing and braising enough for a crowd on the stove, in the oven or on a grill.",
@@ -734,16 +750,24 @@
       {
         "url": "https://www.stargazercastiron.com/products/13-5-inch-cast-iron-braiser",
         "label": "Stargazer product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
       },
       {
         "url": "https://www.stargazercastiron.com/products/13-5-inch-cast-iron-braiser.json",
         "label": "Stargazer product data (price)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.stargazercastiron.com/pages/faq",
+        "label": "Stargazer FAQ (made in the USA; lifetime warranty)",
+        "checkedAt": "2026-12-11"
       }
     ],
-    "checkedAt": "2026-12-02",
-    "addedAt": "2026-12-02"
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-02",
+    "madeIn": "Made in the USA",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass"
   },
   {
     "id": "D017",

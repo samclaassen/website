@@ -1,4 +1,5 @@
 import type { PieceListPage } from "./types";
+import { MORE_BIFL_LISTS } from "./bifl-more";
 
 /**
  * Buy it for life: five ranked lists. See ./types.ts for the writing rules. Piece ids refer to
@@ -8,6 +9,7 @@ import type { PieceListPage } from "./types";
 const castIronSkillets: PieceListPage = {
   slug: "cast-iron-skillets",
   type: "bifl",
+  group: "kitchen",
   title: "The best cast-iron skillets to buy for life",
   metaTitle: "Best cast-iron skillets to buy for life (2026)",
   shortTitle: "Cast-iron skillets",
@@ -186,6 +188,7 @@ const castIronSkillets: PieceListPage = {
 const doorHardware: PieceListPage = {
   slug: "solid-brass-door-hardware",
   type: "bifl",
+  group: "hardware",
   title: "Solid brass and bronze door hardware that lasts",
   metaTitle: "Best solid brass door hardware, ranked (2026)",
   shortTitle: "Brass & bronze door hardware",
@@ -415,6 +418,7 @@ const doorHardware: PieceListPage = {
 const woodStoves: PieceListPage = {
   slug: "wood-stoves",
   type: "bifl",
+  group: "hearth",
   title: "Wood stoves built to last: cast iron and soapstone",
   metaTitle: "Best wood stoves built to last (2026)",
   shortTitle: "Wood stoves",
@@ -561,6 +565,7 @@ const woodStoves: PieceListPage = {
 const kitchen: PieceListPage = {
   slug: "kitchen",
   type: "bifl",
+  group: "kitchen",
   title: "The buy-it-for-life kitchen: pieces worth buying once",
   metaTitle: "Buy-it-for-life kitchen essentials (2026)",
   shortTitle: "The kitchen",
@@ -756,6 +761,7 @@ const kitchen: PieceListPage = {
 const fireplaceTools: PieceListPage = {
   slug: "fireplace-tools",
   type: "bifl",
+  group: "hearth",
   title: "Fireplace tools and andirons that last for generations",
   metaTitle: "Fireplace tools and andirons that last (2026)",
   shortTitle: "Fireplace tools",
@@ -946,4 +952,11 @@ const fireplaceTools: PieceListPage = {
   updated: "2026-12-06",
 };
 
-export const BIFL_LISTS: PieceListPage[] = [castIronSkillets, doorHardware, woodStoves, kitchen, fireplaceTools];
+export const BIFL_LISTS: PieceListPage[] = [
+  castIronSkillets,
+  doorHardware,
+  woodStoves,
+  kitchen,
+  fireplaceTools,
+  ...MORE_BIFL_LISTS,
+];

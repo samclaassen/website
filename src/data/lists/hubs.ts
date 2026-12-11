@@ -1,4 +1,3 @@
-import { PRICE_CHECKED_DISPLAY } from "@/data/pieces";
 import type { Faq } from "./types";
 
 /** Copy for the two hub pages, /buy-it-for-life and /gifts, shared with llms.txt. */
@@ -13,10 +12,10 @@ export interface HubCopy {
 export const BIFL_HUB: HubCopy = {
   title: "Buy it for life",
   description:
-    "Ranked buy-it-for-life lists: cast-iron skillets, brass and bronze door hardware, wood stoves, the kitchen and fireplace tools, checked against five tests.",
+    "Ranked buy-it-for-life lists: skillets, Dutch ovens, door and cabinet hardware, wood stoves and fireplace tools, checked against five tests.",
   question: "What does “buy it for life” mean?",
   answer:
-    "Buying something once, built well enough to last the rest of your life and the next person's: solid materials, made to be repaired rather than replaced, and backed by a maker who stands behind it. In a home, that means cast iron, forged iron, solid brass and bronze, tin-lined copper, hardwood and well-supported stoves. Our five lists rank the pieces that pass the [Heirloom Standard](/standard).",
+    "Buying something once, built well enough to last the rest of your life and the next person's: solid materials, made to be repaired rather than replaced, and backed by a maker who stands behind it. In a home, that means cast iron, forged iron, solid brass and bronze, tin-lined copper, hardwood and well-supported stoves. Our ranked lists put the pieces that pass the [Heirloom Standard](/standard) in order, kitchen, hearth and door.",
   faqs: [
     {
       question: "What does BIFL mean?",
@@ -71,7 +70,8 @@ export const GIFT_HUB: HubCopy = {
     },
     {
       question: "Are these prices current?",
-      answer: `They're as listed on each retailer's page on ${PRICE_CHECKED_DISPLAY}. Prices change, especially around Black Friday, so check the retailer before you buy.`,
+      answer:
+        "Each piece shows the date we last checked its price and availability on the maker's or retailer's own page. Prices change, so check the retailer before you buy.",
     },
   ],
 };

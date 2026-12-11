@@ -19,11 +19,15 @@ const GIVE_WITH_CARE: ProseSection = {
 
 const ORDER_EARLY: ProseSection = {
   id: "order-early",
-  heading: "Order early",
+  heading: "Ordering for the holidays",
   blocks: [
     {
       type: "p",
-      text: "Hand-forged and made-to-order pieces can take weeks to make, and small workshops can sell out before the holidays. Check the maker's lead time when you order, and the retailer's price on the day: prices here are as listed on October 18, 2026, and they move around Black Friday.",
+      text: "Hand-forged and made-to-order pieces can take weeks to make, and small workshops can sell out before the holidays. Before you order, check two things on the maker's page: whether the piece is in stock or made to order, and the shipping cutoff the maker gives for delivery before the holiday. Where a piece is made to order, its card says so. If it won't arrive in time, a printed page from its care guide makes a good stand-in in the card.",
+    },
+    {
+      type: "p",
+      text: "Each piece shows the date we last checked its price and availability. Prices change, so check the retailer on the day.",
     },
   ],
 };
@@ -31,7 +35,7 @@ const ORDER_EARLY: ProseSection = {
 const PRICES_FAQ = {
   question: "Are these prices current?",
   answer:
-    "They're as listed on each retailer's page on October 18, 2026. Prices change, especially around Black Friday, so check the retailer before you buy. Some links are affiliate links; that never decides what we include.",
+    "Each piece shows the date we last checked its price and availability on the maker's or retailer's own page. Prices change, so check the retailer before you buy. Some links are affiliate links; that never decides what we include.",
 };
 
 const underHundred: PieceListPage = {

@@ -2,7 +2,17 @@ import Link from "next/link";
 import { Inline } from "@/components/guides/Inline";
 import { PieceVisual, PieceVisualCaption } from "@/components/media/PieceVisual";
 import { fullName, verifiedSummary } from "@/lib/pieces";
-import { NOT_VERIFIED, type ResolvedPick } from "@/lib/lists";
+import { NOT_VERIFIED, checkedOn, type ResolvedPick } from "@/lib/lists";
+import { AVAILABILITY_LABEL } from "@/lib/piece-types";
+
+function shortDate(iso: string) {
+  return new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric",
+    timeZone: "UTC",
+  });
+}
 
 /**
  * One piece on a list: its place (on ranked lists), the role it plays, our verdict, the facts
@@ -82,7 +92,11 @@ export function ListEntry({ pick, ranked }: { pick: ResolvedPick; ranked: boolea
             The full check
           </Link>
         </div>
-        {p.priceNote && <p className="mt-3 text-[13.5px] leading-snug text-caption font-label">{p.priceNote}</p>}
+        <p className="mt-3 text-[13.5px] leading-snug text-caption font-label">
+          {p.availability && p.availability !== "in-production" ? `${AVAILABILITY_LABEL[p.availability]} · ` : ""}
+          Price and availability checked {shortDate(checkedOn(p))}
+          {p.priceNote ? `. ${p.priceNote}` : ""}
+        </p>
       </div>
     </article>
   );
