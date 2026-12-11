@@ -452,7 +452,7 @@ const forTheCook: PieceListPage = {
     },
     PRICES_FAQ,
   ],
-  care: ["cast-iron", "enameled-cast-iron", "copper", "wood"],
+  care: ["cast-iron", "enameled-cast-iron", "copper", "wood", "can-you-use-soap-on-cast-iron"],
   image: "about-copper-shelf",
   motif: "copper",
   allowGbp: true,
@@ -683,4 +683,134 @@ const splurge: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const GIFT_GUIDES: PieceListPage[] = [underFifty, underHundred, underTwoFifty, forTheCook, newHome, splurge];
+const forTheFireplace: PieceListPage = {
+  slug: "for-the-fireplace",
+  type: "gift",
+  title: "Gifts for someone with a fireplace or wood stove",
+  metaTitle: "Fireplace and wood stove gifts that last (2026)",
+  shortTitle: "For the fireplace",
+  kicker: "Gift guide · For the fireplace",
+  description:
+    "Fireplace and wood stove gifts that pass our Heirloom Standard: a stovetop steamer, a camp Dutch oven, forged pokers and tool sets, a grate, andirons and a screen.",
+  question: "What's a good gift for someone with a fireplace or wood stove?",
+  answer:
+    "For a wood stove, John Wright's cast-iron lattice steamer ($90.00), which sits on the stovetop holding about three quarts of water. For an open fire, a hand-forged tool: Urban Forge's 30-inch poker ($103.95) is guaranteed forever, but it's made to order in about 13 weeks, so give it as a promise. Ponderosa Forge's grate ($300.00), forged from 1-inch square bar, suits someone who burns an open fire most nights.",
+  method:
+    "Every piece here verifies at least four of our five tests; where one is still open, the entry says so. Grouped by use. Several are forged to order, so check the lead time on each piece page before you count on a date.",
+  sections: [
+    {
+      id: "stove-and-cooking",
+      heading: "For the stove and cooking on the fire",
+      picks: [
+        {
+          id: "D068",
+          label: "The stovetop steamer",
+          verdict:
+            "A lattice steamer for a wood or coal stove: porcelain-enameled cast iron inside and out, holding about three quarts of water, 13 by 8 by 6 inches and 14.5 pounds. John Wright lists it in stock. $90.00.",
+          chooseIf: "they heat with a wood or coal stove",
+        },
+        {
+          id: "D069",
+          label: "The camp Dutch oven",
+          verdict:
+            "Lodge's footed Dutch oven with a cast-iron lid and a steel bail, made for cooking on an outdoor fire, in six sizes from 2 to 10 quarts. Made in the USA, with Lodge's limited lifetime warranty. $69.95 to $124.95.",
+        },
+      ],
+    },
+    {
+      id: "tending",
+      heading: "For tending the fire",
+      picks: [
+        {
+          id: "D047",
+          label: "The poker",
+          verdict:
+            "A 30-inch poker forged from solid square iron in Mountain View, Arkansas, with a square loop to hang it by. Guaranteed forever. Made to order: Urban Forge quotes 13 weeks to ship, so it won't arrive by Christmas. $103.95.",
+          chooseIf: "you want the gift to be the one tool they reach for",
+        },
+        {
+          id: "D077",
+          label: "The full set",
+          verdict:
+            "Urban Forge's Meadow set: stand, poker with a side hook, tongs, a hand-riveted shovel and a hand-tied broom, 34 inches high, forged in Arkansas with a lifetime guarantee on the iron. Made to order in about 13 weeks. $710.64, a sale price; the regular price is $789.60.",
+        },
+        {
+          id: "D070",
+          label: "The trip-hammer tools",
+          verdict:
+            "Ponderosa Forge's poker, shovel and broom, shaped from 3/4-inch square stock under a trip hammer and finished at the anvil, with a choice of handle patterns and a wax finish. The stand is sold separately. $825.00.",
+        },
+      ],
+    },
+    {
+      id: "hearth",
+      heading: "For the hearth",
+      picks: [
+        {
+          id: "D046",
+          label: "The grate",
+          verdict:
+            "Five sizes, 24 to 43 inches wide at the front, all forged from 1-inch square bar with diamond ends, and 3 1/2 inches of clearance under the middle for a log lighter. The smallest weighs 46 pounds. $300.00.",
+          chooseIf: "they burn an open fire most nights",
+        },
+        {
+          id: "D076",
+          label: "The screen",
+          verdict:
+            "A freestanding single-panel screen with a hand-forged iron frame and hand-tensioned woven mesh, made to order in the size you choose, with a lifetime guarantee on the iron. $922.85 for 36 by 24 inches in Coal Black, a sale price; about 13 weeks.",
+        },
+        {
+          id: "D075",
+          label: "The log rack",
+          verdict:
+            "A half-round rack of hammered 3/8-by-1 1/2-inch flat bar joined with lap joints and rivets, with hand-shaped scroll ends and a wax finish, in two sizes. $1,125.00.",
+        },
+        {
+          id: "D080",
+          label: "The andirons",
+          verdict:
+            "Ring-topped andirons with forged twists, tapers and scrolls, 19 inches high and 20 inches deep. Ponderosa Forge sells a matching andiron grate separately. $1,575.00.",
+        },
+      ],
+    },
+  ],
+  guide: [
+    {
+      id: "measure",
+      heading: "Measure the fireplace first",
+      blocks: [
+        {
+          type: "p",
+          text: "A grate, andirons or a screen has to fit the opening. Measure its width at the front and back, its height and its depth before you choose: Ponderosa Forge's grate comes in five widths, and Urban Forge makes its screen to the size you order, with 38 by 30 inches as its standard. If you can't measure without giving the gift away, a tool or the steamer is the safer choice.",
+        },
+      ],
+    },
+    GIVE_WITH_CARE,
+    ORDER_EARLY,
+  ],
+  faqs: [
+    {
+      question: "What do you buy someone who has a wood stove?",
+      answer:
+        "A stovetop steamer, which John Wright says gently humidifies the air; its lattice steamer holds about three quarts and costs $90.00. A forged poker or a log rack suits a stove as well as an open fire.",
+    },
+    {
+      question: "Will a made-to-order gift arrive by Christmas?",
+      answer:
+        "Not the Urban Forge pieces: the maker quotes about 13 weeks to ship. Order now and give a printed page from the piece or its care guide, or choose a piece the maker lists in stock.",
+    },
+    {
+      question: "Why give forged fireplace tools?",
+      answer:
+        "Forged iron is solid all the way through, and a smith can repair it. Our [fireplace tools ranking](/buy-it-for-life/fireplace-tools) compares the sets and pokers we've checked.",
+    },
+    PRICES_FAQ,
+  ],
+  care: ["forged-iron", "dry-firewood", "clean-wood-stove-glass", "wood-stoves", "clean-forged-iron-fireplace-tools"],
+  image: "cat-hearth-fireplace",
+  motif: "forged",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const GIFT_GUIDES: PieceListPage[] = [underFifty, underHundred, underTwoFifty, forTheCook, forTheFireplace, newHome, splurge];

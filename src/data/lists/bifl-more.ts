@@ -192,7 +192,7 @@ const dutchOvens: PieceListPage = {
         "Lodge's Luxe enameled pots are made in China, per Lodge. Its bare cast iron, including the Blacklock and Classic lines on our lists, is made in the USA.",
     },
   ],
-  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron"],
+  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron", "remove-stains-from-enameled-cast-iron", "store-cast-iron"],
   image: "mat-dutch-oven-coals",
   motif: "enameled-cast-iron",
   published: "2026-12-11",
@@ -392,7 +392,7 @@ const castIronMadeInUsa: PieceListPage = {
         "Most makers season their pans before they ship. Stargazer also sells its skillets bare, at the same price, for cooks who'd rather build the seasoning themselves; [how to care for cast iron](/care/cast-iron) has the method.",
     },
   ],
-  care: ["cast-iron", "restore-rusty-cast-iron"],
+  care: ["cast-iron", "restore-rusty-cast-iron", "season-cast-iron-in-the-oven", "store-cast-iron"],
   image: "cat-kitchen-skillets",
   motif: "cast-iron",
   published: "2026-12-11",
@@ -783,4 +783,178 @@ const coatHooks: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const MORE_BIFL_LISTS: PieceListPage[] = [dutchOvens, castIronMadeInUsa, cabinetHardware, coatHooks];
+const lightweightCastIron: PieceListPage = {
+  slug: "lightweight-cast-iron-skillets",
+  type: "bifl",
+  group: "kitchen",
+  title: "The lightest cast-iron skillets, ranked by weight",
+  metaTitle: "Lightweight cast-iron skillets, ranked (2026)",
+  shortTitle: "Lightweight cast-iron skillets",
+  kicker: "Buy it for life · Cast iron",
+  description:
+    "Lightweight cast-iron skillets ranked by listed weight for their size: Lancaster, Field Company, Stargazer and Smithey, with Lodge's 12-inch for scale.",
+  question: "What is the lightest cast-iron skillet?",
+  answer:
+    "For a full-size pan, Lancaster's No. 8: about 4 pounds for a 9 1/4-inch cooking surface, polished, made in Lancaster, Pennsylvania, with a lifetime warranty, at $175.00. Field Company's No. 8 is 4.3 pounds for 8 3/4 inches ($165), and its No. 10 is 6 pounds for 9 3/4 inches ($215). For scale, Lodge's classic 12-inch skillet weighs 7.69 pounds. All of these pass all five of our tests.",
+  method:
+    "Every skillet here passes all five of our tests and carries a lifetime warranty, so we ranked by weight for size: the weight each maker lists, read against the width of the cooking surface. We haven't weighed them ourselves. Sizes differ, so compare within each group.",
+  sections: [
+    {
+      id: "full-size",
+      heading: "Full size: a 9- to 10-inch cooking surface",
+      picks: [
+        {
+          id: "D065",
+          label: "The lightest full-size pan",
+          verdict:
+            "About 4 pounds for a 9 1/4-inch cooking surface, the lightest full-size skillet we've checked, with two pour spouts and a helper handle. Polished, made in Lancaster, Pennsylvania, with a lifetime warranty. $175.00.",
+          chooseIf: "you want one everyday skillet that's easy to lift",
+        },
+        {
+          id: "D087",
+          label: "The most cooking surface",
+          verdict:
+            "Six pounds for the widest cooking surface here, 9 3/4 inches inside an 11 5/8-inch rim, cast from recycled iron in green-sand molds. Made in the USA, with a lifetime warranty. $215.",
+        },
+        {
+          id: "D014",
+          label: "Sized like a vintage No. 10",
+          verdict:
+            "6.5 pounds for a 9.4-inch cooking surface in a 12-inch rim, which Stargazer says is close to a vintage No. 10. Sold seasoned or bare at the same price. Made in the USA, with a lifetime warranty. $175.",
+        },
+        {
+          id: "D086",
+          label: "Polished, with a helper handle",
+          verdict:
+            "Approximately 6.7 pounds, as Smithey lists it, for a 9-inch polished cooking surface, with a helper handle opposite the main one. Made in the USA, with a lifetime guarantee. $180.",
+        },
+      ],
+    },
+    {
+      id: "mid-size",
+      heading: "About 8 inches",
+      picks: [
+        {
+          id: "D063",
+          label: "Light, for two to four",
+          verdict:
+            "4.3 pounds for an 8 3/4-inch cooking surface, which Field sizes for two to four servings. Polished, made in the USA, with a lifetime guarantee. $165.",
+        },
+        {
+          id: "D015",
+          label: "The long handle",
+          verdict:
+            "5.2 pounds, the lightest of Stargazer's three pans, with an 8.1-inch cooking surface and a long handle that brings it to 19.4 inches overall. Made in the USA, with a lifetime warranty. $155.",
+        },
+      ],
+    },
+    {
+      id: "small",
+      heading: "Small, and a pair",
+      picks: [
+        {
+          id: "D064",
+          label: "Three pounds",
+          verdict:
+            "A 7-inch cooking surface and 3 pounds, which Field recommends for one or two servings. Polished, made in the USA, with a lifetime guarantee. $135.",
+        },
+        {
+          id: "D056",
+          label: "Lodge's lighter line",
+          verdict:
+            "Lodge's Blacklock 10.25- and 12-inch skillets, sold together and listed at 10.85 pounds for the pair. Lodge doesn't list their weights separately. Made in the USA, with Lodge's limited lifetime warranty. $99.95 for both.",
+          chooseIf: "you want two sizes for less than one of the others",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "weights",
+    heading: "Weight and size, as the makers list them",
+    intro: "Cooking surface is the flat you cook on, inside the sloped walls. We haven't weighed the pans ourselves.",
+    columns: ["Skillet", "Cooking surface", "Listed weight"],
+    rows: [
+      ["[Lancaster No. 8](/pieces/lancaster-cast-iron-no-8-cast-iron-skillet)", "9 1/4 in.", "About 4 lb"],
+      ["[Field Company No. 10](/pieces/field-company-no-10-skillet)", "9 3/4 in.", "6 lb"],
+      ["[Stargazer 12-inch](/pieces/stargazer-cast-iron-12-inch-cast-iron-skillet)", "9.4 in.", "6.5 lb"],
+      ["[Smithey No. 10](/pieces/smithey-no-10-skillet)", "9 in.", "About 6.7 lb"],
+      ["[Field Company No. 8](/pieces/field-company-no-8-cast-iron-skillet)", "8 3/4 in.", "4.3 lb"],
+      ["[Stargazer 10.5-inch](/pieces/stargazer-cast-iron-10-5-inch-cast-iron-skillet)", "8.1 in.", "5.2 lb"],
+      ["[Field Company No. 6](/pieces/field-company-no-6-cast-iron-skillet)", "7 in.", "3 lb"],
+      ["[Lodge Classic 12-inch](/pieces/lodge-12-classic-skillet), for scale", "Not listed", "7.69 lb"],
+    ],
+    note: "Weights and sizes are each maker's published figures, on the date shown on each piece page.",
+  },
+  guide: [
+    {
+      id: "why-weight",
+      heading: "Why weight matters more than polish",
+      blocks: [
+        {
+          type: "p",
+          text: "Every pan here will outlast its owner if it's kept dry and oiled, so weight is the difference you live with. You lift a skillet hot and full, often with one hand, to pour off fat or move it to the oven, and a pound or two shows every time. If you're choosing between two pans you like, choose the lighter one for its size.",
+        },
+      ],
+    },
+    {
+      id: "heat",
+      heading: "What a heavier pan does better",
+      blocks: [
+        {
+          type: "p",
+          text: "Mass holds heat. A heavier pan of the same size keeps more of its heat when cold food goes in, which helps when you sear; a lighter one heats up and cools down a little sooner. For everyday cooking the difference is small, and seasoning and preheating matter more than a pound.",
+        },
+      ],
+    },
+    {
+      id: "handles",
+      heading: "Two handles help",
+      blocks: [
+        {
+          type: "p",
+          text: "Lancaster's No. 8 and Smithey's No. 10 have a helper handle opposite the main one, so you can lift with both hands. Stargazer's 10.5-inch goes the other way, with a long handle that keeps your hand farther from the heat.",
+        },
+      ],
+    },
+    {
+      id: "lighter",
+      heading: "Lighter still",
+      blocks: [
+        {
+          type: "p",
+          text: "If even 4 pounds is too much, look at carbon steel, which seasons the same way and comes in lighter pans: Mauviel lists its 11-inch M'Steel at 3.3 pounds. [Cast iron vs. carbon steel](/compare/cast-iron-vs-carbon-steel) weighs the two, and our [carbon-steel pans](/buy-it-for-life/carbon-steel-pans) are ranked too. For every cast-iron skillet we've checked, see the [ranked list of cast-iron skillets](/buy-it-for-life/cast-iron-skillets) and [Smithey vs. Lodge](/compare/smithey-vs-lodge).",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What is the lightest cast-iron skillet?",
+      answer:
+        "Of the full-size pans we've checked, Lancaster's No. 8: about 4 pounds for a 9 1/4-inch cooking surface. Field Company's No. 6 is lighter, at 3 pounds, but it's a small pan with a 7-inch cooking surface.",
+    },
+    {
+      question: "Is lightweight cast iron as durable as heavy cast iron?",
+      answer:
+        "Nothing we've found says otherwise: every pan here is one piece of cast iron with a lifetime warranty, and each passes all five of our tests. Weight changes how a pan handles, not how long it lasts.",
+    },
+    {
+      question: "Is Lodge Blacklock lighter than Lodge's classic skillets?",
+      answer:
+        "Lodge sells Blacklock as lightweight cast iron. It lists the 10.25- and 12-inch Blacklock pair at 10.85 pounds combined and its classic 12-inch skillet alone at 7.69 pounds, but it doesn't list the Blacklock pans' weights separately.",
+    },
+    {
+      question: "How heavy is a 12-inch cast-iron skillet?",
+      answer:
+        "As the makers list them, Lodge's classic 12-inch is 7.69 pounds and Stargazer's 12-inch is 6.5 pounds.",
+    },
+  ],
+  care: ["cast-iron", "restore-rusty-cast-iron", "season-cast-iron-in-the-oven", "store-cast-iron"],
+  image: "hero-cast-iron-skillet",
+  motif: "cast-iron",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const MORE_BIFL_LISTS: PieceListPage[] = [dutchOvens, castIronMadeInUsa, lightweightCastIron, cabinetHardware, coatHooks];

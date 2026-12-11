@@ -478,4 +478,128 @@ const soapstoneVsCastIronStoves: ComparePage = {
   updated: "2026-12-11",
 };
 
-export const HOUSE_COMPARISONS: ComparePage[] = [brassVsBronze, lacqueredVsUnlacquered, emtekVsBaldwin, morsoVsJotul, soapstoneVsCastIronStoves];
+const rimVsMortise: ComparePage = {
+  slug: "rim-lock-vs-mortise-lock",
+  group: "hardware",
+  title: "Rim lock vs. mortise lock: which suits an old door?",
+  metaTitle: "Rim lock vs. mortise lock for old doors (2026)",
+  shortTitle: "Rim lock vs. mortise lock",
+  kicker: "Compare · Door locks",
+  description:
+    "Rim locks vs. mortise locks: how each mounts, the periods they suit, which fits a thin or undrilled door, and reproduction sets still made in iron and brass.",
+  question: "What's the difference between a rim lock and a mortise lock?",
+  answer:
+    "A rim lock is a box screwed to the room-side face of the door; a mortise lock sits in a deep pocket cut into the door's edge. Rim locks were common in the 18th and 19th centuries and suit thin, plank and undrilled doors. Mortise locks were popular from the last third of the 19th century through the 1930s. On an old door, fit what it already shows: screw holes, outlines and pockets tell you which it had.",
+  sides: ["Rim lock", "Mortise lock"],
+  rows: [
+    { label: "Where it goes", values: ["A box on the room-side face of the door", "In a deep pocket cut into the door's edge"] },
+    { label: "Common in", values: ["The 18th and 19th centuries", "The last third of the 19th century through the 1930s"] },
+    {
+      label: "Suits",
+      values: ["Thin doors (under 1 1/4 in.), plank doors and undrilled doors", "Doors already cut for one, or new slabs cut to fit the lock"],
+    },
+    {
+      label: "Keeper",
+      values: ["On the frame, inside the room; the casing is often notched for it", "A strike set into the frame"],
+    },
+    {
+      label: "Locks with",
+      values: ["Usually a skeleton key; some add a privacy catch", "Latch and deadbolt in one case; usually a skeleton key, some with a privacy thumb-turn"],
+    },
+    {
+      label: "Knobs",
+      values: ["Typically porcelain (black, white, brown or mineral swirl) or plain round brass", "Threaded onto a spindle and held with set screws"],
+    },
+    { label: "Handing", values: ["Reversible unless noted: flip the latch inside the case", "Reversible unless noted"] },
+  ],
+  choose: [
+    { side: "rim lock", text: "the door is thin, a plank door or undrilled, or the house is 18th- or early 19th-century" },
+    { side: "mortise lock", text: "the door already has a lock pocket, or the house was built between about 1860 and 1940" },
+  ],
+  sections: [
+    {
+      id: "read",
+      heading: "Read the door first",
+      blocks: [
+        {
+          type: "p",
+          text: "An old door shows what it had. Our guide to [Colonial mortise locks](/guides/colonial-mortise-lock-and-trim) explains how a rectangular outline on the room side can point to a surface-mounted rim lock, which you can restore without cutting a deeper pocket. A faceplate on the door's edge means a mortise lock. Before you buy a replacement, House of Antique Hardware says to check the inside dimensions of the pocket, the backset and the faceplate cut-out, and notes that a pocket can be enlarged with a hammer and chisel if needed.",
+        },
+      ],
+    },
+    {
+      id: "rim",
+      heading: "Fitting a rim lock",
+      blocks: [
+        {
+          type: "p",
+          text: "The box goes on the room side, and the other side of the door shows only a knob, a rosette and a keyhole cover. The keeper mounts on the frame inside the room, and the moulding around the door often has to be notched for it; on a door that swings out, the keeper has to be set into the jamb. For an outside door, House of Antique Hardware pairs a rim lock with a standard deadbolt.",
+        },
+      ],
+    },
+    {
+      id: "mortise",
+      heading: "Fitting a mortise lock",
+      blocks: [
+        {
+          type: "p",
+          text: "A mortise lock holds the latch and the deadbolt in one case inside the door. The knobs thread onto a spindle and are held with set screws, and on a new slab door the installer cuts the pocket to suit the lock you choose. [How to measure a door for new hardware](/care/measure-door-for-hardware) walks through backset and thickness.",
+        },
+      ],
+    },
+    {
+      id: "made",
+      heading: "Reproductions still made",
+      blocks: [
+        {
+          type: "p",
+          text: "Rim latches are still forged in iron, from House of Antique Hardware's bean-tipped set at $35.99 to Acorn's heart-tipped latch at $192.60, and mortise sets are still made with porcelain knobs or brass plates. Our rankings of [Colonial](/buy-it-for-life/colonial-door-hardware), [Victorian](/buy-it-for-life/victorian-door-hardware) and [Craftsman](/buy-it-for-life/craftsman-door-hardware) door hardware say which suits each period.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is a rim lock or a mortise lock more secure?",
+      answer:
+        "Neither is sold on security ratings in the sources we checked. House of Antique Hardware pairs a rim lock with a standard deadbolt on an outside door; a mortise lock carries its latch and deadbolt in one case.",
+    },
+    {
+      question: "Can I fit a mortise lock to a door that had a rim lock?",
+      answer:
+        "Only if the door is thick enough to take a pocket, and cutting one removes the evidence of what was there. House of Antique Hardware recommends rim locks for doors under 1 1/4 inches thick and for plank doors.",
+    },
+    {
+      question: "Are rim locks reversible?",
+      answer: "Usually. Unless the listing says otherwise, you take off the case lid and flip the latch over, House of Antique Hardware says.",
+    },
+    {
+      question: "What knobs go with a rim lock?",
+      answer:
+        "Typically black, white, brown or mineral-swirl porcelain, or plain round brass, according to House of Antique Hardware.",
+    },
+  ],
+  lists: ["colonial-door-hardware", "victorian-door-hardware", "craftsman-door-hardware"],
+  care: ["measure-door-for-hardware", "strip-paint-from-old-hardware", "fix-a-sticking-mortise-lock"],
+  examples: ["D109", "D155", "D002", "D124"],
+  sources: [
+    {
+      name: "House of Antique Hardware: Selecting an interior door set",
+      url: "https://www.houseofantiquehardware.com/selecting-an-interior-door-set",
+      note: "rim and mortise lock sets: how each mounts, the periods each was common, thin and plank doors, keepers, knobs, spindles, reversing and checking a pocket",
+    },
+  ],
+  motif: "brass",
+  image: "hist-rim-lock",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const HOUSE_COMPARISONS: ComparePage[] = [
+  brassVsBronze,
+  lacqueredVsUnlacquered,
+  emtekVsBaldwin,
+  rimVsMortise,
+  morsoVsJotul,
+  soapstoneVsCastIronStoves,
+];

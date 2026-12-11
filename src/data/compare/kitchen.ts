@@ -154,7 +154,7 @@ const leCreusetVsStaub: ComparePage = {
     },
   ],
   lists: ["dutch-ovens", "kitchen"],
-  care: ["enameled-cast-iron"],
+  care: ["enameled-cast-iron", "remove-stains-from-enameled-cast-iron"],
   sources: [
     {
       name: "Le Creuset: Signature Round Dutch Oven, 5½ qt.",
@@ -287,7 +287,7 @@ const smitheyVsLodge: ComparePage = {
     },
   ],
   lists: ["cast-iron-skillets", "cast-iron-made-in-usa"],
-  care: ["cast-iron", "restore-rusty-cast-iron"],
+  care: ["cast-iron", "restore-rusty-cast-iron", "season-cast-iron-in-the-oven"],
   motif: "cast-iron",
   image: "mat-cast-iron-skillet",
   published: "2026-12-11",
@@ -400,7 +400,7 @@ const castIronVsCarbonSteel: ComparePage = {
     },
   ],
   lists: ["cast-iron-skillets", "carbon-steel-pans"],
-  care: ["cast-iron", "season-carbon-steel-pan", "restore-rusty-cast-iron"],
+  care: ["cast-iron", "season-carbon-steel-pan", "restore-rusty-cast-iron", "can-you-use-soap-on-cast-iron"],
   examples: ["D085", "D086", "D088", "D089"],
   motif: "carbon-steel",
   image: "mat-iron-pan-bacon",
@@ -493,7 +493,7 @@ const enameledVsBare: ComparePage = {
     },
   ],
   lists: ["dutch-ovens", "kitchen"],
-  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron"],
+  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron", "remove-stains-from-enameled-cast-iron"],
   examples: ["D119", "D057", "D102", "D103"],
   motif: "enameled-cast-iron",
   image: "mat-dutch-oven-bread",
@@ -778,7 +778,7 @@ const lodgeVsLeCreuset: ComparePage = {
     },
   ],
   lists: ["dutch-ovens", "kitchen"],
-  care: ["enameled-cast-iron", "cast-iron"],
+  care: ["enameled-cast-iron", "cast-iron", "remove-stains-from-enameled-cast-iron"],
   sources: [
     {
       name: "Le Creuset: Signature Round Dutch Oven, 5½ qt.",
@@ -796,6 +796,210 @@ const lodgeVsLeCreuset: ComparePage = {
   updated: "2026-12-11",
 };
 
+const duparquetVsMauviel: ComparePage = {
+  slug: "duparquet-vs-mauviel",
+  group: "kitchen",
+  title: "Duparquet vs. Mauviel: American or French copper?",
+  metaTitle: "Duparquet vs. Mauviel copper cookware (2026)",
+  shortTitle: "Duparquet vs. Mauviel",
+  kicker: "Compare · Copper cookware",
+  description:
+    "Duparquet vs. Mauviel: hand-tinned American copper against French copper, tin-lined or stainless, compared on thickness, lining, handles, warranty and price.",
+  question: "Is Duparquet or Mauviel copper better?",
+  answer:
+    "For tin-lined copper they're close, and the choice comes down to handles and price. Duparquet's pans are tinned by hand in America, with cast-iron handles and a lifetime warranty; its 1-quart Townsman sauce, in 1.7 mm copper, is from $340.00. Mauviel's tin-lined M'Tradition is hammered copper with a brass handle, made in France, at $395.00 for 1.9 quarts. If you never want to re-tin, Mauviel's M'Heritage is lined with stainless steel ($500.00 for 1.8 quarts).",
+  ids: ["D194", "D195", "D120"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Size compared", values: ["1 qt; 5.5 in. across", "1.9 qt; 6.3 in. across", "1.8 qt; 5.5 in. across"] },
+    { label: "Copper", values: ["1.7 mm", "Hammered and polished; thickness not listed", "2.5 mm wall, 90% copper and 10% stainless"] },
+    { label: "Lining", values: ["Tin, applied by hand", "Tin", "Stainless steel"] },
+    { label: "Handle", values: ["Cast iron", "Brass", "Brass"] },
+    {
+      label: "Worth knowing",
+      values: ["A pouring lip; 2.3 lb", "Mauviel's warranty excludes re-tinning", "Comes with a lid"],
+    },
+  ],
+  choose: [
+    { side: "Duparquet", text: "you want thick, hand-tinned copper made in America, with cast-iron handles and a lifetime warranty" },
+    { side: "Mauviel M'Tradition", text: "you want hammered French copper in tin, with a brass handle" },
+    { side: "Mauviel M'Heritage", text: "you never want to think about re-tinning" },
+  ],
+  sections: [
+    {
+      id: "lining",
+      heading: "Tin or stainless first",
+      blocks: [
+        {
+          type: "p",
+          text: "Decide the lining before the maker. Both sell tin-lined copper, the traditional lining, which wears with use and is renewed by a specialist; Mauviel's warranty excludes re-tinning, which it treats as normal maintenance. Mauviel's M'Heritage is copper bonded to stainless steel instead, which needs no re-tinning. [Tin vs. stainless-lined copper](/compare/tin-vs-stainless-lined-copper) weighs the two linings in full.",
+        },
+      ],
+    },
+    {
+      id: "thickness",
+      heading: "Thickness and weight",
+      blocks: [
+        {
+          type: "p",
+          text: "Duparquet publishes its thickness: 1.7 mm for the Townsman sauce, and 1/8 inch, a little over 3 mm, for its sauté and fait tout. Its 8.5-inch fait tout weighs 5.4 pounds and its 11.25-inch sauté nine. Mauviel lists 2.5 mm for the M'Heritage wall; the M'Tradition saucepan page we checked gives no thickness.",
+        },
+      ],
+    },
+    {
+      id: "handles",
+      heading: "Handles and where they're made",
+      blocks: [
+        {
+          type: "p",
+          text: "Duparquet fits cast-iron handles, riveted with 3/8-inch copper rivets on the sauté pan; Mauviel's are brass. Duparquet says its pans are hand-made in America. Mauviel says its M'Tradition pans are made in France; the M'Heritage page we checked doesn't say where that line is made.",
+        },
+      ],
+    },
+    {
+      id: "price",
+      heading: "Price",
+      blocks: [
+        {
+          type: "p",
+          text: "Size for size, the tin-lined saucepans are close: Duparquet's 1-quart from $340.00, Mauviel's 1.9-quart $395.00. Duparquet's larger pans cost more: the 8.5-inch fait tout is from $570.00 and the 11.25-inch sauté from $650.00. Our [copper cookware ranking](/buy-it-for-life/copper-cookware) puts every copper pan we've checked in order, including Ruffoni's hand-hammered saucepan from Italy.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is Duparquet copper worth it?",
+      answer:
+        "If you want hand-tinned copper made in America, yes: its pans are 1.7 mm to 1/8 inch thick, have cast-iron handles and carry a lifetime warranty, and each passes all five of our tests. The 1-quart Townsman sauce starts at $340.00.",
+    },
+    {
+      question: "Is Mauviel made in France?",
+      answer:
+        "Its tin-lined M'Tradition pans are, per Mauviel. The M'Heritage saucepan page we checked doesn't say where it's made.",
+    },
+    {
+      question: "Does Mauviel's warranty cover re-tinning?",
+      answer: "No. Mauviel excludes re-tinning, which it treats as normal maintenance for tin-lined pans.",
+    },
+    {
+      question: "Which should be my first copper pan?",
+      answer:
+        "One small saucepan: Duparquet's 1-quart Townsman (from $340.00) or Mauviel's 1.9-quart M'Tradition ($395.00), both tin-lined. Our [copper cookware ranking](/buy-it-for-life/copper-cookware) lists the rest.",
+    },
+  ],
+  lists: ["copper-cookware", "kitchen"],
+  care: ["copper", "clean-copper-pans"],
+  motif: "copper",
+  image: "cat-kitchen-copper-saucepan",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const deBuyerVsMatfer: ComparePage = {
+  slug: "de-buyer-vs-matfer",
+  group: "kitchen",
+  title: "de Buyer vs. Matfer: which carbon-steel pan?",
+  metaTitle: "de Buyer vs. Matfer vs. Made In carbon steel (2026)",
+  shortTitle: "de Buyer vs. Matfer",
+  kicker: "Compare · Carbon-steel pans",
+  description:
+    "de Buyer's Mineral B against Matfer Bourgeat's black steel pan, with Made In's pre-seasoned pan: carbon steel compared on thickness, handle, seasoning and price.",
+  question: "Is de Buyer or Matfer carbon steel better?",
+  answer:
+    "They're close: both are French carbon steel with lifetime cover, and both pass all five of our tests. Matfer's 11 5/8-inch pan ($113.00) is one 3 mm plate with a welded handle, so there are no rivets inside to clean around. De Buyer's Mineral B ($105.00 for 10.25 inches) ships with a beeswax finish and seasons as you cook. To skip the first seasoning, Made In's 12-inch ($129) comes pre-seasoned, in 2 mm steel made in Sweden.",
+  ids: ["D088", "D178", "D180"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Size compared", values: ["10.25 in.", "11 5/8 in.", "12 in.; 9.25 in. cooking surface"] },
+    { label: "Steel", values: ["99% iron, 1% carbon; thickness not listed", "3 mm, one plate", "2 mm, stamped"] },
+    { label: "Arrives", values: ["With a beeswax finish", "Uncoated", "Pre-seasoned twice, with shea nut and coconut oil"] },
+    {
+      label: "Worth knowing",
+      values: [
+        "Maker reference 5610.26",
+        "Welded handle, no rivets inside; Matfer says to keep acidic food out",
+        "Heat-safe to 1200°F (650°C), per Made In; 4.31 lb",
+      ],
+    },
+  ],
+  choose: [
+    { side: "de Buyer", text: "you want the lowest price here, $105.00 for a 10.25-inch pan" },
+    { side: "Matfer", text: "you want the thickest steel here, 3 mm, and a smooth inside with no rivets" },
+    { side: "Made In", text: "you'd rather start with a pan that's already seasoned" },
+  ],
+  sections: [
+    {
+      id: "same",
+      heading: "What they share",
+      blocks: [
+        {
+          type: "p",
+          text: "All three are bare carbon steel with no nonstick coating, so they season like cast iron and last as long as they're kept dry and oiled. Each passes all five of [our tests](/standard), and each maker offers lifetime cover on the pan. [How to season a carbon-steel pan](/care/season-carbon-steel-pan) covers the first weeks for any of them.",
+        },
+      ],
+    },
+    {
+      id: "thickness",
+      heading: "Thickness",
+      blocks: [
+        {
+          type: "p",
+          text: "Matfer lists 3 mm, Made In 2 mm and Mauviel's M'Steel 2 to 2.5 mm; de Buyer's Mineral B page gives the steel as 99 percent iron and 1 percent carbon but no thickness. Thicker steel holds more heat and weighs more for its size. Of these, only Made In lists a weight, 4.31 pounds for its 12-inch; Mauviel lists 3.3 pounds for its 11-inch M'Steel.",
+        },
+      ],
+    },
+    {
+      id: "handle",
+      heading: "Handles and rivets",
+      blocks: [
+        {
+          type: "p",
+          text: "Matfer welds its handle to the pan, so the inside is one smooth surface. Mauviel's M'Steel uses an iron handle fixed with stainless-steel rivets, and rivet heads inside a pan are one more place for food to catch.",
+        },
+      ],
+    },
+    {
+      id: "seasoning",
+      heading: "Starting out",
+      blocks: [
+        {
+          type: "p",
+          text: "Made In does the first two seasonings for you. De Buyer ships its pan with a beeswax finish, and Matfer's comes uncoated; both season as you cook. Whichever you buy, cook fatty food first and keep acid away while the seasoning is young: Matfer says not to cook lemon juice, vinegar or tomato sauce in its pan at all. Our [carbon-steel pan ranking](/buy-it-for-life/carbon-steel-pans) adds Lodge's $44.90 pan and Darto's one-piece sauté.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is de Buyer better than Matfer?",
+      answer:
+        "Not for durability: both are French carbon steel with lifetime cover, and both pass all five of our tests. Matfer's is 3 mm thick with a welded handle; de Buyer's Mineral B ships with a beeswax finish and costs a little less, $105.00 for 10.25 inches against $113.00 for 11 5/8 inches.",
+    },
+    {
+      question: "Where is Made In carbon steel made?",
+      answer:
+        "In Sweden, per Made In. Its 12-inch pan is stamped from 2 mm steel and pre-seasoned with shea nut and coconut oil.",
+    },
+    {
+      question: "Which carbon-steel pan is lightest?",
+      answer:
+        "Of the pans with a listed weight, Mauviel's 11-inch M'Steel, at 3.3 pounds. Made In's 12-inch is 4.31 pounds. De Buyer and Matfer don't list a weight on the pages we checked.",
+    },
+    {
+      question: "Can you cook tomatoes in carbon steel?",
+      answer:
+        "Not in a new pan: acid strips young seasoning. Matfer says not to cook acidic ingredients such as lemon juice, vinegar or tomato sauce in its pan.",
+    },
+  ],
+  lists: ["carbon-steel-pans", "kitchen"],
+  care: ["season-carbon-steel-pan", "cast-iron"],
+  motif: "carbon-steel",
+  image: "mat-iron-pan-bacon",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 export const KITCHEN_COMPARISONS: ComparePage[] = [
   leCreusetVsStaub,
   smitheyVsLodge,
@@ -804,4 +1008,6 @@ export const KITCHEN_COMPARISONS: ComparePage[] = [
   tinVsStainlessCopper,
   endGrainVsEdgeGrain,
   lodgeVsLeCreuset,
+  duparquetVsMauviel,
+  deBuyerVsMatfer,
 ];
