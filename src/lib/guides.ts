@@ -7,7 +7,7 @@ export { CARE_GUIDES };
 export type { CareGuide };
 
 /** Guides shown on the home page, in order. */
-export const HOME_GUIDE_SLUGS = ["cast-iron", "brass-and-bronze", "wood", "copper"];
+export const HOME_GUIDE_SLUGS = ["brass-and-bronze", "clean-brass-door-hardware", "dry-firewood", "restore-rusty-cast-iron"];
 
 export function getGuide(slug: string) {
   return CARE_GUIDES.find((g) => g.slug === slug);

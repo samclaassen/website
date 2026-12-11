@@ -56,7 +56,7 @@ export const GIFT_HUB: HubCopy = {
     {
       question: "What's a good heirloom gift under $50?",
       answer:
-        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($32.95). Both are in [heirloom gifts under $100](/gifts/under-100).",
+        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($36.95). Both are in [heirloom gifts under $100](/gifts/under-100).",
     },
     {
       question: "What's a good housewarming gift that lasts?",

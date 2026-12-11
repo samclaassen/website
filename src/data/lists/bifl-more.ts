@@ -192,7 +192,7 @@ const dutchOvens: PieceListPage = {
         "Lodge's Luxe enameled pots are made in China, per Lodge. Its bare cast iron, including the Blacklock and Classic lines on our lists, is made in the USA.",
     },
   ],
-  care: ["cast-iron", "enameled-cast-iron"],
+  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron"],
   image: "mat-dutch-oven-coals",
   motif: "enameled-cast-iron",
   published: "2026-12-11",
@@ -208,10 +208,10 @@ const castIronMadeInUsa: PieceListPage = {
   shortTitle: "Made-in-USA cast iron",
   kicker: "Buy it for life · American cast iron",
   description:
-    "Cast-iron skillets made in the USA, ranked: Lodge, Smithey, Field Company, Lancaster and Stargazer, with weights, surfaces, warranties and prices.",
+    "Cast-iron skillets made in the USA, ranked: Lodge, Field Company, Smithey, Lancaster, FINEX and Stargazer, with weights, surfaces, warranties and prices.",
   question: "What is the best cast-iron skillet made in the USA?",
   answer:
-    "Lodge's 12-inch Classic Skillet: made in the USA, $29.90, with Lodge's limited lifetime warranty, and it passes all five of our tests. If you want a polished cooking surface or a lighter pan, Smithey, Field Company, Lancaster Cast Iron and Stargazer all make theirs in the USA with lifetime cover, from $175 to $215 for a full-size skillet. None will outlast the Lodge; they're smoother and, mostly, lighter.",
+    "Lodge's 12-inch Classic Skillet: made in the USA, $29.90, with Lodge's limited lifetime warranty, and it passes all five of our tests. If you want a polished cooking surface or a lighter pan, Smithey, Field Company, Lancaster Cast Iron, FINEX and Stargazer all make theirs in the USA with lifetime cover, from $175 to $215 for a full-size skillet. None will outlast the Lodge; they're smoother and, mostly, lighter.",
   method:
     "Every skillet here is made in the USA and verifies all five tests, so the order is our judgement: the Lodge first, for what it does for the price, then the polished pans, weighing size, weight and price together. Each entry says why it sits where it does.",
   sections: [
@@ -246,6 +246,12 @@ const castIronMadeInUsa: PieceListPage = {
           verdict:
             "Lancaster's No. 8 weighs about four pounds for a 9 1/4-inch polished cooking surface, with two pour spouts and a helper handle. Made in Lancaster, Pennsylvania, with a lifetime warranty, for $175.00.",
           chooseIf: "weight matters more than size",
+        },
+        {
+          id: "D149",
+          label: "Machined, with a repair promise",
+          verdict:
+            "FINEX's octagonal 10-inch skillet, machined smooth, pre-seasoned with flaxseed oil and fitted with a stainless steel coil handle: 6.3 pounds with an 8-inch cooking surface. Made in America, and backed by FINEX's \"Guaranteed Good Forever\": it will repair or replace the pan. $200.00.",
         },
         {
           id: "D014",
@@ -322,6 +328,7 @@ const castIronMadeInUsa: PieceListPage = {
       ["Smithey", "USA", "Polished", "Lifetime guarantee", "$180 (No. 10)"],
       ["Field Company", "USA", "Polished", "Lifetime warranty", "$215 (No. 10)"],
       ["Lancaster Cast Iron", "Lancaster, Pennsylvania", "Polished", "Lifetime warranty", "$175.00 (No. 8)"],
+      ["FINEX", "America", "Machined smooth", "Guaranteed Good Forever (repair or replace)", "$200.00 (10-inch)"],
       ["Stargazer", "USA", "Sold seasoned or bare", "Lifetime warranty", "$175 (12-inch)"],
     ],
     note: "Not every line from every maker is made in the USA: Lodge's enameled Luxe line is made in China. Check each product's listing.",
@@ -367,7 +374,7 @@ const castIronMadeInUsa: PieceListPage = {
     {
       question: "What cast-iron brands are made in the USA?",
       answer:
-        "Of the makers we've checked: Lodge (Classic and Blacklock lines), Smithey, Field Company, Lancaster Cast Iron and Stargazer. FINEX is a US maker too; we're re-checking its skillet's listing.",
+        "Of the makers we've checked: Lodge (Classic and Blacklock lines), Smithey, Field Company, Lancaster Cast Iron, Stargazer and FINEX.",
     },
     {
       question: "What's the lightest American cast-iron skillet?",
@@ -385,7 +392,7 @@ const castIronMadeInUsa: PieceListPage = {
         "Most makers season their pans before they ship. Stargazer also sells its skillets bare, at the same price, for cooks who'd rather build the seasoning themselves; [how to care for cast iron](/care/cast-iron) has the method.",
     },
   ],
-  care: ["cast-iron"],
+  care: ["cast-iron", "restore-rusty-cast-iron"],
   image: "cat-kitchen-skillets",
   motif: "cast-iron",
   published: "2026-12-11",
@@ -606,7 +613,7 @@ const cabinetHardware: PieceListPage = {
         "A magnet won't stick to brass, so a firm pull means steel underneath; solid brass is heavy for its size; and a scratch on the back shows yellow metal, not grey. [Solid brass vs. brass-plated](/care/solid-brass-or-plated) has the full method.",
     },
   ],
-  care: ["brass-and-bronze", "solid-brass-or-plated"],
+  care: ["brass-and-bronze", "solid-brass-or-plated", "remove-lacquer-from-brass", "strip-paint-from-old-hardware"],
   image: "detail-brass-pulls",
   motif: "brass",
   published: "2026-12-11",
@@ -618,7 +625,7 @@ const coatHooks: PieceListPage = {
   slug: "coat-hooks",
   type: "bifl",
   group: "hardware",
-  title: "Coat hooks that last: forged iron and solid brass",
+  title: "Coat hooks that last: forged iron, bronze and solid brass",
   metaTitle: "Best coat hooks that last a lifetime (2026): iron and brass",
   shortTitle: "Coat hooks",
   kicker: "Buy it for life · Hooks",
@@ -662,6 +669,19 @@ const coatHooks: PieceListPage = {
       ],
     },
     {
+      id: "bronze",
+      heading: "Bronze",
+      picks: [
+        {
+          id: "D160",
+          label: "Bronze, guaranteed for life",
+          verdict:
+            "Sun Valley Bronze's single-prong girth hook in solid bronze with a sand-cast texture, made in the USA, with a lifetime guarantee on materials and workmanship. Made to order. $224.00.",
+          chooseIf: "you want one hook by the front door that will outlast the house, in bronze",
+        },
+      ],
+    },
+    {
       id: "brass",
       heading: "Solid brass",
       intro: "Brass darkens with handling unless it's lacquered, and polishes back to bright whenever you like.",
@@ -672,6 +692,12 @@ const coatHooks: PieceListPage = {
           verdict:
             "A Victorian double hook in unlacquered cast brass with an acorn at the end of each arm, projecting 3 3/4 inches from a square plate. Left unlacquered, it develops a patina with use. $19.59.",
           chooseIf: "you want brass that looks better every year, for less than $20",
+        },
+        {
+          id: "D161",
+          label: "From an English maker",
+          verdict:
+            "Armac Martin's Cotswold hat and coat hook in solid brass, hand-finished in its Birmingham factory. Armac Martin says many pieces are made to order and ship in 2 to 4 weeks. $74.20.",
         },
         {
           id: "D024",
@@ -702,9 +728,9 @@ const coatHooks: PieceListPage = {
   comparison: {
     kind: "pieces",
     id: "at-a-glance",
-    heading: "All nine, side by side",
+    heading: "All eleven, side by side",
     intro: "What we've verified for each hook.",
-    ids: ["D022", "D073", "D115", "D107", "D138", "D024", "D132", "D041", "D096"],
+    ids: ["D022", "D073", "D115", "D107", "D160", "D138", "D161", "D024", "D132", "D041", "D096"],
     fields: ["material", "madeIn", "warranty", "price"],
   },
   guide: [

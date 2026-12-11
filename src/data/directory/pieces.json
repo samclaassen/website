@@ -6448,5 +6448,2819 @@
     "affiliate": "likely",
     "warranty": "1-year warranty against manufacturing defects",
     "warrantyStatus": "partial"
+  },
+  {
+    "id": "D144",
+    "name": "Colonial Andirons",
+    "maker": "Rumford",
+    "retailer": "Rumford",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged solid steel",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged steel",
+    "dimensions": "11 in. wide × 18 in. tall × 14 in. deep",
+    "price": "$550.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Rumford's andirons page lists them as custom hand-forged at $550.00, taken by phone, with about four weeks for delivery. A note hidden in the page's code, not shown to visitors, says the smith will no longer make them.",
+    "productUrl": "https://rumford.com/store/andirons.html",
+    "line": "Custom hand-forged steel andirons in a Colonial pattern.",
+    "why": "Rumford sells these Colonial-pattern andirons custom forged by hand from solid steel. Orders go through Rumford by phone.",
+    "facts": [
+      "Rumford lists the pair at 11 inches wide, 18 inches tall and 14 inches deep.",
+      "The store asks buyers to allow about four weeks for delivery.",
+      "Orders are taken by phone at 360 385 9974."
+    ],
+    "form": "A plain Colonial andiron with a forged upright and arched legs.",
+    "sources": [
+      {
+        "url": "https://rumford.com/store/andirons.html",
+        "label": "Rumford Store andirons page (visible listing and page source)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "flag": "Availability to confirm",
+    "worthKnowing": "The visible page still offers these andirons, but a hidden note in the same page says the smith has stopped making them. Call Rumford to confirm before ordering.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D145",
+    "name": "Spade Topped Andirons",
+    "maker": "Rumford",
+    "retailer": "Rumford",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged solid steel",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged steel",
+    "dimensions": "9 in. wide × 16 in. high × 15 in. deep",
+    "price": "$800.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Rumford's andirons page lists them as custom hand-forged at $800.00, with about four weeks for delivery. A note hidden in the page's code, not shown to visitors, names spade andirons among pieces the smith will no longer make.",
+    "productUrl": "https://rumford.com/store/andirons.html#spade-topped-andirons",
+    "line": "Scrolled forged-steel andirons with spade finials.",
+    "why": "Rumford's spade-topped andirons are forged by hand from solid steel, with scrolled legs and spade-shaped finials. Each pair is made to order.",
+    "facts": [
+      "The pair measures 9 inches wide, 16 inches high and 15 inches deep.",
+      "Rumford includes shipping within the continental US in the $800.00 price."
+    ],
+    "form": "A scrolled andiron with a spade finial, a traditional forged design.",
+    "sources": [
+      {
+        "url": "https://rumford.com/store/andirons.html",
+        "label": "Rumford Store andirons page (visible listing and page source)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "flag": "Availability to confirm",
+    "worthKnowing": "The visible page still offers these andirons, but a hidden note in the same page says the smith has stopped making spade andirons. Call Rumford to confirm before ordering.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D146",
+    "name": "Heritage TruHybrid Stove",
+    "maker": "HearthStone",
+    "retailer": "Lehman's",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron with a 1¼ in. soapstone lining",
+    "materialFamily": "soapstone",
+    "materialBadge": "Cast iron & soapstone",
+    "dimensions": "Model 8024; 2.2 cu ft firebox; takes logs up to 21 in.; 535 lbs (maker)",
+    "price": "$4,999.00",
+    "availability": "in-production",
+    "availabilityNote": "HearthStone still lists the Heritage 8024 through its dealers. Lehman's said \"Sorry, this item is out of stock\" for every variant on Dec 11, 2026, with a back-in-stock sign-up.",
+    "productUrl": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove",
+    "line": "A side-loading wood stove of cast iron lined with soapstone.",
+    "why": "HearthStone's Heritage is a cast-iron wood stove lined with 1¼-inch soapstone. Its TruHybrid system adds a catalyst, opened by a side lever for startup.",
+    "facts": [
+      "HearthStone produces the iron parts in its own foundry in Spain.",
+      "The firebox holds 2.2 cubic feet and takes logs up to 21 inches long.",
+      "The side loading door can be ordered on the left or the right.",
+      "HearthStone rates it at 77% HHV efficiency."
+    ],
+    "form": "A soapstone-lined box stove with a side loading door.",
+    "sources": [
+      {
+        "url": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove",
+        "label": "Lehman's product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lehmans.com/products/hearthstone-heritage-truhybrid-wood-heat-stove.js",
+        "label": "Lehman's product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/product/heritage/",
+        "label": "HearthStone Heritage product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_Heritage8024.pdf",
+        "label": "HearthStone Heritage 8024 sales sheet (PDF)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "Vermont, USA",
+    "priceNote": "Lehman's price for Matte Black; its product feed lists Seafoam at $5,799.00.",
+    "affiliate": "confirmed"
+  },
+  {
+    "id": "D147",
+    "name": "RF70 Solid Brass Double Rail Fender",
+    "maker": "Fireplace Treatments",
+    "retailer": "Fireplace Treatments",
+    "category": "hearth",
+    "kind": "hardware",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "100% virgin solid brass, polished",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Made to size; no standard dimensions published",
+    "price": "from $1800.00",
+    "availability": "discontinued",
+    "availabilityNote": "The maker told Legacy Homeware on Oct 29, 2026 that the RF70 is discontinued. Its fenders page still showed the RF70 \"Price From: $1800.00\" on Dec 11, 2026.",
+    "productUrl": "https://fireplacetreatments.com/fireplace-chenets",
+    "line": "A plain double-rail fender in polished solid brass.",
+    "why": "Fireplace Treatments made the RF70, a plain double-rail fender in polished solid brass, to order. The maker has told us it is discontinued.",
+    "facts": [
+      "The catalog calls it a plain double-rail fender in polished brass.",
+      "The same catalog lists the RF71, a double-rail fender with urns, from $3000.00."
+    ],
+    "form": "The double-rail fender, a traditional hearth piece.",
+    "sources": [
+      {
+        "url": "https://fireplacetreatments.com/fireplace-chenets",
+        "label": "Fireplace Treatments chenets and fenders page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "priceNote": "Catalog starting price; Fireplace Treatments quotes each order.",
+    "flag": "Discontinued",
+    "madeIn": "Hand crafted in the USA",
+    "affiliate": "none"
+  },
+  {
+    "id": "D148",
+    "name": "USA Enamel Dutch Oven",
+    "maker": "Lodge",
+    "retailer": "Lodge Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron with a steel knob",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "4.5 qt; 13.44 in. long × 10.31 in. wide × 7.23 in. high; 13.21 lb (Lodge's archived listing)",
+    "price": "$164.95",
+    "availability": "discontinued",
+    "availabilityNote": "Lodge's product page returned 404 on Dec 11, 2026, and the piece is gone from Lodge's sitemap. An archived copy from Oct 28, 2026 showed two of its three colors sold out.",
+    "warranty": "Lodge Made Right limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+    "line": "Lodge's US-made enameled Dutch oven, now gone from its shop.",
+    "why": "Lodge's USA Enamel Dutch oven was enameled cast iron made in the US with imported hardware. Lodge has removed it from its shop, and its warranty still covers the line.",
+    "facts": [
+      "The 4.5-quart U4ID400 weighed 13.21 pounds, per Lodge's archived listing.",
+      "Lodge rated it for induction and for ovens up to 500°F.",
+      "If a damaged USA Enamel piece is out of production, Lodge replaces it with a similar product of equal value."
+    ],
+    "form": "The round lidded Dutch oven.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+        "label": "Lodge product URL (404)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/sitemap.xml",
+        "label": "Lodge sitemap and product sitemap",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://web.archive.org/web/20261028101156/https://www.lodgecastiron.com/products/usa-enamel-cast-iron-dutch-oven",
+        "label": "Lodge product page, Internet Archive copy of Oct 28, 2026",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "priceNote": "Last sale price in an Oct 28, 2026 archived copy of Lodge's page (regular price $249.95); Lodge no longer lists it.",
+    "flag": "Discontinued",
+    "madeIn": "Made in the USA with imported hardware",
+    "warrantyReason": "Lodge's warranty page names USA Enamel and replaces damaged pieces with a similar product if the original is no longer made.",
+    "affiliate": "confirmed"
+  },
+  {
+    "id": "D149",
+    "name": "10\" Skillet",
+    "maker": "FINEX",
+    "retailer": "FINEX",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Machined cast iron with a stainless steel coil handle",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "17.25 in. long × 10.5 in. wide × 2 in. high; 8 in. cooking surface; 6.3 lbs",
+    "price": "$200.00",
+    "availability": "in-production",
+    "availabilityNote": "Both lidless 10-inch versions, stainless or mixed-metal handle, were available to order at $200.00 on Dec 11, 2026. FINEX allows 5 business days for order processing.",
+    "warranty": "Guaranteed Good Forever (repair or replace)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.finexusa.com/products/cast-iron-skillet-stainless",
+    "line": "An octagonal cast-iron skillet with a coiled steel handle.",
+    "why": "FINEX's 10-inch skillet is octagonal cast iron, stone-tumbled smooth and seasoned with flaxseed oil. Buyers choose an all-stainless handle or a mixed-metal one with a brass end cap.",
+    "facts": [
+      "The 10-inch pan weighs 6.3 pounds and has an 8-inch cooking surface.",
+      "FINEX pre-seasons it with flaxseed oil.",
+      "Lids are not offered with the all-stainless handle."
+    ],
+    "form": "An eight-sided skillet with a coiled spring handle.",
+    "sources": [
+      {
+        "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless",
+        "label": "FINEX product listing (old URL redirects here)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless?variant=67791560966280",
+        "label": "FINEX 10-inch variant page with dimensions",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.finexusa.com/products/cast-iron-skillet-stainless.js",
+        "label": "FINEX product data and availability",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "madeIn": "Made In America",
+    "warrantyReason": "FINEX repairs or replaces cookware that fails, excluding abuse, theft or loss.",
+    "affiliate": "likely"
+  },
+  {
+    "id": "D150",
+    "name": "Casserole 5.5 L",
+    "maker": "Skeppshult",
+    "retailer": "Skeppshult",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cast iron with a cast-iron lid",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Solid cast iron",
+    "dimensions": "5,5 L; diameter 29,2 cm; height 10,4 cm; length 34,5 cm; 6,6 kg",
+    "price": "$359.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed by Skeppshult; the US view showed \"Sold out\" on Dec 11, 2026, while the Swedish store showed it available.",
+    "warranty": "25-year cast iron warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://skeppshult.com/products/casserole-round-5-5-iron-lid",
+    "line": "A Swedish cast-iron casserole with an iron lid.",
+    "why": "Skeppshult's 5.5-litre casserole is cast iron with a cast-iron lid and handles. It arrives pre-seasoned, with no synthetic coating.",
+    "facts": [
+      "Article 0500 has a 23 cm base and weighs 6,6 kg.",
+      "Skeppshult pre-seasons it with organic canola oil.",
+      "Skeppshult backs all its cast iron with a 25-year warranty."
+    ],
+    "form": "The lidded cast-iron casserole.",
+    "sources": [
+      {
+        "url": "https://skeppshult.com/products/casserole-round-5-5-iron-lid",
+        "label": "Skeppshult product listing (US and Swedish views)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://skeppshult.com/products/casserole-round-5-5-iron-lid.js",
+        "label": "Skeppshult product data and availability",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "Sweden",
+    "priceNote": "US price on skeppshult.com, shown as sold out; the Swedish store lists it at 2,295 kr.",
+    "madeIn": "Shaped by hand in Sweden",
+    "warrantyBadge": "25-year warranty",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D151",
+    "name": "AGA Classic 100",
+    "maker": "AGA",
+    "retailer": "AGA Living (UK)",
+    "category": "kitchen",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cast-iron ovens with an enamel finish",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "987 mm wide × 698 mm deep × 915 mm high; 444 kg",
+    "price": "£13,500.00",
+    "availability": "in-production",
+    "availabilityNote": "AGA Living lists the electric Classic 100 Twin Hotplates in Cream at £13,500.00. The page links to its store locator rather than a basket.",
+    "productUrl": "https://www.agaliving.com/products/aga-classic/aga-classic-100-twin-hotplates-cream/",
+    "line": "An electric heat-storage range with three cast-iron ovens.",
+    "why": "The AGA Classic 100 is an electric range with three cast-iron heat-storage ovens set at preset temperatures. Its two hotplates can be switched on only when needed.",
+    "facts": [
+      "AGA lists the cream model as SKU R71003ERCRM, weighing 444 kg.",
+      "The two hotplates heat up in 10 to 12 minutes.",
+      "Four temperature settings include a slumber mode.",
+      "AGA says its cookers have been made in Telford since 1947."
+    ],
+    "form": "The heat-storage range cooker, a British kitchen classic.",
+    "sources": [
+      {
+        "url": "https://www.agaliving.com/products/aga-classic/aga-classic-100-twin-hotplates-cream/",
+        "label": "AGA Living product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.agaliving.com/our-story/",
+        "label": "AGA Living, Our story",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.agarangeusa.com/classic/ranges/product/aga-r7-100",
+        "label": "AGA Range USA R7 100 page (no price; quote only)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "UK",
+    "priceNote": "UK price for the Cream twin-hotplate model; AGA's US site gives no price and quotes through dealers.",
+    "madeIn": "Made at AGA's factory in Telford",
+    "affiliate": "none"
+  },
+  {
+    "id": "D152",
+    "name": "M'Tradition Tinned Copper Fish Kettle",
+    "maker": "Mauviel 1830",
+    "retailer": "Mauviel USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hand-made hammered copper, tin-lined, with brass handles",
+    "materialFamily": "copper",
+    "materialBadge": "Tinned copper",
+    "dimensions": "10.5 qt; 23.6 × 5.9 in.; 5 in. high",
+    "price": "$1,950.00",
+    "availability": "in-production",
+    "availabilityNote": "The 10.5-quart size was available to order on Mauviel USA's store on Dec 11, 2026; the 4- and 6-quart sizes showed sold out.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle",
+    "line": "A long hammered-copper fish kettle with a grid, lined with tin.",
+    "why": "Mauviel's M'Tradition fish kettle is hand-made hammered copper with a tin lining, a lid, a grid and brass handles. The tin can be renewed when it wears.",
+    "facts": [
+      "The 10.5-quart kettle measures 23.6 by 5.9 inches and stands 5 inches high.",
+      "Mauviel sets 440°F as the oven limit for the tin lining.",
+      "It works on induction only with the M'PLUS interface disc, sold separately.",
+      "Mauviel's warranty excludes retinning, which it calls normal maintenance."
+    ],
+    "form": "The long lidded fish kettle with a lifting grid.",
+    "sources": [
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle",
+        "label": "Mauviel USA product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-fish-kettle-with-grid-lid-brass-handle.js",
+        "label": "Mauviel USA product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/pages/warranty-policy",
+        "label": "Mauviel limited lifetime warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "France",
+    "tinned": true,
+    "priceNote": "Price of the 10.5-quart size; the 4-quart ($1,325.00) and 6-quart ($1,685.00) sizes were sold out.",
+    "madeIn": "Made in France",
+    "warrantyReason": "Mauviel's limited lifetime warranty covers defects in workmanship; retinning is treated as normal maintenance.",
+    "warrantyBadge": "Limited lifetime warranty",
+    "affiliate": "confirmed"
+  },
+  {
+    "id": "D153",
+    "name": "30\" Strap Hinge",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors",
+      "entry"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "30 in. long × 2 in. wide × 1/4 in. thick",
+    "price": "$138.75",
+    "availability": "in-production",
+    "availabilityNote": "Listed for direct order with a bean, arrow-head, ball-and-spear or heart finial.",
+    "warranty": "30-day return guarantee",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-30",
+    "line": "A 30-inch strap hinge, forged by hand, with a choice of four finials.",
+    "why": "Historic Housefitters forges this 30-inch strap hinge by hand in iron. The maker says the surface of each hinge is fully worked and a deep bevel is hammered into each edge.",
+    "facts": [
+      "Part 4030 is 2 inches wide and 1/4 inch thick.",
+      "Pintles for the 30- and 24-inch straps take a 1/2-inch pin.",
+      "The drive pintle goes into the framing behind the casing at a 20° angle.",
+      "The maker says a strap hinge usually spans half to two-thirds of the door's width."
+    ],
+    "form": "A long iron strap hung on a pintle, which the maker calls the sturdiest of period hinge styles.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-30",
+        "label": "Historic Housefitters 30-inch strap hinge page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/STRAP%20HINGE%20HARDWARE",
+        "label": "Historic Housefitters strap hinge catalogue page (sizes, pintles, prices)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/ordering.asp",
+        "label": "Historic Housefitters ordering terms and guarantee",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/faq.asp",
+        "label": "Historic Housefitters FAQ (guarantee)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "priceNote": "Price is for one hinge; the maker sells the pintles separately at $49.75 to $54.50 each.",
+    "madeIn": "Handcrafted in U.S.A.",
+    "warrantyReason": "Historic Housefitters accepts returns for refund or exchange within 30 days. Special orders can't be returned. No product warranty is stated.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D154",
+    "name": "Heart Thumblatch Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "12 in. long × 3 1/4 in. wide; for entrance doors up to 3 in. thick",
+    "price": "$284.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed for direct order with standard or reverse-bevel trim; the buyer specifies door thickness.",
+    "warranty": "30-day return guarantee",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-heart-thumb-latch.html",
+    "line": "A hand-forged entrance thumblatch in the heart pattern.",
+    "why": "Historic Housefitters forges this heart-pattern entrance thumblatch by hand. It is made from heavier stock than the maker's interior latches, with a pull large enough to grasp in a gloved hand.",
+    "facts": [
+      "Part 2352 comes with a large latch bar, a screw-mount staple and a decorative drive catch.",
+      "It measures 12 inches long and 3 1/4 inches wide.",
+      "It belongs to the maker's Suffolk entrance series, with bean, arrow-head and ball-and-spear versions."
+    ],
+    "form": "The thumb-operated entrance latch, with a separate latch bar and catch inside the door.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-heart-thumb-latch.html",
+        "label": "Historic Housefitters Heart Entrance Thumblatch Set page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/ENTRANCE%20THUMBLATCH%20SETS",
+        "label": "Historic Housefitters entrance thumblatch catalogue page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/ordering.asp",
+        "label": "Historic Housefitters ordering terms and guarantee",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/faq.asp",
+        "label": "Historic Housefitters FAQ (guarantee)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "madeIn": "Handcrafted in U.S.A.",
+    "warrantyReason": "Historic Housefitters accepts returns for refund or exchange within 30 days. Special orders can't be returned. No product warranty is stated.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D155",
+    "name": "Heart Tip Rim Latch",
+    "maker": "Acorn Mfg.",
+    "retailer": "Doorware.com",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Iron",
+    "materialFamily": "other",
+    "materialBadge": "Iron",
+    "dimensions": "Standard set fits doors 7/8 to 1 3/4 in. thick",
+    "price": "$192.60",
+    "availability": "in-production",
+    "availabilityNote": "Doorware lists it in stock, with estimated shipping in 1–2 business days. Acorn's own store shows 3 in stock.",
+    "productUrl": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi",
+    "line": "A surface-mounted iron latch with a heart-tip handle on each side.",
+    "why": "Acorn's heart-tip rim latch mounts on the face of the door. It has a heart-tip handle on both sides and a flip-down locking device for privacy.",
+    "facts": [
+      "Acorn sells extended sets for doors up to 2 1/2 or 3 inches thick for $18.00 more.",
+      "Acorn says one set works on passage, closet, storm or screen doors that swing in or out.",
+      "Doorware lists it under SKU ACO-RUFBI; Acorn's own part number is RUFBI."
+    ],
+    "form": "A rim latch that sits on the door's surface instead of in a mortise.",
+    "sources": [
+      {
+        "url": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi",
+        "label": "Doorware.com product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.doorware.com/products/heart-tip-forged-iron-rim-latch-set-acorn-rufbi.js",
+        "label": "Doorware.com product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://acornmfg.com/small-cast-double-heart-thumb-latch-set.html",
+        "label": "Acorn Manufacturing product page (RUFBI)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "Massachusetts, USA",
+    "solidReason": "Doorware lists the latch as iron. Acorn names it a cast set and Doorware calls it forged, so we don't say how it was formed.",
+    "priceNote": "Doorware's sale price against a listed $214.00; Acorn's own store lists the set at $214.00.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D156",
+    "name": "Prairie Crystal Knob Set",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Forged solid brass plates with lead-free crystal knobs",
+    "materialFamily": "other",
+    "materialBadge": "Forged brass & crystal",
+    "dimensions": "Plate 7.125 in. high × 2.625 in. wide; knob 2.125 in. diameter, 2.595 in. projection; doors 1 3/8–1 3/4 in. thick",
+    "price": "$229.50",
+    "availability": "in-production",
+    "availabilityNote": "Listed for purchase; the maker says it ships within 1–3 days.",
+    "warranty": "5-year mechanical and 5-year finish warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass",
+    "line": "A long brass plate with a fluted crystal knob.",
+    "why": "Nostalgic Warehouse pairs its plain Prairie long plate in forged brass with a crystal knob whose smooth center runs into fluted edges. Sets come with knobs pre-mounted.",
+    "facts": [
+      "The Prairie long plate measures 7.125 by 2.625 inches.",
+      "The crystal knob is 2.125 inches across and projects 2.595 inches.",
+      "SKU 705331 is the passage set with a 2 3/8-inch backset."
+    ],
+    "form": "The long-plate crystal knob set, with a plain rectangular plate.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass",
+        "label": "Nostalgic Warehouse product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/prairie-long-plate-crystal-knob-antique-brass.js",
+        "label": "Nostalgic Warehouse variant data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0429/0353/5776/files/NW3yr_warranty.pdf?v=1643398132",
+        "label": "Nostalgic Warehouse warranty PDF linked from the product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "solidReason": "Solid forged brass plates with genuine lead-free crystal knobs.",
+    "priceNote": "Price for passage, privacy and double-dummy sets in Antique Brass; a single dummy is $142.50.",
+    "madeIn": "Hand assembled in USA",
+    "warrantyReason": "Five years on the mechanism and five on the finish for residential use; no finish warranty on living finishes.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D157",
+    "name": "Classic Brass Egg Knob",
+    "maker": "Emtek",
+    "retailer": "Doorware.com",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Knob 2 1/2 in. high × 1 1/2 in. wide, 2 3/4 in. projection; Quincy rose 4 3/8 × 2 9/16 in.; doors 1 1/4–3 in. thick",
+    "price": "$156.80",
+    "availability": "in-production",
+    "availabilityNote": "Doorware lists it in stock, with estimated shipping in 3–5 business days.",
+    "warranty": "Lifetime limited warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e",
+    "line": "A solid brass egg knob on Emtek's Quincy rose.",
+    "why": "Emtek's egg-shaped knob comes in solid brass, here on the Quincy rose. Doorware sells it in dummy, passage and privacy functions on the same page.",
+    "facts": [
+      "The knob stands 2 1/2 inches high and 1 1/2 inches wide and projects 2 3/4 inches.",
+      "The Quincy rose is 4 3/8 inches high and 2 9/16 inches wide.",
+      "Emtek sells the egg knob as a complete set with latch and strike plate."
+    ],
+    "form": "The egg knob, a traditional door-knob shape.",
+    "sources": [
+      {
+        "url": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e",
+        "label": "Doorware.com product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.doorware.com/products/classic-brass-egg-knob-with-quincy-rosette-emtek-8531e.js",
+        "label": "Doorware.com product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.emtek.com/all-products/door-hardware/knobs-lever-and-rosettes/knobsets/egg-knobset/",
+        "label": "Emtek Egg Knob product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.emtek.com/support/warranty/",
+        "label": "Emtek warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Doorware's sale price against a listed $196.00; unlacquered brass adds $16.00.",
+    "warrantyReason": "Emtek covers defects in material and workmanship for the original residential user. Finish cover runs from none (unlacquered brass) to five years or lifetime, depending on the finish.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D158",
+    "name": "Emry Crystal Knob Set",
+    "maker": "Rejuvenation",
+    "retailer": "Rejuvenation",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid brass with crystal knobs",
+    "materialFamily": "other",
+    "materialBadge": "Solid brass & crystal",
+    "dimensions": "Crystal knob 2.36 in. diameter, 2.95 in. projection; round backplate 2.36 in. diameter; doors 1 3/8–1 3/4 in. thick; 2 3/8 in. backset",
+    "price": "$279",
+    "availability": "in-production",
+    "availabilityNote": "Rejuvenation lists the passage set with crystal knobs at $279 and says most items arrive in 4–5 business days.",
+    "productUrl": "https://www.rejuvenation.com/products/emry-round-interior-door-set/?subGroupId=emry-round-interior-door-set-SLAV-handletype-crystalknob",
+    "line": "Round solid brass plates with crystal knobs.",
+    "why": "Rejuvenation's Emry set pairs a round solid brass backplate with a crystal knob. It uses a tube latch that fits most modern doors.",
+    "facts": [
+      "The crystal knob is 2.36 inches across and projects 2.95 inches.",
+      "The round backplate is 2.36 inches in diameter and 0.27 inch thick.",
+      "The tube latch comes with a 1 5/8 by 2 1/4-inch D-strike.",
+      "Designed at Rejuvenation's Portland, Oregon studio."
+    ],
+    "form": "The round crystal door knob on a round plate.",
+    "sources": [
+      {
+        "url": "https://www.rejuvenation.com/products/emry-round-interior-door-set/?subGroupId=emry-round-interior-door-set-SLAV-handletype-crystalknob",
+        "label": "Rejuvenation product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "solidReason": "Solid brass backplates with crystal knobs.",
+    "flag": "Origin and warranty",
+    "worthKnowing": "Rejuvenation doesn't say where it's made or give a warranty on the product page.",
+    "affiliate": "likely"
+  },
+  {
+    "id": "D159",
+    "name": "Sash Cabinet Pull",
+    "maker": "Rocky Mountain Hardware",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "material": "Solid bronze",
+    "materialFamily": "bronze",
+    "materialBadge": "Solid bronze",
+    "dimensions": "4 1/2 in. long; 3 13/16 in. center to center; 15/16 in. projection",
+    "price": "$73.00",
+    "availability": "made-to-order",
+    "availabilityNote": "San Diego Hardware lists it as made to order and final sale, with an ETA of Feb 19 to Feb 26.",
+    "warranty": "Lifetime guarantee on material and workmanship",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull",
+    "line": "A front-mount sash pull in solid bronze.",
+    "why": "Rocky Mountain Hardware makes this front-mount sash pull from solid bronze in Idaho. The retailer says the bronze will not rust, and the patina lightens where it is handled.",
+    "facts": [
+      "The 4 1/2-inch pull (CK400) mounts on 3 13/16-inch centers and projects 15/16 inch.",
+      "Rocky Mountain lists 12 finishes in silicon bronze and white bronze."
+    ],
+    "form": "The sash pull, a traditional window and cabinet pull.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull",
+        "label": "San Diego Hardware product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/front-mount-sash-cabinet-pull.js",
+        "label": "San Diego Hardware product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/product/front-mounting-sash-cabinet-pull-4-1-2/",
+        "label": "Rocky Mountain Hardware CK400 product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/warranty/",
+        "label": "Rocky Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Price for the 4 1/2-inch size, the same as on Rocky Mountain's own page.",
+    "madeIn": "Handcrafted in Idaho",
+    "warrantyReason": "Rocky Mountain Hardware gives residential buyers a lifetime guarantee on its bronze products. It doesn't warrant the living patina finish.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D160",
+    "name": "Bronze Girth Hook",
+    "maker": "Sun Valley Bronze",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid bronze with a sand-cast texture",
+    "materialFamily": "bronze",
+    "materialBadge": "Solid bronze",
+    "dimensions": "1.5 in. wide × 2 in. high; 1.5 in. projection; 0.25 in. backplate",
+    "price": "$224.00",
+    "availability": "made-to-order",
+    "availabilityNote": "San Diego Hardware says it is made to order and final sale.",
+    "warranty": "Lifetime guarantee on materials and workmanship",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook",
+    "line": "A single-prong tack-room hook in solid bronze.",
+    "why": "Sun Valley Bronze makes this single-prong girth hook from solid bronze with a natural sand-cast texture. It is part of the maker's barn and equestrian line.",
+    "facts": [
+      "The backplate is 0.25 inch thick and the prong 0.25 inch in diameter.",
+      "The hook projects 1.5 inches from the wall.",
+      "It comes in ten finishes, from raw silicon bronze to a dark grey-black patina on white bronze."
+    ],
+    "form": "A simple single-prong hook.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook",
+        "label": "San Diego Hardware product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/solid-bronze-single-prong-girth-hook.js",
+        "label": "San Diego Hardware product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.sunvalleybronze.com/catalog/equestrian-hardware/bdl-924-single-prong-girth-hook",
+        "label": "Sun Valley Bronze BDL-924 product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.sunvalleybronze.com/resources/warranty",
+        "label": "Sun Valley Bronze warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "Idaho, USA",
+    "priceNote": "Price for the raw silicon bronze finish; the polished finishes are $313.60.",
+    "madeIn": "Made in the USA",
+    "warrantyReason": "Sun Valley Bronze gives a lifetime guarantee against defects in materials and workmanship on its bronze hardware. Patina finishes are not covered.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D161",
+    "name": "Cotswold Coat Hook",
+    "maker": "Armac Martin",
+    "retailer": "Armac Martin",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Two sizes: 127 mm and 152 mm",
+    "price": "$74.20",
+    "availability": "in-production",
+    "availabilityNote": "Listed for order; Armac Martin says many products are made to order and ship within 2–4 weeks.",
+    "productUrl": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook",
+    "line": "A double hat and coat hook in solid brass.",
+    "why": "Armac Martin makes the Cotswold double hat and coat hook in solid brass, in two sizes. It comes with brass woodscrews finished to match.",
+    "facts": [
+      "A double hook sold in 127 mm and 152 mm sizes.",
+      "Offered in 20 finishes, including unlacquered polished and satin brass.",
+      "The 127 mm size is product code 0810/127."
+    ],
+    "form": "The traditional double hat and coat hook.",
+    "sources": [
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook",
+        "label": "Armac Martin product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-hat-and-coat-hook.js",
+        "label": "Armac Martin product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "England",
+    "priceNote": "US price for the 127 mm size in aged brass, including shipping, import duty and taxes; the 152 mm size starts at $86.80.",
+    "madeIn": "Hand-finished in Armac Martin's Birmingham factory",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D162",
+    "name": "Cotswold Cupboard Latch",
+    "maker": "Armac Martin",
+    "retailer": "Armac Martin",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "49 mm wide × 32 mm projection",
+    "price": "$169.10",
+    "availability": "in-production",
+    "availabilityNote": "Listed for order; Armac Martin says nearly all its brass products are made to order, with some finishes ready to ship.",
+    "productUrl": "https://www.armacmartin.com/products/cotswold-cupboard-latch",
+    "line": "A solid brass cupboard latch.",
+    "why": "Armac Martin's Cotswold cupboard latch is made from solid brass to keep cupboard doors closed. The maker pairs it with Shaker-style kitchen cabinets.",
+    "facts": [
+      "The latch is 49 mm wide and projects 32 mm.",
+      "Sold in one size under product code COT/LATCH.",
+      "Lacquered, plated and darker finishes cost $186.10 or $211.40."
+    ],
+    "form": "The cupboard latch, a traditional cabinet catch.",
+    "sources": [
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-cupboard-latch",
+        "label": "Armac Martin product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-cupboard-latch.js",
+        "label": "Armac Martin product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "England",
+    "priceNote": "US price in aged brass, including shipping, import duty and taxes; other finishes are $186.10 or $211.40.",
+    "madeIn": "Hand-finished in Armac Martin's Birmingham factory",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D163",
+    "name": "Rosette Bail Pull",
+    "maker": "Horton Brasses (Londonderry)",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "material": "Lost-wax cast (metal not named)",
+    "materialFamily": "other",
+    "materialBadge": "Lost-wax cast",
+    "dimensions": "3 1/4 in. boring; backplates 15/16 in. diameter; 1.37 oz",
+    "price": "$114.24",
+    "availability": "made-to-order",
+    "availabilityNote": "Horton lists it as made to order and cast to order.",
+    "productUrl": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-rosette-pulls/ld-rp-9-3-1-4-rosette-pull/",
+    "line": "A lost-wax cast bail pull on round rosettes.",
+    "why": "Horton Brasses sells this LD-RP-9 rosette pull from its Londonderry line. It is lost-wax cast from a period original and finished by hand; Horton doesn't name the metal.",
+    "facts": [
+      "The LD-RP-9 weighs 1.37 ounces.",
+      "Its round backplates are 15/16 inch across.",
+      "The posts are bored 3 1/4 inches apart."
+    ],
+    "form": "The bail pull on round rosettes, a classic furniture drawer pull.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/londonderry-brasses/londonderry-rosette-pulls/ld-rp-9-3-1-4-rosette-pull/",
+        "label": "Horton Brasses LD-RP-9 product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "solidReason": "Horton says it is lost-wax cast from a period original but doesn't name the metal.",
+    "solidStatus": "unverified",
+    "flag": "Metal not named",
+    "worthKnowing": "The seller doesn't name the metal, so we can't yet call it solid brass.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D164",
+    "name": "Colonial Bronze Lever",
+    "maker": "Ashley Norton",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid bronze",
+    "materialFamily": "bronze",
+    "materialBadge": "Solid bronze",
+    "dimensions": "Lever 5 3/8 in. long; backplate 2 1/2 in. wide × 5 1/8 in. high; doors 1 3/8–2 1/2 in. thick",
+    "price": "$288.00",
+    "availability": "in-production",
+    "availabilityNote": "San Diego Hardware lists it for order with an ETA of Jan 8 to Jan 26.",
+    "warranty": "10-year mechanism warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set",
+    "line": "A solid bronze lever on a rectangular backplate.",
+    "why": "Ashley Norton's Colonial (490) lever is cast from solid bronze and sold here on a rectangular backplate. It fits doors from 1 3/8 to 2 1/2 inches thick.",
+    "facts": [
+      "The Colonial lever is 5 3/8 inches long.",
+      "The backplate is 2 1/2 inches wide and 5 1/8 inches high.",
+      "Dummy levers are sold as half sets, one side of the door each."
+    ],
+    "form": "A lever handle on a tall rectangular backplate.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set",
+        "label": "San Diego Hardware product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/colonial-solid-bronze-door-lever-set.js",
+        "label": "San Diego Hardware product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.ashleynorton.com/interior-door-sets/colonial-490-lever.aspx",
+        "label": "Ashley Norton Colonial (490) lever page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.ashleynorton.com/resources/warranty.aspx",
+        "label": "Ashley Norton warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "San Diego Hardware's sale price for the passage set against a listed $360.00; privacy is $300.80 and a single-sided dummy $144.00.",
+    "madeIn": "India",
+    "warrantyReason": "Ashley Norton gives the original residential buyer a 10-year warranty on the mechanism. It doesn't guarantee the bronze patina finishes.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D165",
+    "name": "Estate Rope Knobset",
+    "maker": "Baldwin Estate",
+    "retailer": "Doorware.com",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Rose 2 5/8 in. diameter; doors 1 3/8 or 1 3/4 in. thick; 2 3/8 or 2 3/4 in. backset",
+    "price": "$157.99",
+    "availability": "in-production",
+    "availabilityNote": "Doorware lists it in stock, with estimated shipping in 10–14 business days.",
+    "warranty": "Lifetime mechanical warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064",
+    "line": "A solid brass knob and rose with rope detailing.",
+    "why": "Baldwin pairs its Estate 5064 rope knob with the 5004 rope rose, both in solid brass. The rose mounts with concealed screws.",
+    "facts": [
+      "Baldwin's privacy set includes an adjustable 2 3/8- to 2 3/4-inch latch, full-lip strike, T-strike, dust box and pre-bore adaptor.",
+      "Baldwin lists 12 finishes for the 5064, five of them Lifetime PVD.",
+      "The 5004 rope rose is 2 5/8 inches in diameter."
+    ],
+    "form": "The rope-pattern knob and rose, a traditional brass motif.",
+    "sources": [
+      {
+        "url": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064",
+        "label": "Doorware.com product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.doorware.com/products/solid-brass-rope-knobset-baldwin-5064.js",
+        "label": "Doorware.com product data (price and availability)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/p/5064-knob-with-5004-rose-privacy?variant=priv-5064x5004-033",
+        "label": "Baldwin 5064 knob with 5004 rose product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/support/warranty-information",
+        "label": "Baldwin Estate warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Doorware's base price, shown with the half-dummy function; it adds $156.80 for a full dummy and $235.20 for passage or privacy.",
+    "warrantyReason": "Baldwin warrants Estate products against mechanical defects for as long as the original buyer lives in the home. Lifetime PVD finishes carry a lifetime finish warranty; living finishes carry none.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D166",
+    "name": "New York Entry Set",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid forged brass, Antique Brass finish",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "Long plates 7 in. high; interior plate 7 × 2.25 in.; Homestead knob 2.75 × 1.625 in.; for 1 3/4 in. doors",
+    "price": "$390.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed as available on the maker's store; the page says it ships within 1–3 days.",
+    "warranty": "5-year mechanical and 5-year finish warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass",
+    "line": "A long-plate entry set with an oval Homestead knob, in forged brass.",
+    "why": "Nostalgic Warehouse pairs its New York long plate with the oval Homestead knob and a single-cylinder deadbolt. The maker says all its products are solid forged brass, hand assembled in the USA.",
+    "facts": [
+      "The deadbolt is 3.5 inches high and its strike is 1 inch wide.",
+      "The Homestead knob projects 2.777 inches from the door.",
+      "Specified for 1 3/4-inch doors with a 2 1/8-inch cross bore."
+    ],
+    "form": "A long backplate entry set with a matching deadbolt plate.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/new-york-long-plate-homestead-knob-entry-set-antique-brass.js",
+        "label": "Nostalgic Warehouse product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/pages/warranty",
+        "label": "Nostalgic Warehouse warranty information",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Antique Brass with the Homestead knob; the 2 3/8 in. and 2 3/4 in. backset versions are the same price.",
+    "madeIn": "Hand assembled in USA",
+    "warrantyReason": "Five years on the mechanism and five on the finish, for the original buyer at the original home. Living finishes such as unlacquered brass have no finish warranty.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D167",
+    "name": "Hadlyme Thumblatch (c.1810)",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "Historic Housefitters says the latch copies an original “forged by a well-known blacksmith in Hadlyme, CT., circa 1810.”",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html"
+      }
+    ],
+    "material": "Hand-forged iron, traditional black (blacksmithing) finish",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "19 in. long × 3 1/4 in. wide",
+    "price": "$481.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed with a price and a choice of standard or reverse-bevel trim; the page gives no stock or lead-time information.",
+    "warranty": "30-day return guarantee",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html",
+    "line": "A hand-forged entrance thumblatch after a c.1810 Connecticut original.",
+    "why": "Historic Housefitters' blacksmiths re-created this entrance thumblatch from an original forged in Hadlyme, Connecticut, around 1810. This is the traditional black version.",
+    "facts": [
+      "Re-created from a latch forged by a blacksmith in Hadlyme, Connecticut, around 1810.",
+      "The Hadlyme set measures 19 inches long by 3 1/4 inches wide.",
+      "It comes with an extra-large latch bar, a screw-mount staple and a footed drive catch."
+    ],
+    "form": "A long entrance thumblatch with a large latch bar and a footed catch.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-entrance-door-hadlyme-thumb-latch.html",
+        "label": "Historic Housefitters Hadlyme product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/ENTRANCE%20THUMBLATCH%20SETS",
+        "label": "Historic Housefitters entrance thumblatch sets page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.historichousefitters.com/ordering.asp",
+        "label": "Historic Housefitters ordering, guarantee and origin",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "USA",
+    "priceNote": "Blacksmithing (black) version, part 2349-B; the whitesmithing version, part 2349, is $643.00.",
+    "madeIn": "Made in the U.S.A.",
+    "warrantyReason": "The maker's guarantee is a return for refund or exchange within 30 days of the invoice date; special-order items can't be returned.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D168",
+    "name": "Round Door Knocker",
+    "maker": "Rocky Mountain Hardware",
+    "retailer": "Rocky Mountain Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Cast bronze, in silicon bronze or white bronze finishes",
+    "materialFamily": "bronze",
+    "materialBadge": "Silicon bronze",
+    "dimensions": "8 1/4 in. × 8 1/4 in. round escutcheon",
+    "price": "$660.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Priced on the maker's site. Orders go through authorized dealers, who place the order to begin production.",
+    "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.rockymountainhardware.com/product/round-door-knocker-8-1-4/",
+    "line": "A round knocker, 8 1/4 inches across, cast in bronze.",
+    "why": "Rocky Mountain Hardware's DK825 is a round door knocker 8 1/4 inches across. It is cast in bronze and given a hand-applied patina.",
+    "facts": [
+      "Rocky Mountain catalogs it as DK825, a round escutcheon 8 1/4 by 8 1/4 inches.",
+      "Offered in 12 finishes: six silicon bronze, five white bronze and a high-polished bronze."
+    ],
+    "form": "A round door knocker on its own round plate.",
+    "sources": [
+      {
+        "url": "https://www.rockymountainhardware.com/product/round-door-knocker-8-1-4/",
+        "label": "Rocky Mountain Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/how-to-order/",
+        "label": "Rocky Mountain Hardware, how to order",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/warranty/",
+        "label": "Rocky Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+        "label": "Rocky Mountain Hardware craftsmanship page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "DK825 in the standard finishes; high-polished finishes cost more.",
+    "madeIn": "100% made in the USA",
+    "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+    "warrantyBadge": "Lifetime guarantee",
+    "affiliate": "none"
+  },
+  {
+    "id": "D169",
+    "name": "Classic Arched Lever",
+    "maker": "Rocky Mountain Hardware",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Cast bronze",
+    "materialFamily": "bronze",
+    "materialBadge": "Cast bronze",
+    "dimensions": "Lever 4-15/16 in. long × 1-5/8 in. high, 2-3/16 in. projection; escutcheon 2-1/2 in. wide × 5-1/2 in. high; doors 1-3/8 to 4 in. thick",
+    "price": "$724.00",
+    "availability": "made-to-order",
+    "availabilityNote": "San Diego Hardware says the set is made to order and final sale; the same page also shows a “Stocked in San Diego” label.",
+    "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/classic-arched-lever-set",
+    "line": "A cast bronze lever on a 5 1/2-inch arched plate.",
+    "why": "Rocky Mountain Hardware casts this lever and its arched escutcheon in bronze. San Diego Hardware sells it made to order in ten silicon and white bronze finishes.",
+    "facts": [
+      "The lever is 4-15/16 inches long and projects 2-3/16 inches.",
+      "Its arched escutcheon, E701, is 2 1/2 by 5 1/2 inches.",
+      "San Diego Hardware lists it for doors 1-3/8 to 4 inches thick."
+    ],
+    "form": "A plain lever on a small arched backplate.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/classic-arched-lever-set",
+        "label": "San Diego Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/classic-arched-lever-set.js",
+        "label": "San Diego Hardware product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/product/arched-escutcheon-2-1-2-x-5-1-2/",
+        "label": "Rocky Mountain Hardware arched escutcheon (E701) page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/warranty/",
+        "label": "Rocky Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+        "label": "Rocky Mountain Hardware craftsmanship page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Passage function (V754-PA) in any of the ten listed finishes; the dummy is $579.00 and privacy $746.00.",
+    "madeIn": "100% made in the USA",
+    "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+    "warrantyBadge": "Lifetime guarantee",
+    "affiliate": "none"
+  },
+  {
+    "id": "D170",
+    "name": "Bronze Cane Bolt",
+    "maker": "Sun Valley Bronze",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid bronze with a sand-cast texture",
+    "materialFamily": "bronze",
+    "materialBadge": "Solid bronze",
+    "dimensions": "12 in. long (also 18, 24, 30 and 36 in.); guides 2 × 2 in.; 1.125 in. projection; strike 1.5 × 3 in.",
+    "price": "$511.00",
+    "availability": "made-to-order",
+    "availabilityNote": "San Diego Hardware says “Made to order. Final Sale.”; the same page also shows a “Stocked in San Diego” label. Sun Valley Bronze lists the cane bolt in its own catalog.",
+    "warranty": "Lifetime guarantee on materials and workmanship",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/solid-bronze-cane-bolt",
+    "line": "A solid bronze drop bolt for gates and doors, in five lengths.",
+    "why": "Sun Valley Bronze makes this cane bolt in solid bronze with a sand-cast texture. It drops into a strike to hold a gate or door in place.",
+    "facts": [
+      "Sold in five lengths, from 12 to 36 inches.",
+      "The 12- and 18-inch bolts come with two guides; the 24-, 30- and 36-inch bolts come with three.",
+      "Each guide is 2 by 2 inches and the strike is 1.5 by 3 inches."
+    ],
+    "form": "The cane bolt: a long drop bolt held in surface guides.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/solid-bronze-cane-bolt",
+        "label": "San Diego Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/solid-bronze-cane-bolt.js",
+        "label": "San Diego Hardware product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.sunvalleybronze.com/catalog/door-hardware/surface-cane-bolts/bb-18-cane-bolt",
+        "label": "Sun Valley Bronze BB-18 cane bolt catalog page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.sunvalleybronze.com/resources/warranty",
+        "label": "Sun Valley Bronze warranty",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.sunvalleybronze.com/",
+        "label": "Sun Valley Bronze home page (made in the USA, Idaho)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "12-inch bolt in the Silicon Bronze (S) finish; longer bolts and polished finishes cost more, up to $1,010.80.",
+    "madeIn": "Made in the USA (manufactured in Idaho)",
+    "warrantyReason": "Sun Valley Bronze guarantees its bronze hardware for life against defects in materials and workmanship. Patina finishes aren't covered.",
+    "warrantyBadge": "Lifetime guarantee",
+    "affiliate": "none"
+  },
+  {
+    "id": "D171",
+    "name": "Heritage Entry Set",
+    "maker": "Emtek",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Brass (materials from China, assembled in the USA)",
+    "materialFamily": "brass",
+    "materialBadge": "Brass",
+    "dimensions": "Exterior plate 17-1/2 in. high × 2-3/4 in. wide; interior 10 in. high; 5-1/2 in. center to center; doors 1-3/4 to 2-1/8 in. thick",
+    "price": "$480.80",
+    "availability": "made-to-order",
+    "availabilityNote": "San Diego Hardware says the set is made to order and returns incur a manufacturer restocking fee; the same page also shows a “Stocked in San Diego” label.",
+    "warranty": "Lifetime limited warranty; 5-year finish warranty on most finishes",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/transitional-heritage-entry-set",
+    "line": "A tubular brass entry set with a 17 1/2-inch grip plate.",
+    "why": "Emtek's Transitional Heritage set has a one-piece grip plate and a choice of inside knob or lever. It fits a standard pre-drilled door.",
+    "facts": [
+      "The exterior grip plate is 17-1/2 inches high and 2-3/4 inches wide.",
+      "Fits doors 1-3/4 to 2-1/8 inches thick.",
+      "Emtek says any of its brass knobs or levers can be ordered as the inside trim; San Diego Hardware lists seven."
+    ],
+    "form": "A one-piece grip handleset with a beveled rosette.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/transitional-heritage-entry-set",
+        "label": "San Diego Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/transitional-heritage-entry-set.js",
+        "label": "San Diego Hardware product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.emtek.com/all-products/door-hardware/front-door-entry-sets/tubular-entry-sets/transitional-heritage-monolithic/",
+        "label": "Emtek Transitional Heritage Monolithic product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.emtek.com/support/warranty/",
+        "label": "Emtek warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Sale price for Satin Brass with the Aston lever, active function; San Diego Hardware lists the regular price as $601.00, and Unlacquered Brass is $500.80.",
+    "madeIn": "Assembled in the USA; materials from China",
+    "warrantyReason": "Emtek's lifetime limited warranty covers defects in material and workmanship for the original residential user. Most finishes carry five years; unlacquered brass has no finish warranty.",
+    "warrantyBadge": "Lifetime limited warranty",
+    "worthKnowing": "San Diego Hardware lists the materials as from China, with assembly in the USA.",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D172",
+    "name": "Cotswold Pot Rail + Hooks",
+    "maker": "Armac Martin",
+    "retailer": "Armac Martin",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "500 mm overall (425 mm bar), 450 mm between bracket centres; 22 mm bar diameter; 90 mm projection",
+    "price": "$947.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed as available. The page says many products are made to order and ship within 2–4 weeks, without saying which applies to this set.",
+    "productUrl": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks",
+    "line": "A brass pot rail with S-hooks, from 500 mm to 1800 mm long.",
+    "why": "Armac Martin's Cotswold pot rail is made from brass and hand-finished in its Birmingham factory. It fixes to a wall or cabinet and comes with S-hooks, brackets and fixings.",
+    "facts": [
+      "The 500 mm set has four S-hooks and two end brackets; the 1500 and 1800 mm sets add a centre bracket.",
+      "The 22 mm bar stands 90 mm from the wall.",
+      "Armac Martin says it has made hardware in England since 1929."
+    ],
+    "form": "A round bar on end brackets, with loose S-hooks.",
+    "sources": [
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks",
+        "label": "Armac Martin product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.armacmartin.com/products/cotswold-brass-pot-rail-s-hooks.js",
+        "label": "Armac Martin product data and availability",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "makerBase": "England",
+    "priceNote": "500 mm rail with four S-hooks in Aged Brass (BEL); other finishes cost $1,041.70 or $1,183.80, and longer rails up to $2,638.00.",
+    "madeIn": "Made in England; hand-finished in its Birmingham factory",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D173",
+    "name": "Estate Minneapolis Entry",
+    "maker": "Baldwin Estate",
+    "retailer": "San Diego Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid forged brass, mortise lock",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "Exterior plate 20-1/4 in. high × 2-1/4 in. wide, 2-3/16 in. projection; interior plate 10 × 2-1/4 in.; doors 1-3/8 to 2-1/4 in. thick",
+    "price": "$1,897.60",
+    "availability": "in-production",
+    "availabilityNote": "San Diego Hardware lists it as available with a “Stocked in San Diego” label. Baldwin still lists the 6977 Minneapolis trim.",
+    "warranty": "Limited lifetime mechanical warranty (Estate)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://sandiegohardware.com/products/minneapolis-20-entry-set",
+    "line": "A 20-inch forged brass entry set on a mortise lock.",
+    "why": "Baldwin's Minneapolis 20-inch entry set is forged from solid brass and fitted with a mortise lock set into the edge of the door. Baldwin calls the design contemporary.",
+    "facts": [
+      "The exterior plate is 20-1/4 inches high and 2-1/4 inches wide.",
+      "Sold with the trim, an emergency-egress residential mortise lock and a cylinder.",
+      "It won't fit doors pre-drilled with 2-1/8-inch holes; San Diego Hardware recommends it for new doors.",
+      "The backset must be specified: 2-1/4 or 2-1/2 inches."
+    ],
+    "form": "A long, narrow handleset plate over a mortise lock.",
+    "sources": [
+      {
+        "url": "https://sandiegohardware.com/products/minneapolis-20-entry-set",
+        "label": "San Diego Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://sandiegohardware.com/products/minneapolis-20-entry-set.js",
+        "label": "San Diego Hardware product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/p/minneapolis-20-handleset-trim?variant=6977-minneapolis-003",
+        "label": "Baldwin Minneapolis 20\" handleset trim (6977) page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/support/warranty-information",
+        "label": "Baldwin warranty information (Estate)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Sale price for the active (entry) set in Lifetime Satin Brass; San Diego Hardware lists the regular price as $2,372.00, and the dummy is $1,328.00.",
+    "madeIn": "Mexico",
+    "warrantyReason": "Baldwin's Estate warranty covers mechanical defects for as long as the original buyer lives in the home where it was installed. It applies to products bought from Baldwin or an authorized reseller.",
+    "warrantyBadge": "Lifetime mechanical warranty",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D174",
+    "name": "Kensington Mortise Handleset",
+    "maker": "Baldwin Estate",
+    "retailer": "Doorware.com",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid brass, mortise lock",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Exterior top plate 12.62 × 2.5 in.; bottom plate 3.53 × 2.5 in.; grip 6.5 in. center to center; doors 1-3/8 to 1-3/4 in. thick",
+    "price": "$1,750.59",
+    "availability": "in-production",
+    "availabilityNote": "Doorware lists it “In Stock — Estimated Shipping 10–14 business days”. Baldwin still lists the 6950 Kensington trim.",
+    "warranty": "Limited lifetime mechanical warranty (Estate)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950",
+    "line": "A solid brass mortise handleset with separate top and bottom plates.",
+    "why": "Baldwin's Kensington handleset is solid brass, with a 5108 lever inside and a mortise lock set into the edge of the door.",
+    "facts": [
+      "The exterior grip runs 6.5 inches center to center.",
+      "Doorware lists a 12.62 × 2.5-inch exterior top plate and a 3.53-inch bottom plate.",
+      "The interior trim is Baldwin's 5108 lever.",
+      "Baldwin also lists back-to-back versions for 1.75-inch doors and for doors up to 3 inches."
+    ],
+    "form": "A grip handleset on two exterior plates, over a mortise lock.",
+    "sources": [
+      {
+        "url": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950",
+        "label": "Doorware.com product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.doorware.com/products/solid-brass-kensington-mortise-handleset-baldwin-6950.js",
+        "label": "Doorware.com product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/p/kensington-trim?variant=6950-kensington-003",
+        "label": "Baldwin Kensington trim (6950) page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.baldwinhardware.com/support/warranty-information",
+        "label": "Baldwin warranty information (Estate)",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Single-cylinder entry: Doorware shows $1,180.99 for the base (full dummy) set and adds $569.60 for the single-cylinder entry function.",
+    "warrantyReason": "Baldwin's Estate warranty covers mechanical defects for as long as the original buyer lives in the home where it was installed. It applies to products bought from Baldwin or an authorized reseller.",
+    "warrantyBadge": "Lifetime mechanical warranty",
+    "affiliate": "amazon"
+  },
+  {
+    "id": "D175",
+    "name": "Emry French Door Set",
+    "maker": "Rejuvenation",
+    "retailer": "Rejuvenation",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "material": "Solid brass with crystal knobs",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Backplates 10 × 2.8 in., 5.5 in. center to center; crystal knob 2.3 in. diameter, 2.95 in. projection; doors 1-3/4 to 2-1/4 in. thick; 2-3/8 in. backset",
+    "price": "$1,667",
+    "availability": "in-production",
+    "availabilityNote": "Rejuvenation shows it as In Stock; it says most items are delivered within 4–5 business days.",
+    "productUrl": "https://www.rejuvenation.com/products/emry-exterior-french-door-set/?subGroupId=emry-exterior-french-door-set-SLAV-handletype-crystalknob",
+    "line": "Solid brass and crystal for French doors.",
+    "why": "Rejuvenation's Emry exterior French door set is solid brass, with crystal knobs and two matching sets for a pair of doors. It is designed in Rejuvenation's Portland, Oregon studio.",
+    "facts": [
+      "Sold as two door sets, for a pair of French doors.",
+      "The crystal knob is 2.3 inches across and projects 2.95 inches.",
+      "Backplates are 10 inches high and 2.8 inches wide, with 5.5 inches between centers.",
+      "Uses a 6-pin solid brass cylinder with a Schlage C keyway."
+    ],
+    "form": "A plate-and-knob set that Rejuvenation bases on turn-of-the-century designs.",
+    "sources": [
+      {
+        "url": "https://www.rejuvenation.com/products/emry-exterior-french-door-set/?subGroupId=emry-exterior-french-door-set-SLAV-handletype-crystalknob",
+        "label": "Rejuvenation product page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Shown on the crystal-knob version of the two-set French door kit; the page did not show how the Level Bolt option changes the price.",
+    "flag": "Choose the traditional lock",
+    "worthKnowing": "Rejuvenation offers a Traditional Lock or a battery-powered Level Bolt smart deadbolt. Choose Traditional Lock for a set without electronics.",
+    "affiliate": "likely"
+  },
+  {
+    "id": "D176",
+    "name": "Bordeaux Entry Set",
+    "maker": "Rocky Mountain Hardware",
+    "retailer": "Rocky Mountain Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Cast bronze, in silicon bronze or white bronze finishes",
+    "materialFamily": "bronze",
+    "materialBadge": "Cast silicon bronze",
+    "dimensions": "Exterior escutcheon 3 × 28 13/16 in.; interior escutcheon 2 1/2 × 16 7/16 in.",
+    "price": "$2546.00",
+    "availability": "made-to-order",
+    "availabilityNote": "Priced on the maker's site. Orders go through authorized dealers, who place the order to begin production.",
+    "warranty": "Lifetime guarantee on bronze; 50 years on internal mechanisms (residential)",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.rockymountainhardware.com/product/bordeaux-entry-set-3-x-28-13-16/",
+    "line": "A 28 13/16-inch cast bronze thumb-latch entry plate.",
+    "why": "Rocky Mountain Hardware's Bordeaux entry set pairs a 28 13/16-inch thumb-latch exterior plate with a mortise lock. It is cast in bronze, in silicon or white bronze finishes.",
+    "facts": [
+      "With the entry mortise lock, the 3 by 28 13/16-inch exterior plate pairs with a 2 1/2 by 16 7/16-inch interior plate.",
+      "A dead bolt and spring latch version on 5 1/2-inch centers, with full-length plates on both sides, is listed at $3467.00.",
+      "The page lists 12 grip options, including the Chateau grip shown.",
+      "A Bluetooth smart mortise lock is offered at extra cost."
+    ],
+    "form": "A tall exterior plate with a grip and thumb latch, over a mortise lock.",
+    "sources": [
+      {
+        "url": "https://www.rockymountainhardware.com/product/bordeaux-entry-set-3-x-28-13-16/",
+        "label": "Rocky Mountain Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/how-to-order/",
+        "label": "Rocky Mountain Hardware, how to order",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/resources/warranty/",
+        "label": "Rocky Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.rockymountainhardware.com/about/craftsmanship/",
+        "label": "Rocky Mountain Hardware craftsmanship page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Entry mortise lock with the 3 × 28 13/16-inch exterior plate (G30833) and the 2 1/2 × 16 7/16-inch interior plate (G30811).",
+    "madeIn": "100% made in the USA",
+    "warrantyReason": "Rocky Mountain Hardware's residential warranty covers its bronze products for life against defects in material and workmanship, and internal mechanisms such as locks and latches for 50 years. Patina is a living finish and isn't covered.",
+    "warrantyBadge": "Lifetime guarantee",
+    "affiliate": "none"
+  },
+  {
+    "id": "D177",
+    "name": "Solid Bronze Arched Thumb-Latch Mortise Entry",
+    "maker": "Ashley Norton",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid bronze, hand-applied finish",
+    "materialFamily": "bronze",
+    "materialBadge": "Solid bronze",
+    "dimensions": "Exterior backplate 18 1/8 × 3 in. (handle 8 7/8 in. high); interior backplate 10 × 2 1/2 in.; 2 1/2 in. backset; for 1 3/4 in. doors",
+    "price": "$1,874.90",
+    "availability": "in-production",
+    "availabilityNote": "House of Antique Hardware shows it as Sold Out at $1,874.90, though its page data still says in stock. Ashley Norton still links the SPSGL escutcheon on its own site.",
+    "warranty": "2-year limited product warranty (House of Antique Hardware)",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.houseofantiquehardware.com/solid-bronze-arched-thumb-latch-mortise-entry-set",
+    "line": "A solid bronze thumb-latch entry on a mortise lock.",
+    "why": "Ashley Norton's arched thumb-latch entry set is solid bronze, with a thumb latch outside and a knob or lever inside, on a mortise lock. The retailer says it was made for vintage and non-drilled doors.",
+    "facts": [
+      "The exterior backplate is 18 1/8 inches high and 3 inches wide.",
+      "The mortise lock has egress: turning the inside knob or lever also unlocks the deadbolt.",
+      "Inside, buyers choose Chester or Churchill levers or a Newport knob at the same price."
+    ],
+    "form": "A long arched grip plate with a thumb latch, over a mortise lock.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/solid-bronze-arched-thumb-latch-mortise-entry-set",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/ProductPDFs/byitem/ashley_norton/an-mortise-entry-gripset-sgl-lgl_10.pdf",
+        "label": "Ashley Norton installation instructions (via House of Antique Hardware)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.ashleynorton.com/product-details/mortise-entrysets-spsgg-escutcheon",
+        "label": "Ashley Norton SPSGG escutcheon page (links SPSGL)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/warranty-policy",
+        "label": "House of Antique Hardware warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-10-18",
+    "priceNote": "Same price with Chester or Churchill levers or the Newport knob inside.",
+    "warrantyReason": "House of Antique Hardware replaces items that prove defective within 2 years of purchase, for residential use.",
+    "flag": "Sold out at the retailer",
+    "worthKnowing": "House of Antique Hardware shows it as sold out, and its warranty is 2 years.",
+    "affiliate": "none"
+  },
+  {
+    "id": "D178",
+    "name": "Black Carbon Steel Frying Pan, 11 5/8\"",
+    "maker": "Matfer Bourgeat",
+    "retailer": "Matfer Bourgeat USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Uncoated black carbon steel, 3 mm, with a welded steel handle",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "11 5/8 in. size (SKU 062005); 3 mm thick",
+    "price": "$113.00",
+    "availability": "in-production",
+    "availabilityNote": "The product page said \"Available in stock\" for the 11 5/8-inch size, and the store data listed it as available.",
+    "warranty": "Limited lifetime warranty on Black Steel Cookware",
+    "warrantyStatus": "pass",
+    "productUrl": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan?variant=52008691564865",
+    "line": "A 3 mm French steel pan with a welded handle and no rivets.",
+    "why": "Matfer Bourgeat makes this fry pan from a single 3 mm plate of uncoated black carbon steel. The handle is welded on, so there are no rivets inside the pan.",
+    "facts": [
+      "The handle is welded to the pan body, so there are no rivets inside the pan.",
+      "Made from one 3 mm plate of black carbon steel with no PTFE, PFOA or other chemical coating.",
+      "Sold in nine sizes from 8 1/2 to 17 7/8 inches; the 11 5/8-inch size is SKU 062005.",
+      "Matfer says not to cook acidic ingredients such as lemon juice, vinegar or tomato sauce in it."
+    ],
+    "form": "A single-plate steel fry pan with an angled, welded handle.",
+    "sources": [
+      {
+        "url": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan?variant=52008691564865",
+        "label": "Matfer Bourgeat USA product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://matferbourgeatusa.com/products/matfer-bourgeat-black-carbon-steel-frying-pan.js",
+        "label": "Matfer Bourgeat USA product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://matferbourgeatusa.com/pages/warranty",
+        "label": "Matfer Bourgeat USA warranty terms",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "priceNote": "The maker lists an MSRP of $129.00 for this size.",
+    "madeIn": "France",
+    "warrantyReason": "Matfer Bourgeat USA's warranty page lists Black Steel Cookware under its limited lifetime warranty. It covers faulty construction or materials; the customer pays return freight."
+  },
+  {
+    "id": "D179",
+    "name": "12\" Seasoned Carbon Steel Skillet",
+    "maker": "Lodge",
+    "retailer": "Lodge Cast Iron",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Carbon steel, seasoned with vegetable oil",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "12 in. size (CRS12); 4.15 lb",
+    "price": "$44.90",
+    "availability": "in-production",
+    "availabilityNote": "The 12-inch CRS12 was available to order on the maker's US store.",
+    "warranty": "Lodge Made Right limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.lodgecastiron.com/products/carbon-steel-skillet?variant=51685748998516",
+    "line": "Lodge's 12-inch carbon-steel skillet, made in the USA.",
+    "why": "Lodge's 12-inch carbon-steel skillet comes seasoned with vegetable oil and weighs 4.15 pounds. It is made in the USA and covered by the same lifetime warranty as Lodge cast iron.",
+    "facts": [
+      "The 12-inch CRS12 weighs 4.15 pounds.",
+      "Lodge seasons it with 100% natural vegetable oil before it ships.",
+      "Lodge's lifetime warranty covers its seasoned carbon steel against cracking or warping in normal household use."
+    ],
+    "form": "A round, seasoned steel skillet with a long straight handle.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/carbon-steel-skillet?variant=51685748998516",
+        "label": "Lodge product listing, 12-inch size",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/carbon-steel-skillet.js",
+        "label": "Lodge product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/pages/lodge-promise",
+        "label": "Lodge Made Right warranty terms",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "USA",
+    "priceNote": "Sale price for CRS12. Lodge lists the regular price as $49.95.",
+    "madeIn": "USA",
+    "warrantyReason": "Lodge's warranty page names Seasoned Carbon Steel and says it will replace carbon steel that cracks or warps in normal household use. Rust, pitting and flaking seasoning are not covered."
+  },
+  {
+    "id": "D180",
+    "name": "12\" Seasoned Carbon Steel Frying Pan",
+    "maker": "Made In",
+    "retailer": "Made In",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Carbon steel, 2 mm, pre-seasoned",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "12.5 in. total diameter; 9.25 in. cooking surface; 21.5 in. long; 2.25 in. deep; 2 mm thick; 4.31 lb",
+    "price": "$129",
+    "availability": "in-production",
+    "availabilityNote": "The 12-inch pan was offered with an Add to Cart button on the maker's store.",
+    "warranty": "Lifetime warranty on carbon steel",
+    "warrantyStatus": "pass",
+    "productUrl": "https://madeincookware.com/products/carbon-steel-frying-pan/12-inch",
+    "line": "A 2 mm Swedish-made steel pan, seasoned before it ships.",
+    "why": "Made In stamps this 12-inch pan from 2 mm carbon steel in Sweden. It ships with its first two seasonings, done with shea nut oil and coconut oil.",
+    "facts": [
+      "Pre-seasoned with a mix of shea nut oil and coconut oil; the maker says it has done the first two seasonings.",
+      "The 12.5-inch pan has a 9.25-inch cooking surface and measures 21.5 inches with the handle.",
+      "Made In lists it as heat-safe to 1200°F (650°C)."
+    ],
+    "form": "A sloped-wall steel frying pan with a long handle.",
+    "sources": [
+      {
+        "url": "https://madeincookware.com/products/carbon-steel-frying-pan/12-inch",
+        "label": "Made In product listing, 12-inch size",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://madeincookware.com/pages/warranty",
+        "label": "Made In warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "madeIn": "Sweden",
+    "warrantyReason": "Made In's warranty page says its carbon steel has a lifetime warranty covering defects that affect use or longevity. Changes in appearance and rust are not covered."
+  },
+  {
+    "id": "D181",
+    "name": "Saute Pan n.25",
+    "maker": "Darto",
+    "retailer": "Darto International",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "One-piece carbon steel, 3 mm, coated with linseed oil",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "25 cm (9.8 in) outside diameter; 21 cm (8.2 in) flat cooking area; 46.5 cm (18.31 in) long; 4 cm (1.5 in) high; 3 mm thick; 1.85 kg (4.08 lb)",
+    "price": "$72.00",
+    "availability": "in-production",
+    "availabilityNote": "Darto International's store showed the n.25 with an Add to Cart button. The maker states it has no return or exchange policy.",
+    "productUrl": "https://www.dartointernational.com/product/Sautepan-n25/3",
+    "line": "A 25 cm pan pressed, handle and all, from one 3 mm steel sheet.",
+    "why": "Darto presses the n.25 from a single 3 mm sheet of carbon steel, with no welds or rivets. The pan weighs 1.85 kg and has a 21 cm flat cooking area.",
+    "facts": [
+      "Pressed from one 3 mm sheet of carbon steel with no welds or rivets.",
+      "It weighs 1.85 kg (4.08 lb) and measures 46.5 cm (18.31 in) with the handle.",
+      "Ships coated with linen (linseed) oil rather than pre-seasoned; it turns from grey to dark grey or black once seasoned.",
+      "Darto is a small company from Buenos Aires that makes its pans in Argentina."
+    ],
+    "form": "A one-piece pressed steel pan with an integral handle.",
+    "sources": [
+      {
+        "url": "https://www.dartointernational.com/product/Sautepan-n25/3",
+        "label": "Darto International product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.dartointernational.com/",
+        "label": "Darto International home page: where the pans are made",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Buenos Aires, Argentina",
+    "priceNote": "Sale price. The maker lists the regular price as $80.00.",
+    "madeIn": "Argentina"
+  },
+  {
+    "id": "D182",
+    "name": "M'STEEL Black Carbon Steel Round Frying Pan, 11 In",
+    "maker": "Mauviel 1830",
+    "retailer": "Mauviel USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Black carbon steel, 2 to 2.5 mm, with an iron handle and 18/10 stainless rivets",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "Carbon steel",
+    "dimensions": "11 in. diameter; 8.4 in. inside base; 1.8 in. high; 20 in. long with handle; 3.3 lb; 2.4 qt",
+    "price": "$120.00",
+    "availability": "in-production",
+    "availabilityNote": "Mauviel's store data listed the 11-inch size (SKU 365128) as available. The rendered page also showed an \"Unavailable\" label; see notes.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle?variant=53897874473332",
+    "line": "An 11-inch French steel pan with an iron handle, shipped in beeswax.",
+    "why": "Mauviel's 11-inch M'STEEL pan is black carbon steel 2 to 2.5 mm thick, with an uncoated iron handle. It ships in a beeswax coating that is washed off before seasoning.",
+    "facts": [
+      "The iron handle is fixed with 18/10 stainless-steel rivets.",
+      "Ships with a food-safe beeswax coating that is washed off with very hot water before first use.",
+      "The 11-inch size weighs 3.3 pounds, holds 2.4 quarts and has an 8.4-inch inside base.",
+      "Mauviel lists it as oven-safe to 680°F."
+    ],
+    "form": "A straight-sided steel frying pan with a riveted iron handle.",
+    "sources": [
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle?variant=53897874473332",
+        "label": "Mauviel USA product listing, 11-inch size",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle",
+        "label": "Mauviel USA product listing: specifications by size",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-msteel-black-carbon-steel-round-frying-pan-with-iron-handle.js",
+        "label": "Mauviel USA product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/pages/warranty-policy",
+        "label": "Mauviel limited lifetime warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "madeIn": "France",
+    "warrantyReason": "Mauviel's warranty page offers a limited lifetime warranty covering defects in material, construction or workmanship, with repair or replacement."
+  },
+  {
+    "id": "D183",
+    "name": "Classic 8\" Chef's Knife",
+    "maker": "WÜSTHOF",
+    "retailer": "WÜSTHOF",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Forged stainless steel, 58 HRC",
+    "materialFamily": "other",
+    "materialBadge": "Forged stainless steel",
+    "dimensions": "8.0 in. blade, 1.9 in. wide; 4.5 in. handle",
+    "price": "$170.00",
+    "availability": "in-production",
+    "availabilityNote": "The black-handled version was available to order on the maker's US store.",
+    "warranty": "Limited lifetime warranty against manufacturer defects",
+    "warrantyStatus": "pass",
+    "productUrl": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120?variant=42567823392919",
+    "line": "WÜSTHOF's forged 8-inch chef's knife from Solingen.",
+    "why": "WÜSTHOF forges the Classic 8-inch chef's knife in Solingen, Germany, and hardens it to 58 HRC. The blade is 1.9 inches wide.",
+    "facts": [
+      "The 8.0-inch blade is 1.9 inches wide and hardened to 58 HRC.",
+      "The handle is 4.5 inches long.",
+      "The number etched on the blade gives the year it was made: add \"20\" in front of it."
+    ],
+    "form": "A forged Western chef's knife with a bolster and a curved edge.",
+    "sources": [
+      {
+        "url": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120?variant=42567823392919",
+        "label": "WÜSTHOF product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120.js",
+        "label": "WÜSTHOF product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://wusthof.com/pages/warranty",
+        "label": "WÜSTHOF warranty page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Solingen, Germany",
+    "solidReason": "Forged stainless-steel blade hardened to 58 HRC.",
+    "priceNote": "Price for the black handle (SKU 1040100120). Some coloured-handle versions show other prices.",
+    "madeIn": "Solingen, Germany"
+  },
+  {
+    "id": "D184",
+    "name": "G-Fusion 9\" Chef",
+    "maker": "New West KnifeWorks",
+    "retailer": "New West KnifeWorks",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "CPM S35VN stainless steel blade with a G10 handle",
+    "materialFamily": "other",
+    "materialBadge": "CPM S35VN steel and G10",
+    "dimensions": "8.625 in. blade, 2 in. high; 14.75 in. overall; 0.095 in. spine; 7.5 oz",
+    "price": "$460.00",
+    "availability": "in-production",
+    "availabilityNote": "The default Huckleberry handle was listed on backorder, shipping in 4 to 6 weeks. The store data showed 10 of 11 handle options orderable.",
+    "warranty": "Lifetime guarantee for home use and free lifetime sharpening",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife",
+    "line": "A 9-inch chef's knife in CPM S35VN steel, made in the USA.",
+    "why": "New West KnifeWorks makes the 9-inch G-Fusion chef in the USA from CPM S35VN steel, hardened to 58-60 HRC. It sharpens its knives free for life.",
+    "facts": [
+      "The blade is CPM S35VN steel, hardened to 58-60 HRC.",
+      "It weighs 7.5 oz and measures 14.75 inches overall, with an 8.625-inch blade.",
+      "The maker sharpens its knives free for life, by drop-off at its stores or by mail to its factory in Victor, Idaho."
+    ],
+    "form": "A long, thin-ground Western chef's knife.",
+    "sources": [
+      {
+        "url": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife",
+        "label": "New West KnifeWorks product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.newwestknifeworks.com/products/g-fusion-9-chef-knife.js",
+        "label": "New West KnifeWorks product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.newwestknifeworks.com/pages/lifetime-guarantee-returns",
+        "label": "New West KnifeWorks lifetime guarantee and sharpening",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Victor, Idaho, USA",
+    "solidReason": "CPM S35VN particle-metallurgy steel blade with a G10 fiberglass-epoxy handle.",
+    "priceNote": "G10 handle colours. The store data lists the Ironwood handle at $510.00.",
+    "madeIn": "USA",
+    "warrantyReason": "New West KnifeWorks replaces a knife free if a home user is unhappy with its performance, replaces abuse damage at half price, and sharpens its knives free for life.",
+    "warrantyBadge": "Lifetime guarantee & sharpening"
+  },
+  {
+    "id": "D185",
+    "name": "8.5\" Chef Knife - Black Burlap Micarta, Carbon Pommel",
+    "maker": "Town Cutler",
+    "retailer": "Town Cutler",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "52100 carbon steel blade with a burlap Micarta handle and stainless steel bolster and pommel",
+    "materialFamily": "carbon-steel",
+    "materialBadge": "52100 carbon steel",
+    "dimensions": "8.5 in. blade, 2 in. high at the heel; 13 in. overall; 0.100 in. spine; 8.2 oz",
+    "price": "$305.50",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock on the maker's store.",
+    "warranty": "Free lifetime sharpening",
+    "warrantyStatus": "pass",
+    "productUrl": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel",
+    "line": "An 8.5-inch chef's knife in 52100 carbon steel, at 62 HRC.",
+    "why": "Town Cutler makes this 8.5-inch chef's knife in the USA from 52100 carbon steel, hardened to 62 on the Rockwell scale. The blade will take on a patina with use.",
+    "facts": [
+      "The blade is 52100 carbon steel with a stonewash finish, hardened to Rockwell 62.",
+      "It weighs 8.2 oz, with a 0.100-inch spine and a 50:50 bevel grind.",
+      "The burlap Micarta handle has a welded stainless-steel bolster and pommel."
+    ],
+    "form": "A full-tang Western chef's knife with a bolster and pommel.",
+    "sources": [
+      {
+        "url": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel",
+        "label": "Town Cutler product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://towncutler.com/products/8-5-chef-knife-carbon-pommel.js",
+        "label": "Town Cutler product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://towncutler.com/pages/knife-sharpening-services",
+        "label": "Town Cutler free lifetime sharpening",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "USA",
+    "priceNote": "Sale price. The maker lists the regular price as $470.00.",
+    "madeIn": "USA",
+    "warrantyReason": "Town Cutler's sharpening page says its knives receive free lifetime sharpening. The service is mail-in only after the company's early-2026 move; contact the maker first.",
+    "warrantyBadge": "Lifetime sharpening"
+  },
+  {
+    "id": "D186",
+    "name": "Meridian Elite Chef's Knife - 8\"",
+    "maker": "Messermeister",
+    "retailer": "Messermeister",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hand-forged Thyssen-Krupp 1.4116 steel with a triple-riveted POM handle",
+    "materialFamily": "other",
+    "materialBadge": "Forged German steel",
+    "dimensions": "Blade 8.03 in. (204 mm) long, 1.93 in. (49 mm) wide, 3.0 mm at the spine; handle 5.47 in. (139 mm) including bolster",
+    "price": "$169.95",
+    "availability": "in-production",
+    "availabilityNote": "Available to order on the maker's US store (SKU E/3686-8).",
+    "productUrl": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1",
+    "line": "A hand-forged 8-inch chef's knife from Solingen with a 15° edge.",
+    "why": "Messermeister hand-forges the Meridian Elite 8-inch chef's knife in Solingen from Thyssen-Krupp 1.4116 steel. It has a 15-degree edge and a full-tang, triple-riveted handle.",
+    "facts": [
+      "The blade steel is Thyssen-Krupp 1.4116, hardened to 58 HRC.",
+      "Ground with a 15º edge angle and a flat grind, hand finished in three stages.",
+      "The blade is 3.0 mm thick at the spine and 49 mm wide."
+    ],
+    "form": "A forged Western chef's knife with a full tang and riveted handle.",
+    "sources": [
+      {
+        "url": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1",
+        "label": "Messermeister product listing",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.messermeister.com/products/meridian-elite-chefs-knife-8-1.js",
+        "label": "Messermeister product data and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.messermeister.com/pages/product-warranty",
+        "label": "Messermeister product warranty page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "solidReason": "Hand-forged Thyssen-Krupp 1.4116 steel blade with a full tang and triple-riveted polyoxymethylene (POM) handle.",
+    "madeIn": "Solingen, Germany"
+  },
+  {
+    "id": "D187",
+    "name": "Professional End Grain Maple Board, 12 × 12",
+    "maker": "J.K. Adams",
+    "retailer": "J.K. Adams",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Maple end grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Maple end grain",
+    "dimensions": "12 × 12 × 2 in.",
+    "price": "$155.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed for sale with an add-to-cart button; the store's product data shows it available.",
+    "warranty": "Lifetime warranty: J.K. Adams replaces a damaged item or one with a manufacturer's defect",
+    "warrantyStatus": "pass",
+    "productUrl": "https://www.jkadams.com/products/professional-end-grain-maple-board-12x12",
+    "line": "A square, 2-inch-thick end-grain maple board from Vermont.",
+    "why": "J.K. Adams makes this 12-inch-square end-grain maple board in Dorset, Vermont. It is 2 inches thick and comes with a lifetime warranty.",
+    "facts": [
+      "The 12 × 12-inch board weighs 8.5 pounds, according to J.K. Adams.",
+      "J.K. Adams finishes it in its own mineral oil and beeswax.",
+      "The maker says it makes all of its products in Dorset, Vermont, from North American hardwoods."
+    ],
+    "form": "A square end-grain block with the wood fibers facing up.",
+    "sources": [
+      {
+        "url": "https://www.jkadams.com/products/professional-end-grain-maple-board-12x12",
+        "label": "J.K. Adams product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.jkadams.com/products/professional-end-grain-maple-board-12x12.js",
+        "label": "J.K. Adams price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.jkadams.com/pages/lifetime-warranty",
+        "label": "J.K. Adams lifetime warranty",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.jkadams.com/pages/about",
+        "label": "J.K. Adams about page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Dorset, Vermont",
+    "madeIn": "USA Made"
+  },
+  {
+    "id": "D188",
+    "name": "Cherry End Grain Cutting Board",
+    "maker": "The Boardsmith",
+    "retailer": "The Boardsmith",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Cherry end grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Cherry end grain",
+    "dimensions": "12 × 18 × 2 in. (Butcher size); also 16 × 22 × 2 in. and 18 × 24 × 2 in.",
+    "price": "$230",
+    "availability": "made-to-order",
+    "availabilityNote": "The maker says all boards are made to order and take 3–4 weeks to make.",
+    "warranty": "60-day warranty against defects in material and workmanship",
+    "warrantyStatus": "partial",
+    "productUrl": "https://theboardsmith.com/products/cherry-end-grain-cutting-board",
+    "line": "A made-to-order cherry end-grain block, 2 inches thick.",
+    "why": "The Boardsmith makes this 2-inch-thick cherry end-grain board to order in three sizes. The maker says cherry is the softest wood it uses.",
+    "facts": [
+      "The Boardsmith sources its lumber from a family sawmill in Pennsylvania.",
+      "The 12 × 18-inch size weighs 8–9 pounds and the 18 × 24-inch size weighs 22–23 pounds.",
+      "The maker joins the wood with a waterproof adhesive that is FDA-approved for indirect food contact.",
+      "Each board is finished by hand with food-safe oil and the maker's Board Butter."
+    ],
+    "form": "A thick end-grain block, offered with optional finger grooves and juice grooves.",
+    "sources": [
+      {
+        "url": "https://theboardsmith.com/products/cherry-end-grain-cutting-board",
+        "label": "The Boardsmith product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://theboardsmith.com/products/cherry-end-grain-cutting-board.js",
+        "label": "The Boardsmith price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://theboardsmith.com/pages/shipping-returns",
+        "label": "The Boardsmith shipping and returns (warranty terms)",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://theboardsmith.com/pages/frequently-asked-questions",
+        "label": "The Boardsmith FAQ",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://theboardsmith.com/pages/about-us",
+        "label": "The Boardsmith about page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Frisco, Texas",
+    "priceNote": "Price for the 12 × 18 × 2-inch Butcher size without finger grooves or a juice groove. The larger sizes are listed at $340 and $420."
+  },
+  {
+    "id": "D189",
+    "name": "Traditional Cutting Board (L) 106",
+    "maker": "Teakhaus",
+    "retailer": "Teakhaus",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Teak edge grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Teak edge grain",
+    "dimensions": "20 × 15 × 1.5 in.",
+    "price": "$135.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock on the maker's site.",
+    "warranty": "1-year warranty against defects, with a free replacement for eligible products",
+    "warrantyStatus": "partial",
+    "productUrl": "https://teakhaus.com/products/traditional-cutting-board-m-106",
+    "line": "A reversible 20 × 15-inch edge-grain teak board with hand grips.",
+    "why": "Teakhaus's model 106 is a 20 × 15-inch edge-grain teak board, 1.5 inches thick. It is reversible and has hand grips.",
+    "facts": [
+      "Teakhaus lists the board at 12 pounds.",
+      "The teak comes from FSC-certified forests, according to the maker.",
+      "It arrives pre-oiled; Teakhaus advises applying mineral oil 2–3 times a month."
+    ],
+    "form": "A flat, reversible rectangle with grips cut into the ends.",
+    "sources": [
+      {
+        "url": "https://teakhaus.com/products/traditional-cutting-board-m-106",
+        "label": "Teakhaus product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://teakhaus.com/products/traditional-cutting-board-m-106.js",
+        "label": "Teakhaus price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://teakhaus.com/pages/warranty-policy",
+        "label": "Teakhaus 1-year warranty policy",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11"
+  },
+  {
+    "id": "D190",
+    "name": "Long Grain Maple Cutting Board, 12 x 18",
+    "maker": "Brooklyn Butcher Blocks",
+    "retailer": "Brooklyn Butcher Blocks",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hard maple, long grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Hard maple long grain",
+    "dimensions": "12 × 18 × 1.25 in.",
+    "price": "$135.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock; the maker says cutting boards generally ship within 1–3 weeks.",
+    "warranty": "90-day full refund; free repairs and exchanges within 2 years; paid repairs after that",
+    "warrantyStatus": "partial",
+    "productUrl": "https://www.brooklynbutcherblocks.com/products/copy-of-12x18x1-5-long-grain-cutting-board-1",
+    "line": "A 1¼-inch long-grain maple board from a Brooklyn workshop.",
+    "why": "Brooklyn Butcher Blocks makes this 12 × 18-inch hard maple board in long-grain construction, 1.25 inches thick. Boards under two years old are repaired for free.",
+    "facts": [
+      "The maker describes it as long-grain construction, which shows the length of the maple fibers.",
+      "Boards bought for US delivery can be returned for a full refund within 90 days.",
+      "The maker says every material it uses is sourced in the USA."
+    ],
+    "form": "A plain rectangular long-grain board.",
+    "sources": [
+      {
+        "url": "https://www.brooklynbutcherblocks.com/products/copy-of-12x18x1-5-long-grain-cutting-board-1",
+        "label": "Brooklyn Butcher Blocks product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.brooklynbutcherblocks.com/products/copy-of-12x18x1-5-long-grain-cutting-board-1.js",
+        "label": "Brooklyn Butcher Blocks price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.brooklynbutcherblocks.com/policies/refund-policy",
+        "label": "Brooklyn Butcher Blocks refund, repair and warranty policy",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://www.brooklynbutcherblocks.com/pages/about-us-1",
+        "label": "Brooklyn Butcher Blocks about page",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Brooklyn, New York",
+    "warrantyReason": "Free repairs end at 2 years. Repairs after that are offered for a fee."
+  },
+  {
+    "id": "D191",
+    "name": "6 1/2 Inch Traditional Brass Doctor's Door Knocker",
+    "maker": "Copper Mountain Hardware",
+    "retailer": "Copper Mountain Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "6 1/2 in. tall × 2 in. wide; 2 3/4 in. projection; 4 in. center-to-center mounting",
+    "price": "$123.20",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock; the maker says it ships from Michigan in 1–2 business days. A lacquered brass version is a custom order.",
+    "warranty": "5-year warranty on hardware against manufacturing and mechanical defects, and 5 years on finishes",
+    "warrantyStatus": "partial",
+    "productUrl": "https://coppermountainhardware.com/products/6-1-2-inch-4-inch-c-c-solid-brass-traditional-doctors-door-knocker-polished-brass-finish",
+    "line": "A narrow solid-brass doctor's knocker, 2 inches wide.",
+    "why": "Copper Mountain Hardware's doctor's knocker is solid brass, 6 1/2 inches tall and 2 inches wide. It mounts on 4-inch centers.",
+    "facts": [
+      "It projects 2 3/4 inches from the door.",
+      "It is installed from inside the house by drilling through the door.",
+      "The polished brass finish is unlacquered and darkens over time."
+    ],
+    "form": "A slim vertical knocker in the British doctor's-door pattern.",
+    "sources": [
+      {
+        "url": "https://coppermountainhardware.com/products/6-1-2-inch-4-inch-c-c-solid-brass-traditional-doctors-door-knocker-polished-brass-finish",
+        "label": "Copper Mountain Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://coppermountainhardware.com/products/6-1-2-inch-4-inch-c-c-solid-brass-traditional-doctors-door-knocker-polished-brass-finish.js",
+        "label": "Copper Mountain Hardware price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://coppermountainhardware.com/pages/warranty",
+        "label": "Copper Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Michigan",
+    "priceNote": "Sale price shown for the polished brass, antique brass and black bronze finishes; the regular price shown is $140.00."
+  },
+  {
+    "id": "D192",
+    "name": "Wrought Iron Door Knocker with Long Back Plate",
+    "maker": "Paso Robles Ironworks",
+    "retailer": "Paso Robles Ironworks",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Wrought iron; solid forged iron ring",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "Back plate 2 in. wide × 6.5 in. high × 1/4 in. thick; 4 in. ring; 1 3/4 in. total projection",
+    "price": "from $88.00",
+    "availability": "in-production",
+    "availabilityNote": "Listed for order; the maker says door hardware typically ships within 1–7 business days via UPS.",
+    "productUrl": "https://ironhardware.com/products/wrought-iron-door-knocker-old-world-style",
+    "line": "A hand-hammered iron back plate with a ring forged from 1/2-inch bar.",
+    "why": "Paso Robles Ironworks makes this knocker with a hand-hammered rectangular back plate and a solid forged iron ring. The company was founded by a blacksmith in 1997.",
+    "facts": [
+      "The ring is solid forged iron made from 1/2-inch bar.",
+      "The back plate is 1/4 inch thick and is offered with or without hammered detail.",
+      "The maker says its manufacturing remains in Paso Robles and Laguna Hills, California."
+    ],
+    "form": "A ring knocker hung from a tall, narrow iron plate.",
+    "sources": [
+      {
+        "url": "https://ironhardware.com/products/wrought-iron-door-knocker-old-world-style",
+        "label": "Paso Robles Ironworks product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://ironhardware.com/products/wrought-iron-door-knocker-old-world-style.js",
+        "label": "Paso Robles Ironworks price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://ironhardware.com/pages/about-paso-robles-ironworks",
+        "label": "About Paso Robles Ironworks",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Paso Robles, California",
+    "priceNote": "$88.00 in Antique Black; the Antique Gold, Aged Silver, Iron Oxide and Heritage Silver finishes are $101.20.",
+    "madeIn": "California (Paso Robles + Laguna Hills)"
+  },
+  {
+    "id": "D193",
+    "name": "7 1/2 Inch Pineapple Brass Door Knocker",
+    "maker": "Copper Mountain Hardware",
+    "retailer": "Copper Mountain Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "7 1/2 in. tall × 4 in. wide; 4 3/8 in. center-to-center mounting",
+    "price": "$140.80",
+    "availability": "in-production",
+    "availabilityNote": "Listed in stock; the maker says it ships from Michigan in 1–2 business days.",
+    "warranty": "5-year warranty on hardware against manufacturing and mechanical defects, and 5 years on finishes",
+    "warrantyStatus": "partial",
+    "productUrl": "https://coppermountainhardware.com/products/7-1-2-inch-4-3-8-inch-c-c-solid-brass-pineapple-door-knocker-polished-brass-finish",
+    "line": "A solid-brass pineapple knocker on 4 3/8-inch centers.",
+    "why": "Copper Mountain Hardware casts this pineapple knocker in solid brass. It is 7 1/2 inches tall and 4 inches wide.",
+    "facts": [
+      "The mounting holes are 4 3/8 inches apart, center to center.",
+      "It comes in polished brass, antique brass and black bronze at one price.",
+      "Mounting hardware is included."
+    ],
+    "form": "A pineapple-shaped knocker, a traditional sign of welcome.",
+    "sources": [
+      {
+        "url": "https://coppermountainhardware.com/products/7-1-2-inch-4-3-8-inch-c-c-solid-brass-pineapple-door-knocker-polished-brass-finish",
+        "label": "Copper Mountain Hardware product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://coppermountainhardware.com/products/7-1-2-inch-4-3-8-inch-c-c-solid-brass-pineapple-door-knocker-polished-brass-finish.js",
+        "label": "Copper Mountain Hardware price and availability data",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://coppermountainhardware.com/pages/warranty",
+        "label": "Copper Mountain Hardware warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Michigan",
+    "priceNote": "Sale price shown for the polished brass, antique brass and black bronze finishes; the regular price shown is $160.00."
+  },
+  {
+    "id": "D194",
+    "name": "5.5\" Sauce",
+    "maker": "Duparquet",
+    "retailer": "Duparquet",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "1.7 mm copper, tin-lined by hand, cast-iron handle",
+    "materialFamily": "copper",
+    "materialBadge": "1.7 mm tinned copper",
+    "dimensions": "5.5 in. diameter (including lip) × 3 in. tall; 1 qt",
+    "price": "from $340.00",
+    "availability": "in-production",
+    "availabilityNote": "The tin-lined version is listed for direct order on the maker's site.",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://duparquet.com/products/55-sauce",
+    "line": "A 1-quart tinned copper saucepan with a pouring lip.",
+    "why": "Duparquet's 5.5-inch \"Townsman\" saucepan holds 1 quart and has a pouring lip. It is tin-lined by hand and covered by a lifetime warranty.",
+    "facts": [
+      "The copper is 1.7 mm thick and the pan weighs 2.3 pounds.",
+      "Duparquet calls it the \"Townsman\" sauce and designed it with Chef Matthew Jennings.",
+      "A pouring lip is formed into the rim."
+    ],
+    "form": "A small straight-sided saucepan with a pouring lip.",
+    "sources": [
+      {
+        "url": "https://duparquet.com/products/55-sauce",
+        "label": "Duparquet product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://duparquet.com/products/55-sauce?format=json",
+        "label": "Duparquet price and stock data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "USA",
+    "tinned": true,
+    "priceNote": "$340.00 is the tin-lined version.",
+    "madeIn": "Hand-made in America"
+  },
+  {
+    "id": "D195",
+    "name": "M'Tradition Hammered Copper & Tin Inside Sauce Pan With Brass Handle",
+    "maker": "Mauviel 1830",
+    "retailer": "Mauviel USA",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hammered copper with a tinned interior and brass handle",
+    "materialFamily": "copper",
+    "materialBadge": "Tin-lined hammered copper",
+    "dimensions": "1.9 qt: 6.3 in. diameter × 3.5 in. high",
+    "price": "$395.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker's product data lists the 1.9-quart size as available at $395.00.",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-sauce-pan-with-brass-handle?variant=53934036451700",
+    "line": "A hand-made, hammered copper saucepan lined with tin.",
+    "why": "Mauviel's M'Tradition saucepan is hand-made from hammered, polished copper with a tin lining and a brass handle. The 1.9-quart size measures 6.3 inches across.",
+    "facts": [
+      "The 1.9-quart pan measures 6.3 inches across and 3.5 inches high.",
+      "Mauviel's warranty excludes retinning, which it treats as normal maintenance for tin-lined pans.",
+      "The exterior is both polished and hammered."
+    ],
+    "form": "A straight-sided saucepan with a long brass handle.",
+    "sources": [
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-sauce-pan-with-brass-handle?variant=53934036451700",
+        "label": "Mauviel USA product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/products/mauviel-mtradition-hammered-copper-tin-inside-sauce-pan-with-brass-handle.js",
+        "label": "Mauviel sizes, prices and availability",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://mauviel-usa.com/pages/warranty-policy",
+        "label": "Mauviel limited lifetime warranty",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "France",
+    "tinned": true,
+    "priceNote": "Price for the 1.9-quart size. Sizes from 0.9 to 5.9 quarts are listed; the 1.9- and 5.9-quart sizes showed as available.",
+    "madeIn": "Made in France"
+  },
+  {
+    "id": "D196",
+    "name": "Historia Saucepan - 3.2qt",
+    "maker": "Ruffoni",
+    "retailer": "Ruffoni",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Hand-hammered solid copper, tin-lined by hand, cast solid-brass handle",
+    "materialFamily": "copper",
+    "materialBadge": "Tin-lined hammered copper",
+    "dimensions": "7.25 in. diameter × 4.75 in. high; 3.2 qt; lid included",
+    "price": "$550",
+    "availability": "in-production",
+    "availabilityNote": "Listed for sale on Ruffoni's US site; the store's product data shows it available.",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "productUrl": "https://us.ruffoni.net/products/saucepan-3-2qt",
+    "line": "A 3.2-quart hammered copper saucepan, tin-lined over fire.",
+    "why": "Ruffoni's Historia saucepan is hand-hammered solid copper, tin-lined by hand over a fire. It holds 3.2 quarts and comes with a lid.",
+    "facts": [
+      "The tin lining is applied by hand over a fire.",
+      "The riveted stick handle is cast in solid brass, and the lid knob is shaped as acorns and leaves.",
+      "Ruffoni recommends it for gas and says it does not work on induction."
+    ],
+    "form": "A deep, lidded saucepan with a long riveted handle.",
+    "sources": [
+      {
+        "url": "https://us.ruffoni.net/products/saucepan-3-2qt",
+        "label": "Ruffoni product page",
+        "checkedAt": "2026-12-11"
+      },
+      {
+        "url": "https://us.ruffoni.net/products/saucepan-3-2qt.js",
+        "label": "Ruffoni price and availability data",
+        "checkedAt": "2026-12-11"
+      }
+    ],
+    "checkedAt": "2026-12-11",
+    "addedAt": "2026-12-11",
+    "makerBase": "Italy",
+    "tinned": true,
+    "madeIn": "Made in Italy"
   }
 ]

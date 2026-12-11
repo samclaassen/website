@@ -287,7 +287,7 @@ const smitheyVsLodge: ComparePage = {
     },
   ],
   lists: ["cast-iron-skillets", "cast-iron-made-in-usa"],
-  care: ["cast-iron"],
+  care: ["cast-iron", "restore-rusty-cast-iron"],
   motif: "cast-iron",
   image: "mat-cast-iron-skillet",
   published: "2026-12-11",
@@ -399,8 +399,8 @@ const castIronVsCarbonSteel: ComparePage = {
         "Yes. Carbon steel and cast iron are both iron and both magnetic, so both work on induction hobs. Lift rather than slide them, to spare the glass.",
     },
   ],
-  lists: ["cast-iron-skillets", "kitchen"],
-  care: ["cast-iron"],
+  lists: ["cast-iron-skillets", "carbon-steel-pans"],
+  care: ["cast-iron", "season-carbon-steel-pan", "restore-rusty-cast-iron"],
   examples: ["D085", "D086", "D088", "D089"],
   motif: "carbon-steel",
   image: "mat-iron-pan-bacon",
@@ -493,7 +493,7 @@ const enameledVsBare: ComparePage = {
     },
   ],
   lists: ["dutch-ovens", "kitchen"],
-  care: ["cast-iron", "enameled-cast-iron"],
+  care: ["cast-iron", "enameled-cast-iron", "restore-rusty-cast-iron"],
   examples: ["D119", "D057", "D102", "D103"],
   motif: "enameled-cast-iron",
   image: "mat-dutch-oven-bread",
@@ -556,7 +556,7 @@ const tinVsStainlessCopper: ComparePage = {
       blocks: [
         {
           type: "p",
-          text: "Stainless lasts longer between attention, tin lasts longer in the end. A tin lining wears thin over ten or twenty years of home use, and then it's re-tinned and starts again: a tinned pan can be renewed indefinitely, which is why so many antique copper pans are still cooking. A stainless lining rarely needs anything, but if it's badly damaged or separates from the copper, there's usually no repair. Duparquet, which hand-tins its pans in Massachusetts, also re-tins them.",
+          text: "Stainless lasts longer between attention, tin lasts longer in the end. A tin lining wears thin over ten or twenty years of home use, and then it's re-tinned and starts again: a tinned pan can be renewed indefinitely, which is why so many antique copper pans are still cooking. A stainless lining rarely needs anything, but if it's badly damaged or separates from the copper, there's usually no repair. Duparquet, which tins its pans by hand, points owners to a specialist, East Coast Tinning, when they need it.",
         },
       ],
     },
@@ -583,11 +583,110 @@ const tinVsStainlessCopper: ComparePage = {
         "Stainless-lined. Searing wants high heat, and tin melts at about 450°F. Keep tinned pans for moderate-heat cooking.",
     },
   ],
-  lists: ["kitchen"],
-  care: ["copper"],
+  lists: ["copper-cookware", "kitchen"],
+  care: ["copper", "clean-copper-pans"],
   examples: ["D122", "D121", "D120"],
   motif: "copper",
   image: "hero-copper-pans",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+
+const endGrainVsEdgeGrain: ComparePage = {
+  slug: "end-grain-vs-edge-grain",
+  group: "kitchen",
+  title: "End grain vs. edge grain: which cutting board lasts?",
+  metaTitle: "End grain vs. edge grain cutting boards: which to buy (2026)",
+  shortTitle: "End grain vs. edge grain",
+  kicker: "Compare · Cutting boards",
+  description:
+    "End-grain vs. edge-grain (and long-grain) cutting boards: knives, cut marks, weight, oil, warping and price, with the boards on our list.",
+  question: "End grain or edge grain: which cutting board is better?",
+  answer:
+    "Both last decades in hardwood. End grain, short blocks standing on end, is gentler on knives and hides cuts, because the edge slips between the wood fibres; it's thicker, heavier, more expensive and needs more oil. Edge grain, long strips glued side by side, is lighter, less expensive and easier to keep flat, and shows knife marks sooner. Choose end grain for a board that stays on the counter, edge grain for one you lift and wash every day.",
+  sides: ["End grain", "Edge grain"],
+  rows: [
+    { label: "Built from", values: ["Short blocks set on end, like a chessboard", "Long strips glued side by side"] },
+    { label: "Knife edges", values: ["Gentler: the edge slips between the fibres", "Harder on edges: the knife cuts across the fibres"] },
+    { label: "Cut marks", values: ["Close up and hide", "Show sooner, and sand out"] },
+    { label: "Thickness on our list", values: ["2 to 2¼ in.", "1¼ to 1½ in."] },
+    { label: "Oil", values: ["Drinks more, more often", "Less"] },
+    { label: "Price on our list", values: ["$155.00 to $541.95", "$94.95 to $135.00"] },
+  ],
+  choose: [
+    { side: "end grain", text: "the board lives on the counter, you care about your knives, and you'll oil it regularly" },
+    { side: "edge grain", text: "you lift the board to the sink every day and want it lighter, cheaper and easy to keep flat" },
+  ],
+  sections: [
+    {
+      id: "how",
+      heading: "How they're built",
+      blocks: [
+        {
+          type: "p",
+          text: "Wood is a bundle of long fibres. An edge-grain board is made of long strips glued side by side, so the knife cuts across those fibres. An end-grain board is made of short blocks glued with the fibres standing upright, so the knife slips down between them, the way a butcher's block works. A long-grain board, such as Brooklyn Butcher Blocks' maple, shows the length of the fibres on its face and behaves like edge grain.",
+        },
+      ],
+    },
+    {
+      id: "use",
+      heading: "In use",
+      blocks: [
+        {
+          type: "p",
+          text: "End grain is the kinder surface for a good knife, and cut marks close up rather than scoring the surface. But it's built thick, 2 inches or more on our list, so it's heavy: J.K. Adams' 12-inch-square board weighs 8.5 pounds and John Boos' 20 × 15-inch walnut block 18. Edge grain is lighter for the same size, easier to lift to the sink, and less likely to move with changes in humidity.",
+        },
+      ],
+    },
+    {
+      id: "care",
+      heading: "Care",
+      blocks: [
+        {
+          type: "p",
+          text: "Both want the same routine: wash by hand, dry upright, never soak, and oil when the wood looks dry. End grain drinks more oil, because the open ends of the fibres face up, so it needs oiling more often, especially at first. [How to oil a wooden cutting board](/care/oil-a-cutting-board) has the method.",
+        },
+      ],
+    },
+    {
+      id: "boards",
+      heading: "The boards on our list",
+      blocks: [
+        {
+          type: "p",
+          text: "In end grain: J.K. Adams' maple ($155.00), the only board we've checked with a lifetime warranty; John Boos' walnut ($541.95); and The Boardsmith's cherry ($230, made to order). In edge and long grain: Teakhaus' teak and Brooklyn Butcher Blocks' maple (both $135.00), and John Boos' R-Series maple ($94.95). [Cutting boards to buy for life](/buy-it-for-life/cutting-boards) ranks them.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is end grain worth the extra cost?",
+      answer:
+        "If the board stays on the counter and you care about your knives, yes. If you lift it to the sink every day, a thick edge-grain board is lighter and lasts just as long.",
+    },
+    {
+      question: "Does end grain dull knives less?",
+      answer:
+        "Yes: the edge slips between the wood fibres instead of cutting across them, which is the reason butchers used end-grain blocks.",
+    },
+    {
+      question: "Which warps less?",
+      answer:
+        "Edge grain is generally easier to keep flat. Any board warps if it's soaked or left lying wet on one face; dry it standing up.",
+    },
+    {
+      question: "What is long grain?",
+      answer:
+        "A board whose face shows the length of the wood fibres, like edge grain. It behaves like edge grain: lighter, harder-wearing on knives, easier to keep flat.",
+    },
+  ],
+  lists: ["cutting-boards", "kitchen"],
+  care: ["oil-a-cutting-board", "wood"],
+  examples: ["D187", "D140", "D189", "D190"],
+  motif: "hardwood",
+  image: "about-cutting-board-counter",
   published: "2026-12-11",
   updated: "2026-12-11",
 };
@@ -598,4 +697,5 @@ export const KITCHEN_COMPARISONS: ComparePage[] = [
   castIronVsCarbonSteel,
   enameledVsBare,
   tinVsStainlessCopper,
+  endGrainVsEdgeGrain,
 ];
