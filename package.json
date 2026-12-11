@@ -9,7 +9,8 @@
     "lint": "eslint",
     "indexnow": "node scripts/indexnow.mjs",
     "check:directory": "node scripts/check-directory.mjs",
-    "directory:due": "node scripts/directory-due.mjs"
+    "directory:due": "node scripts/directory-due.mjs",
+    "check:prices": "node scripts/check-prices.mjs"
   },
   "dependencies": {
     "@tailwindcss/postcss": "^4.3.3",

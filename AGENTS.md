@@ -10,6 +10,8 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 ## Directory work
 
-Adding or re-checking pieces, makers, guides or hubs follows `docs/directory.md`. The build fails if
+Read `docs/content-strategy.md` before choosing what to build: ranked lists, comparisons, care how-tos and gift
+guides earn the traffic. Adding or re-checking pieces, makers, guides, lists, comparisons or hubs follows
+`docs/directory.md`. The build fails if
 `npm run check:directory` fails. Plan rows live in `docs/directory-backlog.md`, and each run is logged in
 `docs/directory-changelog.md`.
