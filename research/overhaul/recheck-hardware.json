@@ -1,0 +1,930 @@
+{
+  "slice": "recheck-hardware",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "D025",
+      "name": "Conestoga Sash Pull",
+      "maker": "Horton Brasses",
+      "makerBase": "Connecticut, USA",
+      "retailer": "Horton Brasses",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "2 5/16 in. tall; 2 in. wide; projects 1 1/4 in.",
+      "price": "$10.25–$12.30",
+      "priceNote": "Price depends on the finish.",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock.",
+      "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/conestoga-sash-pull/",
+      "line": "A solid-brass sash lift for a cabinet or window.",
+      "why": "A solid-brass sash pull from Horton Brasses, hand-finished in any of ten finishes, including unlacquered brass that will darken with use.",
+      "facts": [
+        "Horton’s finish menu lists ten hand-finished options, among them unlacquered polished brass.",
+        "Projects 1 1/4 inches from the surface.",
+        "2 5/16 by 2 inches."
+      ],
+      "form": "The sash lift, first made for lifting sash windows.",
+      "sources": [
+        {
+          "url": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/conestoga-sash-pull/",
+          "label": "Horton Brasses product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=conestoga-sash-pull",
+          "label": "Horton Brasses store data (price and stock)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-02"
+    },
+    {
+      "id": "D034",
+      "name": "Eastlake-Style Brass Bail Pull, 2 1/2-Inch Centers",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker identifies the design as Eastlake and recommends it for Victorian interiors.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/cabinet-pulls-eastlake-2-1-2-bail-pull"
+        }
+      ],
+      "material": "Stamped brass back plate with a cast handle",
+      "materialFamily": "brass",
+      "materialBadge": "Stamped brass & cast handle",
+      "dimensions": "Back plate 1 1/2 x 3 1/4 in.; 2 1/2 in. center to center",
+      "price": "$15.59",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock on the maker's product page.",
+      "productUrl": "https://www.houseofantiquehardware.com/cabinet-pulls-eastlake-2-1-2-bail-pull",
+      "line": "Geometric Eastlake pull for drawers drilled on 2 1/2-inch centers.",
+      "why": "This Eastlake bail fits a 2 1/2-inch hole spacing and pairs a geometrically patterned stamped-brass plate with a cast handle.",
+      "facts": [
+        "Its symmetrical Eastlake pattern sits on a back plate 3 1/4 inches wide and 1 1/2 inches high.",
+        "The handle is cast, while the geometric back plate is stamped."
+      ],
+      "form": "A swinging bail on a symmetrical Eastlake back plate.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/cabinet-pulls-eastlake-2-1-2-bail-pull",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D035",
+      "name": "Victorian-Style Crown Brass Bail Pull",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker identifies this open crown design as Victorian-style.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/furniture-hardware-pulls-victorian-3"
+        }
+      ],
+      "material": "Cast solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Cast solid brass",
+      "dimensions": "Back plate 1 7/8 x 3 7/8 in.; 3 in. center to center",
+      "price": "$13.09–$18.49",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock on the maker's product page.",
+      "productUrl": "https://www.houseofantiquehardware.com/furniture-hardware-pulls-victorian-3",
+      "line": "An open crown-pattern casting on 3-inch centers.",
+      "why": "The Crown bail is a solid-brass casting with an open crown pattern, sized for furniture drawers drilled on 3-inch centers.",
+      "facts": [
+        "The openwork crown back plate spans 3 7/8 inches across the drawer front.",
+        "The maker specifies a plate height of 1 7/8 inches for this crown casting."
+      ],
+      "form": "An open crown-pattern plate behind a swinging furniture handle.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/furniture-hardware-pulls-victorian-3",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D036",
+      "name": "Late Victorian Scroll Bail Pull, 3-Inch Centers",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker describes the scroll bail as a late Victorian-style reproduction.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/victorian-hardware-3-bail-pull"
+        }
+      ],
+      "material": "Cast brass with a polished unlacquered finish",
+      "materialFamily": "brass",
+      "materialBadge": "Unlacquered cast brass",
+      "dimensions": "Back plate 1 7/8 x 4 3/8 in.; 3 in. center to center",
+      "price": "$16.89",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock on the maker's product page.",
+      "productUrl": "https://www.houseofantiquehardware.com/victorian-hardware-3-bail-pull",
+      "line": "A cast scroll-pattern back plate that spans 4 3/8 inches.",
+      "why": "This late Victorian-style bail pairs a wide scroll plate with a cast brass handle in a polished, unlacquered finish.",
+      "facts": [
+        "The cast scroll plate extends 4 3/8 inches across a 3-inch mounting span.",
+        "The polished finish of this scroll model is left unlacquered."
+      ],
+      "form": "A swinging cast bail over a broad, ornamental scroll plate.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/victorian-hardware-3-bail-pull",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D039",
+      "name": "3 3/16-Inch Tapered Brass Bin Pull",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "bath",
+        "furniture"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "3 3/16 x 1 3/16 in.; projects 3/4 in.; 3 in. center to center",
+      "price": "$18.99–$21.89",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock on the maker's product page.",
+      "productUrl": "https://www.houseofantiquehardware.com/3-3-16-Tapered-Brass-Bin-Pull",
+      "line": "A tapered bin pull that mounts with slotted wood screws.",
+      "why": "The tapered solid-brass bin pull is 3 3/16 inches wide and projects 3/4 inch from the drawer or cabinet front.",
+      "facts": [
+        "The taper fits a cup with 3-inch screw spacing into a 3 3/16-inch overall width.",
+        "The specified fasteners are No. 6 by 5/8-inch oval-head slotted wood screws."
+      ],
+      "form": "A tapered cup with front-mounted wood screws.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/3-3-16-Tapered-Brass-Bin-Pull",
+          "label": "House of Antique Hardware product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D041",
+      "name": "2 5/8-Inch Small Brass Hook",
+      "maker": "Horton Brasses",
+      "retailer": "Horton Brasses",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "furniture"
+      ],
+      "material": "Brass",
+      "materialFamily": "brass",
+      "materialBadge": "Brass",
+      "dimensions": "2 5/8 in. high x 3/8 in. wide; 0.9 oz",
+      "price": "$16.02",
+      "availability": "in-production",
+      "availabilityNote": "Listed as a stock item and available to order from Horton Brasses.",
+      "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/2-5-8-small-brass-hook/",
+      "line": "A 3/8-inch-wide brass hook supplied with finish-matched fasteners.",
+      "why": "Horton's BH-11 is a 2 5/8-inch brass hook on a narrow 3/8-inch footprint, sold individually with color-matched installation hardware.",
+      "facts": [
+        "Horton lists the BH-11 at 0.9 ounce.",
+        "Lacquering is available by request at additional charge."
+      ],
+      "form": "A narrow, single furniture hook with individually matched mounting hardware.",
+      "sources": [
+        {
+          "url": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/2-5-8-small-brass-hook/",
+          "label": "Horton Brasses product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03"
+    },
+    {
+      "id": "D042",
+      "name": "1 5/8-Inch Round Ring Pull",
+      "maker": "Horton Brasses",
+      "retailer": "Horton Brasses",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Ring 1 5/8 in. diameter; 1 7/8 in. overall height; projects 1/2 in.",
+      "price": "$24.80",
+      "availability": "in-production",
+      "availabilityNote": "Listed as a stock item and available to order from Horton Brasses.",
+      "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/box-trunk-hardware/1-5-8-round-ring-pull/",
+      "line": "A solid-brass ring that projects half an inch.",
+      "why": "The RP-5 is a 1 5/8-inch round brass ring pull with a half-inch projection for furniture and cabinet doors.",
+      "facts": [
+        "The single mounting screw is a 7/8-inch M4 screw sized for 3/4-inch wood.",
+        "Horton says the RP-5 is made in England and hand-finished in Pennsylvania."
+      ],
+      "form": "A single round ring with a low projection.",
+      "sources": [
+        {
+          "url": "https://www.horton-brasses.com/shop/horton-brasses/box-trunk-hardware/1-5-8-round-ring-pull/",
+          "label": "Horton Brasses product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-03",
+      "madeIn": "England, finished in Pennsylvania, USA"
+    },
+    {
+      "id": "D073",
+      "name": "Black River Iron Hook Double",
+      "maker": "Urban Forge",
+      "retailer": "Urban Forge",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "entry"
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "6.5 in. long × 4 in. wide × 2 in. deep",
+      "price": "$52.92",
+      "availability": "made-to-order",
+      "availabilityNote": "Made to order in Coal Black; the product page says it ships in 13 weeks.",
+      "productUrl": "https://urbanforge.com/products/black-river-iron-hook-double",
+      "line": "Two hanging points in a 4-inch-wide fitting.",
+      "why": "Urban Forge’s Black River Double is a hand-forged iron wall hook with two hanging points and a 2-inch projection. The forge shapes the two branches by hand in Arkansas.",
+      "facts": [
+        "The double hook is 4 inches wide and 6.5 inches long.",
+        "The listed depth is 2 inches on a two-prong, branch-shaped fitting."
+      ],
+      "form": "Two projecting hooks share a single wall fitting.",
+      "sources": [
+        {
+          "url": "https://urbanforge.com/products/black-river-iron-hook-double",
+          "label": "Urban Forge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://urbanforge.com/products/black-river-iron-hook-double.js",
+          "label": "Urban Forge product data (Shopify)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://urbanforge.com/shipping-returns",
+          "label": "Urban Forge guarantee and returns policy",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-05",
+      "priceNote": "Sale price in Coal Black; the regular price shown is $66.15.",
+      "madeIn": "Arkansas, USA",
+      "warranty": "Lifetime guarantee on iron components",
+      "warrantyStatus": "pass"
+    },
+    {
+      "id": "D074",
+      "name": "Victorian Long Plate with Victorian Knob in Polished Brass",
+      "maker": "Nostalgic Warehouse",
+      "retailer": "Nostalgic Warehouse",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "material": "Solid forged brass plates and solid brass knobs",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass trim",
+      "dimensions": "Plate 8.25 in. tall, knob 2.75 in. high × 1.625 in. wide, projection 2.924 in.",
+      "price": "$232.50",
+      "availability": "in-production",
+      "availabilityNote": "The 2 3/8-inch backset passage set is available and the maker lists shipping in 1–3 days.",
+      "productUrl": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344",
+      "line": "Shaped brass knob on an 8.25-inch Victorian plate.",
+      "why": "This Nostalgic Warehouse passage set pairs a narrow, shaped brass knob with an 8.25-inch brass backplate. The polished-brass 2 3/8-inch backset set includes the trim for both sides of one door.",
+      "facts": [
+        "The knob measures 2.75 inches high by 1.625 inches wide and projects 2.924 inches.",
+        "SKU 701266 is the universal passage set with a 2 3/8-inch backset."
+      ],
+      "form": "A curved knob face paired with a tall plate edged in Victorian ornament.",
+      "sources": [
+        {
+          "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass",
+          "label": "Nostalgic Warehouse specifications and dimensions",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344",
+          "label": "Nostalgic Warehouse product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass.js",
+          "label": "Nostalgic Warehouse product data for SKU 701266",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-05",
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "Nostalgic Warehouse identifies the plate and matching knob as its curvilinear Victorian pattern.",
+          "sourceUrl": "https://nostalgicwarehouse.com/products/victorian-long-plate-victorian-knob-polished-brass?variant=41983149277344"
+        }
+      ],
+      "priceNote": "Polished Brass passage set, 2 3/8-inch backset."
+    },
+    {
+      "name": "Victorian Heraldic Door Plate with Pavia Roaring Lion Knob and Turnlatch Mortise",
+      "maker": "Vintage Hardware & Lighting",
+      "retailer": "Vintage Hardware & Lighting",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "interior-door-sets",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker identifies the cast-brass Heraldic plate as Victorian style and traces the Pavia lion knob to Corbin’s circa 1900 catalog.",
+          "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2"
+        }
+      ],
+      "material": "Cast-brass backplates",
+      "materialFamily": "brass",
+      "materialBadge": "Cast brass",
+      "dimensions": "Plates 3⅛ in. wide × 17 in. tall. Knobs 2 in. wide × 2⅞ in. tall, with a 2⅜ in. projection.",
+      "price": "$1,060.00",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock and available to order by finish, handing and backset.",
+      "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2",
+      "line": "A long heraldic plate paired with Corbin’s Pavia lion knob.",
+      "why": "This Victorian interior set pairs a 17-inch cast-brass plate with a reproduction of Corbin’s Pavia lion knob and a mortise lock operated from one side by a privacy turnlatch.",
+      "facts": [
+        "The backplates are 17 inches tall and 3⅛ inches wide.",
+        "The Pavia knob measures 2 inches wide by 2⅞ inches tall.",
+        "The one-sided privacy turnlatch can be ordered with a 2¼- or 2⅝-inch backset."
+      ],
+      "form": "A long heraldic backplate with a relief-pattern knob and thumb-operated privacy latch.",
+      "sources": [
+        {
+          "url": "https://www.vintagehardware.com/proddetail.php?prod=L26MTSET2",
+          "label": "Vintage Hardware & Lighting product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D090"
+    },
+    {
+      "name": "Victorian Rococo Yale Pattern Entry Door Set",
+      "maker": "Vintage Hardware & Lighting",
+      "retailer": "Vintage Hardware & Lighting",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "Vintage Hardware & Lighting identifies this as a Yale pattern from the Victorian Rococo Revival.",
+          "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1"
+        }
+      ],
+      "material": "Solid yellow brass, lost-wax cast",
+      "materialFamily": "brass",
+      "materialBadge": "Lost-wax cast brass",
+      "dimensions": "Door plates 3⅜ in. wide × 12½ in. long. Knobs 2¾ × 1¾ in., with a 2¼ in. projection. Backset 2½ in. including the faceplate.",
+      "price": "$784.50",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock and available to order by cylinder length and door handing.",
+      "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1",
+      "line": "A Rococo Revival Yale pattern on a 12½-inch entry plate.",
+      "why": "This Yale-pattern entry set reproduces a Victorian Rococo Revival design in lost-wax cast yellow brass. It includes a separate cylinder lock and a turnlatch on the interior plate.",
+      "facts": [
+        "The oblong knobs measure 2¾ by 1¾ inches and project 2¼ inches.",
+        "The mortise lock has a 2½-inch backset measured with the faceplate in place.",
+        "The bolt throw hole and knob spindle hub are 2⅜ inches apart."
+      ],
+      "form": "A long cast-brass entry plate with a matching relief pattern on the knob.",
+      "sources": [
+        {
+          "url": "https://www.vintagehardware.com/proddetail.php?prod=L15SET1",
+          "label": "Vintage Hardware & Lighting product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D091"
+    },
+    {
+      "name": "Solid Brass Windsor Bin Pull with 3 3/8-Inch Centers",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "furniture",
+        "kitchen"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker dates Reading Hardware’s introduction of the Windsor Aesthetic Movement pattern to around 1885.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull"
+        }
+      ],
+      "material": "Cast solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Cast solid brass",
+      "dimensions": "3¾ in. wide × 1 in. high, ¾ in. projection, 3⅜ in. screw centers.",
+      "price": "$13.39",
+      "availability": "in-production",
+      "availabilityNote": "The antique-brass option is listed in stock.",
+      "productUrl": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull",
+      "line": "Reading Hardware’s Windsor pattern on a shallow bin pull.",
+      "why": "This cast-brass Windsor bin pull reproduces a Reading Hardware Aesthetic Movement pattern introduced around 1885 and fits drawers with 3⅜-inch screw centers.",
+      "facts": [
+        "The 3¾-inch face projects ¾ inch from the drawer.",
+        "The confirmed antique-brass option is SKU R-08DE-325-AB."
+      ],
+      "form": "A shallow cup pull cast with the Windsor pattern.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/Brass-Windsor-Bin-Pull",
+          "label": "House of Antique Hardware product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D092"
+    },
+    {
+      "name": "4-Inch Premium Brass Aesthetic-Pattern Hinge with Decorative Steeple Tips",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hinges",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker dates the abstract Aesthetic Movement pattern on this Victorian hinge to the 1870s.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge"
+        }
+      ],
+      "material": "Precision-cast brass leaves",
+      "materialFamily": "brass",
+      "materialBadge": "Cast brass",
+      "dimensions": "Leaves 4 × 4 in. overall and 5/32 in. thick. Total height 6⅞ in. with finials.",
+      "price": "$63.95–$67.95",
+      "availability": "in-production",
+      "availabilityNote": "Add to Cart is offered in all five finishes, and the page says it usually ships in 1 to 2 business days. The store's feed marks it a drop-ship item with no stock on hand.",
+      "productUrl": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge",
+      "line": "An abstract 1870s pattern with tall steeple tips.",
+      "why": "This Victorian Aesthetic-pattern hinge uses 5/32-inch-thick cast-brass leaves and measures 6⅞ inches high with its steeple finials.",
+      "facts": [
+        "The 4-inch leaves carry an abstract pattern dated by the maker to the 1870s.",
+        "The finials make the installed height 2⅞ inches taller than the leaf height."
+      ],
+      "form": "The 1870s pattern appears on the hinge leaves, with pointed finials above and below the barrel.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/4-Premium-Aesthetic-Movement-Hinge",
+          "label": "House of Antique Hardware product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D093"
+    },
+    {
+      "name": "Victorian Style Decorative Coat Hook in Unlacquered Brass",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "hooks",
+      "rooms": [
+        "entry",
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker identifies this four-prong hall-tree hook as a High Victorian design from the 1890s.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook"
+        }
+      ],
+      "material": "Solid brass, unlacquered",
+      "materialFamily": "brass",
+      "materialBadge": "Unlacquered solid brass",
+      "dimensions": "3⅝ in. high × 5¼ in. wide; 1⅜ in. projection; 1¼ in. mounting base diameter.",
+      "price": "$44.99",
+      "availability": "in-production",
+      "availabilityNote": "Listed in stock in unlacquered brass.",
+      "productUrl": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook",
+      "line": "A four-prong 1890s hall-tree hook with a rear mounting bolt.",
+      "why": "This 1890s-style hall-tree hook has four prongs across two levels and fastens with a bolt through the back of the post.",
+      "facts": [
+        "The rear-bolt attachment requires access to the back of the hall-tree post.",
+        "The 5¼-inch-wide hook has a round mounting base 1¼ inches across."
+      ],
+      "form": "The two-tier prongs preserve the shape of an ornamental Victorian hall-tree fitting.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/antique-hardware-brass-hall-tree-hook",
+          "label": "House of Antique Hardware product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D096"
+    },
+    {
+      "name": "Solid Brass Victorian Rope Door Knocker",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "door-knockers",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "victorian",
+          "basis": "The maker describes this rope-patterned door knocker as Victorian style.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker"
+        }
+      ],
+      "material": "Solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "7⅝ in. high × 3⅞ in. wide; 1¼ in. projection; 4⅞ in. bolt centers.",
+      "price": "$56.95–$64.95",
+      "availability": "in-production",
+      "availabilityNote": "Add to Cart is offered in all nine finishes, and the page says it usually ships in 1 to 2 business days. The store's feed marks it a drop-ship item with no stock on hand.",
+      "productUrl": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+      "line": "A solid-brass rope knocker for 4⅞-inch mounting centers.",
+      "why": "This Victorian-style solid-brass knocker uses through-bolts on 4⅞-inch centers and projects 1¼ inches from the door.",
+      "facts": [
+        "The knocker measures 7⅝ inches tall by 3⅞ inches wide.",
+        "The listed fasteners are M6 through-bolts 3¼ inches long with finished acorn nuts."
+      ],
+      "form": "A rope pattern frames the face of a traditional door knocker.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/victorian-rope-door-knocker",
+          "label": "House of Antique Hardware product listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-08",
+      "id": "D097"
+    },
+    {
+      "id": "D104",
+      "name": "Craftsman Entry Set with New York Knob in Oil-Rubbed Bronze",
+      "maker": "Nostalgic Warehouse",
+      "retailer": "Nostalgic Warehouse",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "arts-and-crafts",
+          "basis": "Nostalgic Warehouse cites the American Arts and Crafts movement of the early 1900s as its model.",
+          "sourceUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze"
+        }
+      ],
+      "material": "Solid forged brass with oil-rubbed bronze finish",
+      "materialFamily": "brass",
+      "materialBadge": "Solid forged brass",
+      "dimensions": "6.75 × 3 in. interior plate; 2.125 in. knob diameter; 1 3/4 in. door thickness",
+      "price": "$390.00",
+      "availability": "in-production",
+      "availabilityNote": "Nostalgic Warehouse’s product feed lists both backsets in stock.",
+      "productUrl": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze",
+      "line": "A hand-hammered plate with a smooth round knob.",
+      "why": "This forged-brass Craftsman entry set fits a 1 3/4-inch pre-bored door and comes with a smooth New York knob and single-cylinder deadbolt.",
+      "facts": [
+        "The deadbolt has a one-inch throw and a face 4.188 inches high.",
+        "The maker offers both 2 3/8-inch and 2 3/4-inch backsets with universal handing."
+      ],
+      "form": "Hammered long plates frame a round knob and a separate deadbolt.",
+      "sources": [
+        {
+          "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze",
+          "label": "Nostalgic Warehouse listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/products/craftsman-long-plate-knob-knob-entry-set-oil-rubbed-bronze.js",
+          "label": "Nostalgic Warehouse stock and price feed",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D110",
+      "name": "Durham Entrance Set",
+      "maker": "Historic Housefitters",
+      "retailer": "Historic Housefitters",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "entry-door-sets",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The Durham uses an iron thumb-operated entrance handle. The Plymouth collection documents thumb-operated iron latches on early Colonial doors. The Durham adapts the form to a pre-bored door.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/plymouth-style-collection"
+        }
+      ],
+      "material": "Machine-forged iron with a textured flat-black finish",
+      "materialFamily": "forged",
+      "materialBadge": "Machine-forged iron",
+      "dimensions": "14 in. high × 2 3/4 in. wide; 2 3/8 or 2 3/4 in. backset",
+      "price": "$498.00",
+      "availability": "in-production",
+      "availabilityNote": "Historic Housefitters offers it to order in left- or right-handed versions.",
+      "productUrl": "https://www.historichousefitters.com/black-entrance-durham-thumb-latch-door-set.html",
+      "line": "An iron exterior thumbpiece for a pre-bored door.",
+      "why": "Historic Housefitters’ Durham entrance set pairs an exterior iron thumblatch with an interior lever for a pre-bored door.",
+      "facts": [
+        "A single-cylinder deadbolt comes with the set. The maker also offers a double-cylinder version.",
+        "Instead of the matching interior lever, the maker offers an oval or round interior knob."
+      ],
+      "form": "An exterior thumblatch operates a modern pre-bored entry set.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/black-entrance-durham-thumb-latch-door-set.html",
+          "label": "Historic Housefitters Durham product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/Machine%20Forged%20Iron/PRE-BORED%20ENTRANCE%20DOOR%20HARDWARE",
+          "label": "Historic Housefitters pre-bored entry set specifications",
+          "checkedAt": "2026-12-09"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/plymouth-style-collection",
+          "label": "House of Antique Hardware on early Colonial thumb latches",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D116",
+      "name": "Hand-Forged Iron Colonial Door Knocker",
+      "maker": "Historic Housefitters",
+      "retailer": "Historic Housefitters",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "door-knockers",
+      "rooms": [
+        "entry"
+      ],
+      "periods": [
+        {
+          "period": "colonial",
+          "basis": "The maker identifies this as the Colonial knocker in its group of patterns suitable for 18th- and early 19th-century houses.",
+          "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html"
+        }
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "8 in. high × 2 1/4 in. wide",
+      "price": "$144.75",
+      "availability": "in-production",
+      "availabilityNote": "Historic Housefitters offers part 1904-1 for direct order.",
+      "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html",
+      "line": "A narrow 18th-century-style iron knocker.",
+      "why": "Historic Housefitters’ hand-forged Colonial knocker is eight inches tall and just 2 1/4 inches wide for a narrow door stile.",
+      "facts": [
+        "The maker catalogs the eight-inch pattern under part number 1904-1.",
+        "The dedicated listing identifies the material as hand-forged iron."
+      ],
+      "form": "A tall iron knocker with a narrow mounting footprint.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/hand-forged-black-iron-colonial-door-knocker.html",
+          "label": "Historic Housefitters listing",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.historichousefitters.com/searchr.asp?q=1904-1",
+          "label": "Historic Housefitters part-number search listing 1904-1",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D117",
+      "name": "Hand-Forged Interior Norfolk Thumblatch Set",
+      "maker": "Historic Housefitters",
+      "retailer": "Historic Housefitters",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "latches-and-bolts",
+      "rooms": [
+        "interior-doors"
+      ],
+      "periods": [
+        {
+          "period": "federal",
+          "basis": "House of Antique Hardware identifies the Norfolk latch as a hardware form used in the Federal era.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/timeline-federal"
+        }
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "7 in. long × 1 1/2 in. wide; trim options for doors up to 2 1/2 in. thick",
+      "price": "$205.75",
+      "availability": "in-production",
+      "availabilityNote": "Historic Housefitters offers standard and reverse-bevel trim for direct order.",
+      "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-interior-norfolk-thumb-latch.html",
+      "line": "A seven-inch interior Norfolk latch with two trim choices.",
+      "why": "Historic Housefitters’ interior Norfolk latch pairs a hand-forged handle with a narrow plate and a choice of knob trim or reverse-bevel trim.",
+      "facts": [
+        "The maker supplies standard trim with a knob or a reverse-bevel trim set at the same price.",
+        "The seven-inch latch is offered with trim for doors up to 2 1/2 inches thick."
+      ],
+      "form": "A narrow backplate supports the forged Norfolk handle.",
+      "sources": [
+        {
+          "url": "https://www.historichousefitters.com/hand-forged-black-iron-interior-norfolk-thumb-latch.html",
+          "label": "Historic Housefitters Norfolk product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/timeline-federal",
+          "label": "House of Antique Hardware Federal-era hardware timeline",
+          "checkedAt": "2026-12-09"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "D118",
+      "name": "Federal Style Key Bow Pull with Pierced Back Plate",
+      "maker": "House of Antique Hardware",
+      "retailer": "House of Antique Hardware",
+      "category": "hardware",
+      "kind": "hardware",
+      "objectType": "cabinet-and-drawer-pulls",
+      "rooms": [
+        "kitchen",
+        "furniture"
+      ],
+      "periods": [
+        {
+          "period": "federal",
+          "basis": "The maker traces pierced escutcheons with key-bow pulls to Federal secretary and breakfront cabinets.",
+          "sourceUrl": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal"
+        }
+      ],
+      "material": "Lacquered solid brass",
+      "materialFamily": "brass",
+      "materialBadge": "Solid brass",
+      "dimensions": "Escutcheon 6 3/4 in. high × 7/8 in. wide; bow 1 1/8 in. high × 1 1/16 in. projection",
+      "price": "$23.09",
+      "availability": "in-production",
+      "availabilityNote": "The maker lists this piece for sale.",
+      "productUrl": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal",
+      "line": "A key-shaped pull on a pierced brass plate.",
+      "why": "This Federal-style brass cabinet pull uses a key-shaped handle and a pierced plate of the kind the maker associates with period secretary and breakfront cabinets.",
+      "facts": [
+        "The escutcheon is 6 3/4 inches tall and 7/8 inch across.",
+        "The key-shaped pull mounts from the rear with a machine screw."
+      ],
+      "form": "A pierced escutcheon frames a key-shaped cabinet grip.",
+      "sources": [
+        {
+          "url": "https://www.houseofantiquehardware.com/handles-for-cabinets-federal",
+          "label": "House of Antique Hardware listing",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-09"
+    }
+  ],
+  "changes": [
+    {
+      "id": "D025",
+      "what": "fact corrected: “more than ten hand-applied finishes” → the finish menu lists ten hand-finished options (the page copy says “10+”, the selector shows 10)"
+    },
+    {
+      "id": "D073",
+      "what": "availability in-production → made-to-order; availabilityNote “in stock, 1–5 day shipping” → “Made to order … ships in 13 weeks”; price $52.92 unchanged but now a sale price (regular $66.15), priceNote updated"
+    },
+    {
+      "id": "D093",
+      "what": "availabilityNote “Listed in stock with finish selection” → no in-stock label; Add to Cart on all five finishes, usually ships in 1 to 2 business days, drop-ship with no stock on hand"
+    },
+    {
+      "id": "D097",
+      "what": "availabilityNote “Listed in stock with finish selection” → no in-stock label; Add to Cart on all nine finishes, usually ships in 1 to 2 business days, drop-ship with no stock on hand"
+    }
+  ],
+  "notes": [
+    "All 20 product pages returned 200 on 2026-12-11; none moved, redirected or was discontinued. Prices are unchanged on all 20.",
+    "Re-opened sources: every productUrl, plus the Horton WooCommerce store-API URL (D025), Shopify .js feeds (D073, D074, D104), the Nostalgic Warehouse variant URL (D074) and Urban Forge's policy page (D073; lifetime iron guarantee still stated). Not re-opened, dates left as they were: D110's Historic Housefitters category page and House of Antique Hardware's Plymouth page, and D117's House of Antique Hardware Federal timeline. Those are period-basis sources, not data URLs.",
+    "Horton (D025, D041, D042) checked through the WooCommerce store API and the product HTML: same prices, is_in_stock true. Facts reconfirmed (D041: 0.9 oz, lacquering on request; D042: 7/8-inch 4 mm screw, made in England and hand-finished in Pennsylvania).",
+    "House of Antique Hardware is a JavaScript storefront. Four pages served an empty shell to curl, so all nine were read through the store's /api/items?fieldset=details&url=<slug> feed, and D093/D097 also through web/fetch of the rendered page. That feed URL is not added as a source.",
+    "D093 and D097: the feed shows isinstock false and quantity 0 on every finish, but isbackorderable true, stock type 'Drop Ship', schema.org InStock, and Add to Cart with 'Usually Ships In: 1 to 2 Business Days'. Availability stays in-production; only the note changed. Both pages now also show 'Warranty: 2 Year Warranty'. It was not added because it is unverified beyond the spec line, and it would only be 'partial'.",
+    "D039: the Satin Nickel finish ($21.89, the top of the range) shows quantity 0 but can still be backordered. The range $18.99–$21.89 is unchanged.",
+    "D092: the page copy still says 'your choice of three classic finishes', but only Antique Brass (R-08DE-325-AB) can be selected, as the record already says.",
+    "D034: the copy says polished brass or polished nickel, but only the polished-brass child (R-08BM-1156-PB, $15.59) can be ordered. No change to the record.",
+    "D073: the Urban Forge theme also prints a 'Sold out' label, but Add to Cart is active and the .js feed has available: true, so this is treated as orderable made-to-order. Urban Forge rate-limited curl (429), so the page and .js were read with web/fetch. The added .js source is a data URL.",
+    "D074/D104: Nostalgic Warehouse rate-limited curl at first. The D074 .js loaded on retry, and the rest were read with web/fetch. Prices: $232.50 (SKU 701266 passage 2 3/8\", available) and $390.00 (both backsets available). No compare-at price, and the pages still say 'ships within 1-3 days'.",
+    "D116: part number 1904-1 no longer appears on the product page. It is confirmed on Historic Housefitters' own part-number search (1904-1 Colonial Door Knocker $144.75, linked to the same page), which is added as a source.",
+    "Ranked-list follow-up for the integrator: if D073's list or gift-guide copy says it ships quickly or is in stock, change it to made to order with a 13-week lead time. Its price is now a sale price that may end."
+  ]
+}
