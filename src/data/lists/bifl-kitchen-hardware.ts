@@ -756,4 +756,200 @@ const doorKnockers: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const KITCHEN_HARDWARE_LISTS: PieceListPage[] = [carbonSteelPans, chefKnives, cuttingBoards, copperCookware, doorKnockers];
+
+const victorianDoorHardware: PieceListPage = {
+  slug: "victorian-door-hardware",
+  type: "bifl",
+  group: "hardware",
+  title: "Victorian door hardware still made today, ranked",
+  metaTitle: "Victorian door hardware reproductions, ranked (2026)",
+  shortTitle: "Victorian door hardware",
+  kicker: "Buy it for life · Victorian",
+  description:
+    "Reproduction Victorian door knobs, plates, mortise sets and entry sets still made in brass and porcelain, ranked, each with the catalogue original it copies.",
+  question: "What is the best reproduction Victorian door hardware?",
+  answer:
+    "House of Antique Hardware's Lancaster set: forged solid brass copied from Yale & Towne's 1884 catalogue, Design #8, at $262.90 with a 2-year warranty. Its Pisano set, Russell & Erwin's 1897 pattern in unlacquered cast brass, is the most ornate for the money. For a front door, Nostalgic Warehouse's Victorian entry set ($491.25) is solid forged brass, hand assembled in the USA. For a plain Victorian house, the period favourite was a white porcelain knob on an iron or brass rosette, and that's still made too.",
+  method:
+    "Every piece here copies a named original or is sold by its maker as Victorian; the basis is on each piece page. Brass rarely carries a long warranty, so House of Antique Hardware's and Nostalgic Warehouse's 2- and 5-year cover rank them first. Porcelain-knob sets rank lower only because porcelain isn't metal, so two of our tests stay open; they're often the most authentic choice.",
+  sections: [
+    {
+      id: "interior",
+      heading: "Interior doors: knobs and plates",
+      picks: [
+        {
+          id: "D001",
+          label: "An 1884 catalogue pattern",
+          verdict:
+            "Yale & Towne's Design #8 from its 1884 catalogue, an Aesthetic Movement pattern, forged here in solid brass with 2 1/2-inch knobs on round rosettes 2 3/4 inches across. The original was cast in bronze. $262.90.",
+          chooseIf: "you want a documented 1880s pattern for the main rooms",
+        },
+        {
+          id: "D004",
+          label: "The most ornate",
+          verdict:
+            "Russell & Erwin's 1897 Pisano pattern, an Italian Renaissance design with a fluted border, cast in solid brass on tall plates 6 15/16 inches high. The hand-applied antique finish is unlacquered, so wear brings up highlights. $140.90 to $348.90 by function.",
+        },
+        {
+          id: "D003",
+          label: "Heavy oval knobs",
+          verdict:
+            "Oval Largo knobs, a Flemish Renaissance design from about 1910, on plain round rosettes, all forged solid brass. A good choice for a late-Victorian house. $147.90 to $220.90 by function.",
+        },
+        {
+          id: "D074",
+          label: "The curvilinear long plate",
+          verdict:
+            "Nostalgic Warehouse's Victorian pattern: a shaped knob on an 8.25-inch long plate in solid forged brass, sold as a passage set with a 2 3/8-inch backset. $232.50.",
+        },
+        {
+          id: "D033",
+          label: "Egg and dart",
+          verdict:
+            "A circa-1900 neoclassical pattern with an egg-and-dart border forged into both the long plate and the 2 1/4-inch knob. $166.90 to $267.90 by function.",
+        },
+        {
+          id: "D090",
+          label: "The lion knob",
+          verdict:
+            "A 17-inch cast-brass Heraldic plate with a reproduction of Corbin's circa-1900 Pavia lion knob and a mortise lock with a one-sided privacy turnlatch. The most expensive interior set here, at $1,060.00.",
+        },
+      ],
+    },
+    {
+      id: "porcelain",
+      heading: "Porcelain knobs and mortise locks",
+      intro:
+        "White porcelain knobs on small rosettes, with a mortise lock, were what many Victorian houses had on every door. These sets come with the lock.",
+      picks: [
+        {
+          id: "D002",
+          label: "The everyday Victorian door",
+          verdict:
+            "Small cast-iron rosettes, white porcelain knobs and a reproduction mortise lock with a solid brass face plate, which the maker calls a typical mid-Victorian combination. The lock has a 2 1/4-inch backset. $150.90 to $152.90.",
+          chooseIf: "the house is plain, or the doors already have mortise pockets",
+        },
+        {
+          id: "D031",
+          label: "Brass fleur-de-lis",
+          verdict:
+            "White porcelain knobs inside cast-brass fleur-de-lis rosettes, with matching keyhole covers, on a mortise lock. $174.90 to $184.90.",
+        },
+      ],
+    },
+    {
+      id: "entry",
+      heading: "Front doors",
+      picks: [
+        {
+          id: "D134",
+          label: "Victorian grip, deadbolt",
+          verdict:
+            "Nostalgic Warehouse's Victorian F grip outside and a long plate with a Victorian knob inside, in solid forged brass, hand assembled in the USA, with 5 years on the mechanism and the finish. $491.25.",
+        },
+        {
+          id: "D091",
+          label: "Rococo Revival",
+          verdict:
+            "A Yale-pattern entry set from the Victorian Rococo Revival, lost-wax cast in yellow brass, with a mortise lock, a separate cylinder and an interior turnlatch. $784.50.",
+        },
+      ],
+    },
+    {
+      id: "details",
+      heading: "The details",
+      picks: [
+        {
+          id: "D093",
+          label: "Aesthetic Movement hinges",
+          verdict:
+            "A 4-inch cast-brass hinge with an abstract Aesthetic Movement pattern the maker dates to the 1870s, and steeple finials that take it to 6⅞ inches tall. $63.95 to $67.95.",
+        },
+        {
+          id: "D097",
+          label: "The knocker",
+          verdict:
+            "A rope-pattern knocker in solid brass, 7⅝ inches tall, fixed with through-bolts and acorn nuts. $56.95 to $64.95.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "originals",
+    heading: "What each one copies",
+    intro: "The original or style each maker names, as published.",
+    columns: ["Piece", "The original", "Metal"],
+    rows: [
+      ["[Lancaster set](/pieces/house-of-antique-hardware-lancaster-door-set-with-lancaster-knobs)", "Yale & Towne, 1884 catalogue, Design #8", "Forged solid brass"],
+      ["[Pisano set](/pieces/house-of-antique-hardware-pisano-design-door-set-in-antique-by-hand)", "Russell & Erwin, Pisano pattern, 1897", "Cast solid brass"],
+      ["[Largo oval knobs](/pieces/house-of-antique-hardware-classic-rosette-door-set-with-largo-oval-knobs)", "Largo, Flemish Renaissance, about 1910", "Forged solid brass"],
+      ["[Ovolo set](/pieces/house-of-antique-hardware-ovolo-door-set-with-matching-knobs)", "Neoclassical, about 1900", "Forged solid brass"],
+      ["[Heraldic plate, Pavia knob](/pieces/vintage-hardware-and-lighting-victorian-heraldic-door-plate-with-pavia-roaring-lion-knob-and-turnlatch-mortise)", "Corbin's Pavia lion knob, about 1900", "Cast brass"],
+      ["[Rococo entry set](/pieces/vintage-hardware-and-lighting-victorian-rococo-yale-pattern-entry-door-set)", "Yale pattern, Victorian Rococo Revival", "Lost-wax cast yellow brass"],
+      ["[Aesthetic hinge](/pieces/house-of-antique-hardware-4-inch-premium-brass-aesthetic-pattern-hinge-with-decorative-steeple-tips)", "Aesthetic Movement pattern, 1870s", "Cast brass"],
+    ],
+    note: "The basis for each period claim, with its source, is on the piece page. [Victorian hardware still made today](/periods/victorian) lists every Victorian piece we've checked.",
+  },
+  guide: [
+    {
+      id: "keep",
+      heading: "Keep what's there first",
+      blocks: [
+        {
+          type: "p",
+          text: "Original Victorian hardware can almost always be cleaned and kept working, and keeping it beats any reproduction. If a few knobs or a lock are missing, copy the pattern from an intact door on the same floor. [How to get paint off old door hardware](/care/strip-paint-from-old-hardware) covers the commonest problem, and the period guides cover [Victorian door knobs](/guides/victorian-interior-door-knobs) and [mortise locks](/guides/victorian-mortise-lock-and-trim).",
+        },
+      ],
+    },
+    {
+      id: "fit",
+      heading: "Measure the old door",
+      blocks: [
+        {
+          type: "p",
+          text: "Victorian doors usually have mortise locks set into a pocket in the edge, rather than the round holes of a modern latch; the sets here use backsets from 2 1/4 to 2 5/8 inches. A long plate must fit the flat of the stile without fouling the panel moulding. Measure before you order: [how to measure a door for new hardware](/care/measure-door-for-hardware) walks through it.",
+        },
+      ],
+    },
+    {
+      id: "finish",
+      heading: "Finish",
+      blocks: [
+        {
+          type: "p",
+          text: "Unlacquered or hand-antiqued reproductions, like the Pisano set, darken with handling the way old brass has; lacquered ones stay bright until the coat wears. [Lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weighs the two.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What door knobs did Victorian houses have?",
+      answer:
+        "It depended on the room and the house. Many had plain white porcelain knobs on small rosettes, with mortise locks; formal rooms in grander houses had patterned brass or bronze knobs on decorated plates, from makers' catalogues such as Yale & Towne's and Russell & Erwin's.",
+    },
+    {
+      question: "Are reproduction Victorian door knobs solid brass?",
+      answer:
+        "The ones on this list are: forged or cast solid brass, except the porcelain-knob sets, whose rosettes are cast iron or cast brass. Avoid sets that don't name the metal.",
+    },
+    {
+      question: "Will reproduction knobs fit my old mortise lock?",
+      answer:
+        "Often, if the spindle size and the door thickness match; check both before you order. The porcelain-knob sets here come with their own reproduction mortise lock, which is the simpler route if the old lock is broken.",
+    },
+    {
+      question: "Where can I buy Victorian door hardware that's still made?",
+      answer:
+        "Every piece on this list links to its maker or seller: House of Antique Hardware, Nostalgic Warehouse and Vintage Hardware & Lighting. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["strip-paint-from-old-hardware", "measure-door-for-hardware", "clean-brass-door-hardware", "brass-and-bronze"],
+  image: "mat-brass-doorknob",
+  motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const KITCHEN_HARDWARE_LISTS: PieceListPage[] = [carbonSteelPans, chefKnives, cuttingBoards, copperCookware, doorKnockers, victorianDoorHardware];
