@@ -30,15 +30,24 @@ export function generateStaticParams() {
 
 /**
  * A meta description that fits a search result (about 155 characters): the first sentence of why
- * it's here, then the price. Falls back to name, material and price when that runs long.
+ * it's here, then the price. Falls back to shorter forms (the title already names the maker), and
+ * only cuts text when none of them fits.
  */
 function pieceDescription(p: Piece) {
   const tail = ` ${p.price} at ${p.retailer}.`;
   const first = firstSentence(p.whyHeirloom);
-  let d = `${first}${tail}`;
-  if (d.length > 158) d = `${fullName(p)}: ${p.material}.${tail}`;
-  if (d.length > 158) d = `${d.slice(0, 154).replace(/\s+\S*$/, "")}…`;
-  return d;
+  const material = p.material.replace(/\.$/, "");
+  const candidates = [
+    `${first}${tail}`,
+    `${fullName(p)}: ${material}.${tail}`,
+    `${p.name}: ${material}.${tail}`,
+    first,
+    `${fullName(p)}: ${material}.`,
+    `${p.name}: ${material}.`,
+  ];
+  const fit = candidates.find((d) => d.length <= 158);
+  if (fit) return fit;
+  return `${candidates[0].slice(0, 154).replace(/\s+\S*$/, "")}…`;
 }
 
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
