@@ -102,7 +102,7 @@ const leCreusetVsStaub: ComparePage = {
       blocks: [
         {
           type: "p",
-          text: "Lodge's Luxe Dutch oven is porcelain-enameled cast iron too, with the same Made Right limited lifetime warranty Lodge puts on its skillets, and it passes all five of our tests. The differences are where it's made (China, per Lodge) and the price: the 6-quart is $159.95. What the French pots add is a long record, Le Creuset since 1925 and Staub's design since 1974, not a longer life in your kitchen.",
+          text: "Lodge's Luxe Dutch oven is porcelain-enameled cast iron too, with the same Made Right limited lifetime warranty Lodge puts on its skillets, and it passes all five of our tests. The differences are where it's made (China, per Lodge) and the price: the 6-quart is $129.90 on sale, $159.95 regular. What the French pots add is a long record, Le Creuset since 1925 and Staub's design since 1974, not a longer life in your kitchen.",
         },
         {
           type: "p",
@@ -145,7 +145,7 @@ const leCreusetVsStaub: ComparePage = {
     {
       question: "Is Lodge enameled cast iron as good as Le Creuset?",
       answer:
-        "It passes the same five tests and carries a limited lifetime warranty. The differences are origin and price: Lodge's Luxe line is made in China, Le Creuset's pots in France, and the 6-quart Luxe is $159.95 against $455.00 for the 5.5-quart Le Creuset.",
+        "It passes the same five tests and carries a limited lifetime warranty. The differences are origin and price: Lodge's Luxe line is made in China, Le Creuset's pots in France, and the 6-quart Luxe is $129.90 on sale ($159.95 regular) against $455.00 for the 5.5-quart Le Creuset.",
     },
     {
       question: "Which one lasts longer?",
@@ -428,7 +428,7 @@ const enameledVsBare: ComparePage = {
     { label: "What wears", values: ["The seasoning, which is rebuilt", "The enamel, if it's chipped or crazed"] },
     { label: "Can it be renewed?", values: ["Yes, at home, always", "No: chipped enamel isn't a home repair"] },
     { label: "Over a campfire", values: ["Yes", "Best kept to the stove and oven"] },
-    { label: "On our list, from", values: ["$150.00 (Lodge Blacklock 5.5 qt)", "$159.95 (Lodge Luxe 6 qt)"] },
+    { label: "On our list, from", values: ["$150.00 (Lodge Blacklock 5.5 qt)", "$129.90 on sale (Lodge Luxe 6 qt)"] },
   ],
   choose: [
     { side: "bare cast iron", text: "you want a pot that can always be brought back, cook over fire, or already look after a skillet" },
@@ -465,7 +465,7 @@ const enameledVsBare: ComparePage = {
       blocks: [
         {
           type: "p",
-          text: "In bare iron, Smithey's 5.5-quart ($300) has a polished interior and a domed lid that fits Smithey's No. 10 skillet, and Lodge's Blacklock 5.5-quart ($150) is listed at 11.29 pounds; both are made in the USA. In enamel, Le Creuset ($455.00) and Staub ($429.99) make theirs in France, and Lodge's Luxe ($159.95) is made in China. All five carry lifetime cover. [Dutch ovens to buy for life](/buy-it-for-life/dutch-ovens) ranks them, and [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) compares the enameled pair.",
+          text: "In bare iron, Smithey's 5.5-quart ($300) has a polished interior and a domed lid that fits Smithey's No. 10 skillet, and Lodge's Blacklock 5.5-quart ($150) is listed at 11.29 pounds; both are made in the USA. In enamel, Le Creuset ($455.00) and Staub ($429.99) make theirs in France, and Lodge's Luxe ($129.90 on sale) is made in China. All five carry lifetime cover. [Dutch ovens to buy for life](/buy-it-for-life/dutch-ovens) ranks them, and [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) compares the enameled pair.",
         },
       ],
     },
@@ -703,7 +703,7 @@ const lodgeVsLeCreuset: ComparePage = {
     "Lodge vs. Le Creuset enameled Dutch ovens: price, where each is made, warranty, weight and enamel, plus Lodge's bare-iron Blacklock for a third option.",
   question: "Is Le Creuset worth it over Lodge?",
   answer:
-    "Not for a longer life: both are enameled cast iron with a limited lifetime warranty, and both pass all five of our tests. What the extra money buys is a pot made in France by a maker that has cast iron there since 1925, a light interior that shows browning, and, Le Creuset says, the lightest cast iron by the quart. Lodge's 6-quart Luxe is $159.95 and made in China; Le Creuset's 5.5-quart is $455.00. If chipped enamel worries you, Lodge's bare-iron Blacklock ($150.00) has none.",
+    "Not for a longer life: both are enameled cast iron with a limited lifetime warranty, and both pass all five of our tests. What the extra money buys is a pot made in France by a maker that has cast iron there since 1925, a light interior that shows browning, and, Le Creuset says, the lightest cast iron by the quart. Lodge's 6-quart Luxe is $129.90 on sale ($159.95 regular) and made in China; Le Creuset's 5.5-quart is $455.00. If chipped enamel worries you, Lodge's bare-iron Blacklock ($150.00) has none.",
   ids: ["D102", "D058", "D057"],
   fields: ["price", "madeIn", "warranty", "standard"],
   rows: [
@@ -711,7 +711,7 @@ const lodgeVsLeCreuset: ComparePage = {
     { label: "Inside", values: ["Light-colored enamel", "Porcelain enamel", "Bare iron, seasoned"] },
     { label: "Weight, as listed", values: ["Not stated; Le Creuset says it's the lightest cast iron by the quart", "15.43 lb", "11.29 lb"] },
     { label: "Oven-safe to", values: ["500°F, per Le Creuset", "Not yet verified", "Not yet verified"] },
-    { label: "Price per quart", values: ["About $83", "About $27", "About $27"] },
+    { label: "Price per quart", values: ["About $83", "About $22 on sale", "About $27"] },
   ],
   choose: [
     { side: "Le Creuset", text: "you want a pot made in France, a light interior to watch the browning, and the lightest enameled iron you can lift" },
@@ -1000,13 +1000,224 @@ const deBuyerVsMatfer: ComparePage = {
   updated: "2026-12-11",
 };
 
+const smitheyVsFinex: ComparePage = {
+  slug: "smithey-vs-finex",
+  group: "kitchen",
+  title: "Smithey vs. FINEX: which premium cast-iron skillet?",
+  metaTitle: "Smithey vs. FINEX cast-iron skillets (2026)",
+  shortTitle: "Smithey vs. FINEX",
+  kicker: "Compare · Cast-iron skillets",
+  description:
+    "Smithey's polished No. 10 against FINEX's eight-sided 10-inch skillet: cooking surface, weight, handle, seasoning, warranty and price, compared.",
+  question: "Is Smithey or FINEX better?",
+  answer:
+    "Neither will outlast the other: both are American cast iron with lifetime cover, and both pass all five of our tests. Smithey's No. 10 ($180) is round and polished, with a 9-inch cooking surface and a helper handle, at about 6.7 pounds. FINEX's 10-inch ($200) is eight-sided with a coiled steel handle and an 8-inch cooking surface, at 6.3 pounds, and FINEX promises to repair or replace it. Choose Smithey for room to cook, FINEX for its handle and shape.",
+  ids: ["D086", "D149"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Shape", values: ["Round, with a helper handle", "Eight-sided, with a coiled steel handle"] },
+    { label: "Cooking surface", values: ["9 in.", "8 in."] },
+    { label: "Weight, as listed", values: ["About 6.7 lb", "6.3 lb"] },
+    { label: "Surface", values: ["Polished", "Machined, stone-tumbled smooth"] },
+    { label: "Seasoned with", values: ["Grapeseed oil", "Flaxseed oil"] },
+    { label: "Worth knowing", values: ["16.5 in. from handle to handle", "Lids aren't offered with the all-stainless handle"] },
+  ],
+  choose: [
+    { side: "Smithey", text: "you want more room to cook: a 9-inch flat surface against 8, for $20 less" },
+    { side: "FINEX", text: "you want its coiled handle, all-stainless or with a brass end cap, and a maker that promises to repair or replace the pan" },
+  ],
+  sections: [
+    {
+      id: "same",
+      heading: "The same iron, different shapes",
+      blocks: [
+        {
+          type: "p",
+          text: "Both pans are one piece of cast iron made in America, both are smoothed on the cooking surface, and both carry lifetime cover; each passes all five of [our tests](/standard). Kept dry and oiled, either will outlast its owner. What separates them is shape, size and the handle.",
+        },
+      ],
+    },
+    {
+      id: "size",
+      heading: "Cooking surface and weight",
+      blocks: [
+        {
+          type: "p",
+          text: "Smithey's No. 10 gives you a 9-inch flat surface for about 6.7 pounds; FINEX's 10-inch gives you 8 inches for 6.3. For its size, then, the Smithey is the lighter pan, and it gives you more room to cook. If weight matters most, our [lightweight cast-iron ranking](/buy-it-for-life/lightweight-cast-iron-skillets) has pans that are lighter than both.",
+        },
+      ],
+    },
+    {
+      id: "handle",
+      heading: "The handle",
+      blocks: [
+        {
+          type: "p",
+          text: "FINEX's coiled handle comes all-stainless or with a brass end cap; it's the pan's signature. Smithey's handle is iron like the pan, with a helper handle opposite so you can lift with both hands.",
+        },
+      ],
+    },
+    {
+      id: "seasoning",
+      heading: "Seasoning",
+      blocks: [
+        {
+          type: "p",
+          text: "Smithey seasons with grapeseed oil and FINEX with flaxseed oil. Both work; [how to season cast iron in the oven](/care/season-cast-iron-in-the-oven) covers what the makers say about oils, flaxseed included, if you ever need to re-season.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is FINEX worth the money?",
+      answer:
+        "If you want its shape and handle: it's American cast iron, machined smooth, with FINEX's promise to repair or replace it, and it passes all five of our tests. At $200 it costs $20 more than Smithey's No. 10, for a smaller cooking surface.",
+    },
+    {
+      question: "Which is lighter, Smithey or FINEX?",
+      answer:
+        "FINEX's 10-inch is 6.3 pounds and Smithey's No. 10 about 6.7, as the makers list them. The Smithey has the larger cooking surface, 9 inches to 8.",
+    },
+    {
+      question: "Do FINEX skillets come with a lid?",
+      answer: "Not with the all-stainless handle, per FINEX.",
+    },
+    {
+      question: "Should I buy a Lodge instead?",
+      answer:
+        "For the least money, Lodge's 12-inch classic is $29.90 and passes all five of our tests too. [Smithey vs. Lodge](/compare/smithey-vs-lodge) weighs what the extra money buys.",
+    },
+  ],
+  lists: ["cast-iron-skillets", "cast-iron-made-in-usa", "lightweight-cast-iron-skillets"],
+  care: ["season-cast-iron-in-the-oven", "cast-iron", "can-you-use-soap-on-cast-iron"],
+  motif: "cast-iron",
+  image: "cat-kitchen-skillets",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+const boardWoods: ComparePage = {
+  slug: "walnut-vs-maple-cutting-board",
+  group: "kitchen",
+  title: "Maple, walnut, cherry or teak: which wood for a cutting board?",
+  metaTitle: "Walnut vs. maple vs. cherry cutting boards (2026)",
+  shortTitle: "Walnut vs. maple boards",
+  kicker: "Compare · Cutting boards",
+  description:
+    "Maple, walnut, cherry and teak cutting boards compared on Janka hardness, grain, how each ages and what to watch for, with the boards we've checked in each wood.",
+  question: "What is the best wood for a cutting board: maple, walnut, cherry or teak?",
+  answer:
+    "Hard maple is the standard: the hardest of the four at 1,450 lbf on the Janka scale, with a fine, even grain, and the Wood Database lists cutting boards and butcher blocks among its common uses. Walnut (1,010 lbf) and cherry (950 lbf) are softer and darker, and cherry darkens further with time. Teak (1,070 lbf) is oily and rot-resistant, but its silica blunts cutting edges. How the board is built matters as much as the wood.",
+  sides: ["Maple", "Walnut", "Cherry", "Teak"],
+  rows: [
+    { label: "Janka hardness", values: ["1,450 lbf", "1,010 lbf", "950 lbf", "1,070 lbf"] },
+    { label: "Texture", values: ["Fine, even", "Medium", "Fine, even", "Coarse, uneven, slightly oily"] },
+    {
+      label: "Worth knowing",
+      values: [
+        "Cutting boards and butcher blocks are among its listed uses",
+        "Very durable against decay; reported as a sensitizer, though severe reactions are uncommon",
+        "Darkens to reddish brown with time and light",
+        "Silica up to 1.4%, which blunts cutting edges",
+      ],
+    },
+    { label: "On our list", values: ["$94.95 to $1,559.00", "$541.95", "$230", "$135.00"] },
+  ],
+  choose: [
+    { side: "maple", text: "you want the hardest board wood here and the widest choice of makers and prices" },
+    { side: "walnut", text: "you want a dark board and accept that it's softer than maple" },
+    { side: "cherry", text: "you'd like a board that warms to reddish brown as it ages" },
+    { side: "teak", text: "you want an oily, rot-resistant wood and don't mind its silica" },
+  ],
+  sections: [
+    {
+      id: "hardness",
+      heading: "Hardness",
+      blocks: [
+        {
+          type: "p",
+          text: "The Janka test measures the force needed to press a steel ball 0.444 inch across halfway into the side grain of wood dried to 12% moisture. By the Wood Database's figures, hard maple takes 1,450 lbf, teak 1,070, black walnut 1,010 and black cherry 950. A harder board shows knife marks less; all four are hard enough for a cutting board.",
+        },
+      ],
+    },
+    {
+      id: "grain",
+      heading: "Grain, and how the board is built",
+      blocks: [
+        {
+          type: "p",
+          text: "Maple and cherry have a fine, even texture; walnut's is medium, and teak's is coarse and slightly oily to the touch. Construction matters as much as species: an end-grain board stands the wood fibers on end, an edge-grain board lays them flat. [End grain vs. edge grain](/compare/end-grain-vs-edge-grain) weighs the two.",
+        },
+      ],
+    },
+    {
+      id: "aging",
+      heading: "How each one ages",
+      blocks: [
+        {
+          type: "p",
+          text: "Cherry starts light pinkish brown and darkens to a reddish brown with time and light; teak darkens with age too. Whatever the wood, a board lasts if it's oiled and never soaked: [how to oil a cutting board](/care/oil-a-cutting-board) has the method.",
+        },
+      ],
+    },
+    {
+      id: "boards",
+      heading: "The boards we've checked",
+      blocks: [
+        {
+          type: "p",
+          text: "In maple: J.K. Adams's end-grain board, made in Vermont with a lifetime warranty, John Boos's R-Series and AA butcher block, and Brooklyn Butcher Blocks' long-grain board. In walnut, John Boos's end-grain block; in cherry, The Boardsmith's end-grain board; in teak, Teakhaus's edge-grain board. Our [cutting boards ranking](/buy-it-for-life/cutting-boards) puts them in order.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What is the best wood for a cutting board?",
+      answer:
+        "Hard maple is the most common choice and the hardest of these four, 1,450 lbf on the Janka scale. Walnut, cherry and teak all work too; choose on looks, then on how the board is built.",
+    },
+    {
+      question: "Is walnut good for a cutting board?",
+      answer:
+        "Yes. It's softer than maple, 1,010 lbf against 1,450, and darker. The Wood Database notes walnut has been reported as a sensitizer, though severe reactions are uncommon.",
+    },
+    {
+      question: "Does teak dull knives?",
+      answer:
+        "The Wood Database says teak's silica, up to 1.4%, has a pronounced blunting effect on cutting edges. It's writing about woodworking tools, but it's worth weighing for a board you'll cut on every day.",
+    },
+    {
+      question: "Is cherry good for a cutting board?",
+      answer:
+        "It's the softest of the four, 950 lbf, with a fine, even grain, and it darkens to reddish brown with time and light. The Boardsmith's cherry board is end grain, which hides knife marks better.",
+    },
+  ],
+  lists: ["cutting-boards"],
+  care: ["oil-a-cutting-board", "wood"],
+  examples: ["D187", "D140", "D188", "D189"],
+  sources: [
+    { name: "The Wood Database: Hard maple", url: "https://www.wood-database.com/hard-maple/", note: "Janka hardness 1,450 lbf; fine, even texture; cutting boards and butcher blocks among common uses" },
+    { name: "The Wood Database: Black walnut", url: "https://www.wood-database.com/black-walnut/", note: "Janka hardness 1,010 lbf; medium texture; decay resistance; sensitizer note" },
+    { name: "The Wood Database: Black cherry", url: "https://www.wood-database.com/black-cherry/", note: "Janka hardness 950 lbf; fine, even texture; darkens to reddish brown with time and light" },
+    { name: "The Wood Database: Teak", url: "https://www.wood-database.com/teak/", note: "Janka hardness 1,070 lbf; coarse texture and natural oils; silica up to 1.4% blunts cutting edges; darkens with age" },
+  ],
+  motif: "hardwood",
+  image: "hero-cutting-board",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 export const KITCHEN_COMPARISONS: ComparePage[] = [
   leCreusetVsStaub,
   smitheyVsLodge,
+  smitheyVsFinex,
   castIronVsCarbonSteel,
   enameledVsBare,
   tinVsStainlessCopper,
   endGrainVsEdgeGrain,
+  boardWoods,
   lodgeVsLeCreuset,
   duparquetVsMauviel,
   deBuyerVsMatfer,

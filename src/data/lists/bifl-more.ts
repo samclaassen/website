@@ -75,7 +75,7 @@ const dutchOvens: PieceListPage = {
           id: "D058",
           label: "Enamel for less",
           verdict:
-            "Porcelain-enameled cast iron with Lodge's Made Right limited lifetime warranty, for $159.95. It's made in China, and the 6-quart weighs 15.43 pounds, so lift one before you buy. [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) puts all three enameled pots side by side.",
+            "Porcelain-enameled cast iron with Lodge's Made Right limited lifetime warranty, for $129.90 on sale (regular $159.95). It's made in China, and the 6-quart weighs 15.43 pounds, so lift one before you buy. [Le Creuset vs. Staub](/compare/le-creuset-vs-staub) puts all three enameled pots side by side.",
         },
       ],
     },
@@ -100,7 +100,7 @@ const dutchOvens: PieceListPage = {
           id: "D059",
           label: "Enameled",
           verdict:
-            "A 3.6-quart enameled braiser from Lodge's Luxe line, 5.25 inches high and 14.4 pounds, made in China, with Lodge's limited lifetime warranty. $159.95.",
+            "A 3.6-quart enameled braiser from Lodge's Luxe line, 5.25 inches high and 14.4 pounds, made in China, with Lodge's limited lifetime warranty. $129.90 on sale (regular $159.95).",
         },
       ],
     },
@@ -288,7 +288,7 @@ const castIronMadeInUsa: PieceListPage = {
           id: "D060",
           label: "Oven to table",
           verdict:
-            "Smithey's No. 6 has a 4.8-inch cooking surface and two handles for carrying a small hot dish to the table. At $85 it's the least expensive Smithey.",
+            "Smithey's No. 6 is a small skillet with two handles, for carrying a small hot dish to the table. At $85 it's the least expensive Smithey.",
         },
       ],
     },
@@ -427,12 +427,6 @@ const cabinetHardware: PieceListPage = {
           chooseIf: "you want one cup pull for every drawer in the kitchen",
         },
         {
-          id: "D010",
-          label: "For a Victorian kitchen",
-          verdict:
-            "A large bin pull based on an 1880s Sargent & Co. design, forged from heavy brass, 4 1/4 inches wide on 3-inch centers. The cup is shallow, about half an inch deep, so try it with your fingers before ordering a kitchen's worth.",
-        },
-        {
           id: "D039",
           label: "The plain taper",
           verdict:
@@ -544,7 +538,6 @@ const cabinetHardware: PieceListPage = {
     columns: ["Pull", "Screw centers", "Projection", "Width"],
     rows: [
       ["[Traditional solid-brass cup pull](/pieces/house-of-antique-hardware-traditional-solid-brass-cup-pull)", "3 in.", "13/16 in.", "3 7/16 in."],
-      ["[Floral Victorian bin pull](/pieces/house-of-antique-hardware-floral-victorian-bin-pull)", "3 in.", "5/8 in.", "4 1/4 in."],
       ["[Tapered brass bin pull](/pieces/house-of-antique-hardware-3-3-16-inch-tapered-brass-bin-pull)", "3 in.", "3/4 in.", "3 3/16 in."],
       ["[Windsor bin pull](/pieces/house-of-antique-hardware-solid-brass-windsor-bin-pull-with-3-3-8-inch-centers)", "3⅜ in.", "¾ in.", "3¾ in."],
       ["Bail pulls (swan-neck, American Oak, scroll, crown, Victorian)", "3 in.", "—", "3 3/4 to 4 3/8 in."],

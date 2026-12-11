@@ -286,12 +286,6 @@ const doorHardware: PieceListPage = {
             "Ashley Norton's Colonial lever, cast from solid bronze, on a rectangular backplate, with a 10-year warranty on the mechanism, for $288.00. Made in India. The retailer quotes January for delivery.",
         },
         {
-          id: "D001",
-          label: "An 1884 pattern",
-          verdict:
-            "House of Antique Hardware's forged solid brass reproduction of Yale & Towne's 1884 Design #8, with 2 1/2-inch knobs on round rosettes. Its 2-year warranty is shorter than the sets above. $262.90.",
-        },
-        {
           id: "D156",
           label: "Crystal and forged brass",
           verdict:

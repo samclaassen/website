@@ -5,6 +5,37 @@ import { PieceCard } from "@/components/pieces/PieceCard";
 import { GUIDES, GUIDES_PATH, getGuide, getHub, termLabel } from "@/lib/directory";
 import { PIECES } from "@/lib/pieces";
 import { breadcrumbJsonLd, generatePageMetadata, metaDescription, webPageJsonLd } from "@/lib/seo";
+import { BIFL_LISTS, listPath } from "@/lib/lists";
+import { COMPARISONS, comparePath } from "@/lib/compare";
+
+/** Ranked lists for the house's period, so a period guide leads on to what's still made. */
+const PERIOD_LISTS: Record<string, string[]> = {
+  victorian: ["victorian-door-hardware"],
+  "arts-and-crafts": ["craftsman-door-hardware"],
+  colonial: ["colonial-door-hardware"],
+  federal: ["colonial-door-hardware"],
+  "colonial-revival": ["colonial-door-hardware"],
+};
+
+/** Ranked lists and comparisons for the guide's topic, matched on the end of its slug. */
+const TOPIC_LINKS: { pattern: RegExp; lists: string[]; compare: string[] }[] = [
+  { pattern: /fireplace-andirons-tools$/, lists: ["andirons", "fireplace-tools", "fireplace-screens"], compare: [] },
+  { pattern: /kitchen-cabinet-pulls$/, lists: ["solid-brass-cabinet-hardware"], compare: [] },
+  { pattern: /knockers-mail-slots$/, lists: ["door-knockers"], compare: [] },
+  { pattern: /towel-bars-hooks$/, lists: ["coat-hooks"], compare: [] },
+  { pattern: /interior-door-knobs$/, lists: ["solid-brass-door-hardware"], compare: ["brass-vs-bronze-hardware"] },
+  { pattern: /mortise-lock-and-trim$/, lists: [], compare: ["rim-lock-vs-mortise-lock"] },
+];
+
+function rankedFor(slug: string, periods: string[] = []) {
+  const topic = TOPIC_LINKS.filter((t) => t.pattern.test(slug));
+  const listSlugs = new Set([...periods.flatMap((p) => PERIOD_LISTS[p] ?? []), ...topic.flatMap((t) => t.lists)]);
+  const compareSlugs = new Set(topic.flatMap((t) => t.compare));
+  return {
+    lists: BIFL_LISTS.filter((l) => listSlugs.has(l.slug)),
+    comparisons: COMPARISONS.filter((c) => compareSlugs.has(c.slug)),
+  };
+}
 
 export const dynamicParams = false;
 
@@ -29,6 +60,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   if (!g) notFound();
   const path = `${GUIDES_PATH}/${g.slug}`;
   const pieces = (g.pieces ?? []).map((id) => PIECES.find((p) => p.id === id)).filter((p) => p !== undefined);
+  const ranked = rankedFor(g.slug, g.periods ?? []);
   return (
     <>
       <JsonLd data={webPageJsonLd({ title: g.question, description: g.answer, path })} />
@@ -100,6 +132,23 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
             <div className="grid gap-x-10 gap-y-14 sm:grid-cols-2">
               {pieces.map((p) => <PieceCard key={p.slug} piece={p} />)}
             </div>
+          </section>
+        )}
+        {(ranked.lists.length > 0 || ranked.comparisons.length > 0) && (
+          <section aria-labelledby="ranked" className="mt-12 text-[16px]">
+            <h2 id="ranked" className="lab mb-3">Ranked and compared</h2>
+            <ul className="space-y-1.5">
+              {ranked.lists.map((l) => (
+                <li key={l.slug}>
+                  <Link href={listPath(l)} className="link-underline">{l.title}</Link>
+                </li>
+              ))}
+              {ranked.comparisons.map((c) => (
+                <li key={c.slug}>
+                  <Link href={comparePath(c)} className="link-underline">{c.title}</Link>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
         <section className="mt-12 text-[14px] text-caption font-label">
