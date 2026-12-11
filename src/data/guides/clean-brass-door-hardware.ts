@@ -13,6 +13,7 @@ export const cleanBrassDoorHardware: CareGuide = {
   families: ["brass"],
   kinds: ["hardware"],
   motif: "brass",
+  image: "mat-brass-doorknob",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

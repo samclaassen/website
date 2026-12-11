@@ -13,6 +13,7 @@ export const replaceWoodStoveGasket: CareGuide = {
   families: ["cast-iron", "soapstone", "enameled-cast-iron"],
   kinds: ["stove"],
   motif: "cast-iron",
+  image: "hist-old-stove",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

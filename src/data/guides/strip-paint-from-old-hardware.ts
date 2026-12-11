@@ -13,6 +13,7 @@ export const stripPaintFromOldHardware: CareGuide = {
   families: ["brass", "bronze", "forged"],
   kinds: ["hardware"],
   motif: "brass",
+  image: "hist-rim-lock",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

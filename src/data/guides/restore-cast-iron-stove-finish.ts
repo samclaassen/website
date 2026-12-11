@@ -13,6 +13,7 @@ export const restoreCastIronStoveFinish: CareGuide = {
   families: ["cast-iron", "enameled-cast-iron"],
   kinds: ["stove"],
   motif: "cast-iron",
+  image: "hero-antique-range",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

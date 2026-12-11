@@ -13,6 +13,7 @@ export const careForCarbonSteelKnife: CareGuide = {
   families: ["carbon-steel", "forged", "other"],
   kinds: ["blade"],
   motif: "carbon-steel",
+  image: "craft-blacksmith-anvil",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

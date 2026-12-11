@@ -13,6 +13,22 @@ interface PageSeoOptions {
 const abs = (src: string) => (src.startsWith("http") ? src : `${SITE_URL}${src}`);
 
 /**
+ * Fit text to a search-result description (about 155 characters): whole sentences while they
+ * fit, otherwise the first sentence cut at a word with an ellipsis.
+ */
+export function metaDescription(text: string, max = 158) {
+  const t = text.replace(/\s+/g, " ").trim();
+  if (t.length <= max) return t;
+  let out = "";
+  for (const sentence of t.split(/(?<=[.!?])\s+/)) {
+    const next = out ? `${out} ${sentence}` : sentence;
+    if (next.length > max) break;
+    out = next;
+  }
+  return out || `${t.slice(0, max - 3).replace(/\s+\S*$/, "")}…`;
+}
+
+/**
  * Generate consistent metadata for any page.
  * Usage in page.tsx:
  *   export const metadata = generatePageMetadata({ title: "About", description: "..." });

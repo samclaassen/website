@@ -10,7 +10,7 @@ const carbonSteelPans: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "Carbon-steel pans to buy for life",
-  metaTitle: "Best carbon-steel pans to buy for life (2026), ranked",
+  metaTitle: "Best carbon-steel pans to buy for life (2026)",
   shortTitle: "Carbon-steel pans",
   kicker: "Buy it for life · Carbon steel",
   description:
@@ -177,7 +177,7 @@ const chefKnives: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "Chef's knives to buy for life",
-  metaTitle: "Best chef's knives to buy for life (2026), ranked",
+  metaTitle: "Best chef's knives to buy for life (2026)",
   shortTitle: "Chef's knives",
   kicker: "Buy it for life · Knives",
   description:
@@ -322,7 +322,7 @@ const cuttingBoards: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "Cutting boards to buy for life",
-  metaTitle: "Best wooden cutting boards to buy for life (2026), ranked",
+  metaTitle: "Best wooden cutting boards to buy for life (2026)",
   shortTitle: "Cutting boards",
   kicker: "Buy it for life · Boards",
   description:
@@ -471,7 +471,7 @@ const copperCookware: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "Copper cookware to buy for life: tin-lined pans",
-  metaTitle: "Best copper cookware to buy for life (2026): tin-lined, ranked",
+  metaTitle: "Best copper cookware to buy for life (2026)",
   shortTitle: "Copper cookware",
   kicker: "Buy it for life · Copper",
   description:
@@ -625,7 +625,7 @@ const doorKnockers: PieceListPage = {
   type: "bifl",
   group: "hardware",
   title: "Door knockers that last: bronze, brass and forged iron",
-  metaTitle: "Best door knockers that last (2026): bronze, brass, iron",
+  metaTitle: "Best door knockers that last (2026)",
   shortTitle: "Door knockers",
   kicker: "Buy it for life · Door knockers",
   description:

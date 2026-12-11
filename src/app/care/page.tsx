@@ -18,6 +18,11 @@ export const metadata = generatePageMetadata({
   path: "/care",
 });
 
+/** The first sentence of a guide's answer, for the how-to index. */
+function firstSentence(text: string) {
+  return text.split(/(?<=[.!?])\s+/)[0] ?? text;
+}
+
 export default function CarePage() {
   return (
     <>
@@ -73,7 +78,7 @@ export default function CarePage() {
                       <span className="display text-[21px] leading-tight group-hover:text-terracotta transition-colors">
                         {g.title}
                       </span>
-                      <span className="block text-[15px] leading-snug text-caption mt-1">{g.question}</span>
+                      <span className="block text-[15px] leading-snug text-caption mt-1">{firstSentence(g.answer)}</span>
                     </Link>
                   </li>
                 ))}

@@ -13,6 +13,7 @@ export const removeLacquerFromBrass: CareGuide = {
   families: ["brass"],
   kinds: ["hardware"],
   motif: "brass",
+  image: "mat-brass-shell-knobs",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

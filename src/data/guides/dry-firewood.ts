@@ -13,6 +13,7 @@ export const dryFirewood: CareGuide = {
   families: ["cast-iron", "soapstone", "enameled-cast-iron"],
   kinds: ["stove"],
   motif: "soapstone",
+  image: "hero-cabin-stove",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

@@ -13,6 +13,7 @@ export const oilACuttingBoard: CareGuide = {
   families: ["hardwood"],
   kinds: ["board"],
   motif: "hardwood",
+  image: "mat-olive-wood-grain",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

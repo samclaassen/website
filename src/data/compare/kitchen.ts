@@ -9,7 +9,7 @@ const leCreusetVsStaub: ComparePage = {
   slug: "le-creuset-vs-staub",
   group: "kitchen",
   title: "Le Creuset vs. Staub: which Dutch oven should you buy for life?",
-  metaTitle: "Le Creuset vs. Staub (and Lodge): Dutch ovens compared (2026)",
+  metaTitle: "Le Creuset vs. Staub: which Dutch oven lasts? (2026)",
   shortTitle: "Le Creuset vs. Staub",
   kicker: "Compare · Dutch ovens",
   description:
@@ -177,7 +177,7 @@ const smitheyVsLodge: ComparePage = {
   slug: "smithey-vs-lodge",
   group: "kitchen",
   title: "Smithey vs. Lodge: is a $180 cast-iron skillet worth it?",
-  metaTitle: "Smithey vs. Lodge vs. Field Company vs. Lancaster: skillets compared (2026)",
+  metaTitle: "Smithey vs. Lodge vs. Field vs. Lancaster (2026)",
   shortTitle: "Smithey vs. Lodge",
   kicker: "Compare · Cast-iron skillets",
   description:
@@ -298,7 +298,7 @@ const castIronVsCarbonSteel: ComparePage = {
   slug: "cast-iron-vs-carbon-steel",
   group: "kitchen",
   title: "Cast iron vs. carbon steel: which pan should you buy for life?",
-  metaTitle: "Cast iron vs. carbon steel pans: which lasts, and which to buy (2026)",
+  metaTitle: "Cast iron vs. carbon steel: which pan to buy? (2026)",
   shortTitle: "Cast iron vs. carbon steel",
   kicker: "Compare · Iron pans",
   description:
@@ -412,7 +412,7 @@ const enameledVsBare: ComparePage = {
   slug: "enameled-vs-bare-cast-iron",
   group: "kitchen",
   title: "Enameled vs. bare cast iron: which Dutch oven lasts longer?",
-  metaTitle: "Enameled vs. bare cast iron Dutch ovens: which lasts? (2026)",
+  metaTitle: "Enameled vs. bare cast-iron Dutch ovens (2026)",
   shortTitle: "Enameled vs. bare cast iron",
   kicker: "Compare · Dutch ovens",
   description:
@@ -505,7 +505,7 @@ const tinVsStainlessCopper: ComparePage = {
   slug: "tin-vs-stainless-lined-copper",
   group: "kitchen",
   title: "Tin-lined vs. stainless-lined copper: which should you buy?",
-  metaTitle: "Tin-lined vs. stainless-lined copper cookware compared (2026)",
+  metaTitle: "Tin-lined vs. stainless-lined copper (2026)",
   shortTitle: "Tin-lined vs. stainless copper",
   kicker: "Compare · Copper",
   description:
@@ -597,7 +597,7 @@ const endGrainVsEdgeGrain: ComparePage = {
   slug: "end-grain-vs-edge-grain",
   group: "kitchen",
   title: "End grain vs. edge grain: which cutting board lasts?",
-  metaTitle: "End grain vs. edge grain cutting boards: which to buy (2026)",
+  metaTitle: "End grain vs. edge grain cutting boards (2026)",
   shortTitle: "End grain vs. edge grain",
   kicker: "Compare · Cutting boards",
   description:

@@ -13,6 +13,7 @@ export const cleanSoapstoneStove: CareGuide = {
   families: ["soapstone"],
   kinds: ["stove"],
   motif: "soapstone",
+  image: "mat-soapstone",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

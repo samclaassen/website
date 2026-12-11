@@ -9,7 +9,7 @@ const brassVsBronze: ComparePage = {
   slug: "brass-vs-bronze-hardware",
   group: "hardware",
   title: "Brass vs. bronze hardware: which should you choose?",
-  metaTitle: "Brass vs. bronze door hardware: the differences that matter (2026)",
+  metaTitle: "Brass vs. bronze door hardware (2026)",
   shortTitle: "Brass vs. bronze",
   kicker: "Compare · Door hardware",
   description:
@@ -101,7 +101,7 @@ const lacqueredVsUnlacquered: ComparePage = {
   slug: "lacquered-vs-unlacquered-brass",
   group: "hardware",
   title: "Lacquered vs. unlacquered brass: which ages better?",
-  metaTitle: "Lacquered vs. unlacquered brass hardware: which to choose (2026)",
+  metaTitle: "Lacquered vs. unlacquered brass hardware (2026)",
   shortTitle: "Lacquered vs. unlacquered brass",
   kicker: "Compare · Brass finishes",
   description:
@@ -192,7 +192,7 @@ const morsoVsJotul: ComparePage = {
   slug: "morso-vs-jotul",
   group: "hearth",
   title: "Morsø vs. Jøtul: two small cast-iron wood stoves compared",
-  metaTitle: "Morsø 1410 vs. Jøtul F 602 V3: small wood stoves compared (2026)",
+  metaTitle: "Morsø 1410 vs. Jøtul F 602 V3 wood stoves (2026)",
   shortTitle: "Morsø vs. Jøtul",
   kicker: "Compare · Wood stoves",
   description:

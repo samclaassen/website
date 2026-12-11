@@ -13,6 +13,7 @@ export const cleanBronzeHardware: CareGuide = {
   families: ["bronze"],
   kinds: ["hardware"],
   motif: "bronze",
+  image: "mat-bronze-handles",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

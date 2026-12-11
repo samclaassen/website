@@ -13,6 +13,7 @@ export const restoreRustyCastIron: CareGuide = {
   families: ["cast-iron"],
   kinds: ["cookware"],
   motif: "cast-iron",
+  image: "mat-cast-iron-skillet",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

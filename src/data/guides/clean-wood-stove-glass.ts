@@ -13,6 +13,7 @@ export const cleanWoodStoveGlass: CareGuide = {
   families: ["cast-iron", "soapstone", "enameled-cast-iron"],
   kinds: ["stove"],
   motif: "cast-iron",
+  image: "stove-hut-woodstove",
   published: "2026-12-11",
   updated: "2026-12-11",
   sections: [

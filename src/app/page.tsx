@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { generatePageMetadata, itemListJsonLd } from "@/lib/seo";
-import { SITE_DESCRIPTION, SITE_NAME, SITE_TAGLINE } from "@/lib/constants";
+import { SITE_NAME, SITE_TAGLINE } from "@/lib/constants";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PieceCard } from "@/components/pieces/PieceCard";
 import { StandardList } from "@/components/pieces/StandardList";
@@ -20,7 +20,8 @@ import { GUIDES, GUIDES_PATH, allHubs } from "@/lib/directory";
 
 export const metadata = generatePageMetadata({
   title: `${SITE_NAME} — ${SITE_TAGLINE.replace(/\.$/, "")}`,
-  description: SITE_DESCRIPTION,
+  description:
+    "An independent guide to home pieces built to last: ranked lists, comparisons and care guides for cast iron, copper, brass, bronze, forged iron and wood stoves.",
   path: "",
 });
 

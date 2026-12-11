@@ -11,7 +11,7 @@ const dutchOvens: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "Dutch ovens to buy for life: bare and enameled cast iron",
-  metaTitle: "Best Dutch ovens to buy for life (2026): bare and enameled",
+  metaTitle: "Best Dutch ovens to buy for life (2026)",
   shortTitle: "Dutch ovens",
   kicker: "Buy it for life · Dutch ovens",
   description:
@@ -204,7 +204,7 @@ const castIronMadeInUsa: PieceListPage = {
   type: "bifl",
   group: "kitchen",
   title: "American-made cast iron: the US foundries still casting skillets",
-  metaTitle: "Best cast-iron skillets made in the USA (2026), ranked",
+  metaTitle: "Best cast-iron skillets made in the USA (2026)",
   shortTitle: "Made-in-USA cast iron",
   kicker: "Buy it for life · American cast iron",
   description:
@@ -404,7 +404,7 @@ const cabinetHardware: PieceListPage = {
   type: "bifl",
   group: "hardware",
   title: "Solid brass cabinet pulls that last",
-  metaTitle: "Best solid brass cabinet hardware (2026): pulls that last",
+  metaTitle: "Best solid brass cabinet hardware (2026)",
   shortTitle: "Brass cabinet hardware",
   kicker: "Buy it for life · Cabinet hardware",
   description:
@@ -626,7 +626,7 @@ const coatHooks: PieceListPage = {
   type: "bifl",
   group: "hardware",
   title: "Coat hooks that last: forged iron, bronze and solid brass",
-  metaTitle: "Best coat hooks that last a lifetime (2026): iron and brass",
+  metaTitle: "Best coat hooks that last a lifetime (2026)",
   shortTitle: "Coat hooks",
   kicker: "Buy it for life · Hooks",
   description:
