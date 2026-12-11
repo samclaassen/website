@@ -374,7 +374,7 @@ const soapstoneStoves: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "Soapstone takes longer to warm than cast iron, then gives its heat back slowly for hours after the fire dies down, which suits a house heated all day. [Soapstone vs. cast-iron wood stoves](/compare/soapstone-vs-cast-iron-wood-stove) weighs the two, and our [wood stove ranking](/buy-it-for-life/wood-stoves) includes the cast-iron stoves.",
+          text: "Soapstone takes longer to warm than cast iron, then gives its heat back slowly for hours after the fire dies down, which suits a house heated all day. [Soapstone vs. cast-iron wood stoves](/compare/soapstone-vs-cast-iron-wood-stove) weighs the two, [HearthStone vs. Woodstock](/compare/hearthstone-vs-woodstock) compares the two makers' largest stoves, and our [wood stove ranking](/buy-it-for-life/wood-stoves) includes the cast-iron stoves.",
         },
       ],
     },
@@ -418,7 +418,7 @@ const soapstoneStoves: PieceListPage = {
     {
       question: "HearthStone or Woodstock?",
       answer:
-        "HearthStone sells through dealers and covers stone and cast iron for 10 years, per its current manuals. Woodstock builds its stoves in New Hampshire and sells them direct, with a year on parts and three on the catalytic combustor.",
+        "HearthStone sells through dealers and covers stone and cast iron for 10 years, per its owner's manuals. Woodstock builds its stoves in New Hampshire and sells them direct, with a year on parts and three on the catalytic combustor. [HearthStone vs. Woodstock](/compare/hearthstone-vs-woodstock) compares their largest stoves.",
     },
     {
       question: "How long does a soapstone stove take to heat up?",

@@ -595,6 +595,138 @@ const rimVsMortise: ComparePage = {
   updated: "2026-12-11",
 };
 
+const hearthstoneVsWoodstock: ComparePage = {
+  slug: "hearthstone-vs-woodstock",
+  group: "hearth",
+  title: "HearthStone vs. Woodstock: two soapstone wood stoves compared",
+  metaTitle: "HearthStone Mansfield vs. Woodstock Progress Hybrid (2026)",
+  shortTitle: "HearthStone vs. Woodstock",
+  kicker: "Compare · Soapstone stoves",
+  description:
+    "HearthStone's Mansfield vs. Woodstock's Progress Hybrid: emissions, firebox, logs, warranty, how each is sold and price, from the makers' own pages.",
+  question: "HearthStone or Woodstock: which soapstone wood stove should you buy?",
+  answer:
+    "Both are large soapstone stoves with a catalyst. Woodstock's Progress Hybrid has the lower published emissions, 0.46 g/hr on its EPA certificate against the Mansfield's 0.54, a cooktop under its lid and a six-month in-home trial; it is built in New Hampshire and sold direct for $4,850.00 plus freight. HearthStone's Mansfield has the longer warranty, 10 years on the stone and cast iron against Woodstock's one year on parts, and is $4,649.00 through HearthStone's dealers.",
+  ids: ["D214", "D213"],
+  fields: ["price", "material", "warranty", "standard"],
+  rows: [
+    { label: "Emissions (EPA)", values: ["0.54 g/hr", "0.46 g/hr; 80% efficiency"] },
+    { label: "EPA-tested heat output", values: ["14,043 to 32,200 Btu, per the manual", "15,257 to 35,222 BTU/hr"] },
+    { label: "Firebox", values: ["21½ × 20½ in.", "2.8 cu ft"] },
+    { label: "Logs", values: ["Up to 21 in.", "Up to 22 in."] },
+    { label: "Size (h × w × d)", values: ["32 × 28 × 24⅛ in.", "33.5 × 30.5 × 25 in. on standard legs"] },
+    { label: "Weight", values: ["Over 230 lb of soapstone", "700 lb"] },
+    { label: "Combustion", values: ["TruHybrid: primary, secondary and catalytic", "Catalytic combustor and secondary combustion"] },
+    { label: "Cooktop", values: ["—", "Three-burner cast-iron cooktop under the top panels"] },
+    { label: "How it's sold", values: ["Through dealers; price on HearthStone's site", "Direct from the factory"] },
+  ],
+  choose: [
+    {
+      side: "the HearthStone Mansfield",
+      text: "you want the longest written warranty and a local dealer to install and service it, and you heat a whole house (HearthStone rates it for up to 2,500 square feet)",
+    },
+    {
+      side: "the Woodstock Progress Hybrid",
+      text: "you want the lower emissions and a cooktop, and you're happy to buy direct from the factory with a six-month trial at home",
+    },
+  ],
+  sections: [
+    {
+      id: "alike",
+      heading: "Two soapstone stoves with a catalyst",
+      blocks: [
+        {
+          type: "p",
+          text: "Both burn wood three ways. HearthStone calls its system TruHybrid: primary, secondary and catalytic combustion. Woodstock pairs a catalytic combustor with a secondary combustion system. Both have a 6-inch flue that leaves from the top or the rear. Both are built around soapstone, which takes longer than cast iron to warm and then gives its heat back slowly for hours; [soapstone vs. cast iron](/compare/soapstone-vs-cast-iron-wood-stove) explains the trade-off.",
+        },
+        {
+          type: "p",
+          text: "They are built differently. The Mansfield is HearthStone's largest soapstone stove, with more than 230 pounds of stone and cast-iron parts. The Progress Hybrid has 1.125-inch soapstone bricks inside and 0.75-inch soapstone panels outside, with a 7-gauge welded steel box between them.",
+        },
+      ],
+    },
+    {
+      id: "warranty",
+      heading: "The warranty gap",
+      blocks: [
+        {
+          type: "p",
+          text: "HearthStone's owner's manual covers the stone and cast iron under a Limited Lifetime warranty that it defines as 10 years; door handles, latches and steel parts get 5 years and the enamel finish 1 year. Woodstock replaces parts defective in material or workmanship for one year and warrants the catalytic combustor for three. Woodstock adds a six-month in-home trial, with a buy-back at the price you paid. That is why the Mansfield passes our maker test and the Progress Hybrid only partly does. We haven't verified long-term parts supply for either, so neither passes our repair test yet.",
+        },
+      ],
+    },
+    {
+      id: "buying",
+      heading: "Dealer or direct",
+      blocks: [
+        {
+          type: "p",
+          text: "HearthStone shows its prices on its own site but sends buyers to its dealers or a quote form; $4,649.00 is the Matte Black Mansfield, and the enamel finish costs more. Woodstock sells from its factory in West Lebanon, New Hampshire. Its $4,850.00 is for the stove only: the ash pan, the rear heat shield and freight are extra. Either way, installation is on top, and a dealer or installer should size the stove for your house and chimney.",
+        },
+        {
+          type: "p",
+          text: "The rest of each range is on our [soapstone wood stove ranking](/buy-it-for-life/soapstone-wood-stoves): HearthStone's smaller Castleton and its Manchester, which takes 24-inch logs through a side door, and Woodstock's Fireview.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is Woodstock better than HearthStone?",
+      answer:
+        "Not across the board. Woodstock's Progress Hybrid has the lower published emissions and a cooktop; HearthStone's Mansfield has the longer warranty, which is why it ranks higher on our Heirloom Standard.",
+    },
+    {
+      question: "Where are HearthStone and Woodstock stoves made?",
+      answer:
+        "Woodstock builds its stoves at its factory in West Lebanon, New Hampshire. HearthStone is based in Vermont and says it makes the iron parts for its Heritage in its own foundry in Spain; we haven't verified where each model is assembled.",
+    },
+    {
+      question: "Which is cheaper?",
+      answer:
+        "The Mansfield, at $4,649.00 in Matte Black against $4,850.00 for the Progress Hybrid. Woodstock's price is for the stove only, with freight and some parts extra; ask a HearthStone dealer for an installed price.",
+    },
+    {
+      question: "Can you cook on a soapstone stove?",
+      answer:
+        "On the Progress Hybrid, yes: lifting its soapstone top panels shows a three-burner cast-iron cooktop, included with every stove.",
+    },
+  ],
+  lists: ["soapstone-wood-stoves", "wood-stoves"],
+  care: ["clean-soapstone-stove", "replace-wood-stove-gasket", "clean-wood-stove-glass", "dry-firewood"],
+  sources: [
+    {
+      name: "HearthStone: Mansfield",
+      url: "https://www.hearthstonestoves.com/product/mansfield/",
+      note: "price, finishes, soapstone weight, firebox, heat rating, dealers and quote form; checked Dec 11, 2026",
+    },
+    {
+      name: "HearthStone: Mansfield III 8013 owner's manual",
+      url: "https://hearthstonetech.com/wp-content/uploads/2023/04/hearthstone-mansfield-iii-8013-manual.pdf",
+      note: "dimensions, EPA-tested heat output, Limited Lifetime warranty defined as 10 years; checked Dec 11, 2026",
+    },
+    {
+      name: "Woodstock Soapstone: Progress Hybrid",
+      url: "https://www.woodstove.com/the-progress-hybrid-wood-stove",
+      note: "price, construction, cooktop, extras; checked Dec 11, 2026",
+    },
+    {
+      name: "Woodstock Soapstone: Progress Hybrid 209b certificate of compliance",
+      url: "https://www.woodstove.com/image/catalog/209%20Progress/Documentation/Woodstock-209b-Progress-Hybrid-Certificate-Letter-406-25.pdf",
+      note: "0.46 g/hr, 80% efficiency, heat output range; checked Dec 11, 2026",
+    },
+    {
+      name: "Woodstock Soapstone: Our guarantee",
+      url: "https://www.woodstove.com/our-guarantee",
+      note: "one-year parts warranty, three-year combustor warranty, six-month in-home trial; checked Dec 11, 2026",
+    },
+  ],
+  motif: "soapstone",
+  image: "mat-soapstone",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 export const HOUSE_COMPARISONS: ComparePage[] = [
   brassVsBronze,
   lacqueredVsUnlacquered,
@@ -602,4 +734,5 @@ export const HOUSE_COMPARISONS: ComparePage[] = [
   rimVsMortise,
   morsoVsJotul,
   soapstoneVsCastIronStoves,
+  hearthstoneVsWoodstock,
 ];

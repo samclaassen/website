@@ -1292,6 +1292,126 @@ const boosVsJkAdams: ComparePage = {
   updated: "2026-12-11",
 };
 
+const wusthofVsGyuto: ComparePage = {
+  slug: "wusthof-vs-gyuto",
+  group: "kitchen",
+  title: "Wüsthof Classic vs. a gyuto: a German chef's knife against a Japanese-style one",
+  metaTitle: "Wüsthof Classic vs. a Japanese-style gyuto (2026)",
+  shortTitle: "Wüsthof vs. a gyuto",
+  kicker: "Compare · Chef's knives",
+  description:
+    "Wüsthof's Classic 8-inch chef's knife against Blenheim Forge's hand-forged 230 mm gyuto: steel, shape, care, sharpening, warranty and price.",
+  question: "Should you buy a German chef's knife like the Wüsthof Classic, or a Japanese-style gyuto?",
+  answer:
+    "For a knife that forgives a slow wipe-down, the Wüsthof Classic: stainless steel hardened to 58 HRC, forged in Solingen, with a limited lifetime warranty against defects, for $170.00. If you'll wash and dry a knife straight after use, Blenheim Forge's 230 mm gyuto: a carbon-steel core hand-forged in London, a longer blade that chops at the heel and rocks toward the tip, and free sharpening, service and repair for life, at US$440.00 to US$480.00.",
+  ids: ["D183", "D123"],
+  fields: ["price", "material", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Blade", values: ["8.0 in. long, 1.9 in. wide", "230 mm long (about 9 in.), 3 mm thick at the handle"] },
+    { label: "Steel", values: ["Stainless, 58 HRC", "Carbon-steel core (Aogami Super in the stainless-clad version), clad in stainless steel or folded iron"] },
+    { label: "Sharpening angle", values: ["14° per side, per Wüsthof", "Not published"] },
+    { label: "Handle", values: ["4.5 in.", "Copper and English walnut"] },
+    { label: "Rust and patina", values: ["Stainless", "The core can rust if left wet; the folded-iron cladding takes on a patina"] },
+    { label: "Sharpening and repair service", values: ["Not verified", "Free for life"] },
+  ],
+  choose: [
+    {
+      side: "the Wüsthof Classic",
+      text: "you want stainless steel that tolerates a busy kitchen, a lifetime warranty against defects, and to spend $170.00",
+    },
+    {
+      side: "the Blenheim Forge gyuto",
+      text: "you'll wash and dry it straight after use, want a longer blade for slicing and rocking, and want the maker to sharpen and repair it for life",
+    },
+  ],
+  sections: [
+    {
+      id: "shape",
+      heading: "Two shapes of chef's knife",
+      blocks: [
+        {
+          type: "p",
+          text: "The Wüsthof Classic is the German pattern: an 8-inch blade, 1.9 inches wide, forged from stainless steel. A gyuto is the Japanese chef's knife. Blenheim Forge, a London forge that makes knives in Japanese shapes, gives its 230 mm gyuto a profile that is flatter toward the heel for chopping, curves gently toward the tip for a rocking cut, and ends in a fine tip for precise work. At 230 mm it is close to 9 inches, so it reaches further across a board.",
+        },
+      ],
+    },
+    {
+      id: "steel",
+      heading: "Stainless or carbon",
+      blocks: [
+        {
+          type: "p",
+          text: "Wüsthof hardens the Classic to 58 HRC and sharpens its standard blades to 14° per side; it uses 10° per side on its own Asian-style blades, such as its santokus and nakiris. Blenheim Forge's gyuto has a carbon-steel core inside a cladding. The stainless-clad version uses Aogami Super, which Blenheim Forge says gives the cutting feel of high-carbon steel with easier day-to-day care. The folded-iron version is reactive and develops a patina with use.",
+        },
+        {
+          type: "p",
+          text: "Stainless steel resists rust; carbon steel does not. Wüsthof still asks you to wash the Classic by hand and towel-dry it at once. A carbon-steel knife needs the same routine, done every time: [caring for a carbon-steel knife](/care/care-for-carbon-steel-knife) covers washing, oiling and patina, and [sharpening a carbon-steel knife](/care/sharpen-a-carbon-steel-knife) covers whetstones.",
+        },
+      ],
+    },
+    {
+      id: "keeping",
+      heading: "Keeping it for decades",
+      blocks: [
+        {
+          type: "p",
+          text: "Blenheim Forge sharpens, services and repairs its knives free for life, which is why its gyuto passes all five tests of our Heirloom Standard. Wüsthof covers its knives with a limited lifetime warranty against manufacturer defects and sells sharpeners for home use; it recommends regular honing. We haven't verified how the Classic ages over the years, so it passes four. Both are on our [chef's knife ranking](/buy-it-for-life/chef-knives), with knives from Town Cutler and New West KnifeWorks in the USA and Messermeister in Solingen.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is a Japanese gyuto better than a German chef's knife?",
+      answer:
+        "Neither is better for every cook. A German knife like the Wüsthof Classic is stainless and forgiving. A carbon-steel gyuto takes more care, and Blenheim Forge's comes with free sharpening and repair for life.",
+    },
+    {
+      question: "Is Blenheim Forge a Japanese knife maker?",
+      answer:
+        "No. Blenheim Forge hand-forges its knives in Peckham, London, in Japanese shapes such as the gyuto, petty, nakiri and santoku.",
+    },
+    {
+      question: "What angle should I sharpen a Wüsthof chef's knife to?",
+      answer:
+        "Wüsthof sharpens its standard blades, such as the Classic chef's knife, to 14° per side, and its Asian-style blades to 10° per side.",
+    },
+    {
+      question: "Can either go in the dishwasher?",
+      answer:
+        "Wüsthof's care instructions say to wash by hand and towel-dry at once. Carbon steel should never go in the dishwasher.",
+    },
+  ],
+  lists: ["chef-knives"],
+  care: ["care-for-carbon-steel-knife", "sharpen-a-carbon-steel-knife", "oil-a-cutting-board"],
+  sources: [
+    {
+      name: "Wüsthof: Classic 8\" Chef's Knife",
+      url: "https://wusthof.com/products/wusthof-classic-8-cooks-knife-1040100120",
+      note: "price, 58 HRC, blade and handle size, care instructions, 14° and 10° sharpening angles; checked Dec 11, 2026",
+    },
+    {
+      name: "Wüsthof: Warranty",
+      url: "https://wusthof.com/pages/warranty",
+      note: "limited lifetime warranty against manufacturer defects; checked Dec 11, 2026",
+    },
+    {
+      name: "Blenheim Forge: Gyuto",
+      url: "https://blenheimforge.co.uk/product/gyuto/",
+      note: "price, blade profile, stainless-clad Aogami Super and folded-iron versions, dimensions, handle; checked Dec 11, 2026",
+    },
+    {
+      name: "Blenheim Forge: Sharpening service",
+      url: "https://blenheimforge.co.uk/sharpening-service/",
+      note: "free sharpening, service and repair for life",
+    },
+  ],
+  motif: "carbon-steel",
+  image: "craft-blacksmith-forge",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 export const KITCHEN_COMPARISONS: ComparePage[] = [
   leCreusetVsStaub,
   smitheyVsLodge,
@@ -1305,4 +1425,5 @@ export const KITCHEN_COMPARISONS: ComparePage[] = [
   lodgeVsLeCreuset,
   duparquetVsMauviel,
   deBuyerVsMatfer,
+  wusthofVsGyuto,
 ];
