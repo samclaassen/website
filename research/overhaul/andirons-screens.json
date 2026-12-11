@@ -1,0 +1,405 @@
+{
+  "slice": "andirons-screens",
+  "checkedAt": "2026-12-11",
+  "records": [
+    {
+      "id": "NEW-AN-01",
+      "name": "Globe Top Andirons",
+      "maker": "Ponderosa Forge",
+      "makerBase": "Oregon, USA",
+      "retailer": "Ponderosa Forge",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "andirons",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "18 in. high × 11 1/2 in. wide × 20 in. deep",
+      "price": "$1,075.00",
+      "availability": "in-production",
+      "availabilityNote": "The forge lists the pair for sale with an Add to Cart button. Its terms say in-stock items usually ship in 1 to 3 days, and it emails a ship date if an item is out of stock.",
+      "productUrl": "https://ponderosaforge.com/globe-top-andirons/",
+      "line": "Forged andirons topped with a solid 3-inch globe.",
+      "why": "Ponderosa Forge's Globe Top Andirons carry a solid 3-inch globe on a post forged from square bar. The base and its grate bar are joined with mortise and tenon joints.",
+      "facts": [
+        "Each globe finial is solid and 3 inches in diameter.",
+        "The upright post is forged from 1-inch square stock.",
+        "The base and grate bar are assembled with traditional mortise and tenon joinery.",
+        "The forge lists the pair at 18 inches high, 11 1/2 inches wide and 20 inches deep."
+      ],
+      "form": "A plain post andiron with a ball finial and a joined base, an old forged pattern.",
+      "sources": [
+        {
+          "url": "https://ponderosaforge.com/globe-top-andirons/",
+          "label": "Ponderosa Forge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://ponderosaforge.com/about/",
+          "label": "Ponderosa Forge about page (hand-forged iron, Sisters, Oregon)",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://ponderosaforge.com/terms-conditions/",
+          "label": "Ponderosa Forge ordering and shipping terms",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-AN-02",
+      "name": "Hand Forged Fire Dogs, 21 in. High",
+      "maker": "Fransham Forge",
+      "makerBase": "Norfolk, UK",
+      "retailer": "Fransham Forge (Forged Ironmongery)",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "andirons",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged iron, UK-sourced",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "21 in. high × 17 in. deep. Listed weight 10 kg.",
+      "price": "£348.00",
+      "priceNote": "Including VAT. Fire dogs only; the forge sells fire baskets separately.",
+      "availability": "in-production",
+      "availabilityNote": "The forge's shop lists the fire dogs with an Add to basket button. It also makes them to measure on request.",
+      "madeIn": "Hand forged at Fransham Forge in Norfolk",
+      "productUrl": "https://forged-ironmongery.co.uk/product/hand-forged-fire-dog-21-in-high-17in-deep/",
+      "line": "Norfolk-forged fire dogs from a working blacksmith's shop.",
+      "why": "Blacksmith Nigel Barnett's Fransham Forge in Norfolk makes these fire dogs by hand from UK-sourced iron. The forge sells them through its own shop and will make them to other sizes.",
+      "facts": [
+        "The forge lists the pair at 21 inches high and 17 inches deep, with a weight of 10 kg.",
+        "They are forged from iron sourced in the UK.",
+        "Fransham Forge is blacksmith Nigel Barnett's forge, on an eight-acre site in Norfolk with a museum, showroom and workshop.",
+        "The forge offers the fire dogs made to measure on request."
+      ],
+      "form": "A pair of traditional fire dogs, sold without the fire basket.",
+      "sources": [
+        {
+          "url": "https://forged-ironmongery.co.uk/product/hand-forged-fire-dog-21-in-high-17in-deep/",
+          "label": "Fransham Forge (Forged Ironmongery) product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://forged-ironmongery.co.uk/product-category/fireplaces/",
+          "label": "Forged Ironmongery fireplaces category",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://forged-ironmongery.co.uk/",
+          "label": "Forged Ironmongery home page (Fransham Forge, Nigel Barnett)",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-AN-03",
+      "name": "Aristocrata Andirons",
+      "maker": "Jan Barboglio",
+      "retailer": "Jan Barboglio",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "andirons",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged iron",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "12 in. × 17 in. × 20 in. (axes not labelled; the maker rounds up to the nearest inch)",
+      "price": "$1,930.00",
+      "availability": "in-production",
+      "availabilityNote": "Jan Barboglio's page shows an Add to cart button and the line \"More stock coming soon\". The store data lists the pair as available. Ships by freight.",
+      "productUrl": "https://janbarboglio.com/products/aristocrata-andirons",
+      "line": "A forged iron pair, style number 8039.",
+      "why": "Jan Barboglio sells the Aristocrata pair as hand-forged iron andirons. The company says blacksmiths shape and forge the metal for its pieces by hammering and heating.",
+      "facts": [
+        "Jan Barboglio lists the pair as style number 8039.",
+        "The maker rounds its listed dimensions up to the nearest inch because each piece is handmade.",
+        "The pair ships by freight."
+      ],
+      "form": "A pair of forged iron andirons sold as a set.",
+      "sources": [
+        {
+          "url": "https://janbarboglio.com/products/aristocrata-andirons",
+          "label": "Jan Barboglio product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://janbarboglio.com/products/aristocrata-andirons.js",
+          "label": "Jan Barboglio Aristocrata product data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://janbarboglio.com/pages/artisans-of-mexico",
+          "label": "Jan Barboglio, Artisans of Mexico page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-FS-01",
+      "name": "Iron Fire Screen, Full Faced Triple Panel",
+      "maker": "Urban Forge",
+      "makerBase": "USA",
+      "retailer": "Urban Forge",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged iron panels with tensioned iron mesh",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron",
+      "dimensions": "Front panel 28 in. wide; two side panels 12 in. wide; 30 in. high",
+      "price": "$1,084.55",
+      "priceNote": "Coal Black, the only finish listed.",
+      "availability": "made-to-order",
+      "availabilityNote": "Urban Forge lists it as made to order and quotes 13 weeks to ship.",
+      "madeIn": "Forged to order in Mountain View, Arkansas",
+      "warranty": "Lifetime guarantee on iron components",
+      "warrantyStatus": "pass",
+      "warrantyReason": "Urban Forge guarantees the material and workmanship of iron components forever; the guarantee is non-transferable.",
+      "productUrl": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel",
+      "line": "A three-panel iron screen that folds around the hearth.",
+      "why": "Urban Forge's triple-panel screen joins three hand-forged iron panels faced with iron mesh. It is forged to order in Mountain View, Arkansas.",
+      "facts": [
+        "The front panel is 28 inches wide and each of the two side panels is 12 inches wide; the screen is 30 inches high.",
+        "The maker names the mesh as iron and tensions it to hold its shape under heat.",
+        "Urban Forge allows up to 1 inch of variation in the listed measurements."
+      ],
+      "form": "A folding three-panel fire screen, a standard hearth form.",
+      "sources": [
+        {
+          "url": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel",
+          "label": "Urban Forge product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://urbanforge.com/products/iron-fire-screen-full-faced-triple-panel.js",
+          "label": "Urban Forge triple-panel product data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://urbanforge.com/pages/shipping-returns",
+          "label": "Urban Forge guarantee and returns policy",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-FS-02",
+      "name": "Argolla Fire Screen, Single Panel",
+      "maker": "Jan Barboglio",
+      "retailer": "Jan Barboglio",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged screen with a heavy iron frame; screen infill not named",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged iron frame",
+      "solidStatus": "unverified",
+      "solidReason": "The frame is iron. The maker does not name the metal of the screen infill.",
+      "dimensions": "39 in. × 6 in. × 29 in. (axes not labelled)",
+      "price": "$2,010.00",
+      "availability": "made-to-order",
+      "availabilityNote": "Jan Barboglio says the screen is made to order with a deposit and asks buyers to allow 8 to 12 weeks. The page also shows \"More stock coming soon\". Ships by freight.",
+      "productUrl": "https://janbarboglio.com/products/argolla-single-panel",
+      "line": "A single-panel forged screen with a heavy iron frame.",
+      "why": "Jan Barboglio's Argolla is a single-panel fire screen, hand forged with a heavy iron frame. Each one is made to order.",
+      "facts": [
+        "Jan Barboglio lists the screen as style number 8194.",
+        "Orders need a deposit, and the maker asks buyers to allow 8 to 12 weeks."
+      ],
+      "form": "A flat single-panel screen that stands in front of the fireplace opening.",
+      "sources": [
+        {
+          "url": "https://janbarboglio.com/products/argolla-single-panel",
+          "label": "Jan Barboglio product page",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://janbarboglio.com/products/argolla-single-panel.js",
+          "label": "Jan Barboglio Argolla product data",
+          "checkedAt": "2026-12-11"
+        },
+        {
+          "url": "https://janbarboglio.com/pages/artisans-of-mexico",
+          "label": "Jan Barboglio, Artisans of Mexico page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-FS-03",
+      "name": "Traditionally Hand Forged Fireplace Screen",
+      "maker": "Zenforge",
+      "makerBase": "UK",
+      "retailer": "Zenforge",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged metal with forged leaf and berry details; optional closely woven wire mesh",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged metal",
+      "solidStatus": "unverified",
+      "solidReason": "The listing says hand-forged metal. The shop's general notes refer to traditionally forged steel but the listing does not name the metal.",
+      "dimensions": "Small 39 in. wide × 30 in. high × 8 in. deep; large 45 in. wide × 35 in. high × 8 in. deep (approximate)",
+      "price": "from £750.00",
+      "priceNote": "£750.00 for 39 × 30 in. without mesh, £770.00 with mesh; £790.00 for 45 × 35 in. without mesh, £810.00 with mesh.",
+      "availability": "made-to-order",
+      "availabilityNote": "The listing says the screen is not in stock and is made to order; the shop quotes 8 to 10 business days to process orders, longer for made-to-order items.",
+      "madeIn": "Produced and shipped from the UK",
+      "productUrl": "https://www.zenforge.uk/product-page/traditionally-hand-forged-fireplace-screen",
+      "line": "A UK-forged screen with leaf and berry work, in two sizes.",
+      "why": "Zenforge forges this fireplace screen by hand in the UK, with forged leaf and berry details. It comes in two sizes, with or without a closely woven wire mesh backing.",
+      "facts": [
+        "The screen has forged leaf and berry details.",
+        "It comes in two sizes, 39 by 30 inches and 45 by 35 inches, both 8 inches deep.",
+        "A closely woven wire mesh backing is optional and adds £20.00 to either size.",
+        "The maker will make it to custom dimensions on request."
+      ],
+      "form": "A freestanding forged screen with decorative leafwork.",
+      "sources": [
+        {
+          "url": "https://www.zenforge.uk/product-page/traditionally-hand-forged-fireplace-screen",
+          "label": "Zenforge product page, with delivery, care and returns notes",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    },
+    {
+      "id": "NEW-FS-04",
+      "name": "Hand-Forged Steel Fireplace Screen",
+      "maker": "Old Plank Collection",
+      "makerBase": "Chicago, USA",
+      "retailer": "Old Plank Collection",
+      "category": "hearth",
+      "kind": "tool",
+      "objectType": "hearth-accessories",
+      "rooms": [
+        "fireside"
+      ],
+      "material": "Hand-forged steel; 1.5-inch-thick frame",
+      "materialFamily": "forged",
+      "materialBadge": "Hand-forged steel",
+      "dimensions": "40.13 in. wide × 34.63 in. high × 11.63 in. deep (depth at the feet)",
+      "price": "$4,800.00",
+      "priceNote": "For the listed 40.13 × 34.63 in. size; other sizes and finishes are custom.",
+      "availability": "made-to-order",
+      "availabilityNote": "Old Plank says it takes 8 to 12 weeks to make and is custom made to the buyer's specifications.",
+      "madeIn": "Custom hand-made in Chicago",
+      "productUrl": "https://oldplank.com/hand-forged-steel-fireplace-screen/",
+      "line": "A scrolled steel screen made to size in Chicago.",
+      "why": "Old Plank Collection makes this scrolled steel fireplace screen by hand in Chicago, to the buyer's size and finish. The maker describes the style as between 1940s French and mid-century modern.",
+      "facts": [
+        "The frame is 1.5 inches thick.",
+        "The listed screen is 40.13 inches wide and 34.63 inches high, and its feet are 11.63 inches deep.",
+        "Old Plank lists SKU OPC97S and quotes 8 to 12 weeks to make each screen."
+      ],
+      "form": "A scrolled single-panel screen standing on feet.",
+      "sources": [
+        {
+          "url": "https://oldplank.com/hand-forged-steel-fireplace-screen/",
+          "label": "Old Plank Collection product page",
+          "checkedAt": "2026-12-11"
+        }
+      ],
+      "checkedAt": "2026-12-11",
+      "addedAt": "2026-12-11"
+    }
+  ],
+  "skipped": [
+    {
+      "ref": "Rumford — Blacksmith Andirons (rumford.com/store/andirons.html)",
+      "reason": "The page contradicts itself: $500.00 visible, but a hidden comment in the same page says \"The Blacksmith andirons are 250.00 a pair\". Left out."
+    },
+    {
+      "ref": "Rumford — Key Andirons and Gooseneck Andirons",
+      "reason": "Visible at $900.00 and $800.00, but the hidden comment lists both among andirons the smith will no longer make."
+    },
+    {
+      "ref": "Ponderosa Forge — Kokanee, Flaming Tamarack, Pointed Ball, Round Top, Nail Top, Cube Top andirons",
+      "reason": "Priced and for sale, but one Ponderosa pattern was enough alongside D080; their pages give dimensions but little construction detail. Kokanee ($935.00, 16\"H x 10\"W x 18\"D) is the first spare if a fourth pair is wanted."
+    },
+    {
+      "ref": "Ponderosa Forge — stand-up fireplace screens (ponderosaforge.com/standup-screens/)",
+      "reason": "Gallery only; no price."
+    },
+    {
+      "ref": "Urban Forge — andirons",
+      "reason": "Urban Forge does not sell andirons; its site search for 'andirons' returns no andiron products."
+    },
+    {
+      "ref": "Urban Forge — Meridian, Sylamore, Fair Oak, Bird on a Wire screens",
+      "reason": "Not chosen: a third Urban Forge screen alongside D076 and NEW-FS-01, and current prices are Black Friday sale prices (e.g. Meridian from $763.32, regular $898.01)."
+    },
+    {
+      "ref": "Ball and Ball — reproduction iron and brass andirons (HA263-004, HA264-005, HA265-007 and others)",
+      "reason": "Quote only (\"Get a quote\"); no price listed."
+    },
+    {
+      "ref": "Jan Barboglio — Balín Andirons ($1,585.00)",
+      "reason": "Not chosen over Aristocrata: listed dimensions 12\" x 20\" x 30\" are unlabelled and one Barboglio pair is enough."
+    },
+    {
+      "ref": "Jan Barboglio — Cristina Balín single and triple panel screens",
+      "reason": "Listings say 'forged' but name no metal."
+    },
+    {
+      "ref": "Aurora Mills — Hand Forged Andirons with Laced Spire ($495.00)",
+      "reason": "One-of-a-kind salvage-shop item; no maker named; shipping by quote."
+    },
+    {
+      "ref": "Forge & Foundry — Hand Riveted Panel Fire Screen",
+      "reason": "Retailer brand with no maker or place of manufacture stated."
+    },
+    {
+      "ref": "Old West Iron — fireplace screens collection",
+      "reason": "The only listed item is a tree-branch fireplace surround with an ash door, not a freestanding screen."
+    },
+    {
+      "ref": "Design Specialties via Exceptional Fire — Blacksmith Arch Working Doors screen",
+      "reason": "Retailer only; price shown as 'From $1,950, price on request' and set by custom measurements."
+    },
+    {
+      "ref": "Kayne & Son Custom Hardware (customforgedhardware.com)",
+      "reason": "Site returned HTTP 401; no product or price could be opened."
+    }
+  ],
+  "notes": [
+    "Rumford re-check (https://rumford.com/store/andirons.html, opened 2026-12-11): the hidden HTML comment is still there, unchanged. It opens with a hidden red line 'These items are not available until further notice.', then quotes the smith (Ted): 'I will no longer be making the following' (ratchet trammel, hanging spit, oven plugs, peels, long poker, oven brush), 'ALL the tools and stands and wood rack will no longer be made', and 'The following andirons SPADE ANDIRONS, KEY ANDIRONS, GOOSENECK ANDIRONS, COLONIAL ANDIRONS'. It says he will still make forged ball tools at new prices and that 'The Blacksmith andirons are 250.00 a pair'. The visible page (dated 4/13/25) still offers Spade $800.00, Gooseneck $800.00 ($1,420.00 with spit), Colonial $550.00, Blacksmith $500.00 ($956.00 with spit) and Key $900.00, all by phone. D144 and D145 already carry an 'Availability to confirm' flag; the integrator may want to call Rumford or move them to discontinued and drop them from ranked lists.",
+    "Jan Barboglio (NEW-AN-03, NEW-FS-02): every product page shows 'More stock coming soon' next to an active Add to cart button, and the Shopify .js data says available: true. Argolla also says 'Made to order, deposit required. Please allow 8-12 weeks'. I recorded both statements in availabilityNote. Barboglio's 'Artisans of Mexico' page describes the blacksmiths who forge its pieces, but no page states 'Made in Mexico' for these products, so madeIn and makerBase are left out. Its dimensions are unlabelled (e.g. 12\" x 17\" x 20\"). Returns are 5 days, so no warranty is recorded.",
+    "Zenforge (NEW-FS-03): the listing contradicts itself on finish ('The finish is black with light touches of gold' vs 'left with its natural metal color ... covered with transparent varnish'), so finish is left out. The listing says 'hand-forged metal' and does not name the metal; the shop's general notes mention 'traditionally forged steel', so the record uses solidStatus 'unverified'. Prices come from the page's embedded Wix product data (four size/mesh variants, £750.00–£810.00); the page itself shows £750.00 for the default option. The 30-day return policy was not recorded as a warranty.",
+    "Fransham Forge (NEW-AN-02): forged-ironmongery.co.uk returned HTTP 403 to curl but loaded with web/fetch, so the WooCommerce store API could not be used; the price (£348.00 including VAT) is from the product page. The maker is Fransham Forge (blacksmith Nigel Barnett, Norfolk); the shop trades as Forged Ironmongery. The category page says its fireplace pieces are made 'in traditional Victorian, Edwardian and Georgian period styles' but does not tie this pair to a period, so no periods were added.",
+    "Ponderosa Forge (NEW-AN-01): the product page says 'hand forged' and gives the stock sizes but does not name the metal. 'Hand-forged iron' comes from the forge's about page, which says the forge has 'filled our town with hand-forged iron'. makerBase is 'Oregon, USA' to match D080; the about page gives Sisters, Oregon. Ponderosa's terms allow returns within 30 days for store credit only, less a 20% restocking fee, so no warranty is recorded.",
+    "Urban Forge (NEW-FS-01): the page HTML contains a 'Sold out' label from the theme, but the page shows Add to cart and 'Made to Order – Ships in 13 Weeks', and the .js data says available: true. The price $1,084.55 is not a sale price (no compare-at price). This record names the mesh as iron, which D076 could not.",
+    "Old Plank Collection (NEW-FS-04): the page shows 'You save' with no amount and 'Inventory: Currently Available' next to 'Takes 8-12 weeks to manufacture'. The mesh is not mentioned. No warranty was found.",
+    "New maker names for hubs/profiles: Fransham Forge, Jan Barboglio (2 pieces → maker hub), Zenforge, Old Plank Collection. Once merged, Ponderosa Forge has 5 pieces and Urban Forge 4. Andirons type would go from 4 to 7 pieces; Rumford D144/D145 may need removing."
+  ]
+}
