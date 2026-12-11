@@ -1,4 +1,6 @@
 import type { PieceListPage } from "./types";
+import { MORE_BIFL_LISTS } from "./bifl-more";
+import { KITCHEN_HARDWARE_LISTS } from "./bifl-kitchen-hardware";
 
 /**
  * Buy it for life: five ranked lists. See ./types.ts for the writing rules. Piece ids refer to
@@ -8,6 +10,7 @@ import type { PieceListPage } from "./types";
 const castIronSkillets: PieceListPage = {
   slug: "cast-iron-skillets",
   type: "bifl",
+  group: "kitchen",
   title: "The best cast-iron skillets to buy for life",
   metaTitle: "Best cast-iron skillets to buy for life (2026)",
   shortTitle: "Cast-iron skillets",
@@ -39,7 +42,7 @@ const castIronSkillets: PieceListPage = {
           chooseIf: "you want a smooth, vintage-style surface from the first day",
         },
         {
-          id: "K5",
+          id: "D149",
           label: "Machined, with a repair promise",
           verdict:
             "FINEX machines the cooking surface smooth; underneath it's plain cast iron, seasoned rather than coated. Its \"Guaranteed Good Forever\" says what happens if something goes wrong: FINEX repairs or replaces the pan. Made in the USA.",
@@ -176,64 +179,77 @@ const castIronSkillets: PieceListPage = {
         "The 12-inch Classic Skillet on this list is, per Lodge. Not every Lodge product is made in the USA, so check the listing for each piece; we're still confirming where Lodge's USA Enamel Dutch oven is made.",
     },
   ],
-  care: ["cast-iron"],
+  care: ["cast-iron", "restore-rusty-cast-iron", "season-carbon-steel-pan"],
   image: "hero-cast-iron-skillet",
   motif: "cast-iron",
   published: "2026-10-25",
-  updated: "2026-12-08",
+  updated: "2026-12-11",
 };
 
 const doorHardware: PieceListPage = {
   slug: "solid-brass-door-hardware",
   type: "bifl",
+  group: "hardware",
   title: "Solid brass and bronze door hardware that lasts",
   metaTitle: "Best solid brass door hardware, ranked (2026)",
   shortTitle: "Brass & bronze door hardware",
   kicker: "Buy it for life · Door hardware",
   description:
-    "Solid brass and bronze entry sets, knobs, levers and knockers, ranked: Rocky Mountain Hardware, Emtek, Ashley Norton, Baldwin and Nostalgic Warehouse.",
+    "Solid brass and bronze entry sets, knobs, levers and knockers, ranked: Rocky Mountain Hardware, Baldwin Estate, Emtek, Ashley Norton and Nostalgic Warehouse.",
   question: "What is the best solid brass or bronze door hardware to buy for life?",
   answer:
-    "For a front door, Rocky Mountain Hardware's Bordeaux entry set: cast silicon bronze, made in Hailey, Idaho, with a lifetime residential guarantee, and it passes all five of our tests. For interior doors, Rocky Mountain's cast bronze levers rank first, with Emtek's solid brass egg knob ($156.80) and Ashley Norton's solid bronze lever ($288) the best value. Baldwin's Estate pieces are solid brass, but the lifetime warranty we've found covers the finish, not the mechanism.",
+    "For a front door, Rocky Mountain Hardware's Bordeaux entry set: cast bronze, 100% made in the USA, with a lifetime guarantee on the bronze and 50 years on the mechanism. It's $2,546.00, made to order. Emtek's Heritage entry set ($480.80) is the best value with lifetime cover. For interior doors, Rocky Mountain's cast bronze lever ranks first, and Emtek's solid brass egg knob ($156.80), Baldwin's Estate rope knob and Ashley Norton's solid bronze lever ($288.00) are the best value.",
   method:
-    "In door hardware the metal outlasts everything else; what wears is the latch, the spring and the lock. So among pieces that verify the same tests, the stronger guarantee on the mechanism ranks higher, and the rest is our judgement, explained in each entry.",
+    "In door hardware the metal outlasts everything else; what wears is the latch, the spring and the lock. So among pieces that verify the same tests, the stronger guarantee on the mechanism ranks higher, and the rest is our judgement, explained in each entry. Every piece was re-checked on December 11, 2026.",
   sections: [
     {
       id: "entry-sets",
       heading: "Front doors: entry sets and handlesets",
       picks: [
         {
-          id: "W24",
+          id: "D176",
           label: "The front door, for good",
           verdict:
-            "Cast in silicon bronze, the alloy makers choose for front doors because it stands up to weather, and made in Hailey, Idaho. It verifies all five tests and carries a lifetime residential guarantee, the strongest cover on any entry set we've checked. It's also the most expensive, at $2,546.",
+            "A thumb-latch exterior plate 28 13/16 inches tall on a mortise lock, cast in bronze in silicon or white bronze finishes, and 100% made in the USA. Rocky Mountain guarantees the bronze for life and the internal mechanism for 50 years in a home, the strongest cover on any entry set we've checked. It's made to order through dealers, and it's the most expensive set here.",
           chooseIf: "the door is staying, and you'd rather never think about its hardware again",
         },
         {
-          id: "W14",
-          label: "The best value",
+          id: "D174",
+          label: "Solid brass, mortise lock",
           verdict:
-            "Forged brass on a long backplate with a Homestead knob, hand assembled in the USA, for less than a sixth of the price of the Bordeaux. Nostalgic Warehouse covers the mechanism and the finish for 5 years each: real cover, but shorter than we'd like, which is why it ranks second.",
+            "Baldwin's Kensington handleset in solid brass, with a mortise lock set into the edge of the door and Baldwin's 5108 lever inside. Baldwin's Estate line now carries a lifetime mechanical warranty, which is why it ranks second. $1,750.59 as a single-cylinder entry set.",
+        },
+        {
+          id: "D171",
+          label: "The best value with lifetime cover",
+          verdict:
+            "Emtek's Heritage entry set has a one-piece grip plate 17 1/2 inches tall and fits a standard pre-drilled door, which most of the sets above don't. It's brass from materials made in China, assembled in the USA, with Emtek's lifetime limited warranty, for $480.80.",
+          chooseIf: "your door is already drilled for a standard lock, and you want lifetime cover for under $500",
+        },
+        {
+          id: "D173",
+          label: "Contemporary, for a new door",
+          verdict:
+            "A 20-inch plate forged from solid brass on a mortise lock, made in Mexico, with Baldwin's Estate lifetime mechanical warranty. It won't fit a door already drilled with 2 1/8-inch holes, so it's for a new door. $1,897.60.",
+        },
+        {
+          id: "D166",
+          label: "Solid brass for under $400",
+          verdict:
+            "Forged brass on a long backplate with a Homestead knob and a deadbolt, hand assembled in the USA, for $390.00. Nostalgic Warehouse covers the mechanism and the finish for 5 years each: real cover, but shorter than the sets above.",
           chooseIf: "you want solid brass on the front door without spending four figures",
         },
         {
-          id: "W25",
-          label: "The old thumb-latch form",
+          id: "D134",
+          label: "Victorian grip",
           verdict:
-            "Sand-cast bronze, the better metal for a door that faces the weather, joining the old thumb-latch form to a mortise lock made in the USA. The bronze is why it ranks above the solid brass Baldwin below.",
-          chooseIf: "the house wants a thumb latch rather than a knob or lever",
+            "Nostalgic Warehouse's Victorian F grip outside and a long plate with a Victorian knob inside, in solid forged brass, for doors 1 3/4 to 2 inches thick. The same 5-year cover. $491.25.",
         },
         {
-          id: "W22",
-          label: "Solid brass, mortise lock",
-          verdict:
-            "Baldwin's Kensington handleset in solid brass, fitted with a mortise lock set into the edge of the door, the traditional way to fit an entry lock. Baldwin's lifetime warranty covers the finish; we haven't recorded a mechanical warranty.",
-        },
-        {
-          id: "W23",
+          id: "D175",
           label: "For French doors",
           verdict:
-            "Rejuvenation's Emry set for an exterior French door, in solid brass with crystal knobs. We haven't verified the warranty or where it's made yet, which is why it ranks last.",
+            "Rejuvenation's Emry set for a pair of exterior French doors: two matching sets in solid brass with crystal knobs, $1,667. Rejuvenation doesn't state a warranty or where it's made, which is why it ranks last. Choose the traditional lock if you don't want a battery-powered deadbolt.",
         },
       ],
     },
@@ -242,42 +258,48 @@ const doorHardware: PieceListPage = {
       heading: "Interior doors: knobs and levers",
       picks: [
         {
-          id: "W17",
+          id: "D169",
           label: "The best lever",
           verdict:
-            "Cast bronze from Hailey, Idaho, with the same lifetime residential guarantee as Rocky Mountain's entry sets. Bronze darkens with handling to a deep brown and doesn't rust. $724 for the set.",
+            "Cast bronze on an arched escutcheon, 100% made in the USA, with the same lifetime guarantee on the bronze and 50 years on the mechanism as Rocky Mountain's entry sets. It fits doors 1 3/8 to 4 inches thick. $724.00 for a passage set, made to order.",
           chooseIf: "you're doing the main rooms once and want the strongest guarantee",
         },
         {
-          id: "W5",
+          id: "D165",
+          label: "Rope pattern, lifetime mechanism",
+          verdict:
+            "Baldwin's Estate rope knob on a rope rose 2 5/8 inches across, in solid brass, with concealed screws and Baldwin's lifetime mechanical warranty. The listed $157.99 is a half dummy; a working passage or privacy set adds $235.20.",
+        },
+        {
+          id: "D157",
           label: "Best value in brass",
           verdict:
-            "A solid brass egg knob on a Quincy rosette, with a limited lifetime warranty on the mechanism and 5 years on the finish, assembled in Los Angeles from global components. At $156.80 it's the least expensive piece on this page that verifies all five tests.",
+            "A solid brass egg knob on a Quincy rose, sold as a complete set with latch and strike, with Emtek's lifetime limited warranty. At $156.80 it's the least expensive working knob on this page that verifies all five tests.",
           chooseIf: "you have a lot of doors to do",
         },
         {
-          id: "W12",
+          id: "D164",
           label: "Best value in bronze",
           verdict:
-            "Solid bronze in a Colonial lever shape, with a 10-year warranty on the mechanism, at $288: an accessible price for solid bronze door hardware. Made in India.",
+            "Ashley Norton's Colonial lever, cast from solid bronze, on a rectangular backplate, with a 10-year warranty on the mechanism, for $288.00. Made in India. The retailer quotes January for delivery.",
         },
         {
-          id: "W4",
+          id: "D001",
+          label: "An 1884 pattern",
+          verdict:
+            "House of Antique Hardware's forged solid brass reproduction of Yale & Towne's 1884 Design #8, with 2 1/2-inch knobs on round rosettes. Its 2-year warranty is shorter than the sets above. $262.90.",
+        },
+        {
+          id: "D156",
           label: "Crystal and forged brass",
           verdict:
-            "Crystal knobs on a long forged-brass backplate, hand assembled in the USA. Like the New York entry set, it carries 5 years on the mechanism and 5 on the finish.",
+            "Lead-free crystal knobs on Nostalgic Warehouse's plain Prairie long plate in forged brass, hand assembled in the USA, with 5 years on the mechanism and the finish. Because the knobs are crystal, it doesn't count as solid metal under our first test.",
         },
         {
-          id: "W13",
-          label: "Rope detail",
+          id: "D158",
+          label: "Crystal on solid brass",
           verdict:
-            "Forged brass with a rope-pattern detail, from Baldwin's Estate line. Baldwin covers the PVD finish for life; we haven't verified the mechanical warranty.",
-        },
-        {
-          id: "W6",
-          label: "Solid brass and crystal",
-          verdict:
-            "Rejuvenation's Emry interior set, in solid brass with crystal knobs. It ranks last because two of its facts are still open.",
+            "Rejuvenation's Emry interior set: a crystal knob on a round solid brass backplate, with a tube latch that fits most modern doors. Rejuvenation doesn't state a warranty or where it's made.",
         },
       ],
     },
@@ -286,16 +308,16 @@ const doorHardware: PieceListPage = {
       heading: "Knockers and bolts",
       picks: [
         {
-          id: "W16",
+          id: "D168",
           label: "The knocker",
           verdict:
-            "A round knocker in silicon bronze, made in Hailey, Idaho, with a lifetime residential guarantee. It's the piece of hardware every visitor touches, and silicon bronze stands up to weather and handling.",
+            "A round knocker 8 1/4 inches across, cast in bronze with a hand-applied patina, 100% made in the USA, with Rocky Mountain's lifetime guarantee on the bronze. It's the piece of hardware every visitor touches. Our [door knocker rankings](/buy-it-for-life/door-knockers) cover less expensive ones.",
         },
         {
-          id: "W18",
+          id: "D170",
           label: "For gates and double doors",
           verdict:
-            "Sand-cast in solid bronze in Idaho: the drop bolt that holds a gate, or the second leaf of a double door, in place. Lifetime mechanical warranty.",
+            "Sun Valley Bronze's solid bronze cane bolt, made in Idaho: the drop bolt that holds a gate, or the second leaf of a double door, in place. Lifetime guarantee on materials and workmanship. $511.00 for the 12-inch.",
         },
       ],
     },
@@ -304,33 +326,19 @@ const doorHardware: PieceListPage = {
     kind: "table",
     id: "makers",
     heading: "The makers at a glance",
-    intro: "What we've verified for each maker, from the pieces we've checked.",
+    intro: "What we've verified for each maker, from the pieces we've checked (re-checked December 11, 2026).",
     columns: ["Maker", "Metal on our list", "Made in", "Guarantee, as published"],
     rows: [
-      ["Rocky Mountain Hardware", "Cast bronze and silicon bronze", "Hailey, Idaho, USA", "Lifetime residential guarantee"],
-      ["Sun Valley Bronze", "Sand-cast solid bronze", "Idaho, USA", "Lifetime mechanical warranty"],
-      [
-        "Emtek",
-        "Solid brass (egg knob); brass with parts from China (Heritage entry set)",
-        "Assembled in Los Angeles from global components (egg knob)",
-        "Limited lifetime on the mechanism; 5 years on the finish",
-      ],
-      [
-        "Ashley Norton",
-        "Solid bronze; sand-cast bronze",
-        "India (Colonial lever); lock made in USA (thumb-latch entry)",
-        "10 years on the mechanism (lever); 2 years (thumb-latch entry)",
-      ],
-      [
-        "Baldwin (Estate)",
-        "Forged and solid brass",
-        "Mexico (Minneapolis entry); others not yet verified",
-        "Lifetime on the finish; mechanical not recorded",
-      ],
-      ["Nostalgic Warehouse", "Forged brass", "Hand assembled in USA", "5 years on the mechanism, 5 on the finish"],
-      ["Rejuvenation", "Solid brass", "Not yet verified", "Not yet verified"],
+      ["Rocky Mountain Hardware", "Cast bronze (silicon and white bronze finishes)", "100% made in the USA", "Lifetime on the bronze; 50 years on internal mechanisms in a home"],
+      ["Sun Valley Bronze", "Solid bronze", "Idaho, USA", "Lifetime on materials and workmanship"],
+      ["Baldwin (Estate)", "Solid and forged brass", "Mexico (Minneapolis entry); others not stated", "Lifetime mechanical warranty (Estate)"],
+      ["Emtek", "Solid brass (egg knob); brass from Chinese materials (Heritage entry)", "Assembled in the USA (Heritage entry)", "Lifetime limited; 5 years on most finishes"],
+      ["Ashley Norton", "Solid bronze", "India (Colonial lever)", "10 years on the mechanism"],
+      ["Nostalgic Warehouse", "Forged brass", "Hand assembled in the USA", "5 years on the mechanism, 5 on the finish"],
+      ["House of Antique Hardware", "Forged solid brass", "Not stated", "2 years"],
+      ["Rejuvenation", "Solid brass with crystal knobs", "Not stated", "Not stated"],
     ],
-    note: "A maker's other lines may be built differently. Check the materials on each product before you buy.",
+    note: "A maker's other lines may be built differently. Check the materials on each product before you buy. [Brass vs. bronze](/compare/brass-vs-bronze-hardware) explains the two metals.",
   },
   guide: [
     {
@@ -353,7 +361,7 @@ const doorHardware: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "Brass is copper and zinc. It can be polished bright or left to mellow to a softer, darker gold, and it's the classic metal for interior knobs, hinges and hooks. Bronze is copper and tin, and silicon bronze adds silicon; it darkens to a deep brown with handling and stands up to weather, which is why makers use it for front doors, knockers and gates. Neither rusts. If the door faces rain and sun, choose bronze; inside, either.",
+          text: "Brass is copper and zinc. It can be polished bright or left to mellow to a softer, darker gold, and it's the classic metal for interior knobs, hinges and hooks. Bronze is copper and tin, and silicon bronze adds silicon; it darkens to a deep brown with handling and stands up to weather, which is why makers use it for front doors, knockers and gates. Neither rusts. If the door faces rain and sun, choose bronze; inside, either. [Brass vs. bronze hardware](/compare/brass-vs-bronze-hardware) goes further.",
         },
       ],
     },
@@ -368,12 +376,22 @@ const doorHardware: PieceListPage = {
       ],
     },
     {
+      id: "fit",
+      heading: "Measure the door first",
+      blocks: [
+        {
+          type: "p",
+          text: "Most of the entry sets here are mortise locks, set into a pocket cut in the edge of the door; a few, such as Emtek's Heritage, fit a door already drilled for a standard tubular lock. Before you choose, measure the door's thickness, the backset (from the edge of the door to the center of the knob, usually 2 3/8 or 2 3/4 inches) and the holes already there. [How to measure a door for new hardware](/care/measure-door-for-hardware) walks through it.",
+        },
+      ],
+    },
+    {
       id: "finish",
       heading: "Lacquered or living",
       blocks: [
         {
           type: "p",
-          text: "New brass and bronze is sold either lacquered, with a clear coat that keeps it bright until the coat wears through, or unlacquered (a \"living finish\") that darkens evenly with use. Unlacquered metal ages more gracefully over decades, because there's no coating to wear away in patches. [Cleaning and patina for solid brass and bronze](/care/brass-and-bronze) covers both.",
+          text: "New brass and bronze is sold either lacquered, with a clear coat that keeps it bright until the coat wears through, or unlacquered (a \"living finish\") that darkens evenly with use. Unlacquered metal ages more gracefully over decades, because there's no coating to wear away in patches. [Lacquered vs. unlacquered brass](/compare/lacquered-vs-unlacquered-brass) weighs the two, and [how to clean brass door knobs and handles](/care/clean-brass-door-hardware) covers the care.",
         },
       ],
     },
@@ -382,12 +400,12 @@ const doorHardware: PieceListPage = {
     {
       question: "Is Baldwin door hardware solid brass?",
       answer:
-        "The Baldwin Estate pieces we've checked are: the Rope knobset and Minneapolis entry set are forged brass, and the Kensington handleset is solid brass. Baldwin's lifetime warranty on them covers the finish; we haven't recorded a mechanical warranty. A maker's other lines may be built differently, so check the materials on each product.",
+        "The Baldwin Estate pieces we've checked are: the Rope knobset and Kensington handleset are solid brass, and the Minneapolis entry set is forged from solid brass. Baldwin's Estate warranty now includes lifetime mechanical cover. A maker's other lines may be built differently, so check the materials on each product.",
     },
     {
       question: "Is Emtek hardware solid brass?",
       answer:
-        "The Emtek Classic Brass Egg Knob is solid brass, assembled in Los Angeles from global components, with a limited lifetime warranty on the mechanism and 5 years on the finish. Emtek's Heritage entry set is brass with some parts made in China. Construction varies by line, so check each product's materials.",
+        "The Emtek Classic Brass Egg Knob is solid brass, with Emtek's lifetime limited warranty. Emtek's Heritage entry set is brass made from materials from China and assembled in the USA. Emtek's finish warranty is 5 years on most finishes and doesn't cover unlacquered brass.",
     },
     {
       question: "Brass or bronze for a front door?",
@@ -402,19 +420,25 @@ const doorHardware: PieceListPage = {
     {
       question: "Is solid brass door hardware worth the cost?",
       answer:
-        "If you're keeping the door, yes. Solid brass and bronze don't flake or wear through the way plated zinc does, and a good mechanism can be serviced. On our list, solid brass interior hardware starts at $156.80 for a knob, and a cast bronze entry set is $2,546.",
+        "If you're keeping the door, yes. Solid brass and bronze don't flake or wear through the way plated zinc does, and a good mechanism can be serviced. On our list, a solid brass interior knob starts at $156.80, a solid brass entry set with lifetime cover at $480.80, and a cast bronze entry set is $2,546.00.",
+    },
+    {
+      question: "Who makes the best door hardware?",
+      answer:
+        "On what we can verify, Rocky Mountain Hardware: cast bronze, 100% made in the USA, guaranteed for life on the bronze and 50 years on the mechanism. Baldwin's Estate line and Emtek also back their solid brass with lifetime mechanical cover, for less.",
     },
   ],
-  care: ["solid-brass-or-plated", "brass-and-bronze"],
+  care: ["solid-brass-or-plated", "brass-and-bronze", "clean-brass-door-hardware", "clean-bronze-hardware", "remove-lacquer-from-brass", "measure-door-for-hardware"],
   image: "cat-hardware-brass-lever",
   motif: "brass",
   published: "2026-10-25",
-  updated: "2026-10-25",
+  updated: "2026-12-11",
 };
 
 const woodStoves: PieceListPage = {
   slug: "wood-stoves",
   type: "bifl",
+  group: "hearth",
   title: "Wood stoves built to last: cast iron and soapstone",
   metaTitle: "Best wood stoves built to last (2026)",
   shortTitle: "Wood stoves",
@@ -454,10 +478,10 @@ const woodStoves: PieceListPage = {
           chooseIf: "you want steady, gentle heat that lasts well after the fire",
         },
         {
-          id: "H19",
+          id: "D146",
           label: "Soapstone, from Vermont",
           verdict:
-            "Cast iron and soapstone, built in Vermont with castings from HearthStone's own foundry in Spain. HearthStone has a written warranty; we haven't verified its length.",
+            "Cast iron lined with soapstone 1¼ inches thick, from HearthStone in Vermont. Lehman's, which sells it, showed every version out of stock on Dec 11, and HearthStone sells through dealers. We haven't been able to verify its warranty.",
         },
       ],
     },
@@ -494,7 +518,7 @@ const woodStoves: PieceListPage = {
     id: "at-a-glance",
     heading: "All seven, side by side",
     intro: "What we've verified for each stove so far.",
-    ids: ["D083", "D084", "D079", "H19", "D082", "D081", "D078"],
+    ids: ["D083", "D084", "D079", "D146", "D082", "D081", "D078"],
     fields: ["material", "madeIn", "warranty", "price", "standard"],
   },
   guide: [
@@ -551,16 +575,17 @@ const woodStoves: PieceListPage = {
         "In the US, yes: a new wood stove must be certified by the EPA. The Morsø 1410 is EPA-approved and the Jøtul F 602 V3 meets the 2020 standard, per their listings. Confirm the certification for the exact model with your dealer before you buy.",
     },
   ],
-  care: ["wood-stoves"],
+  care: ["wood-stoves", "dry-firewood", "clean-wood-stove-glass", "replace-wood-stove-gasket", "clean-soapstone-stove", "restore-cast-iron-stove-finish"],
   image: "cat-hearth-modern-stove",
   motif: "soapstone",
   published: "2026-10-25",
-  updated: "2026-12-06",
+  updated: "2026-12-11",
 };
 
 const kitchen: PieceListPage = {
   slug: "kitchen",
   type: "bifl",
+  group: "kitchen",
   title: "The buy-it-for-life kitchen: pieces worth buying once",
   metaTitle: "Buy-it-for-life kitchen essentials (2026)",
   shortTitle: "The kitchen",
@@ -612,13 +637,6 @@ const kitchen: PieceListPage = {
           verdict:
             "Le Creuset has cast enameled iron in France since 1925, and the round Dutch oven is its signature piece. The 5.5-quart Cerise version was listed at $455 with a limited lifetime warranty.",
         },
-        {
-          id: "K2",
-          label: "Best value in enamel",
-          verdict:
-            "Enameled cast iron for $124.95, with a limited lifetime warranty that includes provisions for enamel chipping, the failure enamel owners worry about most.",
-          chooseIf: "you want enameled iron without the French price",
-        },
       ],
     },
     {
@@ -631,14 +649,14 @@ const kitchen: PieceListPage = {
           id: "D122",
           label: "The do-everything pan",
           verdict:
-            "A fait tout, the French \"do-everything\" pan, in 3 mm copper lined with tin, hand-made in Norwood, Massachusetts. Duparquet offers a lifetime warranty and re-tins its own pans.",
+            "A fait tout, the French \"do-everything\" pan, in 1/8-inch copper lined with tin by hand, hand-made in America. Duparquet offers a lifetime warranty, and points owners to a specialist, East Coast Tinning, for re-tinning.",
           chooseIf: "you want one copper pan that does most things",
         },
         {
           id: "D121",
           label: "The sauté pan",
           verdict:
-            "The same 3 mm tinned copper from Duparquet as an 11¼-inch sauté pan, with the same lifetime warranty and re-tinning.",
+            "The same 1/8-inch tinned copper from Duparquet as an 11¼-inch sauté pan, 9 pounds with a cast-iron handle, with the same lifetime warranty.",
         },
         {
           id: "D120",
@@ -738,7 +756,7 @@ const kitchen: PieceListPage = {
     {
       question: "Is copper cookware worth it?",
       answer:
-        "Tin-lined copper is, if you'll look after it: it's among the few pans built to be relined, so it can be kept in use indefinitely. Duparquet, which hand-makes its pans in Massachusetts, re-tins its own pans. It costs more than iron (from $570 on our list) and needs gentler handling.",
+        "Tin-lined copper is, if you'll look after it: it's among the few pans built to be relined, so it can be kept in use indefinitely. Duparquet, which hand-makes its pans in America, points owners to a specialist for re-tinning. It costs more than iron (from $570 on our list) and needs gentler handling.",
     },
     {
       question: "Do wooden cutting boards last a lifetime?",
@@ -746,16 +764,17 @@ const kitchen: PieceListPage = {
         "A thick hardwood board does: it can be sanded flat and re-oiled for decades. The John Boos boards on our list are solid hard maple and end-grain black walnut. Boos's warranty is 1 year, which is why they verify four of our tests with one partial.",
     },
   ],
-  care: ["cast-iron", "enameled-cast-iron", "copper", "wood"],
+  care: ["cast-iron", "enameled-cast-iron", "copper", "wood", "oil-a-cutting-board", "clean-copper-pans", "care-for-carbon-steel-knife"],
   image: "cat-kitchen-copper-saucepan",
   motif: "copper",
   published: "2026-10-25",
-  updated: "2026-12-08",
+  updated: "2026-12-11",
 };
 
 const fireplaceTools: PieceListPage = {
   slug: "fireplace-tools",
   type: "bifl",
+  group: "hearth",
   title: "Fireplace tools and andirons that last for generations",
   metaTitle: "Fireplace tools and andirons that last (2026)",
   shortTitle: "Fireplace tools",
@@ -766,7 +785,7 @@ const fireplaceTools: PieceListPage = {
   answer:
     "Solid forged iron or steel, made by a blacksmith. Urban Forge's Meadow five-piece set ranks first: forged iron that the maker guarantees forever (the broom is covered for a year), and it passes all five of our tests. For andirons, Pilgrim's blacksmith-style pair is $239 and carries a limited lifetime warranty, and Ponderosa Forge's hand-forged ring andirons are our pick to hand down. Avoid plated and hollow-tube sets.",
   method:
-    "Small forges often don't publish a warranty, so the fifth test is still open for several pieces here. Among pieces that verify the same tests, a published guarantee ranks higher, then a confirmed place of making, and the rest is our judgement, explained in each entry.",
+    "Small forges often don't publish a warranty, so the fifth test is still open for several pieces here. Rumford's andirons are off the list until the smith confirms he still makes them. Among pieces that verify the same tests, a published guarantee ranks higher, then a confirmed place of making, and the rest is our judgement, explained in each entry.",
   sections: [
     {
       id: "tool-sets",
@@ -776,14 +795,14 @@ const fireplaceTools: PieceListPage = {
           id: "D077",
           label: "The set to buy once",
           verdict:
-            "Five pieces forged in iron by a US blacksmith shop that guarantees its iron forever; the broom, the one part that wears out, is covered for a year. It verifies all five tests.",
+            "Five pieces forged in iron by a US blacksmith shop that guarantees its iron forever; the broom, the one part that wears out, is covered for a year. It verifies all five tests. It's made to order: Urban Forge quoted 13 weeks on Dec 11.",
           chooseIf: "you use the fireplace all winter and want the whole set done once",
         },
         {
           id: "D047",
           label: "The poker",
           verdict:
-            "One piece of hand-forged iron with a square loop handle, from the same shop and with the same forever guarantee on the iron, at $99. If the fireplace already has tools, this is the one to upgrade first.",
+            "One piece of hand-forged iron with a square loop handle, from the same shop and with the same forever guarantee on the iron, at $103.95. If the fireplace already has tools, this is the one to upgrade first.",
         },
         {
           id: "D070",
@@ -816,18 +835,6 @@ const fireplaceTools: PieceListPage = {
           verdict:
             "Solid 1-inch bar, forged by hand in Oregon rather than stamped: the simplest hearth piece there is, heavy iron and nothing else.",
         },
-        {
-          id: "H15",
-          label: "Colonial pattern",
-          verdict:
-            "Hand-forged steel in a Colonial pattern, among the oldest hearth forms still being made. They sit below the Ponderosa pieces because where they're made is still open.",
-        },
-        {
-          id: "H16",
-          label: "Spade tops",
-          verdict:
-            "Hand-forged steel andirons topped with spade-shaped finials, from the same seller as the Colonial pair.",
-        },
       ],
     },
     {
@@ -852,12 +859,6 @@ const fireplaceTools: PieceListPage = {
           verdict:
             "Canvas and riveted leather from Duluth Pack in Minnesota. Both materials soften with use and can be mended rather than thrown away.",
         },
-        {
-          id: "H25",
-          label: "Solid brass at the hearth",
-          verdict:
-            "A double-rail fender made by hand in 100% solid brass in the USA. With solid brass there's no plating to wear through as it's polished. Fireplace Treatments told us in October 2026 that this model is discontinued.",
-        },
       ],
     },
   ],
@@ -871,8 +872,6 @@ const fireplaceTools: PieceListPage = {
       ["Urban Forge", "USA", "Hand-forged and forged iron", "Iron \"Guaranteed Forever\"; broom covered for 1 year"],
       ["Ponderosa Forge", "Sisters, Oregon, USA", "Hand-forged and trip-hammer forged iron", "Not yet verified"],
       ["Pilgrim", "Not yet verified", "Painted iron; forged or cast not yet confirmed", "Limited Lifetime Guarantee"],
-      ["Rumford", "Not yet verified", "Hand-forged steel", "Not yet verified"],
-      ["Fireplace Treatments", "USA", "Handmade in 100% solid brass", "Not yet verified"],
       ["Duluth Pack", "Minnesota, USA", "Canvas and riveted leather", "Not yet verified"],
     ],
   },
@@ -922,7 +921,7 @@ const fireplaceTools: PieceListPage = {
     {
       question: "Are hand-forged fireplace tools worth it?",
       answer:
-        "If you use the fireplace, yes. Forged iron is solid all the way through, so it doesn't bend like hollow-tube sets or flake like plated ones, and it can be reshaped if it's ever bent. On our list, a hand-forged poker is $99 and full forged sets are $752 and $825.",
+        "If you use the fireplace, yes. Forged iron is solid all the way through, so it doesn't bend like hollow-tube sets or flake like plated ones, and it can be reshaped if it's ever bent. On our list, a hand-forged poker is $103.95 and full forged sets are $710.64 and $825.00.",
     },
     {
       question: "What should a fireplace tool set include?",
@@ -940,10 +939,18 @@ const fireplaceTools: PieceListPage = {
         "Keep them dry, and once or twice a year rub on a thin coat of paste wax or oil and buff it off. If rust appears, take it off with steel wool, then oil and wax. Indoors, that's all forged iron needs.",
     },
   ],
-  care: ["forged-iron"],
+  care: ["forged-iron", "dry-firewood"],
   motif: "forged",
   published: "2026-10-25",
-  updated: "2026-12-06",
+  updated: "2026-12-11",
 };
 
-export const BIFL_LISTS: PieceListPage[] = [castIronSkillets, doorHardware, woodStoves, kitchen, fireplaceTools];
+export const BIFL_LISTS: PieceListPage[] = [
+  castIronSkillets,
+  doorHardware,
+  woodStoves,
+  kitchen,
+  fireplaceTools,
+  ...MORE_BIFL_LISTS,
+  ...KITCHEN_HARDWARE_LISTS,
+];

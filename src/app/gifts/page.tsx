@@ -8,7 +8,6 @@ import { GIFT_HUB } from "@/data/lists/hubs";
 import { breadcrumbJsonLd, faqJsonLd, generatePageMetadata, itemListJsonLd, webPageJsonLd } from "@/lib/seo";
 import { stripLinks } from "@/lib/guides";
 import { BIFL_PATH, GIFTS_PATH, GIFT_FLOOR, GIFT_GUIDES, listPath } from "@/lib/lists";
-import { PRICE_CHECKED_DISPLAY } from "@/data/pieces";
 
 export const metadata = generatePageMetadata({
   title: "Heirloom gift guides 2026: gifts that last",
@@ -35,7 +34,7 @@ export default function GiftsPage() {
 
       <PageHeader kicker="Gift guides · Holiday 2026" title="Heirloom gifts">
         <p>
-          Five guides for the holidays, by budget and by who it&apos;s for. Every gift is a piece from our list that
+          {GIFT_GUIDES.length} guides for the holidays, by budget and by who it&apos;s for. Every gift is a piece from our list that
           verifies at least {GIFT_FLOOR === 4 ? "four" : GIFT_FLOOR} of the five tests of the{" "}
           <Link href="/standard" className="link-underline">Heirloom Standard</Link>.
         </p>
@@ -63,10 +62,10 @@ export default function GiftsPage() {
         <section aria-labelledby="order-heading" className="border-t border-line pt-10">
           <h2 id="order-heading" className="lab text-umber">Before you order</h2>
           <p className="mt-3 text-[18px] leading-[1.6]">
-            Hand-forged and made-to-order pieces can take weeks to make, and small workshops can sell out before the
-            holidays, so check the maker&apos;s lead time when you order. Prices are as listed on{" "}
-            {PRICE_CHECKED_DISPLAY}; check the retailer for the price on the day. We may earn a commission from some
-            links; it never decides what&apos;s included.
+            Hand-forged and made-to-order pieces can take weeks to make, and small workshops can sell out before the holidays, so
+            check the maker&apos;s lead time and holiday shipping cutoff when you order. Each piece shows the date we
+            last checked its price and availability; check the retailer for the price on the day. We may earn a
+            commission from some links; it never decides what&apos;s included.
           </p>
         </section>
 

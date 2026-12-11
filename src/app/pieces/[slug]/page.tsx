@@ -14,6 +14,8 @@ import { listPath, listsFor } from "@/lib/lists";
 import { AVAILABILITY_LABEL, CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER, MATERIAL_LABEL, TIER_LABEL, TIER_RANGE } from "@/lib/piece-types";
 import { hubsForPiece, termLabel } from "@/lib/directory";
 import { PRICE_CHECKED } from "@/data/pieces";
+import type { Piece } from "@/lib/piece-types";
+import { COMPARISONS, comparePath } from "@/lib/compare";
 
 interface Params {
   slug: string;
@@ -25,13 +27,26 @@ export function generateStaticParams() {
   return PIECES.map((p) => ({ slug: p.slug }));
 }
 
+/**
+ * A meta description that fits a search result (about 155 characters): the first sentence of why
+ * it's here, then the price. Falls back to name, material and price when that runs long.
+ */
+function pieceDescription(p: Piece) {
+  const tail = ` ${p.price} at ${p.retailer}.`;
+  const first = p.whyHeirloom.split(/(?<=[.!?])\s+/)[0] ?? p.whyHeirloom;
+  let d = `${first}${tail}`;
+  if (d.length > 158) d = `${fullName(p)}: ${p.material}.${tail}`;
+  if (d.length > 158) d = `${d.slice(0, 154).replace(/\s+\S*$/, "")}…`;
+  return d;
+}
+
 export async function generateMetadata({ params }: { params: Promise<Params> }) {
   const { slug } = await params;
   const p = getPiece(slug);
   if (!p) return {};
   return generatePageMetadata({
     title: fullName(p),
-    description: `${p.whyHeirloom} ${p.material}. ${p.price} at ${p.retailer}.`.slice(0, 300),
+    description: pieceDescription(p),
     path: `/pieces/${slug}`,
     ogImage: productPhoto(p)?.src,
   });
@@ -47,6 +62,7 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
   const guides = guidesFor(p);
   const care = guides[0];
   const onLists = listsFor(p);
+  const compared = COMPARISONS.filter((c) => [...(c.ids ?? []), ...(c.examples ?? [])].includes(p.id));
   const specs: [string, string][] = [
     ["Material", p.material],
     ["Maker", p.maker],
@@ -216,6 +232,19 @@ export default async function PiecePage({ params }: { params: Promise<Params> })
                     {i > 0 && " · "}
                     <Link href={`${listPath(list)}#${p.slug}`} className="link-underline text-umber">
                       {list.type === "bifl" ? `No. ${rank} in ${list.shortTitle.toLowerCase()}` : list.title}
+                    </Link>
+                  </span>
+                ))}
+              </p>
+            )}
+            {compared.length > 0 && (
+              <p className="mt-2 text-[14px] text-caption font-label leading-relaxed">
+                Compared in:{" "}
+                {compared.map((c, i) => (
+                  <span key={c.slug}>
+                    {i > 0 && " · "}
+                    <Link href={comparePath(c)} className="link-underline text-umber">
+                      {c.shortTitle}
                     </Link>
                   </span>
                 ))}

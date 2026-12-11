@@ -1,4 +1,3 @@
-import { PRICE_CHECKED_DISPLAY } from "@/data/pieces";
 import type { Faq } from "./types";
 
 /** Copy for the two hub pages, /buy-it-for-life and /gifts, shared with llms.txt. */
@@ -13,10 +12,10 @@ export interface HubCopy {
 export const BIFL_HUB: HubCopy = {
   title: "Buy it for life",
   description:
-    "Ranked buy-it-for-life lists: cast-iron skillets, brass and bronze door hardware, wood stoves, the kitchen and fireplace tools, checked against five tests.",
+    "Ranked buy-it-for-life lists: skillets, Dutch ovens, door and cabinet hardware, wood stoves and fireplace tools, checked against five tests.",
   question: "What does “buy it for life” mean?",
   answer:
-    "Buying something once, built well enough to last the rest of your life and the next person's: solid materials, made to be repaired rather than replaced, and backed by a maker who stands behind it. In a home, that means cast iron, forged iron, solid brass and bronze, tin-lined copper, hardwood and well-supported stoves. Our five lists rank the pieces that pass the [Heirloom Standard](/standard).",
+    "Buying something once, built well enough to last the rest of your life and the next person's: solid materials, made to be repaired rather than replaced, and backed by a maker who stands behind it. In a home, that means cast iron, forged iron, solid brass and bronze, tin-lined copper, hardwood and well-supported stoves. Our ranked lists put the pieces that pass the [Heirloom Standard](/standard) in order, kitchen, hearth and door.",
   faqs: [
     {
       question: "What does BIFL mean?",
@@ -49,7 +48,7 @@ export const BIFL_HUB: HubCopy = {
 export const GIFT_HUB: HubCopy = {
   title: "Heirloom gift guides",
   description:
-    "Holiday gift guides for gifts that last: under $100, under $250, for the cook, for a new home or a wedding, and splurges, all checked against five tests.",
+    "Holiday gift guides for gifts that last: under $50, under $100, under $250, for the cook, for a new home or a wedding, and splurges, checked against five tests.",
   question: "What makes a good heirloom gift?",
   answer:
     "Something used every day that gets better with use and can be handed down: a cast-iron skillet, a forged fire poker, a solid brass hook, a hardwood board. Every gift in these guides is solid material with nothing to wear out that can't be renewed, and verifies at least four of our five tests. Prices start at $29.90, for the Lodge 12-inch skillet.",
@@ -57,7 +56,7 @@ export const GIFT_HUB: HubCopy = {
     {
       question: "What's a good heirloom gift under $50?",
       answer:
-        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($32.95). Both are in [heirloom gifts under $100](/gifts/under-100).",
+        "The Lodge 12-inch cast-iron skillet ($29.90), which passes all five of our tests, or Iwachu's cast-iron trivet from Morioka, Japan ($36.95). Both are in [heirloom gifts under $50](/gifts/under-50).",
     },
     {
       question: "What's a good housewarming gift that lasts?",
@@ -71,7 +70,8 @@ export const GIFT_HUB: HubCopy = {
     },
     {
       question: "Are these prices current?",
-      answer: `They're as listed on each retailer's page on ${PRICE_CHECKED_DISPLAY}. Prices change, especially around Black Friday, so check the retailer before you buy.`,
+      answer:
+        "Each piece shows the date we last checked its price and availability on the maker's or retailer's own page. Prices change, so check the retailer before you buy.",
     },
   ],
 };

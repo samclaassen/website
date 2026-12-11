@@ -2,8 +2,7 @@ import type { ReactNode } from "react";
 import type { Comparison } from "@/data/lists/types";
 import { Inline } from "@/components/guides/Inline";
 import { fullName } from "@/lib/pieces";
-import { FIELD_LABEL, NOT_VERIFIED, comparisonPieces, fieldValue } from "@/lib/lists";
-import { PRICE_CHECKED_DISPLAY } from "@/data/pieces";
+import { FIELD_LABEL, NOT_VERIFIED, checkedRangeLabel, comparisonPieces, fieldValue } from "@/lib/lists";
 
 interface Entity {
   key: string;
@@ -163,7 +162,9 @@ export function ComparisonTable({ comparison: c }: { comparison: Comparison }) {
       </div>
 
       {hasPrice && (
-        <p className="mt-3 text-[13.5px] text-caption font-label">Prices as listed on {PRICE_CHECKED_DISPLAY}.</p>
+        <p className="mt-3 text-[13.5px] text-caption font-label">
+          Prices as listed, checked {checkedRangeLabel(comparisonPieces(c))}.
+        </p>
       )}
 
       {verdict && (

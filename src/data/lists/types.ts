@@ -97,6 +97,8 @@ export interface PieceListPage {
   slug: string;
   /** "bifl" pages are ranked; gift guides are not. */
   type: "bifl" | "gift";
+  /** Which part of the house a ranked list belongs to, for the /buy-it-for-life index. */
+  group?: "kitchen" | "hearth" | "hardware";
   /** H1 and the Article headline. */
   title: string;
   /** The <title>, without the site name, when it should differ from the H1. */

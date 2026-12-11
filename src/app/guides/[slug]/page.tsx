@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { PieceCard } from "@/components/pieces/PieceCard";
 import { GUIDES, GUIDES_PATH, getGuide, getHub, termLabel } from "@/lib/directory";
 import { PIECES } from "@/lib/pieces";
-import { breadcrumbJsonLd, generatePageMetadata, webPageJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, generatePageMetadata, metaDescription, webPageJsonLd } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const g = getGuide(slug);
   if (!g) return {};
-  return generatePageMetadata({ title: g.question, description: g.answer.slice(0, 300), path: `${GUIDES_PATH}/${g.slug}` });
+  return generatePageMetadata({ title: g.question, description: metaDescription(g.answer), path: `${GUIDES_PATH}/${g.slug}` });
 }
 
 const long = (iso: string) =>

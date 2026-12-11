@@ -6,6 +6,8 @@ import { CARE_GUIDES, guideMarkdown, stripLinks } from "@/lib/guides";
 import { DISQUALIFIERS, STANDARD_TESTS } from "@/components/pieces/StandardList";
 import { BIFL_LISTS, BIFL_PATH, GIFTS_PATH, GIFT_GUIDES, listMarkdown } from "@/lib/lists";
 import { BIFL_HUB, GIFT_HUB } from "@/data/lists/hubs";
+import { COMPARE_PATH, COMPARISONS, compareMarkdown } from "@/lib/compare";
+import { GUIDES, GUIDES_PATH } from "@/lib/directory";
 
 export const dynamic = "force-static";
 
@@ -59,6 +61,35 @@ export function GET() {
     "Every list is ranked the same way: first by the Heirloom Standard (a confirmed pass counts fully, a partial counts for half, and an unconfirmed test counts for nothing until confirmed), then by the strength of the maker's guarantee, then by editorial judgement explained in each entry. The pieces have not been tested side by side; facts come from the makers' own published pages.",
     "",
     ...BIFL_LISTS.map((l) => listMarkdown(l, SITE_URL)),
+    "# Compare",
+    "",
+    `${SITE_URL}${COMPARE_PATH}`,
+    "",
+    "Head-to-head comparisons. Each answers one either-or question: the verdict first, then the sides in a table, who should choose which, and questions. Piece facts come from the makers' own pages; the pieces have not been tested side by side.",
+    "",
+    ...COMPARISONS.map((c) => compareMarkdown(c, SITE_URL)),
+    "# Period guides",
+    "",
+    `${SITE_URL}${GUIDES_PATH}`,
+    "",
+    "Which hardware suits a house of each period, part by part. Every row cites its own source.",
+    "",
+    ...GUIDES.flatMap((g) => [
+      `## ${g.question}`,
+      "",
+      `URL: ${SITE_URL}${GUIDES_PATH}/${g.slug}`,
+      "",
+      g.answer,
+      "",
+      ...g.sections.flatMap((sec) => [
+        `### ${sec.heading}`,
+        "",
+        ...(sec.paragraphs ?? []),
+        ...(sec.rows ?? []).map((r) => `- ${r.label}: ${r.text} (Source: ${r.sourceLabel}, ${r.sourceUrl})`),
+        ...(sec.steps ?? []).map((st, i) => `${i + 1}. ${st}`),
+        "",
+      ]),
+    ]),
     "# Heirloom gift guides",
     "",
     `${SITE_URL}${GIFTS_PATH}`,
@@ -66,7 +97,7 @@ export function GET() {
     `**${GIFT_HUB.question}** ${stripLinks(GIFT_HUB.answer)}`,
     "",
     ...GIFT_GUIDES.map((l) => listMarkdown(l, SITE_URL)),
-    `# Pieces (Wave 1 prices as listed on ${PRICE_CHECKED}, newer pieces on their own check date; check the retailer for current prices)`,
+    `# Pieces (each with the date its price was checked; pieces not re-checked since the first wave show ${PRICE_CHECKED}; check the retailer for current prices)`,
     "",
     `${SITE_URL}/pieces`,
     "",

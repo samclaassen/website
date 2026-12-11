@@ -8,12 +8,17 @@ The site is an editorial guide, not a store. Every entry is a real object that s
 only from facts with a source URL and a check date. Nothing is invented: no products, prices, dimensions,
 dates, provenance, warranties or period claims.
 
+Read `docs/content-strategy.md` first: it says which page types earn traffic (ranked lists, gift guides,
+comparisons and care how-tos) and in what order to build. Pieces are the evidence those pages stand on.
+
 ## Daily run, in order
 
 1. `git checkout main && git pull`, then create a branch: `git checkout -b directory/YYYY-MM-DD`.
 2. Run `npm ci` if `node_modules` is missing or stale.
 3. Take the next 15 `planned` rows from the top of `docs/directory-backlog.md` and set them to `in-progress`.
-   Skip `skipped:` rows. Also take any `hub` rows whose minimum is now met.
+   Skip `skipped:` rows. Also take any `hub` rows whose minimum is now met. The planned rows are ordered by
+   value: best-of lists, comparisons and care how-tos come before research-slot pieces (see
+   `docs/content-strategy.md`). A best-of, comparison or how-to row counts as 3 of the 15.
 4. Research each row against the maker's own pages (see "Quality bar"). Each row ends one of two ways:
    - **Ships.** Add the record (see "Where records live"). Set the row to `live` and, for pieces, put the
      record id in the `id` column. For a research slot, also replace the slot title with
@@ -21,7 +26,8 @@ dates, provenance, warranties or period claims.
    - **Doesn't ship.** Set the row to `skipped: <reason>`, for example `skipped: quote only, no listed price`,
      `skipped: discontinued by the maker`, `skipped: metal not named` or `skipped: near-duplicate of D014`.
      A skipped row still counts as handled.
-5. Re-check pieces that are due (see "Re-checking an existing piece"). Re-check up to 10 a day, oldest first.
+5. Re-check pieces that are due (see "Re-checking an existing piece"). Re-check up to 10 a day, oldest first,
+   and pieces on ranked lists and gift guides before the rest (`npm run directory:due -- --listed`).
 6. Run every check (see "Check commands"). All must pass.
 7. Add a line to `docs/directory-changelog.md`.
 8. Commit, push, open a PR, merge it and check production (see "Shipping").
@@ -31,13 +37,18 @@ dates, provenance, warranties or period claims.
 
 | Entity | File | Page |
 | --- | --- | --- |
-| Piece (new) | `src/data/directory/pieces.json` | `/pieces/<maker-name-slug>` |
-| Piece (Wave 1, the original 74) | `src/data/pieces.ts`, with type and rooms in `src/data/directory/legacy-tags.json` | `/pieces/<slug>` |
+| Piece | `src/data/directory/pieces.json` | `/pieces/<maker-name-slug>` |
 | Maker profile | `src/data/directory/makers.json` | the top of `/makers/<slug>` |
-| Period guide and care question | `src/data/directory/guides.json` | `/guides/<slug>` |
+| Period guide | `src/data/directory/guides.json` | `/guides/<slug>` |
+| Care how-to (was "care question") | `src/data/guides/<slug>.ts`, registered in `HOW_TO_GROUPS` in `src/data/guides/index.ts` | `/care/<slug>` |
 | Hubs (maker, material, room, type, period, period × type) | computed from the records; terms in `src/data/directory/taxonomy.json` | `/makers/…`, `/materials/…`, `/rooms/…`, `/types/…`, `/periods/…`, `/periods/<period>/<type>` |
-| Best-of lists | `src/data/lists/bifl.ts` (the existing ranked-list system) | `/buy-it-for-life/<slug>` |
-| Types | `src/data/directory/types.ts` | |
+| Best-of (ranked) lists | `src/data/lists/bifl.ts`, `bifl-more.ts`, `bifl-kitchen-hardware.ts` (add new lists to a file and to `BIFL_LISTS`) | `/buy-it-for-life/<slug>` |
+| Gift guides | `src/data/lists/gifts.ts` | `/gifts/<slug>` |
+| Comparisons | `src/data/compare/kitchen.ts`, `house.ts` (exported in `src/data/compare/index.ts`) | `/compare/<slug>` |
+| Types | `src/data/directory/types.ts`, `src/data/lists/types.ts`, `src/data/compare/types.ts`, `src/data/guides/types.ts` | |
+
+All 34 Wave 1 pieces were re-checked on 2026-12-11 and moved into `pieces.json` as D records (D144–D177);
+`src/data/pieces.ts` no longer holds pieces, only the code that turns records into pages.
 
 The piece page, sitemap, `llms.txt` and `llms-full.txt` pick up new records automatically. Don't hand-edit
 them for a new entry.
@@ -154,12 +165,12 @@ exactly. The maker page itself is published once the maker has 2 or more pieces.
 The live record has four facts and four sources. The backlog row is `maker` with the title
 `Horton Brasses: who they are, …`. The check looks for the `Name:` prefix.
 
-### Period guide and care question (`guides.json`)
+### Period guide (`guides.json`)
 
 One question per page at `/guides/<slug>`, answer first. A period guide follows the pattern of
 `/care/front-door-hardware-by-period` (PR #23): what to look for in each period, a documented example for
-each, and how to check the existing door or piece. A care question is a short method. Every table row
-cites its own source. The backlog row's title must equal `question` exactly.
+each, and how to check the existing door or piece. (Care questions used to live here too; they're now care
+how-tos, below.) Every table row cites its own source. The backlog row's title must equal `question` exactly.
 
 ```json
 {
@@ -203,9 +214,24 @@ cites its own source. The backlog row's title must equal `question` exactly.
 ```
 
 That example shows the shape only. The page already exists at `/care/front-door-hardware-by-period`, so
-don't add it as a guide. A care question uses `"kind": "care-question"`, leaves out `periods`, and usually
-has one `steps` section and one `paragraphs` section ("What not to do"). Never give a care method that the
-maker's own care page or a cited conservation source doesn't support.
+don't add it as a guide.
+
+### Care how-to (`src/data/guides/<slug>.ts`)
+
+Care questions are no longer `guides.json` records. Since 2026-12-11 each is a `CareGuide` (see
+`src/data/guides/types.ts`) at `/care/<slug>`, in the same shape as the material guides: a 50–80-word answer that
+stands alone, 3–5 sections, a step-by-step `howTo`, `mistakes`, 5–7 `faqs` and `sources`. Copy the pattern of
+`src/data/guides/clean-brass-door-hardware.ts`. Register it in the right group of `HOW_TO_GROUPS` in
+`src/data/guides/index.ts`, and add its slug to the `care` array of any ranked list or comparison it serves.
+
+- One narrow question per page, phrased the way people search it ("How do you clean wood stove glass?").
+- Every factual or safety claim traces to a source you opened: the maker's care page or manual first, then
+  public bodies (US EPA, NPS Preservation Briefs and Conserve O Grams, the Canadian Conservation Institute,
+  extension services). No blogs where a maker or public body covers it; never Wikipedia.
+- Never give a method that the maker's own care page or a cited source doesn't support. Say plainly when a job is
+  for a professional (chimney sweeps, certified installers, re-tinners, conservators).
+- No facts about specific pieces (prices, warranties) beyond what their piece pages say. Link to the ranked lists
+  rather than recommending products.
 
 ### Hubs (computed)
 
@@ -222,9 +248,32 @@ guarantees) open the page. Keep `intro` free of claims the data can't support.
 ### Best-of lists (`src/data/lists/bifl.ts`)
 
 Best-of rows in the backlog become new `PieceListPage` entries in the existing ranked-list system. Copy
-the shape of an existing list in `bifl.ts`. Rank by `standardScore` (`src/lib/lists.ts`), then by the
-strength of the maker's guarantee, then by stated editorial judgement. Every pick needs a `verdict` written
-from the piece's own facts. Ship one only when 5 or more pieces qualify.
+the shape of `dutchOvens` in `src/data/lists/bifl-more.ts`: `group` (kitchen, hearth or hardware), a 50–90-word
+`answer` that names the number one with its price, a `method` that says how the order was decided, 2–4
+sections of picks, a `comparison`, 2–4 `guide` sections, 4–6 `faqs`, `care` slugs, an `image` from the library
+or a `motif`. Rank by `standardScore` (`src/lib/lists.ts`), then by the strength of the maker's guarantee, then
+by stated editorial judgement. Every pick needs a `verdict` written from the piece's own facts. Ship one only
+when 5 or more pieces qualify.
+
+- Any price, warranty or made-in claim in a verdict, answer or FAQ must match the piece record. Run
+  `npm run check:prices` (see "Check commands") after editing a list or re-checking a listed piece.
+- A statement like "all five pass all five tests" must be true of the pieces it names; the build drops gift
+  picks that verify fewer than four tests, so a sentence about a dropped pick is wrong on the page.
+
+### Comparison (`src/data/compare/*.ts`)
+
+A `ComparePage` (`src/data/compare/types.ts`) answers one either-or question at `/compare/<slug>`. Two kinds:
+
+- **Pieces head to head** (`ids` of 2–4 pieces, e.g. Le Creuset vs. Staub): the table renders price, made in,
+  warranty and the Standard from the records, then your editorial `rows`, one value per piece.
+- **Materials or forms** (`sides`, e.g. cast iron vs. carbon steel): `rows` carry one value per side, and
+  `examples` name pieces from the directory.
+
+Write the `answer` as the verdict (50–90 words), `choose` lines for each side, 3–5 `sections`, 4–6 `faqs`, and
+`lists` and `care` slugs for the related pages. Any claim not in the piece records needs a `sources` entry: a
+page you opened, with the date. Ship a comparison only when both sides are in the directory with verified
+facts, or when it compares materials and every material claim is sourced or widely established. Copy
+`leCreusetVsStaub` in `src/data/compare/kitchen.ts`.
 
 ## Quality bar (every entry)
 
@@ -271,6 +320,8 @@ npm run lint                         # eslint (one known warning in postcss.conf
 npx tsc --noEmit                     # types
 npm run build                        # runs check:directory, then next build; fails on either
 npm run directory:due                # re-check queue: pieces last checked 30+ days ago
+npm run directory:due -- --listed     # the same, only pieces on ranked lists, gift guides and comparisons
+npm run check:prices                 # prices quoted in list and comparison copy that no longer match a record
 ```
 
 After `npm run build`, run `npx next start -p 3100` and confirm that each new page returns 200 with its H1
@@ -313,11 +364,13 @@ backlog `hub` row `live` and include it in the IndexNow submission. Index pages 
 4. Set each re-opened source's `checkedAt`, and the record's `checkedAt`, to today. Do this even when
    nothing changed, because the date records the check.
 5. Log the ids in the changelog under "re-checked".
+6. If the piece is on a ranked list, a gift guide or a comparison (`grep -rn '"<id>"' src/data/lists
+   src/data/compare`), re-read its verdict and any answer or FAQ that mentions it, and fix anything the
+   re-check changed: price, made-in, warranty, availability. Remove a discontinued or sold-out piece from the
+   list (keep its page) and say so in the changelog.
 
-The Wave 1 pieces in `src/data/pieces.ts` share one date, `PRICE_CHECKED` (2026-10-18). Re-check them by
-moving each one to `pieces.json` with full sources, as a new `D` record with the same name and maker.
-Delete it from `RAW` and its `FACTS` entry in the same PR. Then point any list `id` in `src/data/lists`
-at the new id. The check fails on any leftover duplicate.
+The Wave 1 pieces were all moved into `pieces.json` on 2026-12-11 (D144–D177), so every piece now has its own
+check date and none share `PRICE_CHECKED`.
 
 ## IndexNow
 
@@ -334,8 +387,9 @@ node scripts/indexnow.mjs --only --file /tmp/new-urls.txt   # one URL per line
 
   `--only` refuses URLs that aren't in the live sitemap yet. An HTTP 200 or 202 means IndexNow received
   the URLs. It says nothing about crawling, indexing or ranking, and Google doesn't use IndexNow.
-- Search Console isn't connected to this workspace. When it is, request indexing for the day's top URLs
-  there as a separate step, and record it separately.
+- Search Console has a connection in this workspace, but on 2026-12-11 its provider was switched off and API
+  calls returned 503. When it works, request indexing for the day's top URLs there as a separate step, and
+  record it separately.
 
 ## Shipping
 

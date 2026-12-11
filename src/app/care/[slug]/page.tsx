@@ -10,6 +10,7 @@ import { PieceCard } from "@/components/pieces/PieceCard";
 import { SubscribeSection } from "@/components/ui/Subscribe";
 import { sitePhoto } from "@/lib/site-images";
 import { listPath, listsForGuide } from "@/lib/lists";
+import { comparePath, comparisonsForGuide } from "@/lib/compare";
 
 interface Params {
   slug: string;
@@ -78,6 +79,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
   const pieces = piecesFor(g);
   const others = CARE_GUIDES.filter((x) => x.slug !== g.slug);
   const lists = listsForGuide(g.slug);
+  const comparisons = comparisonsForGuide(g.slug);
   const image = g.image ? sitePhoto(g.image).src : undefined;
 
   return (
@@ -156,6 +158,20 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
                   {i > 0 && " · "}
                   <Link href={listPath(l)} className="link-underline text-umber">
                     {l.title}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
+
+          {comparisons.length > 0 && (
+            <p className="mt-2 text-[15px] text-caption font-label leading-relaxed">
+              Choosing between two?{" "}
+              {comparisons.map((c, i) => (
+                <span key={c.slug}>
+                  {i > 0 && " · "}
+                  <Link href={comparePath(c)} className="link-underline text-umber">
+                    {c.shortTitle}
                   </Link>
                 </span>
               ))}

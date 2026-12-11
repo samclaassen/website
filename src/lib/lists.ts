@@ -113,6 +113,43 @@ export function topPick(list: PieceListPage) {
   return picksFor(list)[0];
 }
 
+const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+/** A piece's own check date, or the Wave 1 check for pieces that haven't been re-checked yet. */
+export function checkedOn(p: Piece) {
+  return p.checkedAt ?? PRICE_CHECKED;
+}
+
+/**
+ * When the prices and availability on a page were checked, as a readable range from each
+ * piece's own check date: "Dec 11, 2026", "Dec 2–11, 2026" or "Oct 18 – Dec 11, 2026".
+ */
+export function checkedRangeLabel(pieces: Piece[]) {
+  const dates = [...new Set(pieces.map(checkedOn))].sort();
+  if (!dates.length) return "";
+  const parse = (iso: string) => {
+    const [y, m, d] = iso.split("-").map(Number);
+    return { y, m, d };
+  };
+  const a = parse(dates[0]);
+  const b = parse(dates[dates.length - 1]);
+  const day = (x: { m: number; d: number }) => `${MONTHS[x.m - 1]} ${x.d}`;
+  if (dates.length === 1) return `${day(a)}, ${a.y}`;
+  if (a.y !== b.y) return `${day(a)}, ${a.y} – ${day(b)}, ${b.y}`;
+  if (a.m === b.m) return `${MONTHS[a.m - 1]} ${a.d}–${b.d}, ${a.y}`;
+  return `${day(a)} – ${day(b)}, ${a.y}`;
+}
+
+/** The newest check date among a page's pieces (ISO). */
+export function newestCheck(pieces: Piece[]) {
+  return pieces.map(checkedOn).sort().at(-1) ?? PRICE_CHECKED;
+}
+
+/** "Dec 2–11, 2026" for the pieces on a list. */
+export function listCheckedLabel(list: PieceListPage) {
+  return checkedRangeLabel(picksFor(list).map((pk) => pk.piece));
+}
+
 /** "from $29.90" for a list's cheapest USD pick, for cards. */
 export function fromPrice(list: PieceListPage) {
   const usd = picksFor(list)
@@ -201,7 +238,7 @@ export function listMarkdown(list: PieceListPage, siteUrl: string) {
     `## ${list.title}`,
     "",
     `URL: ${siteUrl}${listPath(list)}`,
-    `Updated: ${list.updated}. Prices as listed on ${PRICE_CHECKED}; check the retailer for current prices.`,
+    `Updated: ${list.updated}. Prices and availability checked ${listCheckedLabel(list)} (each piece's own check date is on its page); check the retailer for current prices.`,
     "",
     `**${list.question}**`,
     "",
@@ -217,7 +254,7 @@ export function listMarkdown(list: PieceListPage, siteUrl: string) {
       const p = pk.piece;
       lines.push(
         `${ranked ? `${pk.rank}. ` : "- "}${fullName(p)} (${pk.label}): ${stripLinks(pk.verdict)}`,
-        `   Material: ${p.material}. Made in: ${p.madeIn ?? NOT_VERIFIED}. Warranty: ${p.warranty ?? NOT_VERIFIED}. Price: ${p.price} at ${p.retailer}. Standard: ${verifiedSummary(p)}${
+        `   Material: ${p.material}. Made in: ${p.madeIn ?? NOT_VERIFIED}. Warranty: ${p.warranty ?? NOT_VERIFIED}. Price: ${p.price} at ${p.retailer} (checked ${checkedOn(p)}). Standard: ${verifiedSummary(p)}${
           CHECK_ORDER.some((k) => p.checks[k].status !== "pass")
             ? ` (${CHECK_ORDER.filter((k) => p.checks[k].status !== "pass")
                 .map((k) => `${CHECK_LABEL[k]}: ${STATUS[p.checks[k].status]}`)

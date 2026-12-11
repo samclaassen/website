@@ -90,11 +90,20 @@ export function related(p: Piece, n = 3) {
 /**
  * Featured pieces for the home page: one per category, in category order (hearth, door, table).
  * Ring Andirons (Ponderosa Forge), Round Door Knocker (Rocky Mountain Hardware),
- * Walnut End-Grain Block (John Boos).
+ * Walnut End-Grain Block (John Boos). Listed by slug, not id: a re-checked Wave 1 piece gets a
+ * new D id but keeps its URL, so slugs survive re-checks (ids like "H20" did not).
  */
-export const FEATURED_IDS = ["H20", "W16", "D140"];
+export const FEATURED_SLUGS = [
+  "ponderosa-forge-ring-andirons",
+  "rocky-mountain-hardware-round-door-knocker",
+  "john-boos-walnut-end-grain-block",
+];
 export function featured() {
-  return FEATURED_IDS.map((id) => PIECES.find((p) => p.id === id)!).filter(Boolean);
+  const picks = FEATURED_SLUGS.map((s) => PIECES.find((p) => p.slug === s)).filter((p): p is Piece => Boolean(p));
+  if (picks.length !== FEATURED_SLUGS.length) {
+    console.warn(`[pieces] ${FEATURED_SLUGS.length - picks.length} featured piece(s) not found; check FEATURED_SLUGS in src/lib/pieces.ts.`);
+  }
+  return picks;
 }
 
 export interface Maker {

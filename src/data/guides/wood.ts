@@ -7,7 +7,7 @@ export const wood: CareGuide = {
   question: "How do you care for wooden cutting boards, butcher blocks and spoons?",
   kicker: "Hardwood",
   description:
-    "Washing, drying, oiling and waxing hardwood boards and spoons, how often to oil, which oils are safe and which go rancid, and how to sand a scarred board back to new.",
+    "Washing, drying, oiling and waxing hardwood boards and spoons: how often to oil, which oils go rancid, and how to sand a scarred board back to new.",
   answer:
     "Wash by hand right after use, stand the board on edge to dry, and never soak it or put wood in the dishwasher. Oil it when the wood looks pale and dry (weekly at first, then every month or two) with food-grade mineral oil, and seal with a beeswax board cream. When the surface is scarred or fuzzy, sand it back and oil it again. End-grain blocks are kind to knives and close up with oil.",
   families: ["hardwood"],

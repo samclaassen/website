@@ -7,7 +7,7 @@ export const forgedIron: CareGuide = {
   question: "How do you keep forged iron hardware and fire tools from rusting?",
   kicker: "Forged iron & steel",
   description:
-    "How forged iron is finished, the once-a-year wax or oil routine that keeps it black indoors and out, how to remove surface rust, and what fire tools need after a winter of use.",
+    "The yearly wax or oil routine that keeps forged iron black indoors and out, how to remove surface rust, and what fire tools need after a winter of use.",
   answer:
     "Keep moisture off and keep a film on. Wipe hardware dry, and once or twice a year rub on a thin coat of paste wax or oil and buff it off; indoors, that is all forged iron needs. Outdoors, choose a painted or powder-coated finish, touch up chips with rust-inhibiting primer and matching paint, and wax over the top. Surface rust is not a failure: steel wool, oil and wax bring it back.",
   families: ["forged"],

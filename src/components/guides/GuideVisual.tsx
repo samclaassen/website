@@ -33,7 +33,7 @@ export function GuideVisual({ guide, size = "card", priority = false, frame, cre
     );
   }
 
-  const label = MATERIAL_LABEL[guide.motif];
+  const label = guide.kicker || MATERIAL_LABEL[guide.motif];
   return (
     <div
       className={`card-texture relative ${aspect} flex flex-col justify-between overflow-hidden ${hero ? "p-8 sm:p-12" : "p-5 sm:p-6"}`}

@@ -2,7 +2,9 @@ import { SITE_DESCRIPTION, SITE_DISAMBIGUATION, SITE_NAME, SITE_TAGLINE, SITE_UR
 import { CATEGORIES, PIECES, fullName, piecesIn, verifiedSummary } from "@/lib/pieces";
 import { CATEGORY_LABEL, CHECK_LABEL, CHECK_ORDER } from "@/lib/piece-types";
 import { PRICE_CHECKED } from "@/data/pieces";
-import { allHubs } from "@/lib/directory";
+import { GUIDES, GUIDES_PATH, allHubs } from "@/lib/directory";
+import { COMPARE_PATH, COMPARISONS, comparePath } from "@/lib/compare";
+import { FRONT_DOOR_HARDWARE } from "@/data/front-door-hardware";
 import { CARE_GUIDES, stripLinks } from "@/lib/guides";
 import { DISQUALIFIERS } from "@/components/pieces/StandardList";
 import { BIFL_LISTS, BIFL_PATH, GIFTS_PATH, GIFT_GUIDES, listPath, picksFor, topPick } from "@/lib/lists";
@@ -38,10 +40,12 @@ export function GET() {
     "## Key pages",
     "",
     `- [The Heirloom Standard](${SITE_URL}/standard): the five tests, disqualifiers, how pieces are evaluated, affiliate policy`,
-    `- [All pieces](${SITE_URL}/pieces): ${PIECES.length} Wave 1 pieces, filterable by category, price band and material`,
-    `- [Care & Keeping](${SITE_URL}/care): ${CARE_GUIDES.length} guides to keeping each material in use for generations`,
     `- [Buy it for life](${SITE_URL}${BIFL_PATH}): ${BIFL_LISTS.length} ranked lists of pieces that pass the Standard`,
+    `- [Compare](${SITE_URL}${COMPARE_PATH}): ${COMPARISONS.length} head-to-head comparisons (makers, materials and finishes)`,
+    `- [Care & Keeping](${SITE_URL}/care): ${CARE_GUIDES.length + 1} guides to keeping each material in use for generations`,
     `- [Heirloom gift guides](${SITE_URL}${GIFTS_PATH}): ${GIFT_GUIDES.length} holiday gift guides by budget and by who they're for`,
+    `- [Period guides](${SITE_URL}${GUIDES_PATH}): ${GUIDES.length} guides to the hardware that suits a Victorian, Craftsman, Colonial, Colonial Revival, Federal or Art Deco house`,
+    `- [All pieces](${SITE_URL}/pieces): ${PIECES.length} pieces, filterable by category, price band and material`,
     `- [Makers](${SITE_URL}/makers)`,
     `- [About](${SITE_URL}/about)`,
     "",
@@ -53,6 +57,12 @@ export function GET() {
       (l) =>
         `- [${l.title}](${SITE_URL}${listPath(l)}): ${l.question} ${stripLinks(l.answer)} (${picksFor(l).length} ranked; number one: ${fullName(topPick(l).piece)})`,
     ),
+    "",
+    "## Comparisons",
+    "",
+    "Each comparison answers one either-or question: the verdict first, then the sides in a table and who should choose which. Piece facts come from the makers' own pages.",
+    "",
+    ...COMPARISONS.map((c) => `- [${c.title}](${SITE_URL}${comparePath(c)}): ${c.question} ${stripLinks(c.answer)}`),
     "",
     "## Heirloom gift guides",
     "",
@@ -66,13 +76,21 @@ export function GET() {
     "",
     ...CARE_GUIDES.map((g) => `- [${g.title}](${SITE_URL}/care/${g.slug}): ${g.question} ${stripLinks(g.answer)}`),
     "",
+    `- [${FRONT_DOOR_HARDWARE.title}](${SITE_URL}${FRONT_DOOR_HARDWARE.path})`,
+    "",
+    "## Period guides",
+    "",
+    "What hardware suits a house of each period, part by part, with documented examples and sources.",
+    "",
+    ...GUIDES.map((g) => `- [${g.question}](${SITE_URL}${GUIDES_PATH}/${g.slug}): ${g.answer}`),
+    "",
     "## Directory hubs",
     "",
     "Lists built from the piece data: by maker, material, room, object type and architectural period. A hub is published once it has at least three members (two for makers).",
     "",
     ...allHubs().map((h) => `- [${h.title}](${SITE_URL}${h.path}): ${h.members.length} pieces`),
     "",
-    `## Pieces (Wave 1 prices as listed on ${PRICE_CHECKED}; newer pieces show their own check date; check the retailer for current prices)`,
+    `## Pieces (each with the date its price was checked; pieces not re-checked since the first wave show ${PRICE_CHECKED}; check the retailer for current prices)`,
   ];
   for (const c of CATEGORIES) {
     lines.push("", `### ${CATEGORY_LABEL[c]}`, "");
