@@ -10,7 +10,7 @@ export function Footer() {
   return (
     <footer className="border-t border-line mt-10">
       <div className="wrap py-16 grid gap-12 md:grid-cols-12">
-        <div className="md:col-span-4">
+        <div className="md:col-span-3">
           <p className="display text-[26px] leading-none">{SITE_NAME}</p>
           <p className="mt-3 italic text-caption">{SITE_TAGLINE}</p>
           <p className="mt-6 text-[15px] leading-relaxed text-caption max-w-sm">
@@ -18,13 +18,13 @@ export function Footer() {
             sell anything. {AFFILIATE_DISCLOSURE}
           </p>
         </div>
-        <div className="md:col-span-3">
+        <div className="md:col-span-5">
           <p className="lab mb-4">
             <Link className={linkClass} href={BIFL_PATH}>
               Buy it for life
             </Link>
           </p>
-          <ul className="space-y-2 text-[16px]">
+          <ul className="sm:columns-2 gap-8 text-[16px] [&>li]:mb-2 [&>li]:break-inside-avoid">
             {BIFL_LISTS.map((l) => (
               <li key={l.slug}>
                 <Link className={linkClass} href={listPath(l)}>
@@ -44,7 +44,7 @@ export function Footer() {
             <li><Link className={linkClass} href="/periods">Hardware by period</Link></li>
           </ul>
         </div>
-        <div className="md:col-span-3">
+        <div className="md:col-span-2">
           <p className="lab mb-4">Browse</p>
           <ul className="space-y-2 text-[16px]">
             <li><Link className={linkClass} href="/pieces">All pieces</Link></li>

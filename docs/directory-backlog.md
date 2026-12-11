@@ -29,9 +29,9 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 31 | 15 | 0 |
-| best-of | 28 | 21 | 6 | 1 |
-| comparison | 19 | 16 | 3 | 0 |
-| **all** | **758** | **395** | **312** | **51** |
+| best-of | 28 | 22 | 5 | 1 |
+| comparison | 19 | 17 | 2 | 0 |
+| **all** | **758** | **397** | **310** | **51** |
 
 ## Entries
 
@@ -483,15 +483,15 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 444 | - | comparison | Smithey vs. FINEX cast-iron skillets → /compare/smithey-vs-finex | live |
 | 445 | - | comparison | Walnut vs. maple vs. cherry cutting boards → /compare/walnut-vs-maple-cutting-board | live |
 | 446 | - | best-of | Best gifts for someone who loves an old house → /gifts/for-an-old-house | live |
-| 447 | - | best-of | Best cast-iron braisers | planned |
-| 448 | - | best-of | Best reproduction mortise-lock sets | planned |
-| 449 | - | best-of | Best period drawer pulls for antique furniture | planned |
-| 450 | - | best-of | Best soapstone wood stoves | planned |
-| 451 | - | best-of | Best hardware for a Colonial cupboard | planned |
-| 452 | - | best-of | Best Dutch ovens for bread | planned |
-| 453 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
-| 454 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
-| 455 | - | comparison | John Boos vs. J.K. Adams cutting boards | planned |
+| 447 | - | best-of | Best reproduction mortise-lock sets → /buy-it-for-life/mortise-lock-sets | live |
+| 448 | - | comparison | John Boos vs. J.K. Adams cutting boards → /compare/john-boos-vs-jk-adams | live |
+| 449 | - | best-of | Best cast-iron braisers | planned |
+| 450 | - | best-of | Best period drawer pulls for antique furniture | planned |
+| 451 | - | best-of | Best soapstone wood stoves | planned |
+| 452 | - | best-of | Best hardware for a Colonial cupboard | planned |
+| 453 | - | best-of | Best Dutch ovens for bread | planned |
+| 454 | - | comparison | Forged vs. cast-iron andirons and fire tools | planned |
+| 455 | - | comparison | Wüsthof vs. a Japanese gyuto (Wüsthof Classic vs. Blenheim Forge) | planned |
 | 456 | - | care-question | How do I fix a cracked cutting board? | planned |
 | 457 | - | care-question | How do I sharpen a carbon-steel kitchen knife? | planned |
 | 458 | - | care-question | How do I rust-proof outdoor iron hardware? | planned |

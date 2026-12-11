@@ -1,7 +1,7 @@
 import type { PieceListPage } from "./types";
 
 /**
- * Ranked lists of door hardware for one period of house, built from the directory (Dec 11, 2026).
+ * Ranked lists of door hardware for one period of house, and of mortise lock sets, built from the directory (Dec 11, 2026).
  * Every pick is sold by its maker as belonging to the period, or copies a dated original; the basis is
  * on each piece page. The Victorian list lives in bifl-kitchen-hardware.ts.
  */
@@ -352,4 +352,162 @@ const colonialDoorHardware: PieceListPage = {
   updated: "2026-12-11",
 };
 
-export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [craftsmanDoorHardware, colonialDoorHardware];
+const mortiseLockSets: PieceListPage = {
+  slug: "mortise-lock-sets",
+  type: "bifl",
+  group: "hardware",
+  title: "Mortise lock door sets still made, ranked",
+  metaTitle: "Mortise lock sets for old doors, ranked (2026)",
+  shortTitle: "Mortise lock sets",
+  kicker: "Buy it for life · Door hardware",
+  description:
+    "Mortise lock door sets still made in bronze, brass and porcelain, ranked: Rocky Mountain Hardware, Baldwin Estate, House of Antique Hardware and more.",
+  question: "What are the best mortise lock sets for an old house?",
+  answer:
+    "Rocky Mountain Hardware's Bordeaux entry set, at $2,546.00: cast bronze, 100% made in the USA, with a lifetime guarantee on the bronze and 50 years on the mechanism. For less, Baldwin Estate's Kensington handleset ($1,750.59) is solid brass with a limited lifetime mechanical warranty. For interior doors, House of Antique Hardware's porcelain-knob sets come with a reproduction mortise lock, from $150.90.",
+  method:
+    "Every set here includes a mortise lock, the kind that sits in a pocket cut into the door's edge. Ranked by our five tests, then by the guarantee on the mechanism, which puts Rocky Mountain Hardware's and Baldwin's lifetime cover first. The porcelain-knob sets rank last only because porcelain and iron leave two of our tests open; on a plain Victorian door they're often the most fitting choice.",
+  sections: [
+    {
+      id: "entry",
+      heading: "Front doors",
+      picks: [
+        {
+          id: "D176",
+          label: "Bronze, made in the USA",
+          verdict:
+            "A 28 13/16-inch thumb-latch plate outside and a 16 7/16-inch plate inside, cast in bronze, over an entry mortise lock, with 12 grips to choose from. 100% made in the USA, with a lifetime guarantee on the bronze and 50 years on the internal mechanisms for homes. Ordered through dealers. $2,546.00.",
+          chooseIf: "you want the longest cover on the mechanism and a bronze front door",
+        },
+        {
+          id: "D173",
+          label: "The tall brass plate",
+          verdict:
+            "Baldwin's 20-inch Minneapolis plate in solid forged brass over an emergency-egress mortise lock, with a cylinder; you choose a 2 1/4- or 2 1/2-inch backset. It won't fit a door already drilled with 2 1/8-inch holes. Made in Mexico, with Baldwin's limited lifetime mechanical warranty. $1,897.60, a sale price.",
+        },
+        {
+          id: "D174",
+          label: "The grip handleset",
+          verdict:
+            "Solid brass, with a 6.5-inch grip outside, Baldwin's 5108 lever inside and a mortise lock in the door's edge, for doors 1 3/8 to 1 3/4 inches thick. Baldwin's limited lifetime mechanical warranty. $1,750.59 for the single-cylinder entry set.",
+        },
+        {
+          id: "D124",
+          label: "For a Colonial Revival door",
+          verdict:
+            "Eight-inch forged-brass plates and wrought brass knobs over a field-reversible mortise lock whose deadbolt retracts when the knob is turned. Fits doors 1 5/8 to 1 7/8 inches thick. $619.90 to $622.90.",
+        },
+        {
+          id: "D091",
+          label: "Victorian Rococo",
+          verdict:
+            "A Yale-pattern Rococo Revival entry set, lost-wax cast in yellow brass, with a mortise lock (2½-inch backset, measured with the faceplate), a separate cylinder and an interior turnlatch. $784.50.",
+        },
+      ],
+    },
+    {
+      id: "interior",
+      heading: "Interior doors",
+      picks: [
+        {
+          id: "D090",
+          label: "The lion knob",
+          verdict:
+            "A 17-inch cast-brass plate with a copy of Corbin's Pavia lion knob, over a mortise lock with a one-sided privacy turnlatch; 2¼- or 2⅝-inch backset. $1,060.00.",
+        },
+        {
+          id: "D002",
+          label: "The everyday Victorian door",
+          verdict:
+            "Small cast-iron rosettes and white porcelain knobs with a reproduction mortise lock: solid brass face plate and working parts in a cast-iron case, 2 1/4-inch backset. House of Antique Hardware says the pairing suits anything from a Greek Revival town house to a plain farmhouse. $150.90 to $152.90, with a 2-year warranty.",
+          chooseIf: "the house is plain, or you're doing every door",
+        },
+        {
+          id: "D031",
+          label: "Porcelain in brass",
+          verdict:
+            "White porcelain knobs inside 2-inch cast-brass fleur-de-lis rosettes, with matching keyhole covers, on a mortise lock. $174.90 to $184.90.",
+        },
+      ],
+    },
+  ],
+  comparison: {
+    kind: "table",
+    id: "fit",
+    heading: "What each set fits",
+    intro: "Door thickness, backset and origin as each maker or seller lists them; blank means not published.",
+    columns: ["Set", "Fits doors", "Backset", "Made in"],
+    rows: [
+      ["[Rocky Mountain Bordeaux](/pieces/rocky-mountain-hardware-bordeaux-entry-set)", "—", "—", "USA"],
+      ["[Baldwin Minneapolis](/pieces/baldwin-estate-minneapolis-entry)", "1 3/8 to 2 1/4 in.", "2 1/4 or 2 1/2 in.", "Mexico"],
+      ["[Baldwin Kensington](/pieces/baldwin-estate-kensington-mortise-handleset)", "1 3/8 to 1 3/4 in.", "—", "—"],
+      ["[New York large-plate](/pieces/house-of-antique-hardware-new-york-large-plate-mortise-entry-set)", "1 5/8 to 1 7/8 in.", "—", "—"],
+      ["[Victorian Rococo](/pieces/vintage-hardware-and-lighting-victorian-rococo-yale-pattern-entry-door-set)", "—", "2½ in. with faceplate", "—"],
+      ["[Heraldic lion](/pieces/vintage-hardware-and-lighting-victorian-heraldic-door-plate-with-pavia-roaring-lion-knob-and-turnlatch-mortise)", "—", "2¼ or 2⅝ in.", "—"],
+      ["[Iron rosette, porcelain](/pieces/house-of-antique-hardware-iron-rosette-mortise-lock-set-with-white-porcelain-knobs)", "1 3/8 to 2 in.", "2 1/4 in.", "—"],
+      ["[Scroll rosette, porcelain](/pieces/house-of-antique-hardware-scroll-rosette-mortise-lock-set-with-white-porcelain-door-knobs)", "1 3/8 to 2 in.", "—", "—"],
+    ],
+    note: "Check the backset and door thickness against your door before you order; the piece pages have the full specifications and sources.",
+  },
+  guide: [
+    {
+      id: "pocket",
+      heading: "Fit the old pocket",
+      blocks: [
+        {
+          type: "p",
+          text: "If the door already has a mortise lock, measure before you buy: House of Antique Hardware says to check the inside dimensions of the pocket, the backset and the cut-out for the face plate, and notes that a pocket can be enlarged with a hammer and chisel if needed. A new slab door is cut to suit the lock you choose. [How to measure a door for new hardware](/care/measure-door-for-hardware) and [rim lock vs. mortise lock](/compare/rim-lock-vs-mortise-lock) cover the rest.",
+        },
+      ],
+    },
+    {
+      id: "egress",
+      heading: "One motion out",
+      blocks: [
+        {
+          type: "p",
+          text: "On a front door, look for egress: turning the inside knob or lever also pulls back the deadbolt, so the door opens in one motion. Baldwin's Minneapolis lock and House of Antique Hardware's New York set both have it.",
+        },
+      ],
+    },
+    {
+      id: "keep",
+      heading: "Keep the old lock working",
+      blocks: [
+        {
+          type: "p",
+          text: "An original mortise lock that sticks can usually be put right: [how to fix a sticking mortise lock](/care/fix-a-sticking-mortise-lock) starts with the door, then the strike, then the lock itself. Our [Victorian](/buy-it-for-life/victorian-door-hardware), [Craftsman](/buy-it-for-life/craftsman-door-hardware) and [Colonial](/buy-it-for-life/colonial-door-hardware) rankings cover trim for each period.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "What is a mortise lock?",
+      answer:
+        "A lock set into a deep pocket cut into the edge of the door, usually holding the latch and the deadbolt in one case. Most were worked with a skeleton key; many modern ones take a cylinder.",
+    },
+    {
+      question: "Can I replace an old mortise lock with a new one?",
+      answer:
+        "Often. Check the inside of the pocket, the backset and the face-plate cut-out against the new lock first; a pocket can be enlarged with a chisel, so a new lock that's slightly bigger can still fit.",
+    },
+    {
+      question: "What's the least expensive mortise lock set here?",
+      answer:
+        "House of Antique Hardware's iron rosette set with white porcelain knobs, $150.90 to $152.90 with the lock included and a 2-year warranty.",
+    },
+    {
+      question: "Where can I buy a mortise lock set that's still made?",
+      answer:
+        "Every set here links to its maker or seller: Rocky Mountain Hardware (through its dealers), Baldwin Estate through Doorware and San Diego Hardware, House of Antique Hardware, and Vintage Hardware & Lighting. Each piece page lists its sources and the date we checked the price.",
+    },
+  ],
+  care: ["fix-a-sticking-mortise-lock", "measure-door-for-hardware", "clean-porcelain-door-knobs", "clean-brass-door-hardware"],
+  image: "cat-hardware-lock",
+  motif: "brass",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
+export const PERIOD_HARDWARE_LISTS: PieceListPage[] = [craftsmanDoorHardware, colonialDoorHardware, mortiseLockSets];
