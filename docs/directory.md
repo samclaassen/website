@@ -42,7 +42,7 @@ comparisons and care how-tos) and in what order to build. Pieces are the evidenc
 | Period guide | `src/data/directory/guides.json` | `/guides/<slug>` |
 | Care how-to (was "care question") | `src/data/guides/<slug>.ts`, registered in `HOW_TO_GROUPS` in `src/data/guides/index.ts` | `/care/<slug>` |
 | Hubs (maker, material, room, type, period, period × type) | computed from the records; terms in `src/data/directory/taxonomy.json` | `/makers/…`, `/materials/…`, `/rooms/…`, `/types/…`, `/periods/…`, `/periods/<period>/<type>` |
-| Best-of (ranked) lists | `src/data/lists/bifl.ts`, `bifl-more.ts`, `bifl-kitchen-hardware.ts`, `bifl-period-hardware.ts` (add new lists to a file and to `BIFL_LISTS`) | `/buy-it-for-life/<slug>` |
+| Best-of (ranked) lists | `src/data/lists/bifl.ts`, `bifl-more.ts`, `bifl-kitchen-hardware.ts`, `bifl-period-hardware.ts`, `bifl-hearth.ts` (add new lists to a file and to `BIFL_LISTS`) | `/buy-it-for-life/<slug>` |
 | Gift guides | `src/data/lists/gifts.ts` | `/gifts/<slug>` |
 | Comparisons | `src/data/compare/kitchen.ts`, `house.ts` (exported in `src/data/compare/index.ts`) | `/compare/<slug>` |
 | Types | `src/data/directory/types.ts`, `src/data/lists/types.ts`, `src/data/compare/types.ts`, `src/data/guides/types.ts` | |

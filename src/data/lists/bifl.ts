@@ -2,6 +2,7 @@ import type { PieceListPage } from "./types";
 import { MORE_BIFL_LISTS } from "./bifl-more";
 import { KITCHEN_HARDWARE_LISTS } from "./bifl-kitchen-hardware";
 import { PERIOD_HARDWARE_LISTS } from "./bifl-period-hardware";
+import { HEARTH_LISTS } from "./bifl-hearth";
 
 /**
  * Buy it for life: five ranked lists. See ./types.ts for the writing rules. Piece ids refer to
@@ -827,14 +828,14 @@ const fireplaceTools: PieceListPage = {
           id: "D080",
           label: "To hand down",
           verdict:
-            "Hand-forged iron with ring tops, the top of Ponderosa Forge's range on our list, made in Sisters, Oregon. We haven't verified the warranty yet.",
+            "Hand-forged iron with ring tops and forged twists and scrolls, the top of Ponderosa Forge's range on our list. The forge sells a matching grate separately. We haven't verified the warranty yet.",
           chooseIf: "the fireplace is the centre of the room",
         },
         {
           id: "D046",
           label: "The grate",
           verdict:
-            "Solid 1-inch bar, forged by hand in Oregon rather than stamped: the simplest hearth piece there is, heavy iron and nothing else.",
+            "Solid 1-inch bar, forged by hand rather than stamped: the simplest hearth piece there is, heavy iron and nothing else.",
         },
       ],
     },
@@ -903,7 +904,7 @@ const fireplaceTools: PieceListPage = {
       blocks: [
         {
           type: "p",
-          text: "Andirons, grates and screens have to suit the fireplace. Measure the width and height of the opening and the depth of the firebox before you order, and leave room around the fire for air. Made-to-measure pieces such as Urban Forge's screen are built to your opening, so they take longer to arrive.",
+          text: "Andirons, grates and screens have to suit the fireplace. Measure the width and height of the opening and the depth of the firebox before you order, and leave room around the fire for air. Made-to-measure pieces such as Urban Forge's screen are built to your opening, so they take longer to arrive. Our [andirons](/buy-it-for-life/andirons) and [fireplace screens](/buy-it-for-life/fireplace-screens) rankings compare more of each.",
         },
       ],
     },
@@ -952,6 +953,7 @@ export const BIFL_LISTS: PieceListPage[] = [
   woodStoves,
   kitchen,
   fireplaceTools,
+  ...HEARTH_LISTS,
   ...MORE_BIFL_LISTS,
   ...KITCHEN_HARDWARE_LISTS,
   ...PERIOD_HARDWARE_LISTS,
