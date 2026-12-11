@@ -1209,6 +1209,89 @@ const boardWoods: ComparePage = {
   updated: "2026-12-11",
 };
 
+const boosVsJkAdams: ComparePage = {
+  slug: "john-boos-vs-jk-adams",
+  group: "kitchen",
+  title: "John Boos vs. J.K. Adams: which cutting board lasts?",
+  metaTitle: "John Boos vs. J.K. Adams cutting boards (2026)",
+  shortTitle: "John Boos vs. J.K. Adams",
+  kicker: "Compare · Cutting boards",
+  description:
+    "John Boos vs. J.K. Adams cutting boards: warranty, wood, construction, where they're made and price, from Boos's $94.95 maple board to J.K. Adams's end grain.",
+  question: "Is John Boos or J.K. Adams the better cutting board?",
+  answer:
+    "J.K. Adams, on the guarantee: its lifetime warranty replaces a damaged board as well as a defective one, against John Boos's one year on manufacturing defects. Both make their boards in the USA. J.K. Adams's 12-by-12-inch end-grain maple board is $155.00, made in Dorset, Vermont. John Boos's R-Series maple board is $94.95 and its walnut end-grain block $541.95, made in the USA with domestic and imported materials.",
+  ids: ["D099", "D140", "D187"],
+  fields: ["price", "madeIn", "warranty", "standard"],
+  rows: [
+    { label: "Wood", values: ["Northern hard rock maple", "American black walnut, end grain", "Maple, end grain"] },
+    { label: "Size compared", values: ["18 × 12, 20 × 15 or 24 × 18 in.", "2 1/4 in. thick, 18 lb", "12 × 12 in., 8.5 lb"] },
+    { label: "Worth knowing", values: ["Usable on either face, with finger grips", "Oil finish", "Finished in J.K. Adams's own mineral oil and beeswax"] },
+  ],
+  choose: [
+    { side: "John Boos R-Series", text: "you want a large maple board for under $100" },
+    { side: "John Boos walnut block", text: "you want a thick, dark end-grain block" },
+    { side: "J.K. Adams", text: "you want the longest guarantee here: J.K. Adams replaces a damaged board" },
+  ],
+  sections: [
+    {
+      id: "warranty",
+      heading: "The guarantee is the difference",
+      blocks: [
+        {
+          type: "p",
+          text: "A good board in any of these woods will last decades if it's oiled and never soaked, so the guarantee is what separates the makers. J.K. Adams's lifetime warranty replaces an item that's damaged or has a manufacturer's defect. John Boos covers its boards for one year against manufacturing defects. That's why J.K. Adams's board passes all five of [our tests](/standard) and Boos's stop at four, with the fifth partly met.",
+        },
+      ],
+    },
+    {
+      id: "made",
+      heading: "Where they're made",
+      blocks: [
+        {
+          type: "p",
+          text: "J.K. Adams says it makes all of its products in Dorset, Vermont, from North American hardwoods. John Boos lists its boards as made in the USA with domestic and imported materials.",
+        },
+      ],
+    },
+    {
+      id: "build",
+      heading: "End grain, edge grain and wood",
+      blocks: [
+        {
+          type: "p",
+          text: "J.K. Adams's board and Boos's walnut block are end grain, with the fibers standing on end; [end grain vs. edge grain](/compare/end-grain-vs-edge-grain) explains what that changes. For the wood itself, [maple, walnut, cherry or teak](/compare/walnut-vs-maple-cutting-board) compares hardness and grain. Our [cutting boards ranking](/buy-it-for-life/cutting-boards) puts every board we've checked in order.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Is John Boos or J.K. Adams better?",
+      answer:
+        "J.K. Adams on the guarantee: a lifetime warranty that replaces a damaged board, against Boos's one year on manufacturing defects. Both are made in the USA from maple or walnut.",
+    },
+    {
+      question: "Where are John Boos cutting boards made?",
+      answer: "In the USA, with domestic and imported materials, per John Boos.",
+    },
+    {
+      question: "What does J.K. Adams's warranty cover?",
+      answer: "It's a lifetime warranty: J.K. Adams replaces a damaged item or one with a manufacturer's defect.",
+    },
+    {
+      question: "Which is less expensive?",
+      answer: "John Boos's R-Series maple board, at $94.95. J.K. Adams's 12-by-12-inch end-grain board is $155.00, and Boos's walnut end-grain block $541.95.",
+    },
+  ],
+  lists: ["cutting-boards"],
+  care: ["oil-a-cutting-board", "wood"],
+  motif: "hardwood",
+  image: "about-cutting-board-counter",
+  published: "2026-12-11",
+  updated: "2026-12-11",
+};
+
 export const KITCHEN_COMPARISONS: ComparePage[] = [
   leCreusetVsStaub,
   smitheyVsLodge,
@@ -1218,6 +1301,7 @@ export const KITCHEN_COMPARISONS: ComparePage[] = [
   tinVsStainlessCopper,
   endGrainVsEdgeGrain,
   boardWoods,
+  boosVsJkAdams,
   lodgeVsLeCreuset,
   duparquetVsMauviel,
   deBuyerVsMatfer,
