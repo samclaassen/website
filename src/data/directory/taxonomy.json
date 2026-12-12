@@ -66,7 +66,7 @@
     { "slug": "hooks", "label": "Hooks", "plural": "hooks", "title": "Solid hooks built to last", "intro": "Wall hooks and rails for coats, towels and pans." },
     { "slug": "hinges", "label": "Hinges", "plural": "hinges", "title": "Hinges built to last", "intro": "Strap, butt and table hinges for doors, chests and furniture." },
     { "slug": "latches-and-bolts", "label": "Latches and bolts", "plural": "latches and bolts", "title": "Latches and bolts built to last", "intro": "Thumb latches, rim latches, cupboard latches and bolts." },
-    { "slug": "plates-and-escutcheons", "label": "Plates, covers and escutcheons", "plural": "plates and covers", "title": "Door plates, covers and escutcheons built to last", "intro": "Back plates, keyhole covers and bolt covers." },
+    { "slug": "plates-and-escutcheons", "label": "Plates, covers and escutcheons", "plural": "plates and covers", "title": "Door plates, covers and escutcheons built to last", "intro": "Back plates, keyhole covers, bolt covers and switch plates." },
     { "slug": "door-knockers", "label": "Door knockers", "plural": "door knockers", "title": "Door knockers built to last", "intro": "Knockers for the front door." },
     { "slug": "toilet-paper-holders", "label": "Toilet paper holders", "plural": "toilet paper holders", "title": "Toilet paper holders built to last", "intro": "Wall-mounted holders for toilet paper rolls." },
     { "slug": "towel-bars", "label": "Towel bars", "plural": "towel bars", "title": "Towel bars built to last", "intro": "Wall-mounted towel bars." },
