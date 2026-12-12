@@ -1265,7 +1265,7 @@
     "materialBadge": "Solid brass",
     "dimensions": "2 3/8 in. tall; 1 3/4 in. diameter; projects 1/8 in.",
     "price": "$10.16–$22.93",
-    "priceNote": "Price depends on the finish; the two nickel finishes are special order with a 2 to 3 week lead time.",
+    "priceNote": "Price depends on the finish. The maker lists satin and polished nickel as special-order finishes.",
     "availability": "in-production",
     "availabilityNote": "Listed in stock.",
     "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-3-8-bed-bolt-cover/",
@@ -1281,15 +1281,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-3-8-bed-bolt-cover/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=2-3-8-bed-bolt-cover",
         "label": "Horton Brasses store data (price and stock)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-12"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-12",
     "addedAt": "2026-12-02"
   },
   {
@@ -1309,8 +1309,8 @@
     "materialBadge": "Black iron",
     "solidReason": "Black iron, per the maker; no plated zinc listed.",
     "dimensions": "Straps 11 1/2 in. long; 1 7/16 in. wide at the barrel; 13.2 oz",
-    "price": "$262.42",
-    "priceNote": "As listed; the page doesn't say whether this is per hinge or per pair.",
+    "price": "$262.42 per pair",
+    "priceNote": "Horton Brasses sells the hinges in pairs with pyramid-head mounting screws.",
     "availability": "in-production",
     "availabilityNote": "Listed in stock.",
     "productUrl": "https://www.horton-brasses.com/shop/hortons-forge/iron-hinges/iron-box-and-trunk-hinges/hf-53-black-iron-top-mount-strap-hinges/",
@@ -1326,15 +1326,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/hortons-forge/iron-hinges/iron-box-and-trunk-hinges/hf-53-black-iron-top-mount-strap-hinges/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=hf-53-black-iron-top-mount-strap-hinges",
         "label": "Horton Brasses store data (price and stock)",
-        "checkedAt": "2026-12-02"
+        "checkedAt": "2026-12-12"
       }
     ],
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-12",
     "addedAt": "2026-12-02"
   },
   {
@@ -1501,7 +1501,7 @@
     "dimensions": "Round knobs 2 in. diameter; rosettes 2 3/4 in. diameter; 2 3/8-in. latch backset",
     "price": "$129.90–$174.90",
     "availability": "in-production",
-    "availabilityNote": "Listed in stock on the maker's product page.",
+    "availabilityNote": "The maker still displays the set and its price range, but its inventory lists no in-stock finish or function.",
     "productUrl": "https://www.houseofantiquehardware.com/glass-door-knob-set-rosette-round-glass",
     "line": "Round silvered-glass knobs with a 2 3/8-inch backset.",
     "why": "This round-knob set pairs silvered glass with forged brass rosettes and uses a 2 3/8-inch backset for the passage and privacy versions.",
@@ -1514,11 +1514,17 @@
       {
         "url": "https://www.houseofantiquehardware.com/glass-door-knob-set-rosette-round-glass",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=glass-door-knob-set-rosette-round-glass",
+        "label": "House of Antique Hardware storefront inventory by finish and function",
+        "checkedAt": "2026-12-12"
       }
     ],
-    "checkedAt": "2026-12-03",
-    "addedAt": "2026-12-03"
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-03",
+    "worthKnowing": "The maker still displays the set and its price range, but its inventory lists no in-stock finish or function."
   },
   {
     "id": "D033",
@@ -1710,7 +1716,7 @@
     "dimensions": "1 x 4 in.; 3 in. center to center",
     "price": "$54.95–$63.95",
     "availability": "in-production",
-    "availabilityNote": "Notting Hill catalogs the NHP-660, and House of Antique Hardware lists the pull for sale.",
+    "availabilityNote": "Notting Hill still catalogs NHP-660 in three finishes. The linked retailer lists no finish in stock.",
     "productUrl": "https://www.houseofantiquehardware.com/handles-for-cabinets-fleur-de-lis-pull-3",
     "line": "A rear-mounted pewter pull with raised fleur-de-lis detail.",
     "why": "This solid-pewter drawer pull raises a fleur-de-lis pattern over a dark background and mounts from the back on 3-inch centers.",
@@ -1723,17 +1729,23 @@
       {
         "url": "https://www.houseofantiquehardware.com/handles-for-cabinets-fleur-de-lis-pull-3",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-12"
       },
       {
         "url": "https://www.nottinghill-usa.com/pulls-gallery-6-chateau-collection",
         "label": "Notting Hill Chateau Collection, NHP-660",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=handles-for-cabinets-fleur-de-lis-pull-3",
+        "label": "House of Antique Hardware storefront inventory by finish",
+        "checkedAt": "2026-12-12"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-12",
     "addedAt": "2026-12-03",
-    "madeIn": "USA"
+    "madeIn": "USA",
+    "worthKnowing": "Notting Hill still catalogs NHP-660 in three finishes. The linked retailer lists no finish in stock."
   },
   {
     "id": "D038",
@@ -1754,7 +1766,7 @@
     "dimensions": "4 1/4 x 1 1/4 in.; projects 1 1/4 in.; 3 in. center to center",
     "price": "$34.99–$35.99",
     "availability": "in-production",
-    "availabilityNote": "Listed in stock on the maker's product page.",
+    "availabilityNote": "Unlacquered brass, oil-rubbed bronze and polished nickel are in stock. Satin nickel is out of stock.",
     "productUrl": "https://www.houseofantiquehardware.com/octagonal-clear-glass-bridge-handle-3",
     "line": "An eight-sided bridge handle with a 1 1/4-inch projection.",
     "why": "An eight-sided clear-glass bridge on brass bases gives this 3-inch-center handle a projection of 1 1/4 inches.",
@@ -1767,11 +1779,17 @@
       {
         "url": "https://www.houseofantiquehardware.com/octagonal-clear-glass-bridge-handle-3",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=octagonal-clear-glass-bridge-handle-3",
+        "label": "House of Antique Hardware storefront inventory by finish",
+        "checkedAt": "2026-12-12"
       }
     ],
-    "checkedAt": "2026-12-03",
-    "addedAt": "2026-12-03"
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-03",
+    "worthKnowing": "Unlacquered brass, oil-rubbed bronze and polished nickel are in stock. Satin nickel is out of stock."
   },
   {
     "id": "D039",
@@ -11087,5 +11105,756 @@
     "checkedAt": "2026-12-11",
     "addedAt": "2026-12-11",
     "id": "D230"
+  },
+  {
+    "id": "D231",
+    "name": "Forged Iron Cut-Nail Colonial Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry",
+      "kitchen",
+      "bath"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "House of Antique Hardware describes the hand-forged cut-nail pattern as a Colonial-era design.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/coat-hook-hardware-forged-iron-cut-nail-colonial"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "2 7/8 in. high × 5/16 in. wide, with a 1 1/2-in. projection.",
+    "price": "$11.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront reports stock.",
+    "madeIn": "USA",
+    "productUrl": "https://www.houseofantiquehardware.com/coat-hook-hardware-forged-iron-cut-nail-colonial",
+    "line": "A twisted cut-nail hook with a narrow 5/16-inch profile.",
+    "why": "This hand-forged Colonial hook uses a twisted cut-nail pattern and projects 1 1/2 inches from the wall.",
+    "facts": [
+      "The 2 7/8-inch hook is only 5/16 inch wide.",
+      "House of Antique Hardware identifies the cut-nail model as made in the USA."
+    ],
+    "form": "A cut-nail hook formed from a single narrow length of forged iron.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/coat-hook-hardware-forged-iron-cut-nail-colonial",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=coat-hook-hardware-forged-iron-cut-nail-colonial",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D232",
+    "name": "Small Neoclassical Double-Post Pull, 2-Inch Centers",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "The maker specifies this draped-urn pull for smaller Federal-style antiques.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/federal-ring-pulls-neoclassical-double-post"
+      }
+    ],
+    "material": "Stamped brass backplate with cast posts and handle",
+    "materialFamily": "brass",
+    "materialBadge": "Stamped and cast brass",
+    "dimensions": "1 3/4 in. high × 2 5/8 in. wide, with 2-in. mounting centers.",
+    "price": "$13.39",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront reports stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/federal-ring-pulls-neoclassical-double-post",
+    "line": "A draped urn on a small oval backplate with two-inch centers.",
+    "why": "This oval Federal-style drawer pull fits two-inch mounting centers and carries a draped urn in its stamped backplate.",
+    "facts": [
+      "The backplate is 2 5/8 inches wide across the draped-urn design.",
+      "The backplate is stamped, while the two posts and handle are cast."
+    ],
+    "form": "A small oval plate with a draped urn and two mounting posts.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/federal-ring-pulls-neoclassical-double-post",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=federal-ring-pulls-neoclassical-double-post",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D233",
+    "name": "2 1/2-Inch Solid Brass Card Table Hinge",
+    "maker": "Horton Brasses",
+    "retailer": "Horton Brasses",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "Horton Brasses specifies this edge-mortised hinge for Federal-style demi-lune and flip-top tables.",
+        "sourceUrl": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/2-1-2-card-table-hinges/"
+      }
+    ],
+    "material": "Machined solid brass extrusions",
+    "materialFamily": "brass",
+    "materialBadge": "Machined solid brass",
+    "dimensions": "2 1/2 in. long × 1 1/8 in. wide when open, with 1/8-in. stock.",
+    "price": "$40.91 each",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront reports stock.",
+    "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/2-1-2-card-table-hinges/",
+    "line": "A five-knuckle brass hinge that opens 180 degrees.",
+    "why": "Horton Brasses' card table hinge lets a Federal-style flip top open 180 degrees so both leaves lie flat. It mortises into the table edge and top.",
+    "facts": [
+      "The joint uses five knuckles and is specified for tabletops 3/4 to 1 inch thick.",
+      "The maker sells the hinge individually and includes brass screws and zinc-plated steel screws for pre-threading."
+    ],
+    "form": "A rectangular edge-mortised hinge for a folding tabletop.",
+    "sources": [
+      {
+        "url": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/2-1-2-card-table-hinges/",
+        "label": "Horton Brasses product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=2-1-2-card-table-hinges",
+        "label": "Horton Brasses storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D234",
+    "name": "Cast Iron Horizontal Rim Lock",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The maker dates the pattern to the late 19th century and names Colonial Revival, Victorian and Craftsman interiors as fits.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Cast-Iron-Horizontal-Rim-Lock_3"
+      }
+    ],
+    "material": "Cast iron body and brass internal parts",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron with brass internals",
+    "dimensions": "Lock body 4 3/16 in. wide × 3 5/16 in. high × 3/4 in. thick. Backset 3 1/16 in.",
+    "price": "$73.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront reports stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/Cast-Iron-Horizontal-Rim-Lock_3",
+    "line": "A reversible surface lock with a separate privacy latch.",
+    "why": "This horizontal cast iron rim lock suits Colonial Revival interiors and reverses for either door handing. Its privacy latch cannot be disengaged from the other side of the door.",
+    "facts": [
+      "The narrow keeper measures 3/4 inch wide, 3 5/16 inches high and 3/4 inch deep.",
+      "The maker specifies a 3 1/16-inch backset for its rectangular surface case."
+    ],
+    "form": "A late-19th-century horizontal case mounted to the door surface.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Cast-Iron-Horizontal-Rim-Lock_3",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Cast-Iron-Horizontal-Rim-Lock_3",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D235",
+    "name": "Stamped Brass Colonial Revival Keyhole Cover",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The maker identifies the stamped pattern as a fit for Colonial Revival cabinets and furniture.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antique-keyhole-escutcheon-colonial-brass"
+      }
+    ],
+    "material": "Polished, unlacquered stamped brass",
+    "materialFamily": "brass",
+    "materialBadge": "Unlacquered stamped brass",
+    "dimensions": "1 5/8 in. high × 1 1/16 in. wide.",
+    "price": "$6.79",
+    "availability": "in-production",
+    "availabilityNote": "The maker's storefront reports stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/antique-keyhole-escutcheon-colonial-brass",
+    "line": "A narrow stamped brass cover for a desk or cabinet keyhole.",
+    "why": "This narrow Colonial Revival keyhole cover is stamped from polished brass for use on desks, armoires and hutches.",
+    "facts": [
+      "The upright plate is 1 5/8 inches high and 1 1/16 inches wide.",
+      "The polished brass on this stamped cover is supplied without lacquer."
+    ],
+    "form": "A small vertical furniture escutcheon.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-keyhole-escutcheon-colonial-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=antique-keyhole-escutcheon-colonial-brass",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D236",
+    "name": "Neo-Classical Brass Picture Moulding Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "House of Antique Hardware dates the Greek-key design to about 1900 and recommends it for Colonial Revival interiors.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/picture-hooks-for-picture-rail-neo-classical-brass"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "2 in. high × 1 3/8 in. wide × 0.04 in. thick, with an approximately 3/4-in. rail hook.",
+    "price": "$5.09",
+    "availability": "in-production",
+    "availabilityNote": "Antique brass, satin nickel and oil-rubbed bronze were in stock at $5.09.",
+    "productUrl": "https://www.houseofantiquehardware.com/picture-hooks-for-picture-rail-neo-classical-brass",
+    "line": "A circa-1900 Greek-key hook for a picture rail.",
+    "why": "This solid brass picture rail hook reproduces a circa-1900 Greek-key pattern that the maker recommends for Colonial Revival interiors.",
+    "facts": [
+      "The visible Greek-key plate is 1 3/8 inches wide and 0.04 inch thick.",
+      "The curved part that fits over the moulding measures about 3/4 inch in diameter."
+    ],
+    "form": "A thin, wide picture-rail hook with a Greek-key border.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/picture-hooks-for-picture-rail-neo-classical-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=picture-hooks-for-picture-rail-neo-classical-brass",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D237",
+    "name": "Deco Long Plate Passage Set with New York Knob in Satin Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "Nostalgic Warehouse traces its Deco long plate's streamlined design to the 1920s and 1930s.",
+        "sourceUrl": "https://nostalgicwarehouse.com/collections/deco"
+      }
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "7 × 2.375-in. plate, 2 1/8-in. knobs, and 2 3/8-in. backset. Fits doors 1 3/8–1 3/4 in. thick.",
+    "price": "$229.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the satin brass 2 3/8-inch passage variant as available.",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://nostalgicwarehouse.com/products/deco-long-plate-new-york-knob-satin-brass?variant=67929602228589",
+    "line": "A seven-inch Deco long plate with a plain round New York knob.",
+    "why": "This Art Deco passage set pairs a seven-inch long plate with a round New York knob and fits a door drilled for a 2 3/8-inch backset.",
+    "facts": [
+      "The New York knob is 2 1/8 inches across and the set projects 2.77 inches.",
+      "The Deco plate has visible interior screws and covers a 2.375-inch width."
+    ],
+    "form": "A stepped Deco plate framing the maker's plain circular New York knob.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/deco-long-plate-new-york-knob-satin-brass?variant=67929602228589",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/deco-long-plate-new-york-knob-satin-brass.js",
+        "label": "Nostalgic Warehouse storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/collections/deco",
+        "label": "Nostalgic Warehouse period and design reference",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D238",
+    "name": "Carré One-Piece C-Grip Handleset with Eden Prairie Knob in Vintage Brass",
+    "maker": "Grandeur Hardware",
+    "retailer": "Grandeur Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "Grandeur describes Art Deco influences in the parallel lines and stepped details of its Carré hardware.",
+        "sourceUrl": "https://grandeurhardware.com/blogs/blog/transitional-style-door-hardware"
+      }
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "19 × 3-in. exterior plate and 11 × 2.5-in. interior plate. Fits doors 1 3/4–2 in. thick.",
+    "price": "$787.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this 2 3/8-inch backset, vintage brass variant as available.",
+    "productUrl": "https://grandeurhardware.com/products/carre-one-piece-handleset-c-grip-eden-prairie-knob-vintage-brass?variant=43813697618081",
+    "line": "A 19-inch Carré plate with an exterior C-grip and an oval interior knob.",
+    "why": "This Art Deco-influenced Carré entry set places a C-grip on a 19-inch exterior plate and pairs it with an oval Eden Prairie knob inside.",
+    "facts": [
+      "The exterior and interior plates measure 19 inches and 11 inches high respectively.",
+      "The maker specifies 5.5-inch mounting centers and a 1.375-inch thumbturn diameter."
+    ],
+    "form": "A long, parallel-sided exterior plate with the Carré stepped profile.",
+    "sources": [
+      {
+        "url": "https://grandeurhardware.com/products/carre-one-piece-handleset-c-grip-eden-prairie-knob-vintage-brass?variant=43813697618081",
+        "label": "Grandeur Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://grandeurhardware.com/products/carre-one-piece-handleset-c-grip-eden-prairie-knob-vintage-brass.js",
+        "label": "Grandeur Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://grandeurhardware.com/blogs/blog/transitional-style-door-hardware",
+        "label": "Grandeur Hardware period and design reference",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D239",
+    "name": "Streamline Deco Cabinet Handle, 4-Inch Centers",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker identifies this asymmetrical Streamline design as Art Deco and recast from a vintage original.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/brass-drawer-handles-streamline-deco-4"
+      }
+    ],
+    "material": "Cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "5 in. long × 7/8 in. wide with 7/8-in. projection and 4-in. mounting centers.",
+    "price": "$25.29–$27.49",
+    "availability": "in-production",
+    "availabilityNote": "The maker's inventory lists unlacquered brass and polished nickel in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/brass-drawer-handles-streamline-deco-4",
+    "line": "A five-inch asymmetrical pull with four-inch mounting centers.",
+    "why": "This Streamline cabinet handle recasts an asymmetrical Art Deco original in solid brass and fits four-inch mounting centers.",
+    "facts": [
+      "The five-inch grip extends a full inch beyond the mounting span in total.",
+      "The maker offers the same casting in unlacquered brass and polished nickel."
+    ],
+    "form": "An asymmetrical Streamline grip mounted vertically or horizontally.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/brass-drawer-handles-streamline-deco-4",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=brass-drawer-handles-streamline-deco-4",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D240",
+    "name": "Solid Brass McDougal Cabinet Hinges, 3/8-Inch Offset",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker dates this Streamline McDougal cabinet hinge pattern to the 1930s and identifies it as Art Deco.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/old-cabinet-hinges-offset-hoosier"
+      }
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "1 3/4 in. high × 2 in. wide when open, with a 3/8-in. offset.",
+    "price": "$22.89–$25.89",
+    "availability": "in-production",
+    "availabilityNote": "The maker's inventory lists unlacquered brass and polished nickel in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/old-cabinet-hinges-offset-hoosier",
+    "line": "A reversible 1930s cabinet hinge for a 3/8-inch offset.",
+    "why": "These Art Deco McDougal hinges fit offset cabinet doors with a 3/8-inch step and reverse for either handing.",
+    "facts": [
+      "The hinged leaves span 2 inches with this offset version opened out.",
+      "The maker supplies matching slotted screws with the solid brass hinges."
+    ],
+    "form": "A 1930s Streamline McDougal hinge shaped for a 3/8-inch cabinet offset.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/old-cabinet-hinges-offset-hoosier",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=old-cabinet-hinges-offset-hoosier",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D241",
+    "name": "Streamline Deco Single-Gang Push-Button Switch Plate in Polished Nickel",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker dates this forged brass Streamline switch-plate design to the 1930s and identifies it as Art Deco.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Streamline-Deco-Push-Button-Switch-Plate-Single-Gang"
+      }
+    ],
+    "material": "Forged brass with polished nickel finish",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "5 in. tall × 3 1/8 in. wide, projecting 1/4 in.",
+    "price": "$18.09",
+    "availability": "in-production",
+    "availabilityNote": "Polished nickel is in stock. The unlacquered brass version is out of stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/Streamline-Deco-Push-Button-Switch-Plate-Single-Gang",
+    "line": "A 1930s-style forged brass plate for a single push-button switch.",
+    "why": "This Art Deco plate covers a single push-button switch and works with either vintage or modern push-button switches.",
+    "facts": [
+      "The plate projects 1/4 inch and measures 5 inches tall by 3 1/8 inches wide.",
+      "The polished nickel option is applied over a forged brass plate."
+    ],
+    "form": "A 1930s Streamline outline surrounding two push buttons.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Streamline-Deco-Push-Button-Switch-Plate-Single-Gang",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Streamline-Deco-Push-Button-Switch-Plate-Single-Gang",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D242",
+    "name": "Egg & Dart Long Plate Passage Set in Antique Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Nostalgic Warehouse features this exact Egg & Dart set as an example in its Victorian hardware guide.",
+        "sourceUrl": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era"
+      }
+    ],
+    "material": "Solid forged brass plates and solid brass knobs",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "8.75 × 2.625-in. plate, 2.25-in. knobs and a 2 3/8-in. backset. Fits doors 1 3/8–1 3/4 in. thick.",
+    "price": "$232.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the antique brass 2 3/8-inch passage variant as available.",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://nostalgicwarehouse.com/products/egg-dart-long-plate-egg-dart-knob-antique-brass?variant=41983193546912",
+    "line": "A Victorian egg-and-dart border with a floral crest and foot.",
+    "why": "This Victorian passage set uses a brass long plate with a repeating egg-and-dart border and floral ornament at both ends.",
+    "facts": [
+      "The long plate is 8.75 inches high and 2.625 inches wide.",
+      "The round matching knob is 2.25 inches across, with a published 2.69-inch projection on the set."
+    ],
+    "form": "A long Victorian plate with a repeating border around a matching brass knob.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/egg-dart-long-plate-egg-dart-knob-antique-brass?variant=41983193546912",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/egg-dart-long-plate-egg-dart-knob-antique-brass.js",
+        "label": "Nostalgic Warehouse storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+        "label": "Nostalgic Warehouse period and design reference",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D243",
+    "name": "Egg & Dart S-Grip Entry Handleset in Antique Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies egg-and-dart borders and floral details as Victorian and uses those details on this handleset.",
+        "sourceUrl": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era"
+      }
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "9.375-in. outside grip on 8.8-in. centers. Fits doors 1 3/4–2 in. thick.",
+    "price": "$491.25",
+    "availability": "in-production",
+    "availabilityNote": "The antique brass 2 3/8-inch backset variant is available from the maker.",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "productUrl": "https://nostalgicwarehouse.com/products/egg-dart-entry-handleset-s-grip-egg-dart-long-plate-egg-dart-knob-antique-brass?variant=41983744278688",
+    "line": "A curved S-grip with a matching Victorian interior plate.",
+    "why": "This Victorian-style entry set pairs an exterior S-grip with a repeating egg-and-dart border and a separate keyed deadbolt.",
+    "facts": [
+      "The S-grip measures 9.375 inches long and projects 3 inches outside the door.",
+      "The deadbolt has a 1-inch throw and a four-inch-high exterior plate."
+    ],
+    "form": "A curved outdoor grip with its own ornamented backplates and a matching interior knob.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/egg-dart-entry-handleset-s-grip-egg-dart-long-plate-egg-dart-knob-antique-brass?variant=41983744278688",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/egg-dart-entry-handleset-s-grip-egg-dart-long-plate-egg-dart-knob-antique-brass.js",
+        "label": "Nostalgic Warehouse storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/blogs/blog/antique-vintage-retro-door-hardware-by-era",
+        "label": "Nostalgic Warehouse period and design reference",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D244",
+    "name": "Eastlake Star-Pattern Ring Pull",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies this daisy-and-star design as Eastlake and links the ornament to Victorian design.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/eastlake-star-pattern-ring-pull"
+      }
+    ],
+    "material": "Stamped and cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Stamped and cast brass",
+    "dimensions": "2 3/4 in. high × 1 7/8 in. wide. Ring 1 3/4 in. across and 1/8 in. thick.",
+    "price": "$13.99–$18.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker's inventory lists unlacquered brass, polished nickel and antique brass in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/eastlake-star-pattern-ring-pull",
+    "line": "A hanging brass ring below a Victorian star and daisy pattern.",
+    "why": "This Victorian Eastlake ring pull combines a daisy-ringed star with a 1 3/4-inch hanging grip for furniture drawers.",
+    "facts": [
+      "The decorative backplate is round and measures 1 7/8 inches across.",
+      "The maker supplies a 1 1/8-inch M6 machine screw and nut for the pull."
+    ],
+    "form": "A hanging ring below an Eastlake star on a round plate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/eastlake-star-pattern-ring-pull",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=eastlake-star-pattern-ring-pull",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D245",
+    "name": "Victorian Cast-Brass Spring Screen Door Hinge",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker says the surface-mounted screen and storm door hinge reproduces a late Victorian original.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Victorian-Cast-Brass-Screen-Door-Hinge"
+      }
+    ],
+    "material": "Cast brass leaves and steel spring",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass with steel spring",
+    "dimensions": "3 1/8 × 2 7/8 in., with 1/8-in. leaves and a 4 7/8-in. overall height including finials.",
+    "price": "$33.99–$39.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker's inventory confirms in-stock finishes across the displayed price range.",
+    "productUrl": "https://www.houseofantiquehardware.com/Victorian-Cast-Brass-Screen-Door-Hinge",
+    "line": "A late-Victorian surface hinge with a steel return spring.",
+    "why": "This Victorian screen door hinge uses a steel spring to pull a screen or storm door closed. The cast brass leaves screw to the door and the flat casing beside it.",
+    "facts": [
+      "The finials bring the 3 1/8-inch-high hinge body up to 4 7/8 inches overall.",
+      "The hinge spans 2 7/8 inches across its surface-mounted leaves."
+    ],
+    "form": "A late Victorian surface-mounted screen door hinge with a spring and finials.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Victorian-Cast-Brass-Screen-Door-Hinge",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-12"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Victorian-Cast-Brass-Screen-Door-Hinge",
+        "label": "House of Antique Hardware storefront data (price and stock)",
+        "checkedAt": "2026-12-12"
+      }
+    ],
+    "checkedAt": "2026-12-12",
+    "addedAt": "2026-12-12"
   }
 ]
