@@ -24,14 +24,14 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 498 | 229 | 219 | 50 |
-| hub | 79 | 75 | 4 | 0 |
+| piece | 498 | 259 | 172 | 67 |
+| hub | 79 | 76 | 3 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 46 | 0 | 0 |
 | best-of | 29 | 28 | 0 | 1 |
 | comparison | 20 | 20 | 0 | 0 |
-| **all** | **770** | **447** | **272** | **51** |
+| **all** | **770** | **478** | **224** | **68** |
 
 ## Entries
 
@@ -563,22 +563,22 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 524 | D243 | piece | Nostalgic Warehouse — Egg & Dart S-Grip Entry Handleset in Antique Brass | live |
 | 525 | D244 | piece | House of Antique Hardware — Eastlake Star-Pattern Ring Pull | live |
 | 526 | D245 | piece | House of Antique Hardware — Victorian Cast-Brass Spring Screen Door Hinge | live |
-| 527 | - | piece | Victorian latch or bolt, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 528 | - | piece | Victorian plate or escutcheon, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 529 | - | piece | Victorian hook, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 530 | - | piece | Victorian door knocker, slot 3 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 531 | - | piece | Arts and Crafts interior door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 532 | - | piece | Arts and Crafts entry door set, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 533 | - | piece | Arts and Crafts cabinet or drawer pull, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 534 | - | piece | Arts and Crafts hinge, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 535 | - | piece | Arts and Crafts latch or bolt, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 536 | - | piece | Arts and Crafts plate or escutcheon, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 537 | - | piece | Arts and Crafts hook, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 538 | - | piece | Arts and Crafts door knocker, slot 3 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 539 | - | piece | Colonial interior door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 540 | - | piece | Colonial entry door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 541 | - | piece | Colonial cabinet or drawer pull, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 542 | - | piece | Colonial hinge, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
+| 527 | D246 | piece | Vintage Hardware & Lighting — Victorian Windsor Pattern Door Slide Bolt | live |
+| 528 | D247 | piece | Vintage Hardware & Lighting — Victorian Palladian Thumb Latch Door Plate | live |
+| 529 | D248 | piece | House of Antique Hardware — Cast Iron Triple-Acorn Coat Hook | live |
+| 530 | D249 | piece | Brass Accents — 7 1/2-Inch Victorian Lion Door Knocker in Polished Brass | live |
+| 531 | D250 | piece | Vintage Hardware & Lighting — Arts and Crafts Hammered Copper Interior Privacy Set | live |
+| 532 | D251 | piece | Craftsmen Hardware Company — Field Style Large Entry Set (C001F) | live |
+| 533 | D252 | piece | House of Antique Hardware — Hammered Pyramid Cabinet Knob, 1 1/8-Inch Square | live |
+| 534 | D253 | piece | Craftsmen Hardware Company — 2 × 1 1/2-Inch Brass Cabinet Mortise Hinge (VM2.0x1.5) | live |
+| 535 | D254 | piece | House of Antique Hardware — Large Plated Stamped-Steel Cabinet Latch | live |
+| 536 | D255 | piece | House of Antique Hardware — Arts and Crafts Triple Push-Button Switch Plate | live |
+| 537 | D256 | piece | House of Antique Hardware — Ellis Cast-Iron Swivel Coat Hook | live |
+| 538 | D257 | piece | Craftsmen Hardware Company — Pacific Style Door Knocker (C030PFC) | live |
+| 539 | D258 | piece | Historic Housefitters — Hand-Forged Onion Interior Thumblatch Set | live |
+| 540 | - | piece | Colonial entry door set, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: York and New Castle repeat the Durham set’s layout without distinct Colonial period evidence, and the Ball & Spear repeats the cataloged Suffolk entrance set with a different finial |
+| 541 | D259 | piece | Historic Housefitters — Hand-Forged Arrow-Head Cabinet Drawer Pull | live |
+| 542 | D260 | piece | Historic Housefitters — 12-Inch Hand-Forged Strap Hinge | live |
 | 543 | - | piece | Colonial latch or bolt, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
 | 544 | - | piece | Colonial plate or escutcheon, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
 | 545 | - | piece | Colonial hook, slot 3 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |

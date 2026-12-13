@@ -1866,10 +1866,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/door-knob-backplate-colonial-brass-abh",
         "label": "House of Antique Hardware product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=door-knob-backplate-colonial-brass-abh",
+        "label": "House of Antique Hardware inventory data",
+        "checkedAt": "2026-12-13"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-13",
     "addedAt": "2026-12-03"
   },
   {
@@ -1976,10 +1981,10 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/3-4-cast-brass-inset-keyhole-escutcheon/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-13"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-13",
     "addedAt": "2026-12-03"
   },
   {
@@ -2019,10 +2024,10 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/box-trunk-hardware/3-solid-brass-box-corner/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-13"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-13",
     "addedAt": "2026-12-03",
     "madeIn": "Connecticut, finished in Pennsylvania, USA"
   },
@@ -2063,10 +2068,10 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/box-trunk-hardware/4-solid-brass-corner-bracket/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-03"
+        "checkedAt": "2026-12-13"
       }
     ],
-    "checkedAt": "2026-12-03",
+    "checkedAt": "2026-12-13",
     "addedAt": "2026-12-03",
     "madeIn": "Connecticut, finished in Pennsylvania, USA"
   },
@@ -2309,7 +2314,7 @@
     "dimensions": "2 1/8 in. high × 1 1/2 in. diameter; 3/8 in. projection",
     "price": "$10.16–$22.93",
     "availability": "in-production",
-    "availabilityNote": "At least one finish is in stock. Price varies by finish.",
+    "availabilityNote": "All seven finishes were listed in stock. Price varies by finish.",
     "productUrl": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-1-8-bed-bolt-cover/",
     "line": "An early American bullseye cover for a bed post.",
     "why": "Horton Brasses machines the H-33 bed bolt cover from thick brass stock and copies a mid-1700s American bullseye pattern.",
@@ -2322,15 +2327,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/bed-hardware/bed-bolt-covers/2-1-8-bed-bolt-cover/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-13"
       },
       {
         "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=2-1-8-bed-bolt-cover",
         "label": "Horton Brasses store data for price and stock",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-13"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-13",
     "addedAt": "2026-12-04"
   },
   {
@@ -11856,5 +11861,707 @@
     ],
     "checkedAt": "2026-12-12",
     "addedAt": "2026-12-12"
+  },
+  {
+    "id": "D246",
+    "name": "Victorian Windsor Pattern Door Slide Bolt",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Vintage Hardware & Lighting calls this the Victorian Windsor Pattern Door Slide Bolt.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=27329"
+      }
+    ],
+    "material": "Lost-wax cast solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Lost-wax cast brass",
+    "dimensions": "Slide bolt 3 3/4 × 1 1/2 in.; catch 3/4 × 1 1/2 in.",
+    "price": "$141.90",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers the slide bolt for direct online order.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=27329",
+    "line": "A Windsor-pattern slide bolt with a separate 3/4-inch catch.",
+    "why": "This Victorian Windsor-pattern surface bolt pairs a 3 3/4-inch brass slide with a separate catch of the same width.",
+    "facts": [
+      "The slide and the catch are both 1 1/2 inches wide.",
+      "The maker uses lost-wax casting for the solid-brass slide bolt."
+    ],
+    "form": "A short rectangular catch continues the width of the patterned slide.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=27329",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D247",
+    "name": "Victorian Palladian Thumb Latch Door Plate",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker describes its Palladian thumb-latch plate as a Victorian reproduction.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=26565"
+      }
+    ],
+    "material": "Lost-wax cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Lost-wax cast brass",
+    "dimensions": "21 1/8 × 4 in.; 1/2 in. thick at the deepest point",
+    "price": "$281.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the plate for online order in polished brass or antique brass finish.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=26565",
+    "line": "A scallop-topped exterior plate with a cylinder opening.",
+    "why": "This Victorian brass door plate combines a scallop-shell top with a thumb latch and a cutout for the lock cylinder.",
+    "facts": [
+      "The thumb rest is 1 1/2 inches long.",
+      "The cylinder opening is centered 4 3/4 inches from the thumb-latch bolt."
+    ],
+    "form": "A tall beaded plate concentrates its decoration around a scallop shell.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=26565",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D248",
+    "name": "Cast Iron Triple-Acorn Coat Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "House of Antique Hardware identifies its triple-acorn pattern as a Victorian-era reproduction.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/iron-hook-triple-acorn-tip"
+      }
+    ],
+    "material": "Cast iron in matte black",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "3 1/4 × 2 5/8 in.; 2 5/8-in. projection; base 1 × 1 1/4 in.",
+    "price": "$16.09",
+    "availability": "in-production",
+    "availabilityNote": "The product page offers online ordering and the maker’s inventory reports stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/iron-hook-triple-acorn-tip",
+    "line": "A matte-black hallway hook with three acorn finials.",
+    "why": "This cast-iron Victorian coat hook puts a longer prong for coats and bags above lower hooks for lighter items.",
+    "facts": [
+      "The base plate is 1 inch high by 1 1/4 inches wide.",
+      "The triple-acorn casting is 2 5/8 inches wide and projects the same distance."
+    ],
+    "form": "Three acorn finials mark the ends of the hooks.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/iron-hook-triple-acorn-tip",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=iron-hook-triple-acorn-tip",
+        "label": "House of Antique Hardware inventory data",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D249",
+    "name": "7 1/2-Inch Victorian Lion Door Knocker in Polished Brass",
+    "maker": "Brass Accents",
+    "retailer": "Hardware Hut",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Brass Accents describes A07-K5000 as a replica of lion-head knockers popular in Victorian England.",
+        "sourceUrl": "https://brassaccents.com/product/lion-knocker/"
+      }
+    ],
+    "material": "Cast solid brass in a polished finish",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "7 1/2 in. high; knocker 3 7/8 in. wide; plate 4 3/4 in. wide; 1 3/4-in. projection; 3 3/4-in. bolt centers",
+    "price": "$138.40",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the model and names Hardware Hut as a dealer. Hardware Hut lists the polished-brass model in stock.",
+    "productUrl": "https://hardwarehut.com/products/brass-accents-7-1-2-191mm-lion-door-knocker-polished-brass-a07-k5000-605",
+    "line": "A Victorian lion knocker on 3 3/4-inch bolt centers.",
+    "why": "Brass Accents casts this 7 1/2-inch knocker in solid brass after a lion-head form the maker identifies with Victorian England.",
+    "facts": [
+      "The lion knocker is 3 7/8 inches wide while its plate is 4 3/4 inches wide.",
+      "The fasteners supplied by Hardware Hut fit doors 1 3/8 to 1 3/4 inches thick."
+    ],
+    "form": "A lion head framed by a broad cast mounting plate.",
+    "sources": [
+      {
+        "url": "https://hardwarehut.com/products/brass-accents-7-1-2-191mm-lion-door-knocker-polished-brass-a07-k5000-605",
+        "label": "Hardware Hut product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://brassaccents.com/product/lion-knocker/",
+        "label": "Brass Accents product specifications and dealer listing",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D250",
+    "name": "Arts and Crafts Hammered Copper Interior Privacy Set",
+    "maker": "Vintage Hardware & Lighting",
+    "retailer": "Vintage Hardware & Lighting",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker calls its hammered sheet-copper plates an Arts and Crafts or Mission design.",
+        "sourceUrl": "https://www.vintagehardware.com/proddetail.php?prod=ZC17MTSET1"
+      }
+    ],
+    "material": "Hammered sheet-copper plates with a darkened patina",
+    "materialFamily": "copper",
+    "materialBadge": "Hammered copper plates",
+    "dimensions": "Plates 8 × 2 1/2 in.; knobs 2 3/8 in. diameter with 2 1/4-in. projection; 2 1/4 or 2 5/8-in. backset",
+    "price": "$419.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers the set for direct online order with a choice of two mortise-lock backsets.",
+    "productUrl": "https://www.vintagehardware.com/proddetail.php?prod=ZC17MTSET1",
+    "line": "An interior turn-latch lock behind two hammered copper plates.",
+    "why": "This Arts and Crafts interior set uses hammered copper plates and a mortise lock operated from the inside by a turn latch.",
+    "facts": [
+      "Both backset options place the turn-latch receiver 2 1/2 inches from the knob spindle hub.",
+      "The plates are 8 inches high, with a turn-latch opening on only one of the two plates."
+    ],
+    "form": "The maker hammers the copper sheet by hand and applies a dark patina.",
+    "sources": [
+      {
+        "url": "https://www.vintagehardware.com/proddetail.php?prod=ZC17MTSET1",
+        "label": "Vintage Hardware & Lighting product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "solidReason": "The listing specifies sheet copper for the backplates."
+  },
+  {
+    "id": "D251",
+    "name": "Field Style Large Entry Set (C001F)",
+    "maker": "Craftsmen Hardware Company",
+    "retailer": "Craftsmen Hardware Company",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Craftsmen Hardware lists C001F in its Large Arts and Crafts Entry Sets.",
+        "sourceUrl": "https://www.craftsmenhardware.com/lgentry.html"
+      }
+    ],
+    "material": "Hand-hammered copper trim in an oil-rubbed bronze finish",
+    "materialFamily": "copper",
+    "materialBadge": "Hand-hammered copper trim",
+    "dimensions": "Exterior trim 3 × 19 in.; interior trim 2 1/2 × 10 in.",
+    "price": "$917.95",
+    "availability": "made-to-order",
+    "availabilityNote": "The maker lists C001F at a fixed price and takes door hardware orders by phone. Standard made-to-order lead time is one to six weeks.",
+    "productUrl": "https://www.craftsmenhardware.com/lgentry.html",
+    "line": "A 19-inch hand-hammered exterior plate paired with a 10-inch interior plate.",
+    "why": "Craftsmen Hardware makes the Field entry set to order with a 19-inch hand-hammered exterior plate and a shorter matching interior plate.",
+    "facts": [
+      "The C001F exterior plate is 3 inches wide, while its 10-inch interior plate is 2 1/2 inches wide.",
+      "The maker takes orders for this set by phone to establish the lock configuration."
+    ],
+    "form": "The long Field exterior plate is paired with shorter trim inside.",
+    "sources": [
+      {
+        "url": "https://www.craftsmenhardware.com/lgentry.html",
+        "label": "Craftsmen Hardware Company product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.craftsmenhardware.com/chcinfo.html",
+        "label": "Craftsmen Hardware material and ordering information",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D252",
+    "name": "Hammered Pyramid Cabinet Knob, 1 1/8-Inch Square",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The product page describes the knob as Mission Arts and Crafts style.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-kitchen-knobs-pyramid"
+      }
+    ],
+    "material": "Forged solid brass in an oil-rubbed bronze finish",
+    "materialFamily": "brass",
+    "materialBadge": "Forged solid brass",
+    "dimensions": "1 1/8 in. square, with a 7/8-in. projection",
+    "price": "$17.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product page offers online ordering and lists it in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-kitchen-knobs-pyramid",
+    "line": "A hammered square knob with a low pyramid face.",
+    "why": "This Mission cabinet knob has a square hammered face in forged brass and projects 7/8 inch from the drawer or door.",
+    "facts": [
+      "The pyramid face is 1 1/8 inches wide in both directions.",
+      "The forged knob is supplied with the maker’s oil-rubbed bronze finish."
+    ],
+    "form": "A raised hammered pyramid sits inside a square outline.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/oil-rubbed-bronze-kitchen-knobs-pyramid",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D253",
+    "name": "2 × 1 1/2-Inch Brass Cabinet Mortise Hinge (VM2.0x1.5)",
+    "maker": "Craftsmen Hardware Company",
+    "retailer": "Craftsmen Hardware Company",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker lists these brass mortise hinges as patinated to match its handmade Arts and Crafts hardware.",
+        "sourceUrl": "https://www.craftsmenhardware.com/hinges.html"
+      }
+    ],
+    "material": "Patinated solid extruded brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid extruded brass",
+    "dimensions": "2 × 1 1/2 in., model VM2.0x1.5",
+    "price": "$28.56 per pair",
+    "availability": "made-to-order",
+    "availabilityNote": "The maker offers the pair or a single hinge on its order page. Its standard made-to-order lead time is one to six weeks.",
+    "productUrl": "https://www.craftsmenhardware.com/hinges.html",
+    "line": "A rectangular extruded-brass cabinet hinge supplied with ball tips.",
+    "why": "Craftsmen Hardware’s VM2.0x1.5 is a solid brass mortise hinge sized for cabinet work, with ball tips supplied as standard.",
+    "facts": [
+      "The VM2.0x1.5 measures 2 by 1 1/2 inches and is sold by the pair or half pair.",
+      "The maker patinates the extruded brass to match its hand-worked trim."
+    ],
+    "form": "A patinated cabinet hinge with rectangular leaves and ball finials.",
+    "sources": [
+      {
+        "url": "https://www.craftsmenhardware.com/hinges.html",
+        "label": "Craftsmen Hardware Company product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.craftsmenhardware.com/chcinfo.html",
+        "label": "Craftsmen Hardware ordering information",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D254",
+    "name": "Large Plated Stamped-Steel Cabinet Latch",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "House of Antique Hardware includes this exact model in its Arts and Crafts turn-style cabinet latch collection.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/category-3/Turn-Style-Cabinet-Latches/period-style/Arts--AND--Crafts"
+      }
+    ],
+    "material": "Plated stamped steel",
+    "materialFamily": "other",
+    "materialBadge": "Plated stamped steel",
+    "dimensions": "Latch 2 1/8 × 1 1/2 in.; catch 2 1/8 × 5/8 in.",
+    "price": "$12.09–$12.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker reports all five plated finishes in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/period-hardware-cabinet-latch-steel",
+    "line": "A lightweight stamped latch with a 5/8-inch-wide catch.",
+    "why": "This turn-style cabinet latch uses stamped steel and a narrow catch for a cabinet or cupboard door.",
+    "facts": [
+      "The latch body and catch are both 2 1/8 inches high.",
+      "The catch is 5/8 inch wide while the latch body is 1 1/2 inches wide."
+    ],
+    "form": "A full-height catch sits beside a wider stamped latch body.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/period-hardware-cabinet-latch-steel",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/category-3/Turn-Style-Cabinet-Latches/period-style/Arts--AND--Crafts",
+        "label": "House of Antique Hardware Arts and Crafts latch collection",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=period-hardware-cabinet-latch-steel",
+        "label": "House of Antique Hardware inventory data",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13",
+    "solidReason": "The maker lists stamped steel with a plated finish."
+  },
+  {
+    "id": "D255",
+    "name": "Arts and Crafts Triple Push-Button Switch Plate",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "The maker cites Pacific Hardware’s circa-1912 Bastile pattern as the inspiration.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/pacific-craftsman-switchplate-triple-push-button"
+      }
+    ],
+    "material": "Cast solid brass in an oil-rubbed bronze finish",
+    "materialFamily": "brass",
+    "materialBadge": "Cast solid brass",
+    "dimensions": "6 3/4 × 6 3/8 in.; 1/8-in. projection",
+    "price": "$48.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the oil-rubbed bronze plate in stock for direct online order.",
+    "productUrl": "https://www.houseofantiquehardware.com/pacific-craftsman-switchplate-triple-push-button",
+    "line": "Three push-button switch positions in a hammered windowpane plate.",
+    "why": "This cast-brass Arts and Crafts cover fits three push-button switches and takes its border from Pacific Hardware’s circa-1912 Bastile pattern.",
+    "facts": [
+      "The push-button triple plate measures 6 3/4 inches high by 6 3/8 inches wide.",
+      "The back of the plate is flat, with a listed projection of 1/8 inch."
+    ],
+    "form": "An incised windowpane border frames the three push-button switch positions.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/pacific-craftsman-switchplate-triple-push-button",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D256",
+    "name": "Ellis Cast-Iron Swivel Coat Hook",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "House of Antique Hardware recommends the swiveling cast-iron Ellis for Arts and Crafts interiors.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/ellis-cast-iron-coat-hook"
+      }
+    ],
+    "material": "Cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "2 3/4 × 7/8 in.; 4 3/16-in. projection; base 2 1/4 × 7/8 in.",
+    "price": "$6.79–$7.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s inventory reports both cast-iron finishes in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/ellis-cast-iron-coat-hook",
+    "line": "A swiveling coat hook with a 7/8-inch-wide base.",
+    "why": "The cast-iron Ellis coat hook swivels on a narrow mounting base and reaches 4 3/16 inches from the wall.",
+    "facts": [
+      "The Ellis base is 2 1/4 inches tall by 7/8 inch wide.",
+      "House of Antique Hardware offers this cast-iron model in two finishes."
+    ],
+    "form": "The arm pivots against a narrow vertical backplate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/ellis-cast-iron-coat-hook",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=ellis-cast-iron-coat-hook",
+        "label": "House of Antique Hardware inventory data",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D257",
+    "name": "Pacific Style Door Knocker (C030PFC)",
+    "maker": "Craftsmen Hardware Company",
+    "retailer": "Craftsmen Hardware Company",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "arts-and-crafts",
+        "basis": "Craftsmen Hardware lists C030PFC as a Pacific model in its Arts and Crafts door knocker range.",
+        "sourceUrl": "https://www.craftsmenhardware.com/drknock.html"
+      }
+    ],
+    "material": "Hand-hammered copper",
+    "materialFamily": "copper",
+    "materialBadge": "Hand-hammered copper",
+    "dimensions": "3 1/2 × 7 in., width by height",
+    "price": "$216.62",
+    "availability": "made-to-order",
+    "availabilityNote": "The maker publishes a price and order button. Its standard made-to-order lead time is one to six weeks.",
+    "productUrl": "https://www.craftsmenhardware.com/drknock.html",
+    "line": "The 7-inch Pacific copper knocker by Craftsmen Hardware.",
+    "why": "Craftsmen Hardware’s C030PFC is a 7-inch Arts and Crafts knocker handmade from raw copper to match the maker’s Pacific entry trim.",
+    "facts": [
+      "Model C030PFC is 3 1/2 inches wide and 7 inches tall.",
+      "The maker lists matching doorbell buttons alongside the option to match a knocker to an entry-set style."
+    ],
+    "form": "Hand-hammered copper links the knocker to the maker’s Pacific entry trim.",
+    "sources": [
+      {
+        "url": "https://www.craftsmenhardware.com/drknock.html",
+        "label": "Craftsmen Hardware Company product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.craftsmenhardware.com/chcinfo.html",
+        "label": "Craftsmen Hardware material and ordering information",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D258",
+    "name": "Hand-Forged Onion Interior Thumblatch Set",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters lists the Onion as its Suffolk pattern D and documents Suffolk latches in 18th-century colonial homes.",
+        "sourceUrl": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "9 × 2 1/4 in.; offered for doors up to 2 1/2 in. thick",
+    "price": "$122.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the set for direct order with three door-thickness choices.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-interior-onion-door-thumb-latch.html",
+    "line": "A nine-inch Suffolk latch after a South Glastonbury original.",
+    "why": "Historic Housefitters’ Onion thumblatch is a hand-forged interior set based on an example from a house in South Glastonbury, Connecticut.",
+    "facts": [
+      "The Onion pattern is 9 inches long by 2 1/4 inches wide.",
+      "The maker offers this set in three door-thickness ranges, up to 2 1/2 inches."
+    ],
+    "form": "The onion-shaped end distinguishes this Suffolk pattern from the bean and heart versions.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-interior-onion-door-thumb-latch.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/INTERIOR%20SUFFOLK%20THUMBLATCHES/",
+        "label": "Historic Housefitters Suffolk thumblatch range and history",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D259",
+    "name": "Hand-Forged Arrow-Head Cabinet Drawer Pull",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "kitchen",
+      "furniture"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters describes the pull as part of its hand-forged cabinet range for 18th-century kitchens and cupboards.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-arrow-head-cabinet-drawer-pull.html"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "5 1/4 in. long; 4 1/4-in. mounting centers; 1 1/4-in. projection",
+    "price": "$25.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists this pull for direct online order at a fixed price.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-arrow-head-cabinet-drawer-pull.html",
+    "line": "A forged arrow-head drawer pull on 4 1/4-inch centers.",
+    "why": "Historic Housefitters’ arrow-head drawer pull is hand-forged in iron and spans 4 1/4 inches between mounting centers.",
+    "facts": [
+      "The arrow-head pull extends to 5 1/4 inches end to end.",
+      "The handle projects 1 1/4 inches from the cabinet face."
+    ],
+    "form": "Pointed terminal shapes frame the central grip.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-arrow-head-cabinet-drawer-pull.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D260",
+    "name": "12-Inch Hand-Forged Strap Hinge",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "entry",
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters says its strap hinges reflect 18th-century designs and offers four finial patterns on this size.",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-12"
+      }
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "12 × 1 in.; 3/16-in. strap thickness",
+    "price": "$54.00 each",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers direct online order with a choice of four finial patterns.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-12",
+    "line": "A 12-inch, hand-beveled iron strap with four possible ends.",
+    "why": "Historic Housefitters’ 12-inch strap hinge has a one-inch-wide iron leaf with edges beveled by hand.",
+    "facts": [
+      "The 12-inch strap is forged from 3/16-inch-thick iron.",
+      "The maker offers this size with bean, arrow-head, ball-and-spear, or heart finials."
+    ],
+    "form": "A forged surface strap tapers toward the selected finial.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-strap-hinge-12",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-13"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/STRAP%20HINGE%20HARDWARE/",
+        "label": "Historic Housefitters strap hinge range and unit pricing",
+        "checkedAt": "2026-12-13"
+      }
+    ],
+    "checkedAt": "2026-12-13",
+    "addedAt": "2026-12-13"
   }
 ]
