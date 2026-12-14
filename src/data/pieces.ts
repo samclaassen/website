@@ -323,7 +323,7 @@ function directoryPiece(d: DirectoryPieceRecord): Piece {
     worthKnowing: d.worthKnowing ?? (d.availability === "limited" || d.availability === "discontinued" ? d.availabilityNote : undefined),
     retailer: d.retailer,
     productUrl: d.productUrl,
-    affiliate: { status: d.affiliate ?? "none", joined: false },
+    affiliate: { status: d.affiliate ?? "none", joined: Boolean(d.affiliateUrl), url: d.affiliateUrl },
     line: d.line,
     whyHeirloom: d.why,
     checks,

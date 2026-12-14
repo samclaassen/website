@@ -32,6 +32,8 @@ export interface Affiliate {
   note?: string;
   /** True once we have actually joined and the link is a tracked affiliate link. */
   joined: boolean;
+  /** The tracked link buy buttons use when joined; productUrl stays the canonical product page. */
+  url?: string;
 }
 
 /** What sort of object it is. */

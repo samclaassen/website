@@ -5,7 +5,7 @@ const displayDate = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
 
 export function BuyCard({ piece }: { piece: Piece }) {
-  const earns = piece.affiliate.status !== "none";
+  const earns = piece.affiliate.joined;
   const checked = piece.checkedAt ?? PRICE_CHECKED;
   const checkedDisplay = piece.checkedAt ? displayDate(piece.checkedAt) : PRICE_CHECKED_DISPLAY;
   return (
@@ -16,7 +16,7 @@ export function BuyCard({ piece }: { piece: Piece }) {
           {piece.retailer} · <b className="font-semibold">{piece.price}</b>
         </span>
         <a
-          href={piece.productUrl}
+          href={piece.affiliate.url ?? piece.productUrl}
           className="btn"
           target="_blank"
           rel={earns ? "sponsored noopener" : "noopener"}

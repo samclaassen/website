@@ -25,7 +25,7 @@ const BRAND_FAQS = [
   {
     question: "Does Legacy Homeware sell anything?",
     answer:
-      "No. It isn't a store or a manufacturer. Each piece page links to the maker or a retailer, and some of those links are affiliate links. A commission never decides what is included.",
+      "No. It isn't a store or a manufacturer. Each piece page links to the maker or a retailer. Some of those links may earn us a commission through the seller's affiliate program, and each piece page says whether its link does. A commission never decides what is included.",
   },
   {
     question: "Does Legacy Homeware sell lighting or period hardware?",
@@ -95,8 +95,8 @@ export default function AboutPage() {
         </ul>
         <h2>How we&apos;re paid</h2>
         <p>
-          Some links are affiliate links, which may earn us a commission. That never decides what we include: we
-          feature pieces whether or not they pay. More on that in our{" "}
+          Some links may earn us a commission through a seller&apos;s affiliate program. That never decides what we
+          include: we feature pieces whether or not they pay. More on that in our{" "}
           <Link href="/standard#affiliate-policy">affiliate policy</Link>.
         </p>
         <h2>Where we are now</h2>

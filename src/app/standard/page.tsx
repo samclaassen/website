@@ -107,8 +107,8 @@ export default function StandardPage() {
 
         <h2 id="affiliate-policy">Our affiliate policy</h2>
         <p>
-          Legacy Homeware isn&apos;t a store. We earn money through affiliate links: if you buy through some of our
-          links, the retailer may pay us a commission at no extra cost to you.
+          Legacy Homeware isn&apos;t a store. Some of our links may be affiliate links: if you buy through one, the
+          retailer may pay us a commission at no extra cost to you.
         </p>
         <p>
           <b>We include pieces whether or not they pay a commission.</b> Many of the best makers, including small
