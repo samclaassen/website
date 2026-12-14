@@ -682,7 +682,8 @@
     "addedAt": "2026-12-02",
     "madeIn": "Made in the USA",
     "warranty": "Lifetime warranty",
-    "warrantyStatus": "pass"
+    "warrantyStatus": "pass",
+    "affiliate": "confirmed"
   },
   {
     "id": "D015",
@@ -733,7 +734,8 @@
     "addedAt": "2026-12-02",
     "madeIn": "Made in the USA",
     "warranty": "Lifetime warranty",
-    "warrantyStatus": "pass"
+    "warrantyStatus": "pass",
+    "affiliate": "confirmed"
   },
   {
     "id": "D016",
@@ -785,7 +787,8 @@
     "addedAt": "2026-12-02",
     "madeIn": "Made in the USA",
     "warranty": "Lifetime warranty",
-    "warrantyStatus": "pass"
+    "warrantyStatus": "pass",
+    "affiliate": "confirmed"
   },
   {
     "id": "D017",
@@ -837,7 +840,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-02"
+    "addedAt": "2026-12-02",
+    "affiliate": "confirmed"
   },
   {
     "id": "D018",
@@ -878,7 +882,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-02"
+    "addedAt": "2026-12-02",
+    "affiliate": "confirmed"
   },
   {
     "id": "D019",
@@ -919,7 +924,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-02"
+    "addedAt": "2026-12-02",
+    "affiliate": "confirmed"
   },
   {
     "id": "D020",
@@ -961,7 +967,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-02"
+    "addedAt": "2026-12-02",
+    "affiliate": "likely"
   },
   {
     "id": "D021",
@@ -1003,7 +1010,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-02"
+    "addedAt": "2026-12-02",
+    "affiliate": "likely"
   },
   {
     "id": "D022",
@@ -2553,7 +2561,8 @@
     "checkedAt": "2026-12-11",
     "addedAt": "2026-12-04",
     "warranty": "Made Right limited lifetime warranty",
-    "warrantyStatus": "pass"
+    "warrantyStatus": "pass",
+    "affiliate": "likely"
   },
   {
     "id": "D057",
@@ -2602,7 +2611,8 @@
     "checkedAt": "2026-12-11",
     "addedAt": "2026-12-04",
     "warranty": "Made Right limited lifetime warranty",
-    "warrantyStatus": "pass"
+    "warrantyStatus": "pass",
+    "affiliate": "likely"
   },
   {
     "id": "D058",
@@ -2652,7 +2662,8 @@
     "addedAt": "2026-12-04",
     "warranty": "Made Right limited lifetime warranty",
     "warrantyStatus": "pass",
-    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95."
+    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95.",
+    "affiliate": "likely"
   },
   {
     "id": "D059",
@@ -2702,7 +2713,8 @@
     "addedAt": "2026-12-04",
     "warranty": "Made Right limited lifetime warranty",
     "warrantyStatus": "pass",
-    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95."
+    "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $159.95.",
+    "affiliate": "likely"
   },
   {
     "id": "D060",
@@ -2746,7 +2758,8 @@
       }
     ],
     "checkedAt": "2026-12-11",
-    "addedAt": "2026-12-04"
+    "addedAt": "2026-12-04",
+    "affiliate": "confirmed"
   },
   {
     "id": "D061",
@@ -2788,7 +2801,8 @@
       }
     ],
     "checkedAt": "2026-12-14",
-    "addedAt": "2026-12-04"
+    "addedAt": "2026-12-04",
+    "affiliate": "confirmed"
   },
   {
     "id": "D062",
@@ -2829,7 +2843,8 @@
       }
     ],
     "checkedAt": "2026-12-14",
-    "addedAt": "2026-12-04"
+    "addedAt": "2026-12-04",
+    "affiliate": "confirmed"
   },
   {
     "id": "D063",
@@ -2983,7 +2998,7 @@
     "dimensions": "11 in. wide × 18 in. high × 14 in. deep",
     "price": "$239.00",
     "availabilityNote": "Timeless Wrought Iron lists the pair as a stock item that ships in 2–5 business days. Pilgrim identifies it as stock code 18615.",
-    "affiliate": "amazon",
+    "affiliate": "confirmed",
     "line": "Pilgrim 18615 andirons, made to sit beneath a separate grate.",
     "why": "Pilgrim's Blacksmith Andirons are an 18-inch-high iron pair whose rear supports sit beneath a separate burn grate.",
     "facts": [
@@ -3122,7 +3137,7 @@
     "price": "$69.95–$124.95",
     "availabilityNote": "Lodge had all six sizes available to order.",
     "madeIn": "USA",
-    "affiliate": "confirmed",
+    "affiliate": "likely",
     "line": "A footed cast iron Dutch oven with a steel bail.",
     "why": "Lodge's Camp Dutch Oven combines a cast iron lid, feet for outdoor cooking and a steel bail handle. It comes in six capacities ranging from two to ten quarts.",
     "facts": [
@@ -3875,7 +3890,7 @@
     "makerBase": "USA",
     "madeIn": "USA",
     "priceNote": "Sale price for L10SK3. Lodge lists the regular price as $36.95.",
-    "affiliate": "confirmed",
+    "affiliate": "likely",
     "warranty": "Lodge Made Right limited lifetime warranty",
     "warrantyStatus": "pass",
     "sources": [
@@ -3926,7 +3941,7 @@
     "form": "A round polished cast-iron skillet with a helper handle.",
     "makerBase": "USA",
     "madeIn": "USA",
-    "affiliate": "likely",
+    "affiliate": "confirmed",
     "warranty": "Lifetime guarantee",
     "warrantyStatus": "pass",
     "sources": [
@@ -4618,7 +4633,7 @@
     ],
     "form": "A flared chef’s pan with a lid available separately.",
     "madeIn": "Britain",
-    "affiliate": "amazon",
+    "affiliate": "confirmed",
     "sources": [
       {
         "url": "https://www.netherton-foundry.co.uk/We-ship-to-USA/11-inch-chef-pan-USA",
@@ -5442,7 +5457,7 @@
       "The oven stands about 8.2 inches high with the lid in place."
     ],
     "form": "A deep lidded pot with a domed, interchangeable cover.",
-    "affiliate": "likely",
+    "affiliate": "confirmed",
     "sources": [
       {
         "url": "https://smithey.com/products/5-5-qt-dutch-oven",
@@ -6695,8 +6710,7 @@
     "checkedAt": "2026-12-11",
     "addedAt": "2026-10-18",
     "makerBase": "Vermont, USA",
-    "priceNote": "HearthStone's own starting price on Dec 11, 2026; its store data lists finishes up to $5,399.00. Lehman's, which listed it at $4,999.00, showed it out of stock.",
-    "affiliate": "confirmed"
+    "priceNote": "HearthStone's own starting price on Dec 11, 2026; its store data lists finishes up to $5,399.00. Lehman's, which listed it at $4,999.00, showed it out of stock."
   },
   {
     "id": "D147",
@@ -6797,7 +6811,7 @@
     "flag": "Discontinued",
     "madeIn": "Made in the USA with imported hardware",
     "warrantyReason": "Lodge's warranty page names USA Enamel and replaces damaged pieces with a similar product if the original is no longer made.",
-    "affiliate": "confirmed"
+    "affiliate": "likely"
   },
   {
     "id": "D149",
@@ -7330,8 +7344,7 @@
     "addedAt": "2026-10-18",
     "solidReason": "Solid brass backplates with crystal knobs.",
     "flag": "Origin and warranty",
-    "worthKnowing": "Rejuvenation doesn't say where it's made or give a warranty on the product page.",
-    "affiliate": "likely"
+    "worthKnowing": "Rejuvenation doesn't say where it's made or give a warranty on the product page."
   },
   {
     "id": "D159",
@@ -8264,8 +8277,7 @@
     "addedAt": "2026-10-18",
     "priceNote": "Shown on the crystal-knob version of the two-set French door kit; the page did not show how the Level Bolt option changes the price.",
     "flag": "Choose the traditional lock",
-    "worthKnowing": "Rejuvenation offers a Traditional Lock or a battery-powered Level Bolt smart deadbolt. Choose Traditional Lock for a set without electronics.",
-    "affiliate": "likely"
+    "worthKnowing": "Rejuvenation offers a Traditional Lock or a battery-powered Level Bolt smart deadbolt. Choose Traditional Lock for a set without electronics."
   },
   {
     "id": "D176",
@@ -8491,7 +8503,8 @@
     "makerBase": "USA",
     "priceNote": "Sale price for CRS12. Lodge lists the regular price as $49.95.",
     "madeIn": "USA",
-    "warrantyReason": "Lodge's warranty page names Seasoned Carbon Steel and says it will replace carbon steel that cracks or warps in normal household use. Rust, pitting and flaking seasoning are not covered."
+    "warrantyReason": "Lodge's warranty page names Seasoned Carbon Steel and says it will replace carbon steel that cracks or warps in normal household use. Rust, pitting and flaking seasoning are not covered.",
+    "affiliate": "likely"
   },
   {
     "id": "D180",
@@ -10085,7 +10098,8 @@
     "addedAt": "2026-12-11",
     "makerBase": "USA",
     "priceNote": "A sale price on Dec 11, 2026; the regular price shown is $69.95.",
-    "madeIn": "Made in the USA"
+    "madeIn": "Made in the USA",
+    "affiliate": "likely"
   },
   {
     "id": "D211",

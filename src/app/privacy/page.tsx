@@ -2,14 +2,18 @@ import Link from "next/link";
 import { breadcrumbJsonLd, generatePageMetadata, webPageJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { PageHeader } from "@/components/ui/PageHeader";
+import { newsletterConfigured } from "@/lib/newsletter";
 
 /**
  * Privacy notice. Google Analytics' terms require one that discloses its use. Keep this page in
  * step with what the site actually loads (src/app/layout.tsx and src/proxy.ts), and update the
  * date whenever a tool is added or removed, for example if the newsletter signup is switched on.
  */
-const UPDATED = "2026-10-24";
-const UPDATED_DISPLAY = "October 24, 2026";
+// The keeping list signup renders only when a provider is configured, so the page describes it, and
+// carries its date, only then.
+const LIST_ON = newsletterConfigured();
+const UPDATED = LIST_ON ? "2026-12-14" : "2026-10-24";
+const UPDATED_DISPLAY = LIST_ON ? "December 14, 2026" : "October 24, 2026";
 const DESCRIPTION =
   "What Legacy Homeware measures about visits to the site, which tools it uses to do that, and the choices you have.";
 
@@ -46,12 +50,33 @@ export default function PrivacyPage() {
         <h2>What we don&apos;t do</h2>
         <ul>
           <li>We don&apos;t sell or share personal information, and we don&apos;t show ads.</li>
-          <li>We don&apos;t ask you to sign up or log in, and we don&apos;t collect email addresses.</li>
+          {LIST_ON ? (
+            <li>
+              We don&apos;t ask you to sign up or log in. The only email addresses we keep are those of readers who
+              join the keeping list.
+            </li>
+          ) : (
+            <li>We don&apos;t ask you to sign up or log in, and we don&apos;t collect email addresses.</li>
+          )}
         </ul>
+        {LIST_ON && (
+          <>
+            <h2>The keeping list</h2>
+            <p>
+              If you join our email list, Buttondown, our email provider, stores your address and the page you signed
+              up from. We use it only to send the letter. Every letter has an unsubscribe link, and we never sell or
+              share your address. Buttondown&apos;s{" "}
+              <a href="https://buttondown.com/legal/privacy" rel="noopener" target="_blank">
+                privacy policy
+              </a>{" "}
+              applies to how it stores it.
+            </p>
+          </>
+        )}
         <h2>Links to makers and retailers</h2>
         <p>
-          When you follow a link to a maker or retailer, their site and its privacy policy apply. Some links are
-          affiliate links, which may let the retailer set a cookie that credits the visit to us. More in our{" "}
+          When you follow a link to a maker or retailer, their site and its privacy policy apply. Some links may be
+          affiliate links, which can let the retailer set a cookie that credits the visit to us. More in our{" "}
           <Link href="/standard#affiliate-policy">affiliate policy</Link>.
         </p>
         <h2>Your choices</h2>

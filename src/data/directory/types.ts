@@ -41,6 +41,11 @@ export interface DirectoryPieceRecord {
   worthKnowing?: string;
   productUrl: string;
   affiliate?: AffiliateStatus;
+  /**
+   * Tracked affiliate link, set only once we've joined the seller's program and the network has
+   * approved us. Buy buttons use it; price and stock checks keep using productUrl.
+   */
+  affiliateUrl?: string;
   line: string;
   why: string;
   facts: string[];

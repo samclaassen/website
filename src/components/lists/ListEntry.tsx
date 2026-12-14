@@ -22,7 +22,7 @@ function shortDate(iso: string) {
 export function ListEntry({ pick, ranked }: { pick: ResolvedPick; ranked: boolean }) {
   const p = pick.piece;
   const href = `/pieces/${p.slug}`;
-  const earns = p.affiliate.status !== "none";
+  const earns = p.affiliate.joined;
   const facts: [string, string][] = [
     ["Material", p.material],
     ["Made in", p.madeIn ?? NOT_VERIFIED],
@@ -85,7 +85,7 @@ export function ListEntry({ pick, ranked }: { pick: ResolvedPick; ranked: boolea
         )}
 
         <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
-          <a href={p.productUrl} className="btn" target="_blank" rel={earns ? "sponsored noopener" : "noopener"}>
+          <a href={p.affiliate.url ?? p.productUrl} className="btn" target="_blank" rel={earns ? "sponsored noopener" : "noopener"}>
             {p.price} at {p.retailer} →
           </a>
           <Link href={href} className="lab text-umber link-underline">

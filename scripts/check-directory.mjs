@@ -146,6 +146,10 @@ for (const r of records) {
   if (r.materialFamily === "other" && !r.solidReason) err(id, `materialFamily "other" needs a solidReason saying what it is made of`);
   if (r.availability && !AVAILABILITY.has(r.availability)) err(id, `unknown availability "${r.availability}"`);
   if (r.affiliate && !AFFILIATE.has(r.affiliate)) err(id, `unknown affiliate status "${r.affiliate}"`);
+  if (r.affiliateUrl !== undefined) {
+    if (typeof r.affiliateUrl !== "string" || !/^https:\/\//.test(r.affiliateUrl)) err(id, "affiliateUrl must be an https URL");
+    if (r.affiliate !== "confirmed") err(id, `affiliateUrl is set, so affiliate must be "confirmed" (is "${r.affiliate ?? "none"}")`);
+  }
   if (r.warrantyStatus && !["pass", "partial"].includes(r.warrantyStatus)) err(id, `warrantyStatus must be "pass" or "partial"`);
   if (r.warrantyStatus && !r.warranty) err(id, "warrantyStatus set without the warranty text");
   if (typeof r.price === "string" && !/[$£€]\s?\d/.test(r.price)) err(id, `price "${r.price}" must be a listed price with currency; if there is none, the piece isn't ready`);
