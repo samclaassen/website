@@ -1,0 +1,1398 @@
+{
+  "checked": "2026-12-14",
+  "scope": "Affiliate programs a US-based editorial site (legacyhomeware.com) can join, for sellers our piece links point to. Research only: nothing was joined, submitted or contacted. Amazon Associates excluded by request.",
+  "method": "Primary sources only: seller affiliate/partner pages and footer links, and networks' public brand/program/help pages. Seller homepages were also scanned for affiliate-network scripts (Awin, Impact, CJ, UpPromote, Enlistly and others) to find network program IDs, which were then checked on the network's public page. Third-party directories were used only as leads and aren't cited as evidence.",
+  "click_source": "GA4 property 560646391 outbound clicks from search and AI visitors, Oct 20 to Dec 14, 2026, as supplied in the request. null = no clicks reported.",
+  "sellers": [
+    {
+      "seller": "Lodge Cast Iron",
+      "domains": [
+        "lodgecastiron.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 11,
+      "prior_record": "confirmed",
+      "program": "unclear",
+      "network": "Sovrn Commerce (catch-all listing); no direct program found",
+      "signup_url": "https://platform.sovrn.com/account/signup?path=commerce",
+      "commission": "Not published (Sovrn: 'Avg. commission Varies'; rate card after signup)",
+      "cookie": "30 days (Sovrn listing)",
+      "restrictions": "Through Sovrn: Sovrn site approval and Sovrn/merchant terms apply.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.lodgecastiron.com/pages/affiliations",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/231155/lodge-cast-iron-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "lodgecastiron.com has no affiliate or partner page. Its footer link 'Affiliations' lists trade associations, not a program. The only primary-source route found is Sovrn Commerce's public merchant page. Third-party directories claim Impact and FlexOffers listings; those claims were not verified on a primary page, so they are not counted here. 11 pieces = 7 under 'Lodge Cast Iron' + 4 under 'Lodge'."
+    },
+    {
+      "seller": "Le Creuset (US)",
+      "domains": [
+        "lecreuset.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 3,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "Ascend by Partnerize (formerly Pepperjam)",
+      "signup_url": "https://www.ascendpartner.com/affiliate/registration?refid=87165",
+      "commission": "Up to 10% (lecreuset.com affiliate page)",
+      "cookie": "Not stated on the brand or registration page",
+      "restrictions": "Application asks whether you are an individual (personal blog/social) or a business; choose 'No' (business) if you also use coupon or paid-search methods. Other terms are shown after application.",
+      "deep_links": "Yes: the brand page says affiliates get product links and a link builder.",
+      "also_listed_on": [
+        "FlexOffers (sub-network)",
+        "Sovrn Commerce"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.lecreuset.com/affiliates.html",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.ascendpartner.com/affiliate/registration?refid=87165",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.flexoffers.com/affiliate-programs/le-creuset-affiliate-program/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/38297/le-creuset-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "lecreuset.com's 'Click here to join now' link points to pepperjamnetwork.com/affiliate/registration.php?refid=87165. The same refid opens the Le Creuset Partner Program registration on ascendpartner.com, which identifies itself as Partnerize. FlexOffers, a sub-network, lists the program at 6.4% of sales (1.6% for select products) with a 7-day cookie (page last updated Jan 28, 2025). Prefer joining directly."
+    },
+    {
+      "seller": "Staub (ZWILLING Group)",
+      "domains": [
+        "staub.com/us"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 3,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "CJ (program 'Zwilling US'); ZWILLING also lists ShopMy, LTK, TikTok Shop and YouTube Shopping for creators",
+      "signup_url": "https://public.cj.com/signup/publisher?pageId=7fc383c2-9496-419f-a0c0-91739032e23c",
+      "join_url_if_already_on_network": "https://members.cj.com/member/publisher/advertisers/findAdvertisers.cj#{\"advertiserIds\":\"5234110\"}",
+      "commission": "Not published ('Each platform has different commission rates')",
+      "cookie": "Not stated",
+      "restrictions": "US only: you must live in the United States, have a US shipping address and an existing online presence. No minimum follower count. Applications are reviewed.",
+      "deep_links": "Not stated. The CJ program advertises a daily product data feed.",
+      "also_listed_on": [
+        "Sovrn Commerce (as ZWILLING)"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.zwilling.com/us/magazine/affiliate-program.html",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://public.cj.com/signup/publisher?pageId=7fc383c2-9496-419f-a0c0-91739032e23c",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/140860/zwilling-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "The CJ program is named 'Zwilling US' and its description mentions STAUB cocottes. staub.com/us has no affiliate page of its own. After joining, check in CJ that links to staub.com/us product URLs track; that wasn't verifiable publicly."
+    },
+    {
+      "seller": "Mauviel USA",
+      "domains": [
+        "mauviel-usa.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 5,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "Awin (advertiser 47907, 'Justin1970 LLC, DBA Mauviel 1830'); also a Shopify Collabs creator community",
+      "signup_url": "https://ui.awin.com/publisher-signup/us/awin?advertiser=47907",
+      "join_url_if_already_on_network": "https://ui.awin.com/user/affiliate-signup/join/merchant/47907",
+      "commission": "5% base commission (Awin profile); average order $540",
+      "cookie": "45 days (Awin profile)",
+      "restrictions": "Other terms are inside Awin after you join.",
+      "deep_links": "not stated",
+      "also_listed_on": [
+        "Shopify Collabs",
+        "Sovrn Commerce"
+      ],
+      "evidence": [
+        {
+          "url": "https://mauviel-usa.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://ui.awin.com/merchant-profile/47907",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://mauviel-usa.com/pages/collabs",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/218670/mauviel-usa-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "The site footer link 'Become an affiliate' goes to Awin profile 47907. The Shopify Collabs page (https://api.collabs.shopify.com/creator/signup/community_application/4TIwno-6TAw) is aimed at creators. Use Awin for an editorial site."
+    },
+    {
+      "seller": "Field Company",
+      "domains": [
+        "fieldcompany.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 3,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "Awin (advertiser 70428, the migrated ShareASale program); also Shopify Collabs for creators",
+      "signup_url": "https://ui.awin.com/publisher-signup/us/awin?advertiser=70428",
+      "join_url_if_already_on_network": "https://ui.awin.com/user/affiliate-signup/join/merchant/70428",
+      "commission": "Not published on the Awin profile",
+      "cookie": "14 days (Awin profile)",
+      "restrictions": "Collabs program prefers creators who use and care for cast iron. Other terms are inside Awin.",
+      "deep_links": "not stated",
+      "also_listed_on": [
+        "Shopify Collabs",
+        "Sovrn Commerce"
+      ],
+      "evidence": [
+        {
+          "url": "https://fieldcompany.com/pages/collab",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://ui.awin.com/merchant-profile/70428",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/131093/field-company-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "fieldcompany.com/pages/collab says 'Publishers & Affiliate Networks: apply to us on ShareASale'. That ShareASale link (merchantID=82228) now redirects to awin.com. Field's site loads Awin's Shopify integration with aid=70428, which matches Awin profile 70428. Creator route: https://api.collabs.shopify.com/creator/signup/community_application/7e76dde3fbe65cfb"
+    },
+    {
+      "seller": "de Buyer USA",
+      "domains": [
+        "debuyer-usa.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "UpPromote (in-house Shopify affiliate app)",
+      "signup_url": "https://af.uppromote.com/de-buyer/register",
+      "commission": "10% on every order",
+      "cookie": "30 days",
+      "restrictions": "Applications are approved by the brand. The program covers de Buyer, 32 Dumas and Pebbly.",
+      "deep_links": "Not stated. Approved affiliates get a unique referral link.",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://af.uppromote.com/de-buyer/register",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.debuyer-usa.com/pages/register-affiliate-account",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "The registration form is at https://partners.uppromote.com/de-buyer/register. Payouts are by PayPal or bank transfer, per the program page."
+    },
+    {
+      "seller": "Solidteknics",
+      "domains": [
+        "solidteknics.com/en-us"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "Commission Factory",
+      "signup_url": "https://dashboard.commissionfactory.com/Affiliate/Register/76381/",
+      "commission": "8% of eligible sales",
+      "cookie": "Not stated",
+      "restrictions": "Selective approval. Solidteknics-run online promotions and product launches are excluded, and only flagship/signature-range products earn commission unless stated otherwise.",
+      "deep_links": "not stated",
+      "also_listed_on": [
+        "Sovrn Commerce"
+      ],
+      "evidence": [
+        {
+          "url": "https://solidteknics.com/en-us/pages/affiliate",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/214041/solidteknics-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Create a Commission Factory account, then search 'Solidteknics' and request to join. Commissions are paid weekly by PayPal, Australian bank deposit or international bank deposit. legacyhomeware.com already carries a Commission Factory verification meta tag."
+    },
+    {
+      "seller": "HearthStone",
+      "domains": [
+        "hearthstonestoves.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 4,
+      "prior_record": "confirmed",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.hearthstonestoves.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.hearthstonestoves.com/contact-hearthstone-stoves/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page on hearthstonestoves.com, no affiliate-network script on the homepage, and no Sovrn listing. HearthStone sells its $3,749 to $4,949 stoves through authorized dealers, not an online checkout, so there's nothing for an affiliate link to convert on. The earlier 'confirmed' record isn't supported by any primary source found today."
+    },
+    {
+      "seller": "Duluth Pack",
+      "domains": [
+        "duluthpack.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "Awin (advertiser 58437)",
+      "signup_url": "https://ui.awin.com/publisher-signup/us/awin?advertiser=58437",
+      "join_url_if_already_on_network": "https://ui.awin.com/user/affiliate-signup/join/merchant/58437",
+      "commission": "Up to 15% per full-priced purchase; average order $200",
+      "cookie": "Conflicting: Awin's 'Attribution Period' field says 7 days, but the program text says '90 Day Cookie Tracking'",
+      "restrictions": "Commission applies to full-priced purchases. The brand offers promo codes for tracking.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://ui.awin.com/merchant-profile/58437",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Not to be confused with Duluth Trading Co., a different company on CJ and Sovrn. duluthpack.com has no affiliate link of its own."
+    },
+    {
+      "seller": "Jonathan's Spoons",
+      "domains": [
+        "woodspoon.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 1,
+      "prior_record": "confirmed",
+      "program": "yes",
+      "network": "In-house (WordPress, Solid Affiliate plugin)",
+      "signup_url": "https://woodspoon.com/affiliate-portal/",
+      "commission": "Not published",
+      "cookie": "Not published",
+      "restrictions": "Accounts must be approved before they earn referrals; you're notified by email.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://woodspoon.com/affiliate-portal/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Registration needs a username, email and password, plus agreement to the site's Terms of Service and Privacy Policy. Rate, cookie and payout method are shown after approval."
+    },
+    {
+      "seller": "Smithey Ironware",
+      "domains": [
+        "smithey.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 7,
+      "prior_record": "likely",
+      "program": "yes",
+      "network": "Impact",
+      "signup_url": "https://app.impact.com/campaign-campaign-info-v2/Smithey-Ironware.brand?io=qlHXJddcf2rXMXvAUo%2B0C85EWUCLrcJMsnbrKxPwJC11xbYGY3CNUq7BCfuwlxkV",
+      "commission": "10% of order sale amount (default payout)",
+      "cookie": "30 days, last click",
+      "restrictions": "No paid ads promoting Smithey without written permission, and no trademark or coupon keyword bidding. Only coupons published in Impact may be used. FTC disclosure must sit close to the claim and above the fold. Smithey says sidebar or footer disclosures are not sufficient. Stand-down policy applies. Commissions lock 27 days after month end and are paid 20 days after locking.",
+      "deep_links": "Not explicitly addressed. 'No direct linking' appears among the paid-advertising restrictions.",
+      "also_listed_on": [
+        "Sovrn Commerce",
+        "FlexOffers (sub-network)"
+      ],
+      "evidence": [
+        {
+          "url": "https://smithey.com/pages/guide",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://app.impact.com/campaign-campaign-info-v2/Smithey-Ironware.brand?io=qlHXJddcf2rXMXvAUo%2B0C85EWUCLrcJMsnbrKxPwJC11xbYGY3CNUq7BCfuwlxkV",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://app.impact.com/insertionorder/partner-apply-flow.ihtml?_eqr_=Eju0kgPM-9lw4XCSGwpZ3jJ4F253beJIL-p2MQLsxEv2u-tzlWbiFrNOZhqIlBPs",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/130518/smithey-ironware-company-affiliate-program",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.flexoffers.com/affiliate-programs/smithey-ironware-company-affiliate-program/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Upgrade from 'likely' to confirmed: the 'Affiliate Info' link in smithey.com's footer opens the Impact brand signup page, and Impact publishes the template terms. Before joining, check that Legacy Homeware's affiliate disclosure is placed near the links, not only in the footer. FlexOffers lists 2.4% with conflicting 30-day and 7-day cookie text; prefer Impact directly."
+    },
+    {
+      "seller": "John Boos",
+      "domains": [
+        "johnboos.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 3,
+      "prior_record": "likely",
+      "program": "unclear",
+      "network": "Sovrn Commerce listing only; John Boos runs a creator Brand Ambassador Program, not a published affiliate program",
+      "signup_url": "https://platform.sovrn.com/account/signup?path=commerce",
+      "commission": "Not published (Sovrn says a current rate 'could not be verified')",
+      "cookie": "Not published",
+      "restrictions": "The Brand Ambassador Program is for chefs and content creators (application form: https://www.johnboos.com/brand-ambassador-form). Its terms aren't public.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.johnboos.com/brand-ambassadors",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.johnboos.com/partnerships",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/222562/john-boos-co-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate network or signup page on johnboos.com. The ambassador program is about collaboration and content, and doesn't publish commissions. Sovrn is the only route found where links could earn. Its pieces are high-priced ($94.95 to $1,559)."
+    },
+    {
+      "seller": "FINEX",
+      "domains": [
+        "finexusa.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "likely",
+      "program": "unclear",
+      "network": "Sovrn Commerce listing; no direct program page found",
+      "signup_url": "https://platform.sovrn.com/account/signup?path=commerce",
+      "commission": "Not published",
+      "cookie": "Not published",
+      "restrictions": "Sovrn approval and terms apply.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.finexusa.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/231005/finex-cast-iron-cookware-co-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "finexusa.com has no affiliate page or network script on its homepage. A third-party directory claims an Impact program (CID 5480120); that was not verified on a primary page. Search for FINEX in Impact's marketplace after creating an Impact account for Smithey."
+    },
+    {
+      "seller": "Rejuvenation",
+      "domains": [
+        "rejuvenation.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 2,
+      "prior_record": "likely",
+      "program": "unclear",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": "The only partner program found is the Williams-Sonoma, Inc. B2B trade program (trade discounts, not commissions).",
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.rejuvenation.com/customer-service/faq/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.wsib2b.com/join",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page found, and Rejuvenation isn't in Sovrn's public merchant sitemap (sister brand Pottery Barn Kids is). rejuvenation.com returned HTTP 403 to direct fetches, so its footer couldn't be fully checked, and the rendered FAQ page was truncated. Treat as not yet found rather than confirmed absent."
+    },
+    {
+      "seller": "Urban Forge",
+      "domains": [
+        "urbanforge.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 3,
+      "pieces_on_site": 8,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://urbanforge.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://urbanforge.com/pages/trade",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Trade Program only (20% introductory trade discount). No affiliate link, network script or Sovrn listing."
+    },
+    {
+      "seller": "Woodstock Soapstone",
+      "domains": [
+        "woodstove.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 2,
+      "prior_record": "none found",
+      "program": "no",
+      "network": "In-house (OpenCart affiliate module), effectively inactive",
+      "signup_url": "https://www.woodstove.com/index.php?route=affiliate/register",
+      "commission": "0% ('The standard commission rate is currently 0%')",
+      "cookie": "Not stated",
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.woodstove.com/index.php?route=affiliate/login",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.woodstove.com/index.php?route=affiliate/register",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "The store platform's stock affiliate pages are reachable, but they state a 0% commission and aren't linked from the site. Don't sign up unless Woodstock sets a rate. Stoves are $4,250 to $4,850, so asking the company directly could be worthwhile (Sam's call)."
+    },
+    {
+      "seller": "Ponderosa Forge",
+      "domains": [
+        "ponderosaforge.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 5,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://ponderosaforge.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Rocky Mountain Hardware",
+      "domains": [
+        "rockymountainhardware.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 2,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.rockymountainhardware.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://partners.rockymountainhardware.com/login",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "The 'Partner Portal' is a trade and dealer ordering portal, not an affiliate program. 'Artisan Collaborations' is a product collection."
+    },
+    {
+      "seller": "San Diego Hardware",
+      "domains": [
+        "sandiegohardware.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 7,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://sandiegohardware.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://sandiegohardware.com/pages/sample-program-for-the-trade",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Trade Program only. No affiliate page, network script or Sovrn listing."
+    },
+    {
+      "seller": "doorware.com",
+      "domains": [
+        "doorware.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 4,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.doorware.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Armac Martin",
+      "domains": [
+        "armacmartin.com",
+        "armacmartin.co.uk"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 2,
+      "pieces_on_site": 3,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.armacmartin.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.armacmartin.co.uk/pages/trade-programme",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Trade Programme and dealer application only."
+    },
+    {
+      "seller": "Nostalgic Warehouse",
+      "domains": [
+        "nostalgicwarehouse.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 11,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://nostalgicwarehouse.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://nostalgicwarehouse.com/pages/dealer-locations",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Trade program and dealer network only. (Retailer fergusonhome.com, which stocks the brand, mentions its own affiliate programs. That retailer wasn't researched because our links go to the maker.)"
+    },
+    {
+      "seller": "Akazuki",
+      "domains": [
+        "akazuki.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 2,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.akazuki.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Timeless Wrought Iron",
+      "domains": [
+        "timelesswroughtiron.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 1,
+      "prior_record": "none found",
+      "program": "yes",
+      "network": "Enlistly (in-house Shopify affiliate app)",
+      "signup_url": "https://enlistly.com/account/sign_up/ppTfHKGz0yEaa0a3",
+      "commission": "Not published",
+      "cookie": "Not published",
+      "restrictions": "Terms are shown only after signup.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://timelesswroughtiron.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://enlistly.com/account/sign_up/ppTfHKGz0yEaa0a3",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "New finding: the site footer links 'Affiliate Program' to Enlistly. If you already have an Enlistly account, use https://enlistly.com/a/shops/join?shop=ppTfHKGz0yEaa0a3. The signup form asks for an address."
+    },
+    {
+      "seller": "Netherton Foundry",
+      "domains": [
+        "netherton-foundry.co.uk"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": 1,
+      "pieces_on_site": 1,
+      "prior_record": "none found",
+      "program": "yes",
+      "network": "In-house (OpenCart affiliate module)",
+      "signup_url": "https://www.netherton-foundry.co.uk/index.php?route=affiliate/register",
+      "commission": "5.00% standard commission",
+      "cookie": "Not stated",
+      "restrictions": "UK seller; payout currency isn't stated. The registration form asks for a Tax ID and a payment method: cheque, PayPal or bank transfer.",
+      "deep_links": "Yes: the program text says affiliates may link to the site 'or specific products on it'.",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.netherton-foundry.co.uk/index.php?route=affiliate/login",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.netherton-foundry.co.uk/index.php?route=affiliate/register",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "New finding. Program terms are linked from the login page as 'Affiliate terms & conditions'."
+    },
+    {
+      "seller": "House of Antique Hardware",
+      "domains": [
+        "houseofantiquehardware.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 84,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.houseofantiquehardware.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/shopping-help",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.houseofantiquehardware.com/tradeplus",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate program found. The only discounts are TradePlus (20% off for trade) and a trade discount policy, and it has no Sovrn listing. The site blocks non-JavaScript fetches; rendered pages showed no affiliate link. This seller carries 84 of our 274 pieces, so asking it directly about a referral arrangement is the only remaining route (Sam's call; not contacted)."
+    },
+    {
+      "seller": "Horton Brasses",
+      "domains": [
+        "horton-brasses.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 19,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.horton-brasses.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.horton-brasses.com/designer-discount-program/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.horton-brasses.com/frequently-asked-questions/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Designer Discount Program and retail volume discounts only."
+    },
+    {
+      "seller": "Historic Housefitters",
+      "domains": [
+        "historichousefitters.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 16,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.historichousefitters.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Vintage Hardware & Lighting",
+      "domains": [
+        "vintagehardware.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 8,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.vintagehardware.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Stargazer Cast Iron",
+      "domains": [
+        "stargazercastiron.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 4,
+      "prior_record": "none found",
+      "program": "yes",
+      "network": "Awin (advertiser 68214)",
+      "signup_url": "https://ui.awin.com/publisher-signup/us/awin?advertiser=68214",
+      "join_url_if_already_on_network": "https://ui.awin.com/user/affiliate-signup/join/merchant/68214",
+      "commission": "Not published ('Our commission varies based on the outlet'; custom rates on request)",
+      "cookie": "30 days (Awin profile)",
+      "restrictions": "Other terms are inside Awin.",
+      "deep_links": "not stated",
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://ui.awin.com/merchant-profile/68214",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://ui.awin.com/merchant-profile/68214/commission-groups",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.stargazercastiron.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "New finding: stargazercastiron.com loads Awin's Shopify integration with aid=68214, which matches Awin profile 68214."
+    },
+    {
+      "seller": "Jan Barboglio",
+      "domains": [
+        "janbarboglio.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 2,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://janbarboglio.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://janbarboglio.com/pages/spirit-of-influence",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Trade program only. 'Spirit of Influence' is a brand and Instagram page, not a program."
+    },
+    {
+      "seller": "Blenheim Forge",
+      "domains": [
+        "blenheimforge.co.uk"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 2,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://blenheimforge.co.uk/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://blenheimforge.co.uk/faqs/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Newey & Bloomer",
+      "domains": [
+        "neweybloomer.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://neweybloomer.com/",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "No affiliate page, network script or Sovrn listing found."
+    },
+    {
+      "seller": "Ruffoni",
+      "domains": [
+        "us.ruffoni.net"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://us.ruffoni.net/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://us.ruffoni.net/pages/retail-partners",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "'Become a partner' is for retail stockists and goes to the contact page."
+    },
+    {
+      "seller": "J.K. Adams",
+      "domains": [
+        "jkadams.com"
+      ],
+      "ga4_outbound_clicks_oct20_dec14": null,
+      "pieces_on_site": 1,
+      "prior_record": "none found",
+      "program": "no",
+      "network": null,
+      "signup_url": null,
+      "commission": null,
+      "cookie": null,
+      "restrictions": null,
+      "deep_links": null,
+      "also_listed_on": [],
+      "evidence": [
+        {
+          "url": "https://www.jkadams.com/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.jkadams.com/pages/wholesale",
+          "checked": "2026-12-14"
+        }
+      ],
+      "notes": "Wholesale program only. 'Artist Collaborations' is a product collection."
+    }
+  ],
+  "networks": {
+    "Awin": {
+      "used_by": [
+        "Mauviel USA",
+        "Field Company",
+        "Duluth Pack",
+        "Stargazer Cast Iron"
+      ],
+      "publisher_signup_url": "https://ui.awin.com/publisher-signup/us/awin/step1",
+      "requirements": "At least 18 years old, plus a promotional space such as a website. Tax information and bank details aren't required at signup but are needed before payment.",
+      "tax_form": "Tax information is required to receive payments. The help article doesn't name the form.",
+      "payout": "USD to a US bank by ACH; non-US banks via Payoneer. Payments run twice a month (1st and 15th). Minimum threshold is $20 USD; if you don't set one, the default is $50.",
+      "fee_or_deposit": "Refundable joining deposit, but Awin's own pages disagree on the amount. The US FAQ says $1, refunded once you track your first sale or reach your first payment threshold. An older US guide says $5 by debit or credit card, refunded with the first commission payment or if the application is declined.",
+      "traffic_minimum": "None stated for publishers.",
+      "approval_time": "Usually automatic in near real time; incomplete applications are reviewed within 2 business days. Each advertiser then approves separately.",
+      "notes": "ShareASale programs have moved to Awin; Field Company's ShareASale link now redirects there.",
+      "evidence": [
+        {
+          "url": "https://www.awin.com/us/faqs",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.awin.com/us/how-to-use-awin/awin-guide-on-how-to-start-affiliate-marketing",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://success.awin.com/s/article/What-are-the-requirements-for-joining-the-Awin-network",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://success.awin.com/s/article/What-are-the-payment-thresholds",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://success.awin.com/s/article/what-are-the-available-payment-methods",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Impact": {
+      "used_by": [
+        "Smithey Ironware"
+      ],
+      "publisher_signup_url": "https://app.impact.com/campaign-campaign-info-v2/Smithey-Ironware.brand?io=qlHXJddcf2rXMXvAUo%2B0C85EWUCLrcJMsnbrKxPwJC11xbYGY3CNUq7BCfuwlxkV",
+      "requirements": "Sign up with Google, Apple or email. Phone verification by SMS (for two-factor authentication), identity verification and a valid billing address are payment prerequisites.",
+      "tax_form": "US partners must submit an electronic W-9 once yearly earnings reach $2,000. Payouts are held until it's approved.",
+      "payout": "Bank account or PayPal. Minimum $10 USD. Withdraw when the balance hits a preset threshold or on a fixed day each month.",
+      "fee_or_deposit": "No signup fee was found. A maintenance fee applies if impact.com can't pay you for 6 months: from month 7, $10/month (direct invoicing) or £25/month (via an impact.com entity), non-refundable, until tax and payment details are fixed or the balance reaches 0.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not published; each brand approves.",
+      "evidence": [
+        {
+          "url": "https://help.impact.com/partner/what-would-you-like-to-learn-about/platform-features/finance/payments-withdrawals-and-balance/how-do-partners-get-paid",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "CJ": {
+      "used_by": [
+        "Staub (ZWILLING Group, program 'Zwilling US')"
+      ],
+      "publisher_signup_url": "https://public.cj.com/signup/publisher?pageId=7fc383c2-9496-419f-a0c0-91739032e23c",
+      "requirements": "Free account. An active website is required to apply.",
+      "tax_form": "Not confirmed on a CJ primary page checked today; expect a W-9 for US publishers before payment.",
+      "payout": "Direct deposit or Payoneer (150+ currencies) or check. Payouts are twice monthly, around the 20th and, for USD, around the 28th. Minimum $50 by direct deposit or $100 by check.",
+      "fee_or_deposit": "None ('Publishers can create a CJ publisher account for free').",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not published.",
+      "evidence": [
+        {
+          "url": "https://www.cj.com/support",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.cj.com/publisher",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://junction.cj.com/article/cookie-dough-understanding-publisher-payment-cycle",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://junction.cj.com/article/konmari-your-cj-account-publisher-edition",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Ascend by Partnerize (formerly Pepperjam)": {
+      "used_by": [
+        "Le Creuset (US)"
+      ],
+      "publisher_signup_url": "https://www.ascendpartner.com/affiliate/registration?refid=87165",
+      "requirements": "Registration form asks whether you're an individual or a business. Other fields appear after that choice and weren't submitted.",
+      "tax_form": "Not stated on public pages checked.",
+      "payout": "Partnerize partner terms (one entity's published version) list minimum payment thresholds of £20 / US$30 / €30 per currency per month. Ascend-specific payout methods weren't confirmed publicly.",
+      "fee_or_deposit": "None found.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not published.",
+      "evidence": [
+        {
+          "url": "https://www.ascendpartner.com/affiliate/registration?refid=87165",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://partnerize.com/20250331-partnerize-publisher-terms-and-conditions-1-8-chinese-entity-en-min",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Commission Factory": {
+      "used_by": [
+        "Solidteknics"
+      ],
+      "publisher_signup_url": "https://dashboard.commissionfactory.com/Affiliate/Register/76381/",
+      "requirements": "Affiliate application, reviewed by Commission Factory's Publisher Team. Billing details: billing name, phone, address and country of residence. Traffic sources may need verification.",
+      "tax_form": "Non-Australian affiliates must submit an ATO 'Statement by Supplier' form; otherwise up to 47% may be withheld when no ABN is given. A W-9 isn't mentioned.",
+      "payout": "PayPal, Payoneer or international bank transfer (international bank must be enabled by emailing affiliates@commissionfactory.com). The platform displays AUD and AEST. Solidteknics pays weekly.",
+      "fee_or_deposit": "None ('There are no costs or fees to become an affiliate').",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Up to 3 business days for the network application.",
+      "evidence": [
+        {
+          "url": "https://help.commissionfactory.com/are-there-any-costs-to-be-an-affiliate",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://help.commissionfactory.com/affiliate-tax-and-billing-faqs",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://help.commissionfactory.com/receiving-commissions-with-paypal",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://help.commissionfactory.com/international-bank-transfer-payments-for-affiliates",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://help.commissionfactory.com/what-time-zone-and-currency-does-commission-factory-operate-in",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "UpPromote": {
+      "used_by": [
+        "de Buyer USA"
+      ],
+      "publisher_signup_url": "https://af.uppromote.com/de-buyer/register",
+      "requirements": "Per-brand registration form, starting with name and email.",
+      "tax_form": "Not stated.",
+      "payout": "Set by the merchant: PayPal, Wise or store credit in-app, or any method manually. de Buyer states PayPal or bank transfer. Minimums are set by the merchant.",
+      "fee_or_deposit": "None for affiliates found.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Set by brand.",
+      "evidence": [
+        {
+          "url": "https://af.uppromote.com/de-buyer/register",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://docs.uppromote.com/management/payments",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Shopify Collabs": {
+      "used_by": [
+        "Field Company (creator route)",
+        "Mauviel USA (creator route)"
+      ],
+      "publisher_signup_url": "Per-brand community application links (see seller records)",
+      "requirements": "Creator application per brand.",
+      "tax_form": "Payout setup creates a PayPal Hyperwallet account using personal and billing information. Shopify says tax is collected and remitted on commission handled through automatic payouts.",
+      "payout": "PayPal or bank transfer via Hyperwallet. Paid twice monthly once the balance is at least $25; the first payout has an extra 30-day hold.",
+      "fee_or_deposit": "None for creators (the merchant pays a 2.9% processing fee). The creator pays a conversion fee if cashing out in a non-USD currency.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Set by brand.",
+      "notes": "Not needed for this project: both brands also run Awin programs, which suit an editorial site better.",
+      "evidence": [
+        {
+          "url": "https://help.shopify.com/en/manual/promoting-marketing/collabs/creators/payments",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/promoting-marketing/collabs/merchants/payments",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Enlistly": {
+      "used_by": [
+        "Timeless Wrought Iron"
+      ],
+      "publisher_signup_url": "https://enlistly.com/account/sign_up/ppTfHKGz0yEaa0a3",
+      "requirements": "Signup form includes an address. Other terms are hidden until signup.",
+      "tax_form": "Not stated.",
+      "payout": "Set by the merchant. Enlistly supports PayPal, bank transfer and cheques.",
+      "fee_or_deposit": "None found.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not published.",
+      "evidence": [
+        {
+          "url": "https://enlistly.com/account/sign_up/ppTfHKGz0yEaa0a3",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://enlistly.com/",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "In-house (Solid Affiliate on WordPress)": {
+      "used_by": [
+        "Jonathan's Spoons"
+      ],
+      "publisher_signup_url": "https://woodspoon.com/affiliate-portal/",
+      "requirements": "Username, email and password; agree to the Terms of Service and Privacy Policy. Manual approval.",
+      "tax_form": "Not stated.",
+      "payout": "Not stated.",
+      "fee_or_deposit": "None stated.",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not stated.",
+      "evidence": [
+        {
+          "url": "https://woodspoon.com/affiliate-portal/",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "In-house (OpenCart affiliate module)": {
+      "used_by": [
+        "Netherton Foundry",
+        "Woodstock Soapstone (0% rate, effectively inactive)"
+      ],
+      "publisher_signup_url": "https://www.netherton-foundry.co.uk/index.php?route=affiliate/register",
+      "requirements": "Separate affiliate account, not linked to a customer account. Form fields include website, Tax ID and payment method.",
+      "tax_form": "A 'Tax ID' field on the form.",
+      "payout": "Cheque, PayPal or bank transfer (Netherton). Minimum not stated.",
+      "fee_or_deposit": "None ('free').",
+      "traffic_minimum": "None stated.",
+      "approval_time": "Not stated.",
+      "evidence": [
+        {
+          "url": "https://www.netherton-foundry.co.uk/index.php?route=affiliate/register",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.woodstove.com/index.php?route=affiliate/login",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "FlexOffers (sub-network, optional)": {
+      "used_by": [
+        "Le Creuset (6.4% / 7-day per listing)",
+        "Smithey (2.4% per listing)"
+      ],
+      "publisher_signup_url": "https://www.flexoffers.com/sign-up/",
+      "requirements": "Not researched in detail. Listings say 'it's 100% free to join'.",
+      "tax_form": "Not researched.",
+      "payout": "Not researched.",
+      "fee_or_deposit": "Free per listing pages.",
+      "traffic_minimum": "Not researched.",
+      "approval_time": "Not researched.",
+      "notes": "Not recommended: both brands' direct programs (Partnerize, Impact) list higher rates.",
+      "evidence": [
+        {
+          "url": "https://www.flexoffers.com/affiliate-programs/le-creuset-affiliate-program/",
+          "checked": "2026-12-14"
+        }
+      ]
+    }
+  },
+  "catch_all_networks": {
+    "Sovrn Commerce": {
+      "signup_url": "https://platform.sovrn.com/account/signup?path=commerce",
+      "acceptance": "Free account. Submit each site, install Commerce (JavaScript or link wrapping), and send a few test clicks; then Sovrn's Network Quality team reviews it, which may take 5 business days. Sovrn may ask for disclosure forms. Every site needs separate approval.",
+      "revenue_share": "Not published as a fixed percentage on Sovrn's site. Rates per merchant are visible in the dashboard after signup.",
+      "payout": "PayPal, ACH, check, eCheck or wire. Minimum $25 ($50 by wire), paid net-90. Tax information is collected in payment settings; Sovrn issues 1099s above $600 except PayPal payees.",
+      "fees": "None. Sovrn pays PayPal, ACH and postage fees.",
+      "coverage_of_our_sellers": {
+        "listed_in_public_merchant_directory": [
+          "Lodge Cast Iron (231155, 30-day cookie)",
+          "Le Creuset (38297)",
+          "ZWILLING (140860)",
+          "Smithey Ironware (130518)",
+          "Field Company (131093)",
+          "Solidteknics (214041)",
+          "Mauviel USA (218670)",
+          "John Boos & Co. (222562)",
+          "FINEX (231005)"
+        ],
+        "not_found_in_directory_sitemap": [
+          "House of Antique Hardware",
+          "Horton Brasses",
+          "Historic Housefitters",
+          "Urban Forge",
+          "Woodstock Soapstone",
+          "Rejuvenation",
+          "HearthStone",
+          "Duluth Pack",
+          "de Buyer",
+          "Stargazer Cast Iron",
+          "Nostalgic Warehouse",
+          "Rocky Mountain Hardware",
+          "San Diego Hardware",
+          "doorware.com",
+          "Armac Martin",
+          "Akazuki",
+          "Ponderosa Forge",
+          "Vintage Hardware",
+          "Jan Barboglio",
+          "Ruffoni",
+          "J.K. Adams",
+          "Netherton Foundry",
+          "Blenheim Forge",
+          "Newey & Bloomer",
+          "Timeless Wrought Iron",
+          "Jonathan's Spoons"
+        ],
+        "method": "Matched seller names against all 46,442 merchant URLs in merchants.sovrn.com/sitemap.xml on 2026-12-14. A listing doesn't guarantee that a site will be approved or that a rate applies."
+      },
+      "evidence": [
+        {
+          "url": "https://knowledge.sovrn.com/kb/general-guide-for-getting-started-with-commerce",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://knowledge.sovrn.com/kb/payments-in-commerce",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/sitemap.xml",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://merchants.sovrn.com/merchants/231155/lodge-cast-iron-affiliate-program",
+          "checked": "2026-12-14"
+        }
+      ]
+    },
+    "Skimlinks": {
+      "signup_url": "https://www.skimlinks.com/signup/",
+      "acceptance": "Skimlinks approves or rejects each application, and each property, at its discretion. It monetizes traffic only from North America, Europe and APAC. Not allowed: political or religious content, content aimed at children 13 and under, duplicated content, brand-term search bidding, direct linking and undisclosed affiliate links (FTC/ASA disclosure is required).",
+      "revenue_share": "Revenue share model: 'Skimlinks retains a % of that commission and you receive the rest'. The exact percentage isn't published on Skimlinks' own pages. Third-party reviews report 75/25, but that isn't primary evidence.",
+      "payout": "Bank or PayPal. Paid monthly once cleared commission exceeds $65 / €55 / £50, at least 75 days after the transaction (terms: within 92 days of month end or 30 days after Skimlinks is paid).",
+      "fees": "Free to join.",
+      "coverage_of_our_sellers": "Can't tell publicly. Merchant Search is only available inside the Publisher Hub.",
+      "evidence": [
+        {
+          "url": "https://www.skimlinks.com/terms-of-service/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://www.skimlinks.com/program-policies/",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://support.skimlinks.com/hc/en-us/articles/223835508-How-much-does-Skimlinks-charge",
+          "checked": "2026-12-14"
+        },
+        {
+          "url": "https://support.skimlinks.com/hc/en-us/articles/223835448-Payment-Schedule-When-will-I-get-paid",
+          "checked": "2026-12-14"
+        }
+      ]
+    }
+  }
+}
