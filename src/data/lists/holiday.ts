@@ -55,7 +55,7 @@ export const ORDER_BY: OrderBy[] = [
   {
     sellers: ["Ruffoni"],
     label: "Ruffoni",
-    text: "Its US site banner says to order by the 15th for free Christmas delivery. Orders take 1 to 2 business days to process and ship, then usually 1 to 3 business days in transit; it ships only within the US.",
+    text: "Its US site banner says to order by the 15th for free Christmas delivery. Orders take 1 to 2 business days to process and ship, and delivery may take 1 to 3 business days depending on the address; it ships only within the US.",
     url: "https://us.ruffoni.net/policies/shipping-policy",
     checkedAt: "2026-12-14",
   },
