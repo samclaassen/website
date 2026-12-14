@@ -2369,10 +2369,10 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/furniture-hardware/6-4-legged-table-spider/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-14",
     "addedAt": "2026-12-04"
   },
   {
@@ -2406,10 +2406,10 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/hinges/table-hinges/h-505-steel-drop-leaf-table-hinge/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-14",
     "addedAt": "2026-12-04"
   },
   {
@@ -2444,15 +2444,15 @@
       {
         "url": "https://www.horton-brasses.com/shop/horton-brasses/kitchen-hardware/horton-collections/beaulieu-suite/bc-275-ball-catches/",
         "label": "Horton Brasses product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       },
       {
         "url": "https://www.horton-brasses.com/wp-json/wc/store/v1/products?slug=bc-275-ball-catches",
         "label": "Horton Brasses store data for price and stock",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-14",
     "addedAt": "2026-12-04"
   },
   {
@@ -2779,15 +2779,15 @@
       {
         "url": "https://smithey.com/products/the-carbon-steel-lid",
         "label": "Smithey product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       },
       {
         "url": "https://smithey.com/products/the-carbon-steel-lid.js",
         "label": "Smithey variant price and stock",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-14",
     "addedAt": "2026-12-04"
   },
   {
@@ -2807,7 +2807,7 @@
     "dimensions": "12.0 in. diameter × 2.3 in. high; 4.9 lb",
     "price": "$105.00",
     "availability": "in-production",
-    "availabilityNote": "Available to order. Stargazer lists a three- to five-day shipping window.",
+    "availabilityNote": "Available to order. Stargazer lists shipping in five days.",
     "productUrl": "https://stargazercastiron.com/products/12-inch-cast-iron-lid",
     "line": "A cast iron lid that nests upside down in its skillet.",
     "why": "Stargazer's 12-inch cast iron lid fits its matching skillet and nests knob-down in the pan for storage.",
@@ -2820,15 +2820,15 @@
       {
         "url": "https://stargazercastiron.com/products/12-inch-cast-iron-lid",
         "label": "Stargazer Cast Iron product page",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       },
       {
         "url": "https://stargazercastiron.com/products/12-inch-cast-iron-lid.js",
         "label": "Stargazer Cast Iron variant price and stock",
-        "checkedAt": "2026-12-04"
+        "checkedAt": "2026-12-14"
       }
     ],
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-14",
     "addedAt": "2026-12-04"
   },
   {
@@ -12563,5 +12563,740 @@
     ],
     "checkedAt": "2026-12-13",
     "addedAt": "2026-12-13"
+  },
+  {
+    "id": "D261",
+    "name": "Colonial Cast-Iron Casement Latch Set",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "The maker describes this casement latch as suited to “Early American” homes and names it Colonial.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/window-latch-colonial-iron-casement"
+      }
+    ],
+    "material": "Powder-coated cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "Base 2 1/8 in. H × 1 1/8 in. W; handle 5 in. long; projects 1 3/4 in.",
+    "price": "$53.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the black latch in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/window-latch-colonial-iron-casement",
+    "line": "A cast-iron casement latch with three strike options.",
+    "why": "This Early American casement latch has a curled five-inch handle and reverses for left- or right-hand openings.",
+    "facts": [
+      "Three strike options let the same latch serve a casement, shutter, gate or cabinet.",
+      "The black powder coat covers a roughly textured casting."
+    ],
+    "form": "A long curled handle turns on a narrow rectangular base.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/window-latch-colonial-iron-casement",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=window-latch-colonial-iron-casement",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D262",
+    "name": "Hand-Forged Square Drive Hook",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "kitchen",
+      "fireside"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters calls its drive hooks “reproductions of traditional hooks used around 18th century homes.”",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-square-drive-hook.html"
+      }
+    ],
+    "material": "Hand-forged black iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "3 in. long × 1 3/4 in. deep",
+    "price": "$15.75",
+    "availability": "in-production",
+    "availabilityNote": "Historic Housefitters accepts online orders for model 1123-1.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-square-drive-hook.html",
+    "line": "A square drive hook based on 18th-century household hooks.",
+    "why": "Historic Housefitters’ square drive hook reproduces an 18th-century iron hook that was driven into a beam.",
+    "facts": [
+      "The square drive model is three inches long and projects 1 3/4 inches.",
+      "Historic Housefitters lists the square drive hook as part 1123-1 and suggests basket storage as a use for this family of hooks."
+    ],
+    "form": "A drive-in shank takes the place of a face-mounted backplate.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-square-drive-hook.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Hand%20Forged%20Iron/IRON%20HOOKS/",
+        "label": "Historic Housefitters iron hook catalog",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D263",
+    "name": "Hand-Forged Norwich Door Knocker",
+    "maker": "Historic Housefitters",
+    "retailer": "Historic Housefitters",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial",
+        "basis": "Historic Housefitters identifies the collection as historically popular and suitable for “18th or early 19th century style homes.”",
+        "sourceUrl": "https://www.historichousefitters.com/hand-forged-black-iron-norwich-door-knocker.html"
+      }
+    ],
+    "material": "Hand-forged black iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "6 in. H × 4 in. W",
+    "price": "$144.75",
+    "availability": "in-production",
+    "availabilityNote": "Historic Housefitters accepts online orders for the hand-forged Norwich, part 1906-1.",
+    "productUrl": "https://www.historichousefitters.com/hand-forged-black-iron-norwich-door-knocker.html",
+    "line": "The six-inch Norwich knocker in hand-forged iron.",
+    "why": "The Norwich is a six-inch hand-forged iron door knocker that Historic Housefitters offers for 18th- and early 19th-century houses.",
+    "facts": [
+      "The Norwich measures six inches high by four inches across.",
+      "The maker’s range lists the Norwich as part 1906-1 in the hand-forged group."
+    ],
+    "form": "A forged iron entry fitting from the maker’s historic knocker range.",
+    "sources": [
+      {
+        "url": "https://www.historichousefitters.com/hand-forged-black-iron-norwich-door-knocker.html",
+        "label": "Historic Housefitters product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.historichousefitters.com/Machine%20Forged%20Iron/IRON%20DOOR%20KNOCKERS",
+        "label": "Historic Housefitters door knocker catalog",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D264",
+    "name": "Carpenter Cast-Iron Rim Lock Set with Brass Trim",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry",
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "The maker reproduces an “early 19th century original used on entry doors” and identifies Carpenter rim-lock keys with the Colonial and Federal periods.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/rim-lock-set-carpenter-iron-brass"
+      }
+    ],
+    "material": "Cast-iron lock with unlacquered brass knobs, trim and brass internals",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron and brass",
+    "dimensions": "Lock 7 1/4 in. W × 5 1/8 in. H × 1 3/16 in. thick; 4 5/8 in. backset",
+    "price": "$228.90",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the right-hand set in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/rim-lock-set-carpenter-iron-brass",
+    "line": "A large Carpenter rim lock patterned on an early 19th-century entry lock.",
+    "why": "This Carpenter-style rim lock reproduces an early 19th-century entry lock in cast iron with unlacquered brass knobs and trim.",
+    "facts": [
+      "The case mounts to the inside face of an inswing door and uses a 4 5/8-inch backset.",
+      "The set includes two skeleton keys and a sliding privacy bolt that releases from inside the room."
+    ],
+    "form": "A wide, surface-mounted Carpenter lock with round brass trim.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/rim-lock-set-carpenter-iron-brass",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=rim-lock-set-carpenter-iron-brass",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-brass-skeleton-key-rim-lock",
+        "label": "House of Antique Hardware on period Carpenter rim-lock keys",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D265",
+    "name": "Medium Federal-Style Cabinet Knob with Backplate",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen",
+      "bath"
+    ],
+    "periods": [
+      {
+        "period": "federal",
+        "basis": "The maker calls this a “Federal-Style Knob and Back Plate” and says it was popular on Sheraton furniture.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/brass-cabinet-knobs-medium-federal"
+      }
+    ],
+    "material": "Stamped and wrought brass with an unlacquered finish",
+    "materialFamily": "brass",
+    "materialBadge": "Stamped and wrought brass",
+    "dimensions": "Knob 1 1/4 in. diameter, projects 3/4 in.; rosette 1 3/16 in. diameter",
+    "price": "$13.19",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the unlacquered brass knob in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/brass-cabinet-knobs-medium-federal",
+    "line": "A Sheraton-style cabinet knob above a separate brass rosette.",
+    "why": "This unlacquered Federal-style cabinet knob pairs a 1 1/4-inch round knob with a slightly narrower rosette of the sort the maker associates with Sheraton furniture.",
+    "facts": [
+      "The backplate is 1 3/16 inches across, independent of the 1 1/4-inch knob diameter.",
+      "The knob projects 3/4 inch from the cabinet or drawer face."
+    ],
+    "form": "A round cabinet knob spaced just above a circular backplate.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/brass-cabinet-knobs-medium-federal",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=brass-cabinet-knobs-medium-federal",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D266",
+    "name": "New York S-Grip Mortise Entry Set with Interior Rosette",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The maker dates the pattern to the early 20th century and says it works with “colonial revival to mid-century modern” homes.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Door-Handle-Rosette-Mortise-Entry-Set"
+      }
+    ],
+    "material": "Solid brass grip and forged brass interior rosette",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "Grip 9 1/2 in. H × 2 3/4 in. W, projects 3 in.; fits 1 5/8–1 7/8 in. doors",
+    "price": "$803.90",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists in-stock configurations in oil-rubbed bronze and unlacquered brass.",
+    "productUrl": "https://www.houseofantiquehardware.com/Door-Handle-Rosette-Mortise-Entry-Set",
+    "line": "An S-grip entry handle with a separate interior rosette.",
+    "why": "This early 20th-century-style entry set pairs an exterior S-grip with a round interior rosette and a field-reversible mortise lock.",
+    "facts": [
+      "The grip installs with two through bolts on 6 1/2-inch centers, with brass covers for the interior ends.",
+      "The interior rosette is 2 3/4 inches across and sits below a separate thumbturn plate."
+    ],
+    "form": "A two-mount S-grip and separate cylinder trim outside, with a round rosette inside.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Door-Handle-Rosette-Mortise-Entry-Set",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Door-Handle-Rosette-Mortise-Entry-Set",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D267",
+    "name": "Colonial Revival Fluted Brass Cabinet Knob",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "colonial-revival",
+        "basis": "The maker names it Colonial Revival and describes fluted hardware considered “colonial” around 1900.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antiqe-cabinet-hardware-colonial-1-1-4"
+      }
+    ],
+    "material": "Forged brass in polished brass",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "1 1/4 in. diameter; 13/16 in. base; projects 1 3/8 in.",
+    "price": "$21.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the polished brass finish in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/antiqe-cabinet-hardware-colonial-1-1-4",
+    "line": "A fluted, squash-shaped brass knob based on a form popular around 1900.",
+    "why": "This forged-brass Colonial Revival cabinet knob has a fluted head like an upturned acorn squash.",
+    "facts": [
+      "The 13/16-inch base sits beneath a head 1 1/4 inches in diameter.",
+      "The maker supplies 1 1/8-inch and 1 1/2-inch mounting bolts."
+    ],
+    "form": "A radial fluted head above a narrower round base.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antiqe-cabinet-hardware-colonial-1-1-4",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=antiqe-cabinet-hardware-colonial-1-1-4",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D268",
+    "name": "Classic Rosette Passage Set with Deco Knobs",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "interior-door-sets",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker pairs its “deco-style knobs with classic rosettes.”",
+        "sourceUrl": "https://www.houseofantiquehardware.com/classic-rosette-door-set-with-deco-style-knobs"
+      }
+    ],
+    "material": "Wrought-brass hollow knobs and forged brass rosettes",
+    "materialFamily": "brass",
+    "materialBadge": "Wrought and forged brass",
+    "dimensions": "Knobs 2 1/4 in. diameter; rosettes 2 3/4 in. diameter; 2 3/8 in. backset",
+    "price": "$151.90",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the unlacquered brass passage set with a 2 3/8-inch backset in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/classic-rosette-door-set-with-deco-style-knobs",
+    "line": "Deco brass knobs and round rosettes for a non-locking door.",
+    "why": "This unlacquered brass passage set pairs hollow Deco knobs with forged round rosettes.",
+    "facts": [
+      "The Deco knobs have a hollow wrought-brass body and measure 2 1/4 inches in diameter.",
+      "The round rosettes are separately forged and cover a circle 2 3/4 inches across."
+    ],
+    "form": "Round rosettes frame the Deco knobs on a passage door.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/classic-rosette-door-set-with-deco-style-knobs",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=classic-rosette-door-set-with-deco-style-knobs",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D269",
+    "name": "Studio Entry Set with Deco Knob in Antique Brass",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "Nostalgic Warehouse says the Deco knob’s concentric geometry was “inspired by a 1930s Art Deco original.”",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/studio-short-plate-deco-knob-entry-set-antique-brass"
+      }
+    ],
+    "material": "Solid forged brass in antique brass",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "Plate 4 × 2 1/2 in.; knob 2 1/8 in. diameter; fits a 1 3/4-in. door",
+    "price": "$375.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists both backsets in antique brass for online ordering.",
+    "productUrl": "https://nostalgicwarehouse.com/products/studio-short-plate-deco-knob-entry-set-antique-brass",
+    "line": "A compact rectangular brass plate with a 1930s-inspired concentric knob.",
+    "why": "The Studio entry set pairs a short forged-brass plate and separate single-cylinder deadbolt with a concentric knob inspired by 1930s Art Deco.",
+    "facts": [
+      "The upper deadbolt is four inches tall and has a one-inch throw.",
+      "The 4-by-2 1/2-inch lower plate carries a 2 1/8-inch knob and fits a 1 3/4-inch door."
+    ],
+    "form": "A small rectangular plate gives the round Deco knob room to stand on its own.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/studio-short-plate-deco-knob-entry-set-antique-brass",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/studio-short-plate-deco-knob-entry-set-antique-brass.js",
+        "label": "Nostalgic Warehouse variant stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D270",
+    "name": "Round Streamline Deco Drawer Pull",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker describes a “Streamline Deco” pull from the 1930s and says it recast a vintage original.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/knobs-and-pulls-for-cabinets-round-deco-1-1-2"
+      }
+    ],
+    "material": "Solid cast brass",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "1 3/4 in. H × 2 in. W; projects 7/8 in.; 1 1/2 in. centers",
+    "price": "$21.39–$23.19",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists unlacquered brass and polished nickel in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/knobs-and-pulls-for-cabinets-round-deco-1-1-2",
+    "line": "A round 1930s drawer pull with closely spaced mounts.",
+    "why": "This round Streamline Deco drawer pull is recast in solid brass from a vintage model with 1 1/2-inch screw centers.",
+    "facts": [
+      "The round profile spans two inches across and 1 3/4 inches high.",
+      "The grip extends 7/8 inch from the drawer face."
+    ],
+    "form": "A broad rounded grip on two closely spaced mounts.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/knobs-and-pulls-for-cabinets-round-deco-1-1-2",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=knobs-and-pulls-for-cabinets-round-deco-1-1-2",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D271",
+    "name": "Streamline Deco Two-Gang Rocker and GFI Cover Plate",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "kitchen",
+      "bath"
+    ],
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker calls the plate Art Deco and dates its streamline pattern to the 1930s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/Streamline-Deco-GFI-Rocker-Cover-Plate-Double-Gang"
+      }
+    ],
+    "material": "Forged brass in an unlacquered brass finish",
+    "materialFamily": "brass",
+    "materialBadge": "Forged brass",
+    "dimensions": "5 in. H × 4 7/8 in. W; projects 1/4 in.",
+    "price": "$26.29",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the unlacquered brass plate in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/Streamline-Deco-GFI-Rocker-Cover-Plate-Double-Gang",
+    "line": "A two-gang brass plate with rectangular openings for modern devices.",
+    "why": "This 1930s-style forged brass cover plate fits a two-gang wall box with rocker switches or GFI outlets.",
+    "facts": [
+      "Two rectangular device openings take rocker switches or GFI outlets.",
+      "Its near-square face measures five inches tall by 4 7/8 inches wide and projects 1/4 inch."
+    ],
+    "form": "A streamline border frames a pair of rectangular openings.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/Streamline-Deco-GFI-Rocker-Cover-Plate-Double-Gang",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Streamline-Deco-GFI-Rocker-Cover-Plate-Double-Gang",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D272",
+    "name": "Victorian S-Grip Entry Set with Crystal Knob in Timeless Bronze",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "Nostalgic Warehouse names it the Victorian Exterior Handleset and highlights its “curvilinear embellishment.”",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-s-grip-victorian-long-plate-crystal-victorian-knob-timeless-bronze"
+      }
+    ],
+    "material": "Forged brass mounting base and crystal interior knob",
+    "materialFamily": "other",
+    "materialBadge": "Forged brass and crystal",
+    "dimensions": "Grip 9.375 in. long with 8.8 in. centers; interior plate 8.25 × 2.875 in.; doors 1 3/4–2 in. thick",
+    "price": "$491.25",
+    "availability": "in-production",
+    "availabilityNote": "The maker lists the Timeless Bronze set for online ordering in both backsets.",
+    "productUrl": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-s-grip-victorian-long-plate-crystal-victorian-knob-timeless-bronze",
+    "line": "A long S-grip outside and a crystal knob inside.",
+    "why": "Nostalgic Warehouse pairs a Victorian S-grip exterior handle with a crystal knob on a long interior plate.",
+    "facts": [
+      "The 9.375-inch pull mounts on 8.8-inch centers.",
+      "Both 2 3/8-inch and 2 3/4-inch backsets are listed with universal handing."
+    ],
+    "form": "An S-grip faces a crystal knob on an 8 1/4-inch interior plate.",
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-s-grip-victorian-long-plate-crystal-victorian-knob-timeless-bronze",
+        "label": "Nostalgic Warehouse product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/victorian-entry-handleset-s-grip-victorian-long-plate-crystal-victorian-knob-timeless-bronze.js",
+        "label": "Nostalgic Warehouse variant stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14",
+    "solidReason": "The maker identifies a solid forged brass base and lists the set’s materials as brass and crystal."
+  },
+  {
+    "id": "D273",
+    "name": "Corbin-Pattern Brass Bin Pull with Label Holder",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies P. & F. Corbin’s 1895 druggist’s drawer pull as the pattern.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/egg-and-dart-solid-brass-bin-pull-with-label-holder"
+      }
+    ],
+    "material": "Solid cast brass in an unlacquered finish",
+    "materialFamily": "brass",
+    "materialBadge": "Cast brass",
+    "dimensions": "1 13/16 in. H × 3 3/16 in. W; projects 3/4 in.; 2 3/4 in. centers",
+    "price": "$12.59",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the unlacquered brass pull in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/egg-and-dart-solid-brass-bin-pull-with-label-holder",
+    "line": "A Corbin druggist’s drawer pull with a working card slot.",
+    "why": "This solid brass bin pull reproduces P. & F. Corbin’s 1895 druggist’s pull with a label slot above the grip.",
+    "facts": [
+      "The label slot accepts a card up to the listed slot size of 7/16 × 1 5/8 inches.",
+      "The casting pairs a center medallion with a surrounding egg-and-dart border."
+    ],
+    "form": "The drawer label and finger grip share one casting.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/egg-and-dart-solid-brass-bin-pull-with-label-holder",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=egg-and-dart-solid-brass-bin-pull-with-label-holder",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D274",
+    "name": "Windsor Cast-Iron Ball-Tip Hinge",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker identifies Reading Hardware’s 1885 Windsor pattern.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/antique-hinges-windsor-ball-tip-iron-3-1-2"
+      }
+    ],
+    "material": "Solid cast iron with a lacquered finish",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron",
+    "dimensions": "3 1/2 × 3 1/2 in. excluding finials; 1/8 in. leaf thickness",
+    "price": "$19.39",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists the lacquered iron hinge in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/antique-hinges-windsor-ball-tip-iron-3-1-2",
+    "line": "A ball-tip hinge based on Reading Hardware’s 1885 Windsor pattern.",
+    "why": "This 3 1/2-inch cast-iron hinge reproduces the Windsor pattern introduced by Reading Hardware in 1885.",
+    "facts": [
+      "The square fitting is measured without its ball finials, which extend beyond the leaves.",
+      "The maker lacquers the iron casting and specifies leaves 1/8 inch thick."
+    ],
+    "form": "Decorated leaves flank a hinge pin tipped with round finials.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/antique-hinges-windsor-ball-tip-iron-3-1-2",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=antique-hinges-windsor-ball-tip-iron-3-1-2",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "D275",
+    "name": "Victorian Cast-Iron Scroll-Design Rim Lock",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "latches-and-bolts",
+    "rooms": [
+      "interior-doors"
+    ],
+    "periods": [
+      {
+        "period": "victorian",
+        "basis": "The maker dates the scroll design to the 1870s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/cast-iron-scroll-design-rim-lock"
+      }
+    ],
+    "material": "Cast-iron case with brass internal parts",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Cast iron and brass",
+    "dimensions": "Case 3 5/8 in. H × 5 1/4 in. W × 3/4 in. thick; knob backset 3 7/8 in.",
+    "price": "$126.90–$139.90",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s storefront lists matte black and antique iron in stock.",
+    "productUrl": "https://www.houseofantiquehardware.com/cast-iron-scroll-design-rim-lock",
+    "line": "A 1870s-pattern surface lock with a scroll-decorated case.",
+    "why": "This cast-iron rim lock reproduces a scroll-patterned 1870s case and uses brass internal parts with a key-operated deadbolt.",
+    "facts": [
+      "The knob and keyhole have separate listed backsets of 3 7/8 and 1 3/4 inches.",
+      "The bolt travels half an inch into a keeper 1 1/16 inches wide."
+    ],
+    "form": "A decorated cast-iron lock case sits on the door surface.",
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/cast-iron-scroll-design-rim-lock",
+        "label": "House of Antique Hardware product page",
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=cast-iron-scroll-design-rim-lock",
+        "label": "House of Antique Hardware storefront stock and price data",
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14",
+    "addedAt": "2026-12-14"
   }
 ]
