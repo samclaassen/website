@@ -24,14 +24,14 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 498 | 274 | 139 | 85 |
-| hub | 85 | 83 | 2 | 0 |
+| piece | 498 | 289 | 103 | 106 |
+| hub | 86 | 84 | 2 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 46 | 0 | 0 |
 | best-of | 29 | 28 | 0 | 1 |
 | comparison | 20 | 20 | 0 | 0 |
-| **all** | **776** | **500** | **190** | **86** |
+| **all** | **777** | **516** | **154** | **107** |
 
 ## Entries
 
@@ -612,42 +612,42 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 573 | D273 | piece | House of Antique Hardware — Corbin-Pattern Brass Bin Pull with Label Holder | live |
 | 574 | D274 | piece | House of Antique Hardware — Windsor Cast-Iron Ball-Tip Hinge | live |
 | 575 | D275 | piece | House of Antique Hardware — Victorian Cast-Iron Scroll-Design Rim Lock | live |
-| 576 | - | piece | Victorian plate or escutcheon, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 577 | - | piece | Victorian hook, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 578 | - | piece | Victorian door knocker, slot 4 — research from House of Antique Hardware, Vintage Hardware & Lighting, Nostalgic Warehouse, Crown City Hardware | planned |
-| 579 | - | piece | Arts and Crafts interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 580 | - | piece | Arts and Crafts entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 581 | - | piece | Arts and Crafts cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 582 | - | piece | Arts and Crafts hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 583 | - | piece | Arts and Crafts latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 584 | - | piece | Arts and Crafts plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 585 | - | piece | Arts and Crafts hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 586 | - | piece | Arts and Crafts door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | planned |
-| 587 | - | piece | Colonial interior door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 588 | - | piece | Colonial entry door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 589 | - | piece | Colonial cabinet or drawer pull, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 590 | - | piece | Colonial hinge, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 591 | - | piece | Colonial latch or bolt, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 592 | - | piece | Colonial plate or escutcheon, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 593 | - | piece | Colonial hook, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 594 | - | piece | Colonial door knocker, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | planned |
-| 595 | - | piece | Federal interior door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 596 | - | piece | Federal entry door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 597 | - | piece | Federal cabinet or drawer pull, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 598 | - | piece | Federal hinge, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 599 | - | piece | Federal latch or bolt, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 600 | - | piece | Federal plate or escutcheon, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 601 | - | piece | Federal hook, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 602 | - | piece | Federal door knocker, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | planned |
-| 603 | - | piece | Colonial Revival interior door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 604 | - | piece | Colonial Revival entry door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 605 | - | piece | Colonial Revival cabinet or drawer pull, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 606 | - | piece | Colonial Revival hinge, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 607 | - | piece | Colonial Revival latch or bolt, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 608 | - | piece | Colonial Revival plate or escutcheon, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 609 | - | piece | Colonial Revival hook, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 610 | - | piece | Colonial Revival door knocker, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | planned |
-| 611 | - | piece | Art Deco interior door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
+| 576 | D276 | piece | House of Antique Hardware — Narrow Eastlake Geometric Keyhole Escutcheon | live |
+| 577 | D277 | piece | House of Antique Hardware — Eastlake Cast-Iron Ceiling Hook | live |
+| 578 | D278 | piece | Vintage Hardware & Lighting — Victorian Three-Bolt Cast-Brass Door Knocker (M-59MK) | live |
+| 579 | D279 | piece | Nostalgic Warehouse — Craftsman Long-Plate Passage Set with Stepped Mission Knob | live |
+| 580 | D280 | piece | Nostalgic Warehouse — Craftsman Entry Set with Notched Manor Lever | live |
+| 581 | D281 | piece | House of Antique Hardware — 8-Inch Arts and Crafts Square-Bar Cabinet Pull | live |
+| 582 | D282 | piece | House of Antique Hardware — Small Craftsman Full-Surface Cabinet Hinges | live |
+| 583 | - | piece | Arts and Crafts latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Rocky Mountain Hardware, Crown City Hardware | skipped: the Mission single-cylinder deadbolt has no in-stock variants and the maker publishes no fixed price for the Craftsmen lock hardware |
+| 584 | D283 | piece | House of Antique Hardware — Bastile Double GFI Cover Plate | live |
+| 585 | D284 | piece | House of Antique Hardware — Craftsman Signature Cast-Zinc Double Coat Hook | live |
+| 586 | D285 | piece | Craftsmen Hardware Company — Field Style Copper Knocker with Large Stirrup (C030F) | live |
+| 587 | - | piece | Colonial interior door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: neither solid-bronze Colonial-lever interior set has an in-stock variant |
+| 588 | - | piece | Colonial entry door set, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: neither the Colonial-lever bronze set nor the Plymouth Heart set has an in-stock variant |
+| 589 | D286 | piece | House of Antique Hardware — Late-18th-Century American Chippendale Bail Pull | live |
+| 590 | D287 | piece | House of Antique Hardware — Early-American Butterfly Cabinet Hinges | live |
+| 591 | D288 | piece | House of Antique Hardware — Colonial Forged-Iron Slide Bolt with Spring Guide | live |
+| 592 | - | piece | Colonial plate or escutcheon, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: the push plate and swinging cover are out of stock and the small iron rosette repeats the form of D040 |
+| 593 | - | piece | Colonial hook, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: the stocked heart hook repeats D115 at a larger size |
+| 594 | - | piece | Colonial door knocker, slot 4 — research from Historic Housefitters, Acorn Manufacturing, Horton Brasses, Kayne & Son | skipped: the old Swordfish listing is unavailable and the current listing has a generic request form without product-specific stock confirmation |
+| 595 | - | piece | Federal interior door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no priced, orderable Federal interior set with a maker-documented period fit was verified |
+| 596 | - | piece | Federal entry door set, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no distinct priced and orderable Federal exterior lockset was verified |
+| 597 | D289 | piece | House of Antique Hardware — Small Hepplewhite Sunburst Drawer Pull | live |
+| 598 | - | piece | Federal hinge, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: the makers checked did not confirm a priced hinge with a Federal pattern |
+| 599 | - | piece | Federal latch or bolt, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: the maker-dated Federal thumblatches are already covered by D117 and D167 |
+| 600 | - | piece | Federal plate or escutcheon, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no distinct priced and stocked Federal escutcheon was verified |
+| 601 | - | piece | Federal hook, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no orderable hook with a maker-documented Federal fit was verified |
+| 602 | - | piece | Federal door knocker, slot 4 — research from Horton Brasses (Londonderry), Ball and Ball (if prices are published) | skipped: no maker confirmed availability and pricing for a distinct Federal knocker |
+| 603 | - | piece | Colonial Revival interior door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: the Arched Rosette set has no in-stock variants and its maker does not identify it as Colonial Revival |
+| 604 | - | piece | Colonial Revival entry door set, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct in-stock entry set with a documented Colonial Revival fit was verified |
+| 605 | - | piece | Colonial Revival cabinet or drawer pull, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: the swan-neck pull has no in-stock variants and its listing identifies an 18th-century Colonial pattern |
+| 606 | - | piece | Colonial Revival hinge, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: the Colonial butterfly hinge does not document a Colonial Revival fit |
+| 607 | - | piece | Colonial Revival latch or bolt, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct orderable Colonial Revival latch was verified |
+| 608 | - | piece | Colonial Revival plate or escutcheon, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: the oval plate repeats D235 with an aged finish |
+| 609 | - | piece | Colonial Revival hook, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct in-stock hook with a maker-documented Colonial Revival fit was verified |
+| 610 | - | piece | Colonial Revival door knocker, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct in-stock Colonial Revival knocker with confirmed material was verified |
+| 611 | D290 | piece | Nostalgic Warehouse — Deco Long-Plate Passage Set with Oval Fluted Crystal Knobs | live |
 | 612 | - | piece | Art Deco entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
 | 613 | - | piece | Art Deco cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
 | 614 | - | piece | Art Deco hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
@@ -813,3 +813,4 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 774 | - | hub | /periods/art-deco/entry-door-sets | live |
 | 775 | - | hub | /periods/art-deco/cabinet-and-drawer-pulls | live |
 | 776 | - | hub | /periods/art-deco/plates-and-escutcheons | live |
+| 777 | - | hub | /periods/arts-and-crafts/plates-and-escutcheons | live |
