@@ -24,14 +24,14 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 
 | Entity type | Total | Live | Planned | Skipped |
 | --- | --- | --- | --- | --- |
-| piece | 498 | 289 | 103 | 106 |
-| hub | 86 | 84 | 2 | 0 |
+| piece | 498 | 304 | 85 | 109 |
+| hub | 89 | 87 | 2 | 0 |
 | period-guide | 48 | 48 | 0 | 0 |
 | maker | 50 | 1 | 49 | 0 |
 | care-question | 46 | 46 | 0 | 0 |
 | best-of | 29 | 28 | 0 | 1 |
 | comparison | 20 | 20 | 0 | 0 |
-| **all** | **777** | **516** | **154** | **107** |
+| **all** | **780** | **534** | **136** | **110** |
 
 ## Entries
 
@@ -648,24 +648,24 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 609 | - | piece | Colonial Revival hook, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct in-stock hook with a maker-documented Colonial Revival fit was verified |
 | 610 | - | piece | Colonial Revival door knocker, slot 4 — research from Baldwin Estate, Emtek, House of Antique Hardware | skipped: no distinct in-stock Colonial Revival knocker with confirmed material was verified |
 | 611 | D290 | piece | Nostalgic Warehouse — Deco Long-Plate Passage Set with Oval Fluted Crystal Knobs | live |
-| 612 | - | piece | Art Deco entry door set, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 613 | - | piece | Art Deco cabinet or drawer pull, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 614 | - | piece | Art Deco hinge, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 615 | - | piece | Art Deco latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 616 | - | piece | Art Deco plate or escutcheon, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 617 | - | piece | Art Deco hook, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 618 | - | piece | Art Deco door knocker, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | planned |
-| 619 | - | piece | Skillet, slot 1 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
-| 620 | - | piece | Dutch oven or braiser, slot 1 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
-| 621 | - | piece | Saucepan or copper pan, slot 1 — research from Mauviel 1830, Duparquet, Smithey | planned |
-| 622 | - | piece | Cutting board, slot 1 — research from John Boos and other US board makers | planned |
-| 623 | - | piece | Forged knife, slot 1 — research from Blenheim Forge and other forged-knife makers | planned |
-| 624 | - | piece | Kitchen hand tool, slot 1 — research from Jonathan's Spoons, Country Living, Lehman's | planned |
-| 625 | - | piece | Kettle, slot 1 — research from Iwachu and other Nambu ironworks | planned |
-| 626 | - | piece | Wood stove or range cooker, slot 1 — research from Woodstock Soapstone, HearthStone, Jøtul, Morsø, Charnwood, Dovre, ESSE, AGA | planned |
-| 627 | - | piece | Andirons, slot 1 — research from Ponderosa Forge, Urban Forge, Rumford | planned |
-| 628 | - | piece | Fire tool set, slot 1 — research from Ponderosa Forge, Urban Forge | planned |
-| 629 | - | piece | Hearth accessory, slot 1 — research from Ponderosa Forge, Urban Forge, John Wright Co., Duluth Pack | planned |
+| 612 | D291 | piece | Nostalgic Warehouse — Meadows Entry Set with Deco Knob in Antique Pewter | live |
+| 613 | D292 | piece | Nostalgic Warehouse — Deco Bar Pull in Antique Pewter, 4-Inch Centers | live |
+| 614 | D293 | piece | House of Antique Hardware — Solid Brass Deco Cabinet Hinges with 3/8-Inch Offset | live |
+| 615 | - | piece | Art Deco latch or bolt, slot 4 — research from House of Antique Hardware, Rejuvenation, Nostalgic Warehouse | skipped: The Art Deco category’s six-inch surface bolt has no stated Deco design basis and maker inventory shows zero stock |
+| 616 | D294 | piece | Nostalgic Warehouse — Deco Single-Toggle Switch Plate in Antique Pewter | live |
+| 617 | D295 | piece | Hardwick & Sons — Unlacquered Brass Art Deco Double Hook | live |
+| 618 | D296 | piece | Black Country Metal Works — Polished Brass Art Deco Door Knocker | live |
+| 619 | D297 | piece | Lodge — 10.25-Inch Seasoned Cast Iron Baker’s Skillet | live |
+| 620 | D298 | piece | Le Creuset — Signature Oval Dutch Oven, 6.75 Quart in Artichaut | live |
+| 621 | D299 | piece | Duparquet — 12.5-Inch Copper Sauté Pan | live |
+| 622 | D300 | piece | John Boos — Maple BBQ Cutting Board with Juice Groove | live |
+| 623 | D301 | piece | Blenheim Forge — Hand-Forged Nakiri Vegetable Knife | live |
+| 624 | - | piece | Kitchen hand tool, slot 1 — research from Jonathan's Spoons, Country Living, Lehman's | skipped: French Spatula stock and price verified, but the maker’s exact listing and store data do not identify the wood |
+| 625 | - | piece | Kettle, slot 1 — research from Iwachu and other Nambu ironworks | skipped: Iwachu’s Ubaguchi kettle is orderable at ¥44,000, a currency the catalog price check and site parser do not support |
+| 626 | D302 | piece | HearthStone — Green Mountain 60 TruHybrid Wood Stove | live |
+| 627 | D303 | piece | Ponderosa Forge — Flaming Tamarack Andirons | live |
+| 628 | D304 | piece | Urban Forge — Meridian Wall-Mounted Three-Piece Fireplace Tool Set | live |
+| 629 | D305 | piece | John Wright Co. — Log Cabin Cast Iron Steamer | live |
 | 630 | - | piece | Towel bar or bath hook, slot 1 — research from Urban Forge, Horton Brasses, Rocky Mountain Hardware | planned |
 | 631 | - | piece | Skillet, slot 2 — research from Lodge, Smithey, Field Company, Stargazer, FINEX, Lancaster Cast Iron, de Buyer, Netherton Foundry | planned |
 | 632 | - | piece | Dutch oven or braiser, slot 2 — research from Lodge, Le Creuset, Staub, Smithey, Skeppshult, Stargazer | planned |
@@ -814,3 +814,6 @@ record in src/data/directory/pieces.json isn't marked `live` here.
 | 775 | - | hub | /periods/art-deco/cabinet-and-drawer-pulls | live |
 | 776 | - | hub | /periods/art-deco/plates-and-escutcheons | live |
 | 777 | - | hub | /periods/arts-and-crafts/plates-and-escutcheons | live |
+| 778 | - | hub | /makers/hardwick-sons | live |
+| 779 | - | hub | /makers/john-wright-co | live |
+| 780 | - | hub | /periods/art-deco/hinges | live |
