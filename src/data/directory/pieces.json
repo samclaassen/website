@@ -4956,7 +4956,7 @@
     "dimensions": "5 1/2 in. high × 2 1/8 in. wide; 13/16 in. projection",
     "price": "$187.80",
     "availability": "in-production",
-    "availabilityNote": "Atlas lists it in stock at a $187.80 retail price, and Van Dyke’s Restorers offers it to order.",
+    "availabilityNote": "Atlas lists its $187.80 retail price and shows the knocker in stock. Van Dyke’s also has an order control.",
     "productUrl": "https://www.vandykes.com/atlas-homewares-mission-door-knocker/p/245402/",
     "line": "A shallow, windowpane-style brass knocker.",
     "why": "Atlas’s Mission knocker uses a narrow rectangular windowpane design with a projection of just 13/16 inch.",
@@ -4969,15 +4969,15 @@
       {
         "url": "https://www.atlashomewares.com/mission-door-knocker.html",
         "label": "Atlas Homewares listing",
-        "checkedAt": "2026-12-09"
+        "checkedAt": "2026-12-16"
       },
       {
         "url": "https://www.vandykes.com/atlas-homewares-mission-door-knocker/p/245402/",
         "label": "Van Dyke’s Restorers specifications and order page",
-        "checkedAt": "2026-12-09"
+        "checkedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-12-09",
+    "checkedAt": "2026-12-16",
     "addedAt": "2026-12-09",
     "solidReason": "Van Dyke’s lists brass but does not specify whether the casting is solid.",
     "solidStatus": "unverified",
@@ -5698,7 +5698,7 @@
     "dimensions": "Plates 8 × 2 1/2 in. with 1/4 in. projection. Fits doors 1 5/8–1 7/8 in. thick.",
     "price": "$619.90 - $622.90",
     "availability": "in-production",
-    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "availabilityNote": "The maker lists the brushed-nickel RS-05BM-8895A-8746-BN option in stock at $619.90. The other nine options show zero stock.",
     "productUrl": "https://www.houseofantiquehardware.com/Large-Plate-Mortise-Entry-Set",
     "line": "Early-20th-century plates with a reversible mortise case.",
     "why": "This Colonial Revival-compatible entry set pairs eight-inch forged-brass plates with a field-reversible mortise lock. The lock has an egress function that retracts the deadbolt when the door knob is turned.",
@@ -5711,11 +5711,17 @@
       {
         "url": "https://www.houseofantiquehardware.com/Large-Plate-Mortise-Entry-Set",
         "label": "House of Antique Hardware product listing",
-        "checkedAt": "2026-12-10"
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=Large-Plate-Mortise-Entry-Set",
+        "label": "House of Antique Hardware price and inventory data",
+        "checkedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-12-10",
-    "addedAt": "2026-12-10"
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-10",
+    "priceNote": "The maker lists this price range across finishes. The available brushed-nickel variant is $619.90."
   },
   {
     "id": "D125",
@@ -5741,7 +5747,7 @@
     "dimensions": "1 1/2 in. high × 3 in. wide.",
     "price": "$14.19",
     "availability": "in-production",
-    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "availabilityNote": "The maker’s inventory lists the single-post pull in stock at $14.19.",
     "productUrl": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
     "line": "An oval stamped plate with a cast handle and single post.",
     "why": "This three-inch Colonial Revival drawer pull uses one mounting post behind the center rosette. Its handle is cast brass and the oval plate is stamped brass.",
@@ -5754,10 +5760,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/furniture-drawer-pulls-large-colonial-single-post",
         "label": "House of Antique Hardware product listing",
-        "checkedAt": "2026-12-10"
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=furniture-drawer-pulls-large-colonial-single-post",
+        "label": "House of Antique Hardware price and inventory data",
+        "checkedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-16",
     "addedAt": "2026-12-10"
   },
   {
@@ -5784,28 +5795,28 @@
     "dimensions": "3 1/2 in. high × 1 1/2 in. wide. Leaves 3/32 in. thick.",
     "price": "$17.29",
     "availability": "in-production",
-    "availabilityNote": "The maker’s product data confirms the single listed variant is available.",
+    "availabilityNote": "The maker’s add-to-cart control is enabled and its product data confirms the single $17.29 variant is available.",
     "productUrl": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount",
     "line": "A lacquered-brass H hinge with a fixed pin.",
     "why": "This Colonial Revival H hinge mounts flush on a cabinet face and uses a fixed pin. Hardwick sells the lacquered brass hinge singly.",
     "facts": [
       "Both leaves are 3/32 inch thick and have beveled edges.",
-      "The BMH1582PLX listing includes six slotted flathead screws for one hinge."
+      "The BMH-1582-PL hinge comes with six slotted flathead screws."
     ],
     "form": "The traditional beveled H pattern with surface-mounted leaves.",
     "sources": [
       {
         "url": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount",
         "label": "Hardwick & Sons product listing",
-        "checkedAt": "2026-12-10"
+        "checkedAt": "2026-12-16"
       },
       {
         "url": "https://hardwickandsons.com/products/solid-brass-cabinet-hinge-colonial-style-flush-mount.js",
         "label": "Hardwick & Sons product data for the flush-mount variant",
-        "checkedAt": "2026-12-10"
+        "checkedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-16",
     "addedAt": "2026-12-10"
   },
   {
@@ -5832,7 +5843,7 @@
     "dimensions": "2 1/8 in. high × 3 1/2 in. wide.",
     "price": "$10.79",
     "availability": "in-production",
-    "availabilityNote": "The listing shows a price and an Add to Cart option.",
+    "availabilityNote": "The maker’s inventory lists the polished-brass escutcheon in stock at $10.79.",
     "productUrl": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-colonial-brass",
     "line": "A sheet-brass cover cut in a Chippendale pattern.",
     "why": "This Colonial Revival escutcheon covers a cabinet or drawer keyhole with a late-18th-century Chippendale-style pattern cut from sheet brass. The polished brass is left unlacquered.",
@@ -5845,10 +5856,15 @@
       {
         "url": "https://www.houseofantiquehardware.com/cabinet-key-escutcheon-colonial-brass",
         "label": "House of Antique Hardware product listing",
-        "checkedAt": "2026-12-10"
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=cabinet-key-escutcheon-colonial-brass",
+        "label": "House of Antique Hardware price and inventory data",
+        "checkedAt": "2026-12-16"
       }
     ],
-    "checkedAt": "2026-12-10",
+    "checkedAt": "2026-12-16",
     "addedAt": "2026-12-10"
   },
   {
@@ -14056,5 +14072,667 @@
     "priceNote": "Antique Pewter passage set.",
     "madeIn": "Hand assembled in the USA",
     "id": "D290"
+  },
+  {
+    "id": "D291",
+    "name": "Meadows Entry Set with Deco Knob in Antique Pewter",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "entry-door-sets",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Solid forged brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid forged brass",
+    "dimensions": "7.875 × 2.625 in. interior plate, 2.125 in. knob diameter, 1 3/4 in. door thickness",
+    "price": "$397.50",
+    "availability": "in-production",
+    "availabilityNote": "Both universal backset options are available. The maker lists shipping within 1–3 days.",
+    "productUrl": "https://nostalgicwarehouse.com/products/meadows-long-plate-deco-knob-entry-set-antique-pewter",
+    "line": "A ringed Deco knob on a beaded long plate.",
+    "why": "The Meadows entry set sets a knob modeled on a 1930s Art Deco original against a beaded long plate with botanical details. The antique-pewter set includes a single-cylinder deadbolt.",
+    "facts": [
+      "The antique-pewter set comes with a 2 3/8-inch or 2 3/4-inch backset at the same listed price.",
+      "The deadbolt is 3.375 inches high and has a 1-inch throw.",
+      "The maker keys multiple entry sets ordered together alike."
+    ],
+    "form": "Concentric rings on the knob sit inside a frame of beads and botanical details.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker says the Deco knob was inspired by a 1930s Art Deco original.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/meadows-long-plate-deco-knob-entry-set-antique-pewter"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/meadows-long-plate-deco-knob-entry-set-antique-pewter",
+        "label": "Nostalgic Warehouse product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/meadows-long-plate-deco-knob-entry-set-antique-pewter.js",
+        "label": "Nostalgic Warehouse backset, price and availability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "warranty": "5-year warranty",
+    "warrantyStatus": "partial",
+    "madeIn": "Hand assembled in USA"
+  },
+  {
+    "id": "D292",
+    "name": "Deco Bar Pull in Antique Pewter, 4-Inch Centers",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "cabinet-and-drawer-pulls",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "material": "Brass with antique-pewter finish",
+    "materialFamily": "other",
+    "materialBadge": "Brass",
+    "dimensions": "4.5 in. long × 0.5625 in. wide, 4 in. screw centers",
+    "price": "$33.00",
+    "availability": "in-production",
+    "availabilityNote": "The antique-pewter option is available to order. The maker lists shipping within 1–3 days.",
+    "productUrl": "https://nostalgicwarehouse.com/products/carre-handle-pull-4-on-center-antique-pewter",
+    "line": "A slim brass bar for four-inch screw spacing.",
+    "why": "Nostalgic Warehouse’s Deco bar pull fits four-inch screw spacing and projects 1.203 inches from the drawer front. Its antique-pewter finish is applied over brass.",
+    "facts": [
+      "The bar extends to 4.5 inches overall across four-inch mounting centers.",
+      "The maker specifies a face width of 0.5625 inch."
+    ],
+    "form": "A narrow bar on two posts with a squared profile.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "Nostalgic Warehouse calls this design the Deco bar pull.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/carre-handle-pull-4-on-center-antique-pewter"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/carre-handle-pull-4-on-center-antique-pewter",
+        "label": "Nostalgic Warehouse product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/carre-handle-pull-4-on-center-antique-pewter.js",
+        "label": "Nostalgic Warehouse product price and availability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "solidReason": "The technical specs identify brass and do not specify whether the pull is solid.",
+    "solidStatus": "unverified"
+  },
+  {
+    "id": "D293",
+    "name": "Solid Brass Deco Cabinet Hinges with 3/8-Inch Offset",
+    "maker": "House of Antique Hardware",
+    "retailer": "House of Antique Hardware",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hinges",
+    "rooms": [
+      "furniture",
+      "kitchen"
+    ],
+    "material": "Solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "1 1/2 × 2 1/2 in. overall, 3/8 in. offset",
+    "price": "$30.99 - $36.99",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s inventory lists all four finishes in stock. Sold in pairs.",
+    "productUrl": "https://www.houseofantiquehardware.com/brass-offset-hinges-deco",
+    "line": "A pair of 1930s-pattern hinges for offset cabinet doors.",
+    "why": "These solid-brass Deco hinges reproduce a 1930s pattern with a 3/8-inch offset for an overlapping cabinet door. The frame and door leaves have different widths.",
+    "facts": [
+      "The long leaf is 1 5/8 inches wide and the short leaf is 5/8 inch wide.",
+      "The offset pair spans 2 1/2 inches overall."
+    ],
+    "form": "Asymmetric leaves carry the stepped Streamline outline across an offset joint.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker identifies the Streamline offset hinge design as dating to the 1930s.",
+        "sourceUrl": "https://www.houseofantiquehardware.com/brass-offset-hinges-deco"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.houseofantiquehardware.com/brass-offset-hinges-deco",
+        "label": "House of Antique Hardware product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.houseofantiquehardware.com/api/cacheable/items?c=411534&country=US&currency=USD&fieldset=details&include=facets&language=en&n=2&pricelevel=5&url=brass-offset-hinges-deco",
+        "label": "House of Antique Hardware finish and inventory data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "D294",
+    "name": "Deco Single-Toggle Switch Plate in Antique Pewter",
+    "maker": "Nostalgic Warehouse",
+    "retailer": "Nostalgic Warehouse",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "plates-and-escutcheons",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Brass with antique-pewter finish",
+    "materialFamily": "other",
+    "materialBadge": "Brass",
+    "dimensions": "4.875 in. high × 3 in. wide, 0.3125 in. projection",
+    "price": "$27.00",
+    "availability": "in-production",
+    "availabilityNote": "The single-toggle antique-pewter plate is orderable. The maker lists shipping within 1–3 days.",
+    "productUrl": "https://nostalgicwarehouse.com/products/deco-switch-plate-with-single-toggle-in-antique-pewter",
+    "line": "A 1920s-style plate with one narrow toggle opening.",
+    "why": "This brass switch plate fits one toggle and takes its streamlined outline from a design Nostalgic Warehouse dates to the 1920s. The antique-pewter version is three inches wide.",
+    "facts": [
+      "The maker’s technical specs list a 4.875-inch plate height and 0.3125-inch projection.",
+      "A single toggle opening is specified for part 719806."
+    ],
+    "form": "A stepped border frames a single narrow toggle opening.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker dates this streamlined switch plate design to the 1920s and describes the collection as Deco.",
+        "sourceUrl": "https://nostalgicwarehouse.com/products/deco-switch-plate-with-single-toggle-in-antique-pewter"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nostalgicwarehouse.com/products/deco-switch-plate-with-single-toggle-in-antique-pewter",
+        "label": "Nostalgic Warehouse product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://nostalgicwarehouse.com/products/deco-switch-plate-with-single-toggle-in-antique-pewter.js",
+        "label": "Nostalgic Warehouse product price and availability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "solidReason": "The maker lists brass without stating whether the plate is solid.",
+    "solidStatus": "unverified"
+  },
+  {
+    "id": "D295",
+    "name": "Unlacquered Brass Art Deco Double Hook",
+    "maker": "Hardwick & Sons",
+    "retailer": "Hardwick & Sons",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "hooks",
+    "rooms": [
+      "entry",
+      "bath"
+    ],
+    "material": "Unlacquered solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "2 3/8 in. projection, 1/16 in. material thickness",
+    "price": "$9.89",
+    "availability": "in-production",
+    "availabilityNote": "The product data lists the single unlacquered-brass variant available.",
+    "productUrl": "https://hardwickandsons.com/products/solid-brass-art-deco-hook",
+    "line": "A two-prong Streamline Moderne hook in bare brass.",
+    "why": "This Streamline Moderne hook is made from solid unlacquered brass and projects 2 3/8 inches from its mounting surface. The shape provides two places to hang a coat or towel.",
+    "facts": [
+      "The maker supplies two slotted oval-head screws for installation.",
+      "Hardwick lists the brass thickness as 1/16 inch for part BMH-1906-PB."
+    ],
+    "form": "The two prongs give one wall mounting point two places to hang coats.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "Hardwick identifies the design as 1930s Streamline Moderne, Machine Age and Art Deco.",
+        "sourceUrl": "https://hardwickandsons.com/products/solid-brass-art-deco-hook"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hardwickandsons.com/products/solid-brass-art-deco-hook",
+        "label": "Hardwick & Sons product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://hardwickandsons.com/products/solid-brass-art-deco-hook.js",
+        "label": "Hardwick & Sons product price and availability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "D296",
+    "name": "Polished Brass Art Deco Door Knocker",
+    "maker": "Black Country Metal Works",
+    "retailer": "Black Country Metal Works",
+    "category": "hardware",
+    "kind": "hardware",
+    "objectType": "door-knockers",
+    "rooms": [
+      "entry"
+    ],
+    "material": "Lacquered solid brass",
+    "materialFamily": "brass",
+    "materialBadge": "Solid brass",
+    "dimensions": "16.5 cm high × 9 cm wide, 3 cm projection, 20 cm total height",
+    "price": "£42.50",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s product offer marks the polished-brass knocker in stock at its Christmas sale price.",
+    "productUrl": "https://www.blackcountrymetalworks.co.uk/polished-brass-art-deco-door-knocker-size-178mm-approx.htm",
+    "line": "A bell-shaped brass loop with a separate striker.",
+    "why": "Black Country Metal Works’ Art Deco knocker pairs a bell-shaped solid-brass loop with a separate brass striker. It projects about 3 cm from the door.",
+    "facts": [
+      "The maker lists a weight of approximately 360 g and a total height of 20 cm.",
+      "The supplied fixing kit is specified for wood and UPVC doors."
+    ],
+    "form": "The loop widens at the bottom above a separate rectangular striker.",
+    "periods": [
+      {
+        "period": "art-deco",
+        "basis": "The maker describes the bell-shaped loop and striker as classic Art Deco style.",
+        "sourceUrl": "https://www.blackcountrymetalworks.co.uk/polished-brass-art-deco-door-knocker-size-178mm-approx.htm"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.blackcountrymetalworks.co.uk/polished-brass-art-deco-door-knocker-size-178mm-approx.htm",
+        "label": "Black Country Metal Works product listing",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "priceNote": "Christmas sale price. The maker shows £50.00 as the regular price."
+  },
+  {
+    "id": "D297",
+    "name": "10.25-Inch Seasoned Cast Iron Baker’s Skillet",
+    "maker": "Lodge",
+    "retailer": "Lodge",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "skillets",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Vegetable-oil-seasoned cast iron",
+    "materialFamily": "cast-iron",
+    "materialBadge": "Seasoned cast iron",
+    "dimensions": "12.81 × 10.31 × 2.0 in.",
+    "price": "$29.95",
+    "availability": "in-production",
+    "availabilityNote": "Lodge lists SKU BW10BSK in stock and available to order.",
+    "productUrl": "https://www.lodgecastiron.com/products/seasoned-cast-iron-bakers-skillet",
+    "line": "A shallow bakeware skillet with two loop handles.",
+    "why": "Lodge’s 10.25-inch baker’s skillet is two inches high and uses two loop handles for lifting it out of the oven. The cast iron is preseasoned with vegetable oil.",
+    "facts": [
+      "Lodge lists a 4.14-pound weight for the BW10BSK.",
+      "The width is 10.31 inches and the length including both handles is 12.81 inches."
+    ],
+    "form": "A shallow round pan with short handles on opposite sides.",
+    "sources": [
+      {
+        "url": "https://www.lodgecastiron.com/products/seasoned-cast-iron-bakers-skillet",
+        "label": "Lodge product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.lodgecastiron.com/products/seasoned-cast-iron-bakers-skillet.js",
+        "label": "Lodge product price and availability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "madeIn": "USA"
+  },
+  {
+    "id": "D298",
+    "name": "Signature Oval Dutch Oven, 6.75 Quart in Artichaut",
+    "maker": "Le Creuset",
+    "retailer": "Le Creuset",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "dutch-ovens-and-braisers",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Enameled cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Enameled cast iron",
+    "dimensions": "15.9 × 10.1 × 6.9 in. exterior, 6.75 qt",
+    "price": "$485.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s offer for Artichaut is in stock and the purchase control is available.",
+    "productUrl": "https://www.lecreuset.com/signature-oval-dutch-oven-artichaut-6-7-5-qt/21178031795511.html",
+    "line": "An oval enameled Dutch oven with a 12.2-inch interior.",
+    "why": "The 6.75-quart Signature Oval Dutch Oven gives a long roast or oval loaf a 12.2-inch interior length. This Artichaut version is made of enameled cast iron.",
+    "facts": [
+      "The interior measures 9.4 inches across and 4.6 inches deep.",
+      "The Artichaut oval model is identified by SKU 21178031795511."
+    ],
+    "form": "An elongated pot and matching lid leave room for food that needs a long cooking surface.",
+    "sources": [
+      {
+        "url": "https://www.lecreuset.com/signature-oval-dutch-oven-artichaut-6-7-5-qt/21178031795511.html",
+        "label": "Le Creuset product listing",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "warranty": "Limited lifetime warranty",
+    "warrantyStatus": "pass",
+    "madeIn": "France"
+  },
+  {
+    "id": "D299",
+    "name": "12.5-Inch Copper Sauté Pan",
+    "maker": "Duparquet",
+    "retailer": "Duparquet",
+    "category": "kitchen",
+    "kind": "cookware",
+    "objectType": "saucepans-and-saute-pans",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "1/8-in. copper with tin or silver lining and cast-iron handles",
+    "materialFamily": "copper",
+    "materialBadge": "Copper with tin or silver lining",
+    "dimensions": "12.5 in. diameter × 2 7/8 in. tall, 6 qt",
+    "price": "$750.00–$1,860.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker offers tin and silver linings with and without a lid and marks the listing in stock.",
+    "productUrl": "https://duparquet.com/products/125-saut",
+    "line": "A six-quart copper sauté pan with a helper handle.",
+    "why": "Duparquet’s 12.5-inch sauté pan holds six quarts and adds a helper handle to its cast-iron main handle. The maker specifies a copper wall 1/8 inch thick.",
+    "facts": [
+      "Duparquet lists the six-quart pan at 12 pounds.",
+      "The 12.5-inch diameter gives six-quart capacity with walls 2 7/8 inches high."
+    ],
+    "form": "A broad, shallow copper body with a second handle to lift the pan level.",
+    "sources": [
+      {
+        "url": "https://duparquet.com/products/125-saut",
+        "label": "Duparquet product listing",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "warranty": "Lifetime warranty",
+    "warrantyStatus": "pass",
+    "madeIn": "USA"
+  },
+  {
+    "id": "D300",
+    "name": "Maple BBQ Cutting Board with Juice Groove",
+    "maker": "John Boos",
+    "retailer": "John Boos",
+    "category": "kitchen",
+    "kind": "board",
+    "objectType": "cutting-boards",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Northern Hard Rock Maple, edge grain",
+    "materialFamily": "hardwood",
+    "materialBadge": "Edge-grain hard maple",
+    "dimensions": "18 × 12 × 1 1/2 in.",
+    "price": "$108.95",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s selected board is available for sale at the listed price.",
+    "productUrl": "https://www.johnboos.com/products/maple-bbq-cutting-board-with-juice-groove-professional-collection",
+    "line": "An 18-by-12-inch carving board with a grooved face.",
+    "why": "The John Boos maple BBQ board gives you a juice groove on one side and a flat cutting surface on the other. Recessed finger grips let you lift or turn the 8.5-pound board.",
+    "facts": [
+      "The 18-by-12-inch board uses edge-grain construction in Northern Hard Rock Maple.",
+      "The maker identifies this 1 1/2-inch-thick BBQ model as NSF certified."
+    ],
+    "form": "A reversible rectangle with a groove dedicated to the carving face.",
+    "sources": [
+      {
+        "url": "https://www.johnboos.com/products/maple-bbq-cutting-board-with-juice-groove-professional-collection",
+        "label": "John Boos product listing",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "D301",
+    "name": "Hand-Forged Nakiri Vegetable Knife",
+    "maker": "Blenheim Forge",
+    "retailer": "Blenheim Forge",
+    "category": "kitchen",
+    "kind": "blade",
+    "objectType": "knives",
+    "rooms": [
+      "kitchen"
+    ],
+    "material": "Laminated high-carbon steel, folded iron or stainless cladding, English walnut and copper",
+    "materialFamily": "other",
+    "materialBadge": "Laminated steel with walnut",
+    "dimensions": "165 mm blade, 310 mm overall, 3 mm thick at the handle",
+    "price": "US$425.00–US$465.00",
+    "availability": "in-production",
+    "availabilityNote": "The maker’s store data marks the Nakiri in stock and lists both blade materials.",
+    "productUrl": "https://blenheimforge.co.uk/product/nakiri/",
+    "line": "A wide, thin blade for straight-down vegetable cuts.",
+    "why": "Blenheim Forge’s Nakiri uses a deep, flat cutting edge for straight-down chopping. The forge grinds this model thin to help it pass through hard vegetables without wedging.",
+    "facts": [
+      "The Nakiri is 310 mm overall and starts at 3 mm thick at the handle.",
+      "Its stainless-clad option uses Aogami Super for the core, while the folded-iron option has a reactive outer layer."
+    ],
+    "form": "The wide blade carries a flat edge for chopping directly down to the board.",
+    "sources": [
+      {
+        "url": "https://blenheimforge.co.uk/product/nakiri/",
+        "label": "Blenheim Forge product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://blenheimforge.co.uk/wp-json/wc/store/v1/products?slug=nakiri&_fields=name,prices,is_in_stock,variations",
+        "label": "Blenheim Forge store price and inventory data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "solidReason": "The blade is a steel laminate, with copper and English walnut used in the handle assembly.",
+    "madeIn": "Peckham, London, England"
+  },
+  {
+    "id": "D302",
+    "name": "Green Mountain 60 TruHybrid Wood Stove",
+    "maker": "HearthStone",
+    "retailer": "Casual Furniture World",
+    "category": "hearth",
+    "kind": "stove",
+    "objectType": "stoves-and-ranges",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Cast iron and steel with soapstone firebox lining",
+    "materialFamily": "soapstone",
+    "materialBadge": "Cast iron and soapstone",
+    "dimensions": "26 in. W × 18 1/8 in. D × 31 1/2 in. H",
+    "price": "$3,899.00",
+    "availability": "in-production",
+    "availabilityNote": "HearthStone lists model 8660 as current and directs buyers to dealers. Casual Furniture World lists the matte-black 8660-0010 in stock.",
+    "productUrl": "https://www.casualfurnitureworld.com/products/green-mountain-60-truhybrid-matte-black-cast-iron-wood-stove",
+    "line": "A cast-iron wood stove with a two-cubic-foot lined firebox.",
+    "why": "The Green Mountain 60 pairs a soapstone-lined firebox with a wide front window. The firebox holds two cubic feet and takes logs up to 18 inches long.",
+    "facts": [
+      "HearthStone lists a 405-pound weight and a six-inch top flue for model 8660.",
+      "The maker states 79% HHV efficiency and 0.6 grams per hour of emissions for the Green Mountain 60."
+    ],
+    "form": "A wide fire-view window and a soapstone-lined firebox set into a cast-iron body.",
+    "sources": [
+      {
+        "url": "https://www.casualfurnitureworld.com/products/green-mountain-60-truhybrid-matte-black-cast-iron-wood-stove",
+        "label": "Casual Furniture World product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/product/green-mountain-60/",
+        "label": "HearthStone Green Mountain 60 product and specifications",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://www.hearthstonestoves.com/wp-content/uploads/2020/05/220411_Sales-sheets_GM60-8660.pdf",
+        "label": "HearthStone model 8660 specification sheet",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "priceNote": "Listed price from Casual Furniture World for matte-black model 8660-0010."
+  },
+  {
+    "id": "D303",
+    "name": "Flaming Tamarack Andirons",
+    "maker": "Ponderosa Forge",
+    "retailer": "Ponderosa Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "andirons",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged wrought iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged wrought iron",
+    "dimensions": "20 in. H × 11 in. W × 19 in. D",
+    "price": "$975.00",
+    "availability": "in-production",
+    "availabilityNote": "The forge accepts online orders and confirms shipment timing if an item is out of stock.",
+    "productUrl": "https://ponderosaforge.com/flaming-tamarack-andirons/",
+    "line": "Wrought-iron andirons with tapered branches.",
+    "why": "Ponderosa Forge’s Flaming Tamarack andirons bring the look of branching tamarack to a fireplace with tapered fingers forged in wrought iron. The design stands 20 inches tall.",
+    "facts": [
+      "The forge gives an 11-inch width and a 19-inch depth for the Tamarack pattern.",
+      "Free-form tapered fingers project from the front uprights."
+    ],
+    "form": "A free-form cluster of tapered branches rises from each andiron.",
+    "sources": [
+      {
+        "url": "https://ponderosaforge.com/flaming-tamarack-andirons/",
+        "label": "Ponderosa Forge product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://ponderosaforge.com/terms-conditions/",
+        "label": "Ponderosa Forge order and shipping terms",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16"
+  },
+  {
+    "id": "D304",
+    "name": "Meridian Wall-Mounted Three-Piece Fireplace Tool Set",
+    "maker": "Urban Forge",
+    "retailer": "Urban Forge",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "fire-tools",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Hand-forged iron",
+    "materialFamily": "forged",
+    "materialBadge": "Hand-forged iron",
+    "dimensions": "32 in. H × 14 in. W × 3 in. D",
+    "price": "$660.45",
+    "availability": "made-to-order",
+    "availabilityNote": "The Natural Iron SPF set is made to order. Urban Forge quotes 13 weeks before shipping.",
+    "productUrl": "https://urbanforge.com/products/meridian-wall-mounted-fireplace-tool-set-3-piece-set",
+    "line": "A three-tool set on a shallow wall bracket.",
+    "why": "Urban Forge’s Meridian set hangs a poker, shovel and hand-tied broom from a matching wall bracket. The set projects three inches from the wall.",
+    "facts": [
+      "The maker lists this wall set at 14 inches wide and 32 inches high.",
+      "The product page allows up to one inch of dimensional variation on the hand-forged set."
+    ],
+    "form": "Three tools hang together on a matching iron bracket, clear of the hearth floor.",
+    "sources": [
+      {
+        "url": "https://urbanforge.com/products/meridian-wall-mounted-fireplace-tool-set-3-piece-set",
+        "label": "Urban Forge product listing",
+        "checkedAt": "2026-12-16"
+      },
+      {
+        "url": "https://urbanforge.com/products/meridian-wall-mounted-fireplace-tool-set-3-piece-set.js",
+        "label": "Urban Forge finish, price and orderability data",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16",
+    "warranty": "Guaranteed forever",
+    "warrantyStatus": "pass",
+    "madeIn": "Mountain View, Arkansas, USA"
+  },
+  {
+    "id": "D305",
+    "name": "Log Cabin Cast Iron Steamer",
+    "maker": "John Wright Co.",
+    "retailer": "John Wright Co.",
+    "category": "hearth",
+    "kind": "tool",
+    "objectType": "hearth-accessories",
+    "rooms": [
+      "fireside"
+    ],
+    "material": "Porcelain-coated cast iron",
+    "materialFamily": "enameled-cast-iron",
+    "materialBadge": "Porcelain-coated cast iron",
+    "dimensions": "9.5 × 12.5 × 7 in.",
+    "price": "$135.00",
+    "availability": "in-production",
+    "availabilityNote": "John Wright lists SKU 031557 in stock and orderable.",
+    "productUrl": "https://jwright.com/product/log-cabin-steamer/",
+    "line": "A cabin-shaped stovetop humidifier in porcelain-coated cast iron.",
+    "why": "John Wright’s Log Cabin Steamer uses a porcelain-coated cast-iron body shaped like a cabin to humidify a room from the top of a stove. The maker coats both the inside and the outside.",
+    "facts": [
+      "The cabin-shaped unit weighs 20 pounds and measures seven inches high.",
+      "John Wright places this model in its three-quart steamer range and also describes using it with potpourri."
+    ],
+    "form": "The humidifier body takes the form of a small pitched-roof log cabin.",
+    "sources": [
+      {
+        "url": "https://jwright.com/product/log-cabin-steamer/",
+        "label": "John Wright Co. product listing",
+        "checkedAt": "2026-12-16"
+      }
+    ],
+    "checkedAt": "2026-12-16",
+    "addedAt": "2026-12-16"
   }
 ]
