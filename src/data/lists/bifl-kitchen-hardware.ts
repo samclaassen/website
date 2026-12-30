@@ -424,6 +424,10 @@ const cuttingBoards: PieceListPage = {
           type: "p",
           text: "Hard maple is the traditional board wood: hard, close-grained and pale. Walnut is darker and slightly softer, and kinder to edges. Cherry, which The Boardsmith calls the softest wood it uses, darkens with age. Teak is oily and water-resistant.",
         },
+        {
+          type: "p",
+          text: "Every board on this list is solid hardwood. If you're also weighing a paper composite board, [paper composite vs. wood cutting boards](https://contourcuttingboards.com/guides/composite-vs-wood-cutting-boards/), a guide from Contour Cutting Boards, compares the two and cites its sources. Contour is owned by the same person as Legacy Homeware, and its boards haven't been checked against our tests.",
+        },
       ],
     },
     {
@@ -463,7 +467,7 @@ const cuttingBoards: PieceListPage = {
   image: "hero-cutting-board",
   motif: "hardwood",
   published: "2026-12-11",
-  updated: "2026-12-11",
+  updated: "2026-12-30",
 };
 
 const copperCookware: PieceListPage = {

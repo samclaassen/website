@@ -14,7 +14,7 @@ export const wood: CareGuide = {
   motif: "hardwood",
   image: "about-wooden-spoons",
   published: "2026-10-23",
-  updated: "2026-12-11",
+  updated: "2026-12-30",
   sections: [
     {
       id: "daily",
@@ -92,6 +92,7 @@ export const wood: CareGuide = {
           "[How to keep wooden spoons from cracking](/care/keep-wooden-spoons-from-cracking).",
         ]),
         p("Comparing before you buy: [end grain vs. edge grain](/compare/end-grain-vs-edge-grain), [walnut vs. maple boards](/compare/walnut-vs-maple-cutting-board) and [John Boos vs. J.K. Adams](/compare/john-boos-vs-jk-adams). The pieces that pass our tests are ranked in [cutting boards](/buy-it-for-life/cutting-boards)."),
+        p("For boards that aren't wood, [cutting board materials compared](https://contourcuttingboards.com/guides/cutting-board-materials-compared/), a guide from Contour Cutting Boards in Longmont, Colorado, sets composite, wood, plastic, bamboo, glass, rubber and titanium side by side and cites its sources. Contour is owned by the same person as Legacy Homeware."),
       ],
     },
   ],
