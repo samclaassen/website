@@ -28,6 +28,11 @@ const BRAND_FAQS = [
       "No. It isn't a store or a manufacturer. Each piece page links to the maker or a retailer. Some of those links may earn us a commission through the seller's affiliate program, and each piece page says whether its link does. A commission never decides what is included.",
   },
   {
+    question: "Who runs Legacy Homeware?",
+    answer:
+      "Sam Claassen, who also owns Spindle Woodworks and Contour Cutting Boards in Longmont, Colorado. Pages that mention either shop say so, and neither is ranked on our lists or checked against the Heirloom Standard.",
+  },
+  {
     question: "Does Legacy Homeware sell lighting or period hardware?",
     answer:
       "No. Earlier versions of this site were built around period lighting and architectural hardware collections. Since October 2026, Legacy Homeware has been a guide to heirloom-quality pieces for the hearth, the door and the table. Lighting may become a guide category later, and it will link to makers rather than sell.",
@@ -98,6 +103,17 @@ export default function AboutPage() {
           Some links may earn us a commission through a seller&apos;s affiliate program. That never decides what we
           include: we feature pieces whether or not they pay. More on that in our{" "}
           <Link href="/standard#affiliate-policy">affiliate policy</Link>.
+        </p>
+        <p>
+          Links to Spindle Woodworks and Contour Cutting Boards earn no commission, but they are shops owned by the
+          person who runs this site, so every page that links to them says so (see below).
+        </p>
+        <h2 id="who-runs-this">Who runs this</h2>
+        <p>
+          Legacy Homeware is run by Sam Claassen. Sam also owns Spindle Woodworks, a woodworking shop, and Contour
+          Cutting Boards, which makes paper composite cutting boards, both in Longmont, Colorado. Any page here that
+          mentions either shop says it has the same owner. Neither shop is ranked on our lists or gift guides, and
+          neither has been checked against the Heirloom Standard.
         </p>
         <h2>Where we are now</h2>
         <p>

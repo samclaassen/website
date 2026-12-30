@@ -579,6 +579,16 @@ const newHome: PieceListPage = {
         },
       ],
     },
+    {
+      id: "a-carved-board-for-a-wedding",
+      heading: "A carved board for a wedding",
+      blocks: [
+        {
+          type: "p",
+          text: "For a wedding, [Spindle Woodworks](https://spindlewoodworks.com/cnc/custom-cutting-boards/wedding-gifts/) in Longmont, Colorado, carves cutting boards to order with the couple's names, the date, a monogram or a line drawing of the venue, in hard maple, black walnut or cherry. The carving goes on one face and the other is left plain for cutting. Spindle is owned by the same person as Legacy Homeware, and its boards aren't among the pieces we've checked against the Heirloom Standard.",
+        },
+      ],
+    },
     GIVE_WITH_CARE,
     ORDER_EARLY,
   ],
@@ -1128,6 +1138,24 @@ const anniversary: PieceListPage = {
       ],
     },
     {
+      id: "paper-and-wood-boards",
+      heading: "Boards for the 1st and the 5th",
+      blocks: [
+        {
+          type: "p",
+          text: "The 5th anniversary is wood. [Spindle Woodworks](https://spindlewoodworks.com/cnc/custom-cutting-boards/anniversary-gifts/) in Longmont, Colorado, carves cutting boards to order in hard maple, black walnut or cherry, with the wedding date, both names or one ring for each year.",
+        },
+        {
+          type: "p",
+          text: "The 1st anniversary is paper. [Engraved cutting boards for weddings and anniversaries](https://contourcuttingboards.com/guides/wedding-anniversary-cutting-boards/), a guide from Contour Cutting Boards, also in Longmont, explains why a paper composite board suits it: the sheet is mostly paper, cured in resin, so it is a paper gift that can be washed.",
+        },
+        {
+          type: "p",
+          text: "Spindle Woodworks and Contour Cutting Boards are owned by the same person as Legacy Homeware. Their boards aren't among the pieces we've checked against the Heirloom Standard, and they aren't part of the list above.",
+        },
+      ],
+    },
+    {
       id: "made-to-order",
       heading: "Made to order",
       blocks: [
@@ -1171,7 +1199,7 @@ const anniversary: PieceListPage = {
   image: "mat-copper-saucepans",
   motif: "copper",
   published: "2026-12-11",
-  updated: "2026-12-11",
+  updated: "2026-12-30",
 };
 
 export const GIFT_GUIDES: PieceListPage[] = [

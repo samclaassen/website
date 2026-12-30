@@ -647,6 +647,10 @@ const endGrainVsEdgeGrain: ComparePage = {
           type: "p",
           text: "Both want the same routine: wash by hand, dry upright, never soak, and oil when the wood looks dry. End grain drinks more oil, because the open ends of the fibres face up, so it needs oiling more often, especially at first. [How to oil a wooden cutting board](/care/oil-a-cutting-board) has the method.",
         },
+        {
+          type: "p",
+          text: "If you don't want to oil a board at all, paper composite is the third option: layers of paper cured in resin, which its makers say needs no oil, and which is harder and louder under a knife than wood. [Paper composite vs wood cutting boards](https://contourcuttingboards.com/guides/composite-vs-wood-cutting-boards/), a guide from Contour Cutting Boards, compares the two and cites its sources. Contour is owned by the same person as Legacy Homeware. Our own [wood vs. paper composite](/compare/wood-vs-paper-composite-cutting-boards) comparison sets out the trade-offs.",
+        },
       ],
     },
     {
@@ -688,9 +692,131 @@ const endGrainVsEdgeGrain: ComparePage = {
   motif: "hardwood",
   image: "about-cutting-board-counter",
   published: "2026-12-11",
-  updated: "2026-12-11",
+  updated: "2026-12-30",
 };
 
+
+const woodVsPaperComposite: ComparePage = {
+  slug: "wood-vs-paper-composite-cutting-boards",
+  group: "kitchen",
+  title: "Wood vs. paper composite cutting boards",
+  metaTitle: "Wood vs. paper composite cutting boards (2026)",
+  shortTitle: "Wood vs. paper composite",
+  kicker: "Compare · Cutting boards",
+  description:
+    "Wood vs. paper composite cutting boards: oil, washing, heat, weight, noise and food safety, and who each one suits. No winner, just the trade-offs.",
+  question: "Should I buy a wood or a paper composite cutting board?",
+  answer:
+    "Neither suits everyone. Wood is heavier and quieter, many cooks prefer cutting on it, and it lasts a lifetime if you hand-wash and oil it. Paper composite, layers of paper cured in resin, needs no oil and takes more heat, but it's harder and louder under a knife, and thin boards can warp. Choose on how you cook and how much upkeep you'll do. Two shops linked below, Contour Cutting Boards and Spindle Woodworks, have the same owner as Legacy Homeware.",
+  sides: ["Wood", "Paper composite"],
+  rows: [
+    { label: "Made of", values: ["Solid hardwood: strips glued side by side, or blocks set on end", "Layers of paper cured in resin under heat and pressure"] },
+    { label: "Oil", values: ["Before first use, then regularly, to keep it from cracking or warping", "Not needed, Epicurean says"] },
+    {
+      label: "Washing",
+      values: [
+        "By hand, then dried; never soaked",
+        "Hot soapy water. Epicurean and Richlite say theirs can go in the dishwasher; America's Test Kitchen saw thin composite boards warp there",
+      ],
+    },
+    { label: "Heat", values: ["Keep hot pans off it; Contour's guide says use a trivet", "Richlite rates its sheet to 350°F"] },
+    { label: "Under the knife", values: ["Quieter; many cooks prefer the feel", "Harder and louder, Contour says"] },
+    { label: "Weight", values: ["Thick, heavy boards stay put", "Thin, light boards can slide"] },
+    { label: "Raw meat (USDA)", values: ["Fine, washed after each use", "Fine, washed after each use"] },
+  ],
+  choose: [
+    { side: "wood", text: "you chop a lot, want a heavy board that stays put, and don't mind washing by hand and oiling" },
+    { side: "paper composite", text: "you'd rather skip the oil, or the board has to take heat or fit a sink or a slot" },
+  ],
+  sections: [
+    {
+      id: "owner",
+      heading: "Who's behind the links",
+      blocks: [
+        {
+          type: "p",
+          text: "Two of the shops linked on this page have the same owner as Legacy Homeware: Contour Cutting Boards, which makes paper composite boards, and Spindle Woodworks, which makes wood boards, both in Longmont, Colorado. Neither is ranked on our lists or checked against the Heirloom Standard, and this page doesn't pick a winner.",
+        },
+      ],
+    },
+    {
+      id: "wood",
+      heading: "Where wood is better",
+      blocks: [
+        {
+          type: "p",
+          text: "Weight and feel. America's Test Kitchen found that thick, heavy wood boards stayed anchored to the counter better than thin, light ones, and that many cooks prefer cutting on a natural material. A good wood board can last a lifetime if it's seasoned and maintained. The cost is the upkeep: oil before first use and regularly after, and wash and dry it by hand. [How to oil a wooden cutting board](/care/oil-a-cutting-board) has the method.",
+        },
+        {
+          type: "p",
+          text: "The wood boards that pass our tests are ranked in [cutting boards to buy for life](/buy-it-for-life/cutting-boards). [Spindle Woodworks](https://spindlewoodworks.com/cnc/custom-cutting-boards/) makes edge-grain boards to order in hard maple, black walnut or cherry, finished in food-grade mineral oil and beeswax; they aren't on that list.",
+        },
+      ],
+    },
+    {
+      id: "composite",
+      heading: "Where paper composite is better",
+      blocks: [
+        {
+          type: "p",
+          text: "Upkeep. Epicurean says its paper composite boards need no oil or conditioning, and Richlite rates its sheet to 350°F. Both say their boards can go in the dishwasher, but America's Test Kitchen found that several thin composite and plastic boards warped in the dishwasher's heat despite being sold as dishwasher-safe. Composite also holds a precise shape, because it doesn't swell and shrink with moisture the way wood does, which suits a board made to fit a sink.",
+        },
+        {
+          type: "p",
+          text: "[Paper composite vs wood cutting boards](https://contourcuttingboards.com/guides/composite-vs-wood-cutting-boards/), a guide from Contour Cutting Boards, compares the two with published test figures for knife wear, noise and weight. Contour says it hasn't yet run its own boards through repeated washes, so its quotes say how to wash the sheet you're getting.",
+        },
+      ],
+    },
+    {
+      id: "both",
+      heading: "What they share",
+      blocks: [
+        {
+          type: "p",
+          text: "Food safety. The USDA says you can use wood or a nonporous surface for raw meat and poultry, washed in hot, soapy water after each use, with a separate board for food that won't be cooked. Either can warp: Epicurean says its boards can warp if left wet for long periods, and America's Test Kitchen saw some wood boards warp or crack after repeated washing. Dry any board standing on edge.",
+        },
+      ],
+    },
+  ],
+  faqs: [
+    {
+      question: "Does a paper composite cutting board need oil?",
+      answer:
+        "No. Epicurean says its paper composite boards don't need oiling or conditioning. Wood boards do: before first use, then regularly.",
+    },
+    {
+      question: "Are paper composite cutting boards dishwasher safe?",
+      answer:
+        "Some makers, including Epicurean and Richlite, say theirs are. America's Test Kitchen saw several thin composite boards warp in the dishwasher. Ask the maker of the board you're buying; Contour, for one, hasn't tested its own boards through repeated washes.",
+    },
+    {
+      question: "Is paper composite plastic-free?",
+      answer:
+        "No. It's paper bound with resin. Richlite describes its sheet as paper fiber and thermoset resin, and Contour says it doesn't sell its boards as free of plastic.",
+    },
+    {
+      question: "Which is safer for raw meat?",
+      answer:
+        "Neither, by the USDA's advice: wood or a nonporous surface are both fine for raw meat, washed in hot, soapy water after each use. Keep a separate board for food that won't be cooked.",
+    },
+  ],
+  lists: ["cutting-boards"],
+  care: ["oil-a-cutting-board", "wood"],
+  examples: ["D187", "D140", "D189", "D190"],
+  sources: [
+    { name: "Contour Cutting Boards: Paper composite vs wood cutting boards", url: "https://contourcuttingboards.com/guides/composite-vs-wood-cutting-boards/", note: "Wood needs a trivet; composite holds a precise shape while wood swells and shrinks with moisture. Same owner as Legacy Homeware. Checked 2026-12-30" },
+    { name: "Contour Cutting Boards home page", url: "https://contourcuttingboards.com/", note: "Harder and louder under a knife than wood; contains resin, not sold as plastic-free; own boards not yet tested through repeated washes. Checked 2026-12-30" },
+    { name: "Spindle Woodworks: Custom cutting boards", url: "https://spindlewoodworks.com/cnc/custom-cutting-boards/", note: "Edge-grain hard maple, black walnut or cherry; mineral oil and beeswax finish. Same owner as Legacy Homeware. Checked 2026-12-30" },
+    { name: "America's Test Kitchen: Which cutting board is right for you?", url: "https://www.americastestkitchen.com/articles/2489-which-cutting-board-is-right-for-you", note: "Wood must be oiled before use, washed by hand and oiled regularly. Checked 2026-12-30" },
+    { name: "America's Test Kitchen: The best small cutting boards", url: "https://www.americastestkitchen.com/equipment-reviews/1848-small-cutting-boards", note: "Heavy boards stay put; thin composite boards warped in the dishwasher; some wood boards warped after repeated washing; can last a lifetime if maintained. Checked 2026-12-30" },
+    { name: "Epicurean: Product care", url: "https://epicureanusa.com.au/pages/product-care", note: "No oil needed; dishwasher; can warp if left wet. Checked 2026-12-30" },
+    { name: "Richlite: Culinary surfaces", url: "https://www.richlite.com/pages/back-of-house-culinary-surfaces", note: "Paper fiber and thermoset resin; heat resistant to 350°F; dishwasher. Checked 2026-12-30" },
+    { name: "USDA FSIS: Cutting boards", url: "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/cutting-boards", note: "Wood or a nonporous surface for raw meat; wash after each use; separate boards. Checked 2026-12-30" },
+  ],
+  motif: "hardwood",
+  published: "2026-12-30",
+  updated: "2026-12-30",
+};
 
 const lodgeVsLeCreuset: ComparePage = {
   slug: "lodge-vs-le-creuset",
@@ -1420,6 +1546,7 @@ export const KITCHEN_COMPARISONS: ComparePage[] = [
   enameledVsBare,
   tinVsStainlessCopper,
   endGrainVsEdgeGrain,
+  woodVsPaperComposite,
   boardWoods,
   boosVsJkAdams,
   lodgeVsLeCreuset,
