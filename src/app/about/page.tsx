@@ -110,7 +110,7 @@ export default function AboutPage() {
         </p>
         <h2 id="who-runs-this">Who runs this</h2>
         <p>
-          Legacy Homeware is run by Sam Claassen. Sam also owns Spindle Woodworks, a woodworking shop, and Contour
+          Legacy Homeware is run by <a href="https://samclaassen.com">Sam Claassen</a>. Sam also owns Spindle Woodworks, a woodworking shop, and Contour
           Cutting Boards, which makes paper composite cutting boards, both in Longmont, Colorado. Any page here that
           mentions either shop says it has the same owner. Neither shop is ranked on our lists or gift guides, and
           neither has been checked against the Heirloom Standard.
