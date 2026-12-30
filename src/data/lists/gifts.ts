@@ -569,6 +569,16 @@ const newHome: PieceListPage = {
         },
       ],
     },
+    {
+      id: "a-board-for-the-house",
+      heading: "A board made for the house",
+      blocks: [
+        {
+          type: "p",
+          text: "For a gift about the home itself, Contour Cutting Boards in Longmont, Colorado, makes [engraved cutting boards with a name, a recipe, a drawing of the house or a map](https://contourcuttingboards.com/engraved/) to order, each by written quote. Contour is owned by the same person as Legacy Homeware, and its boards aren't among the pieces we've checked against the Heirloom Standard.",
+        },
+      ],
+    },
     GIVE_WITH_CARE,
     ORDER_EARLY,
   ],
@@ -594,7 +604,7 @@ const newHome: PieceListPage = {
   image: "hero-brass-knob",
   motif: "bronze",
   published: "2026-10-25",
-  updated: "2026-12-11",
+  updated: "2026-12-30",
 };
 
 const splurge: PieceListPage = {
